@@ -62,8 +62,8 @@ use — so this section is work to schedule, not a choice to make.
 **Backfill from the chambers' own directories — now.** Both chambers published a
 directory of members linking to their official sites, every year, and those
 pages are in the Wayback Machine. Read one capture per year and they become
-dated rosters: **1,747 distinct member websites, 2003 to 2026.** Our roster of
-539 sitting members accounts for 532 of them, leaving **1,215 member sites the
+dated rosters: **1,745 distinct member websites, 2003 to 2026.** Our roster of
+539 sitting members accounts for 532 of them, leaving **1,213 member sites the
 explorer has never touched** — Lindsey Graham among them, listed every year from
 2004 to 2026 and absent from the explorer entirely. `build/chamber_rosters.py`
 produces this; nothing blocks running it.
@@ -109,7 +109,7 @@ instead. This is context for the decision, not a source the project draws on.
 follow outlinks, so 539 homepages would yield 539 homepages and no letters. With
 the crawl already running under contract, there is nothing left for it to do.
 
-> **Recommendation:** run the backfill now — 1,215 sites, no dependency on
+> **Recommendation:** run the backfill now — 1,213 sites, no dependency on
 > anyone. Use 2026 for the Archive-It comparison while the window is open. Do
 > not build an SPN process.
 >
@@ -129,7 +129,7 @@ the crawl already running under contract, there is nothing left for it to do.
 
 ## In order
 
-1. Backfill the explorer from the chambers' archived directories — 1,215 sites,
+1. Backfill the explorer from the chambers' archived directories — 1,213 sites,
    available now, nothing to wait for.
 2. Run the Archive-It comparison during the current crawl window — only possible
    this year.

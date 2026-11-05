@@ -360,9 +360,9 @@ def build(path):
         ("Both chambers published a directory of members linking to their official "
          "sites, every year, and those pages are in the Wayback Machine. Read one "
          "capture per year and they become dated rosters: ", ""),
-        ("1,747 distinct member websites, 2003 to 2026", "b"),
+        ("1,745 distinct member websites, 2003 to 2026", "b"),
         (". Our roster of 539 sitting members accounts for 532 of them, leaving ", ""),
-        ("1,215 member sites the explorer has never touched", "b"),
+        ("1,213 member sites the explorer has never touched", "b"),
         (" — Lindsey Graham among them, listed every year from 2004 to 2026 and absent "
          "from the explorer entirely. ", ""),
         ("build/chamber_rosters.py", "m"),
@@ -431,7 +431,7 @@ def build(path):
     callout(doc, [
         [
             ("Recommendation: ", "b"),
-            ("run the backfill now — 1,215 sites, no dependency on anyone. Use 2026 "
+            ("run the backfill now — 1,213 sites, no dependency on anyone. Use 2026 "
              "for the Archive-It comparison while the window is open. Do not build an "
              "SPN process.", ""),
         ],
@@ -459,7 +459,7 @@ def build(path):
     heading(doc, "In order", 2)
 
     numbered(doc, "Backfill the explorer from the chambers’ archived directories "
-                  "— 1,215 sites, available now, nothing to wait for.")
+                  "— 1,213 sites, available now, nothing to wait for.")
     numbered(doc, "Run the Archive-It comparison during the current crawl window — "
                   "only possible this year.")
     numbered(doc, "Save a dated roster snapshot before January 2027 — 472 terms end "
