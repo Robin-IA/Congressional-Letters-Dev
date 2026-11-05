@@ -1,49 +1,18 @@
-# Keeping this current: three choices
+# Keeping this current: two choices
 
-The explorer is a snapshot. Three separate decisions keep it from becoming a
-historical artefact. They are independent — any one can go ahead without the
-others.
+The explorer is a snapshot. Two separate decisions keep it from becoming a
+historical artefact. They are independent — either can go ahead without the
+other.
 
 **Where this stands.** The first harvest is done — 69,650 letters from 514 of
 539 sitting members, roster fetched 30 September 2026. 2026 is being used to
 test Archive-It. And the "sitting members only" caveat turns out to be fixable
-from the Wayback Machine alone, which changes section 3 from a choice into a
+from the Wayback Machine alone, which changes section 2 from a choice into a
 piece of work with nothing blocking it.
 
 ---
 
-## 1. Upload directly by users
-
-Today these are Wayback captures: reachable if you already know the URL, absent
-from archive.org's search index. Uploading them as items makes them findable by
-what is in them, because IA's derive process extracts PDF text on ingest — the
-full-text search this project has been missing arrives for free rather than as
-an index we build and maintain.
-
-**Open questions, in the order they need answering:**
-
-- **Check across the current collection first.** How much of this is already
-  held as items somewhere in the Archive? Uploading 69,650 duplicates would be
-  worse than doing nothing.
-- **Can we require an archive.org account for user-contributed uploads?** What
-  validation sits in front of it — who may upload, what is checked, what is
-  rejected?
-- **See Brewster's ETD upload** for the pattern actually used: item structure,
-  metadata schema, and which collection it lands in. Reconstructing it from
-  first principles is wasted work.
-
-**Two design calls if it goes ahead:** one item per member (514 items averaging
-~135 files) rather than one per letter; and original URL, capture timestamp and
-CDX digest in the item metadata, so the upload does not launder a Wayback
-capture into a copy with no stated origin.
-
-> **Recommendation:** worth doing, blocked on a real bug. Zips uploaded to
-> `letters-from-congress-data` return 200 from S3 and then never appear, twice,
-> with the task queue empty. That is a question for whoever runs S3 ingest.
-
----
-
-## 2. Annual harvest — 25 October
+## 1. Annual harvest — 25 October
 
 Re-running `harvest.py` reads what Wayback already holds. It is hours of CDX
 querying and seconds of filtering, already resumable, already caching raw rows.
@@ -72,7 +41,7 @@ October; `'0 0 25 10 *'` is the 25th.)*
 >
 > The union of rosters does not have to be accumulated one October at a time:
 > both chambers published a member directory every year and those pages are in
-> the Wayback Machine (section 3). Because they are **annual**, they catch the
+> the Wayback Machine (section 2). Because they are **annual**, they catch the
 > member who leaves mid-Congress — the case an end-of-Congress crawl cannot see.
 > Lindsey Graham is listed every year from 2004 to 2026, including the year he
 > left.
@@ -83,7 +52,7 @@ October; `'0 0 25 10 *'` is the 25th.)*
 
 ---
 
-## 3. Annual crawl — the gap is fillable now
+## 2. Annual crawl — the gap is fillable now
 
 The explorer only knows who is sitting today. Everyone who has left is missing,
 and their sites are the material most at risk. Closing that needs a historical
@@ -133,7 +102,7 @@ the earliest dated 14 September. The 118th alone preserved over 400,000,000
 URLs, 32 TB.
 
 So the annual crawl this project was contemplating largely exists. It is also
-closed to us, which is why section 3 is built on the chambers' directories
+closed to us, which is why section 2 is built on the chambers' directories
 instead. This is context for the decision, not a source the project draws on.
 
 **Save Page Now remains the wrong tool.** It saves a single page and does not
@@ -166,4 +135,3 @@ the crawl already running under contract, there is nothing left for it to do.
    this year.
 3. Save a dated roster snapshot before January 2027 — 472 terms end that month,
    and a roster cannot tell you whether the letters were captured in time.
-4. Upload — the highest value, once the S3 ingest bug is understood.

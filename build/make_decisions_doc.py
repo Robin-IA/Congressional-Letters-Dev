@@ -17,9 +17,9 @@ depends on being able to quote exactly.
 The hazard
 ----------
 **This file restates the Markdown's prose rather than reading it, so the two
-can drift**, and they have: a heading once said "Upload the letters to
-archive.org" here and "Upload directly by users" there. When you change one,
-change the other in the same commit. Reading the .md and rendering it would
+can drift**, and they have: a heading once read one way here and another
+way there, in a section since removed. When you change one, change the other
+in the same commit. Reading the .md and rendering it would
 remove the hazard at the cost of the three features above; that trade has not
 been made.
 
@@ -266,64 +266,21 @@ def build(path):
     r.font.color.rgb = MUTED
     para_bottom_rule(sub)
 
-    body(doc, "The explorer is a snapshot. Three separate decisions keep it from becoming "
-              "a historical artefact. They are independent — any one can go ahead "
-              "without the others.")
+    body(doc, "The explorer is a snapshot. Two separate decisions keep it from becoming "
+              "a historical artefact. They are independent — either can go ahead "
+              "without the other.")
 
     body(doc, [
         ("Where this stands. ", "b"),
         ("The first harvest is done — 69,650 letters from 514 of 539 sitting members, "
          "roster fetched 30 September 2026. 2026 is being used to test Archive-It. And "
          "the “sitting members only” caveat turns out to be fixable from the Wayback "
-         "Machine alone, which changes section 3 from a choice into a piece of work "
+         "Machine alone, which changes section 2 from a choice into a piece of work "
          "with nothing blocking it.", ""),
     ], space_after=10)
 
     # ---- 1 -----------------------------------------------------------------
-    heading(doc, "1. Upload directly by users", 2)
-
-    body(doc, "Today these are Wayback captures: reachable if you already know the URL, "
-              "absent from archive.org’s search index. Uploading them as items makes "
-              "them findable by what is in them, because IA’s derive process extracts "
-              "PDF text on ingest — the full-text search this project has been missing "
-              "arrives for free rather than as an index we build and maintain.")
-
-    body(doc, [("Questions to explore, in the order they need answering:", "b")], space_after=5)
-
-    bullet(doc, [
-        ("Check across the current collection first. ", "b"),
-        ("How much of this is already held as items somewhere in the Archive? Uploading "
-         "69,650 duplicates would be worse than doing nothing.", ""),
-    ])
-    bullet(doc, [
-        ("Can we require an archive.org account? ", "b"),
-        ("What validation sits in front of a user upload — who may upload, what is "
-         "checked, what is rejected?", ""),
-    ])
-    bullet(doc, [
-        ("See Brewster’s ETD upload ", "b"),
-        ("for the pattern actually in use: item structure, metadata schema, and which "
-         "collection it lands in. Reconstructing it from first principles is wasted work.", ""),
-    ])
-
-    body(doc, [
-        ("Two design calls if it goes ahead: ", ""),
-        ("one item per member", "b"),
-        (" (514 items averaging ~135 files) rather than one per letter; and ", ""),
-        ("original URL, capture timestamp and CDX digest in the item metadata", "b"),
-        (", so the upload does not launder a Wayback capture into a copy with no stated "
-         "origin.", ""),
-    ])
-
-    callout(doc, [[
-        ("Recommendation: ", "b"),
-        ("worth doing, blocked on a real bug. Zips uploaded to the existing item return "
-         "200 from S3 and then never appear, twice, with the task queue empty. That is a "
-         "question for whoever runs S3 ingest.", ""),
-    ]])
-
-    # ---- 2 -----------------------------------------------------------------
-    heading(doc, "2. Annual harvest — 25 October", 2)
+    heading(doc, "1. Annual harvest — 25 October", 2)
 
     body(doc, "Re-running the harvest reads what Wayback already holds. It is hours of CDX "
               "querying and seconds of filtering, already resumable, already caching raw "
@@ -372,7 +329,7 @@ def build(path):
         [
             ("The union of rosters does not have to be accumulated one October at a "
              "time: both chambers published a member directory every year and those "
-             "pages are in the Wayback Machine (section 3). Because they are ", ""),
+             "pages are in the Wayback Machine (section 2). Because they are ", ""),
             ("annual", "b"),
             (", they catch the member who leaves mid-Congress — the case an "
              "end-of-Congress crawl cannot see. Lindsey Graham is listed every year "
@@ -388,8 +345,8 @@ def build(path):
         ],
     ])
 
-    # ---- 3 -----------------------------------------------------------------
-    heading(doc, "3. Annual crawl — the gap is fillable now", 2)
+    # ---- 2 -----------------------------------------------------------------
+    heading(doc, "2. Annual crawl — the gap is fillable now", 2)
 
     body(doc, [
         ("The explorer only knows who is sitting today. Everyone who has left is "
@@ -508,7 +465,6 @@ def build(path):
     numbered(doc, "Save a dated roster snapshot before January 2027 — 472 terms end "
                   "that month, and a roster cannot tell you whether the letters were "
                   "captured in time.")
-    numbered(doc, "Upload — the highest value, once the S3 ingest bug is understood.")
 
     doc.save(path)
     print("wrote", path)
