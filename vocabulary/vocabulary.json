@@ -378829,6 +378829,348 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-american-council-of-snowmobile-associations",
+   "label": "American Council of Snowmobile Associations",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-clean-energy-resources-trust",
+   "label": "American Clean Energy Resources Trust",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mardel",
+   "label": "Mardel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-western-growers-association",
+   "label": "Western Growers Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-florida-fruit-and-vegetable-association",
+   "label": "Florida Fruit and Vegetable Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-missing-in-america-project",
+   "label": "Missing in America Project",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cameron-lng",
+   "label": "Cameron LNG",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-jamba-inc",
+   "label": "Jamba, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-milwaukee-7-redevelopment-authority",
+   "label": "Milwaukee 7 Redevelopment Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-wisconsin-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-kentucky-bankers-association",
+   "label": "Kentucky Bankers Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-president-s-council-on-jobs-and-competitiveness",
+   "label": "President's Council on Jobs and Competitiveness",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-icon-aircraft-company",
+   "label": "ICON Aircraft Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-coalition-for-producer-education",
+   "label": "National Coalition for Producer Education",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-roc-nation-llc",
+   "label": "Roc Nation, LLC",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-women-s-research-education-institute",
+   "label": "Women's Research & Education Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-portage-lakers-snowmobile-club",
+   "label": "Portage Lakers Snowmobile Club",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-shuanghui-group",
+   "label": "Shuanghui Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ohio-housing-finance-agency",
+   "label": "Ohio Housing Finance Agency",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -405961,6 +406303,11 @@
        "letters": 2
       },
       {
+       "id": "C-president-s-council-on-jobs-and-competitiveness",
+       "label": "President's Council on Jobs and Competitiveness",
+       "kind": "category"
+      },
+      {
        "id": "C-presidential-commission-on-the-united-states-space-academy",
        "label": "Presidential Commission on the United States Space Academy",
        "kind": "category"
@@ -424942,6 +425289,11 @@
            "letters": 2
           },
           {
+           "id": "C-ohio-housing-finance-agency",
+           "label": "Ohio Housing Finance Agency",
+           "kind": "category"
+          },
+          {
            "id": "C-ohio-national-guard",
            "label": "Ohio National Guard",
            "kind": "category"
@@ -429862,6 +430214,11 @@
           {
            "id": "C-madison-region-economic-partnership",
            "label": "Madison Region Economic Partnership",
+           "kind": "category"
+          },
+          {
+           "id": "C-milwaukee-7-redevelopment-authority",
+           "label": "Milwaukee 7 Redevelopment Authority",
            "kind": "category"
           },
           {
@@ -439049,6 +439406,11 @@
        "letters": 6
       },
       {
+       "id": "C-american-council-of-snowmobile-associations",
+       "label": "American Council of Snowmobile Associations",
+       "kind": "category"
+      },
+      {
        "id": "O-american-council-on-education",
        "label": "American Council on Education",
        "kind": "organization",
@@ -442643,6 +443005,11 @@
        "kind": "category"
       },
       {
+       "id": "C-florida-fruit-and-vegetable-association",
+       "label": "Florida Fruit and Vegetable Association",
+       "kind": "category"
+      },
+      {
        "id": "C-florida-high-school-athletic-association",
        "label": "Florida High School Athletic Association",
        "kind": "category"
@@ -444281,6 +444648,11 @@
        "letters": 1
       },
       {
+       "id": "C-kentucky-bankers-association",
+       "label": "Kentucky Bankers Association",
+       "kind": "category"
+      },
+      {
        "id": "C-king-of-kings-foundation",
        "label": "King of Kings Foundation",
        "kind": "category"
@@ -445873,6 +446245,11 @@
        "tag": "National Chicken Council",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-national-coalition-for-producer-education",
+       "label": "National Coalition for Producer Education",
+       "kind": "category"
       },
       {
        "id": "O-national-collegiate-athletic-association",
@@ -447962,6 +448339,11 @@
        "tag": "Portable Generator Manufacturers' Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-portage-lakers-snowmobile-club",
+       "label": "Portage Lakers Snowmobile Club",
+       "kind": "category"
       },
       {
        "id": "O-portland-cement-association",
@@ -450071,6 +450453,11 @@
        "letters": 3
       },
       {
+       "id": "C-western-growers-association",
+       "label": "Western Growers Association",
+       "kind": "category"
+      },
+      {
        "id": "O-western-interstate-hydrogen-hub",
        "label": "Western Interstate Hydrogen Hub",
        "kind": "organization",
@@ -450188,6 +450575,11 @@
       {
        "id": "C-women-s-national-basketball-association",
        "label": "Women's National Basketball Association",
+       "kind": "category"
+      },
+      {
+       "id": "C-women-s-research-education-institute",
+       "label": "Women's Research & Education Institute",
        "kind": "category"
       },
       {
@@ -457233,6 +457625,11 @@
        "letters": 2
       },
       {
+       "id": "C-cameron-lng",
+       "label": "Cameron LNG",
+       "kind": "category"
+      },
+      {
        "id": "O-canadian-national-railway",
        "label": "Canadian National Railway",
        "kind": "organization",
@@ -457462,17 +457859,6 @@
        "letters": 1
       },
       {
-       "id": "O-cemex-2",
-       "label": "Cemex",
-       "kind": "organization",
-       "names": [
-        "Cemex"
-       ],
-       "tag": "Cemex",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-cemex",
        "label": "CEMEX",
        "kind": "organization",
@@ -457482,6 +457868,17 @@
        "tag": "CEMEX",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-cemex-2",
+       "label": "Cemex",
+       "kind": "organization",
+       "names": [
+        "Cemex"
+       ],
+       "tag": "Cemex",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-cengage-group",
@@ -460314,6 +460711,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ensign-group",
+       "label": "Ensign Group",
+       "kind": "category"
+      },
+      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -460323,11 +460725,6 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 2
-      },
-      {
-       "id": "C-ensign-group",
-       "label": "Ensign Group",
-       "kind": "category"
       },
       {
        "id": "O-entergy",
@@ -463491,6 +463888,11 @@
        "letters": 11
       },
       {
+       "id": "C-icon-aircraft-company",
+       "label": "ICON Aircraft Company",
+       "kind": "category"
+      },
+      {
        "id": "O-id-me",
        "label": "ID.me",
        "kind": "organization",
@@ -463972,6 +464374,11 @@
       {
        "id": "C-jack-in-the-box",
        "label": "Jack in the Box",
+       "kind": "category"
+      },
+      {
+       "id": "C-jamba-inc",
+       "label": "Jamba, Inc.",
        "kind": "category"
       },
       {
@@ -465303,6 +465710,11 @@
        "letters": 2
       },
       {
+       "id": "C-mardel",
+       "label": "Mardel",
+       "kind": "category"
+      },
+      {
        "id": "O-marine-corps-times",
        "label": "Marine Corps Times",
        "kind": "organization",
@@ -466615,17 +467027,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 64
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -466635,6 +467036,17 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 22
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 64
       },
       {
        "id": "O-the-new-yorker",
@@ -469091,6 +469503,11 @@
        "letters": 13
       },
       {
+       "id": "C-roc-nation-llc",
+       "label": "Roc Nation, LLC",
+       "kind": "category"
+      },
+      {
        "id": "O-rochelle-marine-ltd",
        "label": "Rochelle Marine Ltd.",
        "kind": "organization",
@@ -469935,6 +470352,11 @@
        "tag": "Shopko",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-shuanghui-group",
+       "label": "Shuanghui Group",
+       "kind": "category"
       },
       {
        "id": "O-sibanye-stillwater",
@@ -474713,6 +475135,11 @@
        "tag": "American Civil Rights Coalition",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-american-clean-energy-resources-trust",
+       "label": "American Clean Energy Resources Trust",
+       "kind": "category"
       },
       {
        "id": "O-american-conservative-union-foundation",
@@ -480364,6 +480791,11 @@
        "tag": "Minneapolis American Indian Center",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-missing-in-america-project",
+       "label": "Missing in America Project",
+       "kind": "category"
       },
       {
        "id": "C-mission-economic-development-agency",
