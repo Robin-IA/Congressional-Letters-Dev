@@ -148344,6 +148344,12 @@
      "value": "O-department-of-health-and-human-services",
      "status": "preferred",
      "source": "local"
+    },
+    {
+     "relation": "related",
+     "value": "O-national-institute-of-child-health-and-human-development",
+     "status": "preferred",
+     "source": "reviewed"
     }
    ]
   },
@@ -272497,6 +272503,31 @@
    ]
   },
   {
+   "term_id": "O-national-institute-of-child-health-and-human-development",
+   "label": "National Institute of Child Health and Human Development",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    },
+    {
+     "relation": "related",
+     "value": "O-national-institutes-of-health",
+     "status": "preferred",
+     "source": "reviewed"
+    }
+   ]
+  },
+  {
    "term_id": "C-congress-members",
    "label": "Congress Members",
    "kind": "category",
@@ -368118,25 +368149,6 @@
    ]
   },
   {
-   "term_id": "C-national-institute-of-child-health-and-human-development",
-   "label": "National Institute of Child Health and Human Development",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-federal-agencies",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-zogenix-inc",
    "label": "Zogenix Inc.",
    "kind": "category",
@@ -374220,17 +374232,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More"
-       ],
-       "to": 4,
-       "letters": 44
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -374241,6 +374242,17 @@
        ],
        "to": 3,
        "letters": 5
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More"
+       ],
+       "to": 4,
+       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -391328,6 +391340,12 @@
          "tag": "National Institutes of Health",
          "filed": true,
          "letters": 567,
+         "see": [
+          {
+           "id": "O-national-institute-of-child-health-and-human-development",
+           "label": "National Institute of Child Health and Human Development"
+          }
+         ],
          "children": [
           {
            "id": "O-national-cancer-institute",
@@ -395548,9 +395566,18 @@
        "kind": "category"
       },
       {
-       "id": "C-national-institute-of-child-health-and-human-development",
+       "id": "O-national-institute-of-child-health-and-human-development",
        "label": "National Institute of Child Health and Human Development",
-       "kind": "category"
+       "kind": "organization",
+       "names": [
+        "National Institute of Child Health and Human Development"
+       ],
+       "see": [
+        {
+         "id": "O-national-institutes-of-health",
+         "label": "National Institutes of Health"
+        }
+       ]
       },
       {
        "id": "O-national-invasive-species-council",
@@ -445718,17 +445745,6 @@
        "letters": 1
       },
       {
-       "id": "O-cemex",
-       "label": "CEMEX",
-       "kind": "organization",
-       "names": [
-        "CEMEX"
-       ],
-       "tag": "CEMEX",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-cemex-2",
        "label": "Cemex",
        "kind": "organization",
@@ -445738,6 +445754,17 @@
        "tag": "Cemex",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-cemex",
+       "label": "CEMEX",
+       "kind": "organization",
+       "names": [
+        "CEMEX"
+       ],
+       "tag": "CEMEX",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-cengage-group",
@@ -447574,11 +447601,6 @@
        "letters": 2
       },
       {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -447588,6 +447610,11 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
       },
       {
        "id": "O-draftkings",
@@ -450366,17 +450393,6 @@
        "letters": 80
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -450384,6 +450400,17 @@
         "Genesis HealthCare"
        ],
        "tag": "Genesis HealthCare",
+       "filed": true,
+       "letters": 2
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 2
       },
@@ -454741,17 +454768,6 @@
        "letters": 13
       },
       {
-       "id": "O-the-new-york-times",
-       "label": "The New York Times",
-       "kind": "organization",
-       "names": [
-        "The New York Times"
-       ],
-       "tag": "The New York Times",
-       "filed": true,
-       "letters": 22
-      },
-      {
        "id": "O-new-york-times",
        "label": "New York Times",
        "kind": "organization",
@@ -454761,6 +454777,17 @@
        "tag": "New York Times",
        "filed": true,
        "letters": 64
+      },
+      {
+       "id": "O-the-new-york-times",
+       "label": "The New York Times",
+       "kind": "organization",
+       "names": [
+        "The New York Times"
+       ],
+       "tag": "The New York Times",
+       "filed": true,
+       "letters": 22
       },
       {
        "id": "O-the-new-yorker",
