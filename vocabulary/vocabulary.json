@@ -399251,6 +399251,500 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-beet-street",
+   "label": "Beet Street",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-university-of-medicine-and-dentistry-of-new-jersey",
+   "label": "University of Medicine and Dentistry of New Jersey",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-governors-wind-energy-coalition",
+   "label": "Governors' Wind Energy Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-avis-budget-group",
+   "label": "Avis Budget Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-auto-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-hawker-beechcraft-defense-company",
+   "label": "Hawker Beechcraft Defense Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-golden-gate-national-recreation-area",
+   "label": "Golden Gate National Recreation Area",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-national-park-service",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-hearst-television-inc",
+   "label": "Hearst Television Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-television-networks-several",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-society-of-thoracic-surgeons",
+   "label": "Society of Thoracic Surgeons",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-m-a-r-s-bio-med-inc",
+   "label": "M.A.R.S. Bio-Med, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-egyptian-defense-office",
+   "label": "Egyptian Defense Office",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-government-of-egypt",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-supreme-council-of-the-armed-forces-of-egypt",
+   "label": "Supreme Council of the Armed Forces of Egypt",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-government-of-egypt",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-democratic-institute",
+   "label": "National Democratic Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-international-republican-institute",
+   "label": "International Republican Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-high-tech-spectrum-coalition",
+   "label": "High Tech Spectrum Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-supreme-allied-commander-europe",
+   "label": "Supreme Allied Commander Europe",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-nato-parliamentary-assembly",
+   "label": "NATO Parliamentary Assembly",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-passaic-valley-sewerage-commission",
+   "label": "Passaic Valley Sewerage Commission",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-jersey-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cites",
+   "label": "CITES",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-fellowes-inc",
+   "label": "Fellowes, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-nassau-county-executive",
+   "label": "Nassau County Executive",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-reachout-healthcare-america",
+   "label": "ReachOut Healthcare America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pennsylvania-department-of-agriculture",
+   "label": "Pennsylvania Department of Agriculture",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-lawton-foundation-for-human-rights",
+   "label": "Lawton Foundation for Human Rights",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-eagle-net-alliance",
+   "label": "Eagle-Net Alliance",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colorado-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-deputy-speaker-of-the-knesset",
+   "label": "Deputy Speaker of the Knesset",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-governor-of-arkansas",
+   "label": "Governor of Arkansas",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-state-of-arkansas",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -407301,6 +407795,16 @@
        "kind": "member"
       },
       {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
+      },
+      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -407317,16 +407821,6 @@
        ],
        "to": 21,
        "letters": 855
-      },
-      {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -407799,16 +408293,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -409397,16 +409891,6 @@
        "letters": 68
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -409428,6 +409912,16 @@
        ],
        "to": 71,
        "letters": 32
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -425276,6 +425770,11 @@
            "kind": "category"
           },
           {
+           "id": "C-golden-gate-national-recreation-area",
+           "label": "Golden Gate National Recreation Area",
+           "kind": "category"
+          },
+          {
            "id": "C-national-register-of-historic-places-and-national-historic-l",
            "label": "National Register of Historic Places and National Historic Landmarks Program",
            "kind": "category"
@@ -432076,6 +432575,11 @@
          ]
         }
        ]
+      },
+      {
+       "id": "C-governor-of-arkansas",
+       "label": "Governor of Arkansas",
+       "kind": "category"
       }
      ]
     },
@@ -435471,6 +435975,11 @@
         {
          "id": "C-denver-water",
          "label": "Denver Water",
+         "kind": "category"
+        },
+        {
+         "id": "C-eagle-net-alliance",
+         "label": "Eagle-Net Alliance",
          "kind": "category"
         },
         {
@@ -444551,6 +445060,11 @@
            "kind": "category"
           },
           {
+           "id": "C-passaic-valley-sewerage-commission",
+           "label": "Passaic Valley Sewerage Commission",
+           "kind": "category"
+          },
+          {
            "id": "C-passaic-valley-water-commission",
            "label": "Passaic Valley Water Commission",
            "kind": "category"
@@ -445374,6 +445888,11 @@
           {
            "id": "C-nassau-county-department-of-public-works",
            "label": "Nassau County Department of Public Works",
+           "kind": "category"
+          },
+          {
+           "id": "C-nassau-county-executive",
+           "label": "Nassau County Executive",
            "kind": "category"
           },
           {
@@ -448933,6 +449452,11 @@
          "label": "Pennsylvania state government agencies",
          "kind": "category",
          "children": [
+          {
+           "id": "C-pennsylvania-department-of-agriculture",
+           "label": "Pennsylvania Department of Agriculture",
+           "kind": "category"
+          },
           {
            "id": "O-pennsylvania-department-of-environmental-protection",
            "label": "Pennsylvania Department of Environmental Protection",
@@ -457603,6 +458127,11 @@
            "tag": "University of Massachusetts Boston",
            "filed": true,
            "letters": 4
+          },
+          {
+           "id": "C-university-of-medicine-and-dentistry-of-new-jersey",
+           "label": "University of Medicine and Dentistry of New Jersey",
+           "kind": "category"
           },
           {
            "id": "O-university-of-memphis",
@@ -467601,6 +468130,11 @@
        "kind": "category"
       },
       {
+       "id": "C-governors-wind-energy-coalition",
+       "label": "Governors' Wind Energy Coalition",
+       "kind": "category"
+      },
+      {
        "id": "O-grand-canyon-state-electric-cooperative-association",
        "label": "Grand Canyon State Electric Cooperative Association",
        "kind": "organization",
@@ -468036,6 +468570,11 @@
        "tag": "High Performance Building Congressional Caucus Coalition",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-high-tech-spectrum-coalition",
+       "label": "High Tech Spectrum Coalition",
+       "kind": "category"
       },
       {
        "id": "O-higher-learning-commission",
@@ -468763,6 +469302,11 @@
        "tag": "International Religious Freedom Roundtable",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-international-republican-institute",
+       "label": "International Republican Institute",
+       "kind": "category"
       },
       {
        "id": "O-international-society-for-technology-in-education",
@@ -471154,6 +471698,11 @@
        "tag": "National Defense Industrial Association",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "C-national-democratic-institute",
+       "label": "National Democratic Institute",
+       "kind": "category"
       },
       {
        "id": "O-national-district-attorneys-association",
@@ -474259,6 +474808,11 @@
        "tag": "Society of Independent Gasoline Marketers of America",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-society-of-thoracic-surgeons",
+       "label": "Society of Thoracic Surgeons",
+       "kind": "category"
       },
       {
        "id": "O-software-and-information-industry-association",
@@ -479633,6 +480187,11 @@
        "letters": 4
       },
       {
+       "id": "C-university-of-medicine-and-dentistry-of-new-jersey",
+       "label": "University of Medicine and Dentistry of New Jersey",
+       "kind": "category"
+      },
+      {
        "id": "O-university-of-memphis",
        "label": "University of Memphis",
        "kind": "organization",
@@ -482515,6 +483074,11 @@
          "letters": 1
         },
         {
+         "id": "C-avis-budget-group",
+         "label": "Avis Budget Group",
+         "kind": "category"
+        },
+        {
          "id": "O-chrysler",
          "label": "Chrysler",
          "kind": "organization",
@@ -485176,17 +485740,6 @@
        "letters": 4
       },
       {
-       "id": "O-citgo",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-citgo-2",
        "label": "Citgo",
        "kind": "organization",
@@ -485196,6 +485749,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-citgo",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-city-of-barnesville-municipal-telephone",
@@ -488341,6 +488905,11 @@
        "letters": 3
       },
       {
+       "id": "C-fellowes-inc",
+       "label": "Fellowes, Inc.",
+       "kind": "category"
+      },
+      {
        "id": "C-fenway-sports-group",
        "label": "Fenway Sports Group",
        "kind": "category"
@@ -490795,6 +491364,11 @@
        "tag": "Hawaiian Telcom",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-hawker-beechcraft-defense-company",
+       "label": "Hawker Beechcraft Defense Company",
+       "kind": "category"
       },
       {
        "id": "O-health-care-service-corporation",
@@ -493252,6 +493826,11 @@
        "tag": "M. Klein and Company",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-m-a-r-s-bio-med-inc",
+       "label": "M.A.R.S. Bio-Med, Inc.",
+       "kind": "category"
       },
       {
        "id": "O-mack-trucks",
@@ -497345,6 +497924,11 @@
        "letters": 1
       },
       {
+       "id": "C-reachout-healthcare-america",
+       "label": "ReachOut Healthcare America",
+       "kind": "category"
+      },
+      {
        "id": "C-realpage",
        "label": "RealPage",
        "kind": "category"
@@ -500760,7 +501344,14 @@
       {
        "id": "C-television-networks-several",
        "label": "Television networks (several)",
-       "kind": "category"
+       "kind": "category",
+       "children": [
+        {
+         "id": "C-hearst-television-inc",
+         "label": "Hearst Television Inc.",
+         "kind": "category"
+        }
+       ]
       },
       {
        "id": "O-temu",
@@ -504993,6 +505584,11 @@
       {
        "id": "C-beans-caf-inc",
        "label": "Beans Café Inc",
+       "kind": "category"
+      },
+      {
+       "id": "C-beet-street",
+       "label": "Beet Street",
        "kind": "category"
       },
       {
@@ -510709,6 +511305,11 @@
        "tag": "Lawrence Economic Development Corporation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-lawton-foundation-for-human-rights",
+       "label": "Lawton Foundation for Human Rights",
+       "kind": "category"
       },
       {
        "id": "O-the-leadership-conference-on-civil-and-human-rights",
@@ -518206,6 +518807,11 @@
        "letters": 2
       },
       {
+       "id": "C-deputy-speaker-of-the-knesset",
+       "label": "Deputy Speaker of the Knesset",
+       "kind": "category"
+      },
+      {
        "id": "O-embassy-of-antigua-and-barbuda",
        "label": "Embassy of Antigua and Barbuda",
        "kind": "organization",
@@ -518794,7 +519400,19 @@
       {
        "id": "C-government-of-egypt",
        "label": "Government of Egypt",
-       "kind": "category"
+       "kind": "category",
+       "children": [
+        {
+         "id": "C-egyptian-defense-office",
+         "label": "Egyptian Defense Office",
+         "kind": "category"
+        },
+        {
+         "id": "C-supreme-council-of-the-armed-forces-of-egypt",
+         "label": "Supreme Council of the Armed Forces of Egypt",
+         "kind": "category"
+        }
+       ]
       },
       {
        "id": "C-government-of-el-salvador",
@@ -520358,6 +520976,11 @@
        "kind": "category"
       },
       {
+       "id": "C-cites",
+       "label": "CITES",
+       "kind": "category"
+      },
+      {
        "id": "C-coalition-for-epidemic-preparedness-innovations",
        "label": "Coalition for Epidemic Preparedness Innovations",
        "kind": "category"
@@ -520730,6 +521353,11 @@
        "kind": "category"
       },
       {
+       "id": "C-nato-parliamentary-assembly",
+       "label": "NATO Parliamentary Assembly",
+       "kind": "category"
+      },
+      {
        "id": "O-north-atlantic-treaty-organization",
        "label": "North Atlantic Treaty Organization",
        "kind": "organization",
@@ -520824,6 +521452,11 @@
       {
        "id": "C-secretary-general-of-the-united-nations",
        "label": "Secretary-General of the United Nations",
+       "kind": "category"
+      },
+      {
+       "id": "C-supreme-allied-commander-europe",
+       "label": "Supreme Allied Commander Europe",
        "kind": "category"
       },
       {
