@@ -212349,6 +212349,25 @@
    ]
   },
   {
+   "term_id": "O-plaintiffs-steering-committee",
+   "label": "Plaintiffs Steering Committee",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-committee-on-foreign-relations",
    "label": "Senate Committee on Foreign Relations",
    "kind": "organization",
@@ -392091,6 +392110,785 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-alliance-for-savings-and-investment",
+   "label": "Alliance for Savings and Investment",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-veterans-support-organization",
+   "label": "Veterans Support Organization",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-north-carolina-division-of-marine-fisheries",
+   "label": "North Carolina Division of Marine Fisheries",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-north-carolina-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-north-carolina-fisheries-association",
+   "label": "North Carolina Fisheries Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mf-global-holdings",
+   "label": "MF Global Holdings",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-epsilon",
+   "label": "Epsilon",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-rosoboronexport",
+   "label": "Rosoboronexport",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-u-s-conference-of-mayors",
+   "label": "U.S. Conference of Mayors",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-association-of-development-organizations",
+   "label": "National Association of Development Organizations",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arizona-wilderness-coalition",
+   "label": "Arizona Wilderness Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-greek-orthodox-archdiocese-of-america",
+   "label": "Greek Orthodox Archdiocese of America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+   "label": "Blue Ribbon Commission on America's Nuclear Future",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-prairie-island-indian-community",
+   "label": "Prairie Island Indian Community",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-minister-of-foreign-affairs-of-cyprus",
+   "label": "Minister of Foreign Affairs of Cyprus",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-minnesota-center-for-environmental-advocacy",
+   "label": "Minnesota Center for Environmental Advocacy",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-missouri-clean-water-commission",
+   "label": "Missouri Clean Water Commission",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-missouri-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-nebraska-department-of-environmental-quality",
+   "label": "Nebraska Department of Environmental Quality",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-nebraska-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pequot-capital-management",
+   "label": "Pequot Capital Management",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-investment-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-global-network-initiative",
+   "label": "Global Network Initiative",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-healthy-economy-now",
+   "label": "Healthy Economy Now",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-asaib-ahl-al-haq",
+   "label": "Asaib Ahl al-Haq",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-and-international",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-house-appropriations-subcommittee-on-state-foreign-operation",
+   "label": "House Appropriations Subcommittee on State, Foreign Operations, and Related Programs",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-house-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-state-foreign-operatio",
+   "label": "Senate Appropriations Subcommittee on State, Foreign Operations, and Related Programs",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-senate-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mount-soledad-memorial-association",
+   "label": "Mount Soledad Memorial Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-bernard-l-madoff-investment-securities",
+   "label": "Bernard L. Madoff Investment Securities",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-lehman-brothers",
+   "label": "Lehman Brothers",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-massachusetts-historical-commission",
+   "label": "Massachusetts Historical Commission",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-massachusetts-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-meditech",
+   "label": "Meditech",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-bank-of-china",
+   "label": "Bank of China",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-agricultural-bank-of-china",
+   "label": "Agricultural Bank of China",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-industrial-and-commercial-bank-of-china",
+   "label": "Industrial and Commercial Bank of China",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-china-investment-corporation",
+   "label": "China Investment Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-universities-space-research-association",
+   "label": "Universities Space Research Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sunflower-electric-power-corporation",
+   "label": "Sunflower Electric Power Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-university-of-louisiana-at-lafayette",
+   "label": "University of Louisiana at Lafayette",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-southern-association-of-colleges-and-schools",
+   "label": "Southern Association of Colleges and Schools",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-international-fiber-corporation",
+   "label": "International Fiber Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sony-computer-entertainment-america",
+   "label": "Sony Computer Entertainment America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-denison-mines",
+   "label": "Denison Mines",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pinnacle-airlines-corp",
+   "label": "Pinnacle Airlines Corp.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colgan-air",
+   "label": "Colgan Air",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -402237,16 +403035,6 @@
        "letters": 68
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -402268,6 +403056,16 @@
        ],
        "to": 71,
        "letters": 32
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -410646,6 +411444,11 @@
          "letters": 39
         },
         {
+         "id": "C-house-appropriations-subcommittee-on-state-foreign-operation",
+         "label": "House Appropriations Subcommittee on State, Foreign Operations, and Related Programs",
+         "kind": "category"
+        },
+        {
          "id": "O-house-committee-on-agriculture",
          "label": "House Committee on Agriculture",
          "kind": "organization",
@@ -411255,6 +412058,11 @@
         {
          "id": "C-senate-appropriations-subcommittee-on-labor-health-and-human",
          "label": "Senate Appropriations Subcommittee on Labor, Health and Human Services, Education, and Related Agencies",
+         "kind": "category"
+        },
+        {
+         "id": "C-senate-appropriations-subcommittee-on-state-foreign-operatio",
+         "label": "Senate Appropriations Subcommittee on State, Foreign Operations, and Related Programs",
          "kind": "category"
         },
         {
@@ -412539,6 +413347,11 @@
       {
        "id": "C-beltsville-agricultural-research-center",
        "label": "Beltsville Agricultural Research Center",
+       "kind": "category"
+      },
+      {
+       "id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+       "label": "Blue Ribbon Commission on America's Nuclear Future",
        "kind": "category"
       },
       {
@@ -433771,6 +434584,11 @@
            "letters": 2
           },
           {
+           "id": "C-massachusetts-historical-commission",
+           "label": "Massachusetts Historical Commission",
+           "kind": "category"
+          },
+          {
            "id": "C-massachusetts-pension-reserves-investment-management-board",
            "label": "Massachusetts Pension Reserves Investment Management Board",
            "kind": "category"
@@ -435777,6 +436595,11 @@
            "kind": "category"
           },
           {
+           "id": "C-missouri-clean-water-commission",
+           "label": "Missouri Clean Water Commission",
+           "kind": "category"
+          },
+          {
            "id": "O-missouri-department-of-conservation",
            "label": "Missouri Department of Conservation",
            "kind": "organization",
@@ -436122,6 +436945,11 @@
        "label": "Nebraska agencies and organizations",
        "kind": "category",
        "children": [
+        {
+         "id": "C-nebraska-department-of-environmental-quality",
+         "label": "Nebraska Department of Environmental Quality",
+         "kind": "category"
+        },
         {
          "id": "C-nebraska-local-government-and-agencies",
          "label": "Nebraska local government and agencies",
@@ -439290,6 +440118,11 @@
           {
            "id": "C-north-carolina-department-of-transportation",
            "label": "North Carolina Department of Transportation",
+           "kind": "category"
+          },
+          {
+           "id": "C-north-carolina-division-of-marine-fisheries",
+           "label": "North Carolina Division of Marine Fisheries",
            "kind": "category"
           },
           {
@@ -449806,6 +450639,11 @@
            "kind": "category"
           },
           {
+           "id": "C-university-of-louisiana-at-lafayette",
+           "label": "University of Louisiana at Lafayette",
+           "kind": "category"
+          },
+          {
            "id": "O-university-of-maine",
            "label": "University of Maine",
            "kind": "organization",
@@ -454650,6 +455488,11 @@
        "kind": "category"
       },
       {
+       "id": "C-alliance-for-savings-and-investment",
+       "label": "Alliance for Savings and Investment",
+       "kind": "category"
+      },
+      {
        "id": "O-alliance-of-automobile-manufacturers",
        "label": "Alliance of Automobile Manufacturers",
        "kind": "organization",
@@ -456386,6 +457229,11 @@
        "tag": "Arizona Sheriffs Association",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-arizona-wilderness-coalition",
+       "label": "Arizona Wilderness Coalition",
+       "kind": "category"
       },
       {
        "id": "O-asian-carp-regional-coordinating-committee",
@@ -459532,6 +460380,11 @@
        "kind": "category"
       },
       {
+       "id": "C-global-network-initiative",
+       "label": "Global Network Initiative",
+       "kind": "category"
+      },
+      {
        "id": "C-global-sumud-flotilla",
        "label": "Global Sumud Flotilla",
        "kind": "category"
@@ -459906,6 +460759,11 @@
        "tag": "Healthcare Supply Chain Association",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-healthy-economy-now",
+       "label": "Healthy Economy Now",
+       "kind": "category"
       },
       {
        "id": "O-heart-rhythm-society",
@@ -462283,6 +463141,11 @@
        "letters": 1
       },
       {
+       "id": "C-national-association-of-development-organizations",
+       "label": "National Association of Development Organizations",
+       "kind": "category"
+      },
+      {
        "id": "O-national-association-of-electrical-distributors",
        "label": "National Association of Electrical Distributors",
        "kind": "organization",
@@ -464350,6 +465213,11 @@
        "letters": 3
       },
       {
+       "id": "C-north-carolina-fisheries-association",
+       "label": "North Carolina Fisheries Association",
+       "kind": "category"
+      },
+      {
        "id": "O-north-carolina-high-school-athletic-association",
        "label": "North Carolina High School Athletic Association",
        "kind": "organization",
@@ -465044,6 +465912,15 @@
        "letters": 18
       },
       {
+       "id": "O-plaintiffs-steering-committee",
+       "label": "Plaintiffs Steering Committee",
+       "kind": "organization",
+       "names": [
+        "Plaintiffs Steering Committee"
+       ],
+       "letters": 1
+      },
+      {
        "id": "C-plan-c",
        "label": "Plan C",
        "kind": "category"
@@ -465150,6 +466027,11 @@
        "tag": "Postsecondary Data Collaborative",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "C-prairie-island-indian-community",
+       "label": "Prairie Island Indian Community",
+       "kind": "category"
       },
       {
        "id": "O-private-sector-coalition-of-puerto-rico",
@@ -466107,6 +466989,11 @@
        "letters": 1
       },
       {
+       "id": "C-southern-association-of-colleges-and-schools",
+       "label": "Southern Association of Colleges and Schools",
+       "kind": "category"
+      },
+      {
        "id": "O-southern-ute-indian-tribe",
        "label": "Southern Ute Indian Tribe",
        "kind": "organization",
@@ -466702,6 +467589,11 @@
        "tag": "U.S. Chamber Institute for Legal Reform",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-u-s-conference-of-mayors",
+       "label": "U.S. Conference of Mayors",
+       "kind": "category"
       },
       {
        "id": "O-u-s-contract-tower-association",
@@ -471211,6 +472103,11 @@
        "kind": "category"
       },
       {
+       "id": "C-university-of-louisiana-at-lafayette",
+       "label": "University of Louisiana at Lafayette",
+       "kind": "category"
+      },
+      {
        "id": "O-university-of-maine",
        "label": "University of Maine",
        "kind": "organization",
@@ -472671,6 +473568,11 @@
        "tag": "Agilent Technologies",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-agricultural-bank-of-china",
+       "label": "Agricultural Bank of China",
+       "kind": "category"
       },
       {
        "id": "C-agriprocessors",
@@ -474525,6 +475427,11 @@
        "letters": 1
       },
       {
+       "id": "C-bank-of-china",
+       "label": "Bank of China",
+       "kind": "category"
+      },
+      {
        "id": "O-bank-of-new-york-mellon",
        "label": "Bank of New York Mellon",
        "kind": "organization",
@@ -474823,6 +475730,11 @@
       {
        "id": "C-berkshire-hathaway-specialty-insurance-company",
        "label": "Berkshire Hathaway Specialty Insurance Company",
+       "kind": "category"
+      },
+      {
+       "id": "C-bernard-l-madoff-investment-securities",
+       "label": "Bernard L. Madoff Investment Securities",
        "kind": "category"
       },
       {
@@ -476550,6 +477462,11 @@
        "letters": 5
       },
       {
+       "id": "C-china-investment-corporation",
+       "label": "China Investment Corporation",
+       "kind": "category"
+      },
+      {
        "id": "O-chipotle-mexican-grill",
        "label": "Chipotle Mexican Grill",
        "kind": "organization",
@@ -476981,6 +477898,11 @@
        "tag": "Coinbase",
        "filed": true,
        "letters": 6
+      },
+      {
+       "id": "C-colgan-air",
+       "label": "Colgan Air",
+       "kind": "category"
       },
       {
        "id": "O-colgate-palmolive",
@@ -478043,6 +478965,11 @@
        "tag": "Deltic Timber Corporation",
        "filed": true,
        "letters": 6
+      },
+      {
+       "id": "C-denison-mines",
+       "label": "Denison Mines",
+       "kind": "category"
       },
       {
        "id": "O-denka-performance-elastomer",
@@ -479424,6 +480351,11 @@
        "letters": 2
       },
       {
+       "id": "C-epsilon",
+       "label": "Epsilon",
+       "kind": "category"
+      },
+      {
        "id": "C-equinix",
        "label": "Equinix",
        "kind": "category"
@@ -480451,6 +481383,11 @@
            "letters": 1
           },
           {
+           "id": "C-pequot-capital-management",
+           "label": "Pequot Capital Management",
+           "kind": "category"
+          },
+          {
            "id": "O-pershing-square-capital-management",
            "label": "Pershing Square Capital Management",
            "kind": "organization",
@@ -481338,17 +482275,6 @@
        "letters": 89
       },
       {
-       "id": "O-genesis-healthcare",
-       "label": "Genesis HealthCare",
-       "kind": "organization",
-       "names": [
-        "Genesis HealthCare"
-       ],
-       "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 3
-      },
-      {
        "id": "O-genesis-healthcare-2",
        "label": "Genesis Healthcare",
        "kind": "organization",
@@ -481358,6 +482284,17 @@
        "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-genesis-healthcare",
+       "label": "Genesis HealthCare",
+       "kind": "organization",
+       "names": [
+        "Genesis HealthCare"
+       ],
+       "tag": "Genesis HealthCare",
+       "filed": true,
+       "letters": 3
       },
       {
        "id": "O-genesis-toys",
@@ -483012,6 +483949,11 @@
        "letters": 1
       },
       {
+       "id": "C-industrial-and-commercial-bank-of-china",
+       "label": "Industrial and Commercial Bank of China",
+       "kind": "category"
+      },
+      {
        "id": "O-industrial-land-developers",
        "label": "Industrial Land Developers",
        "kind": "organization",
@@ -483202,6 +484144,11 @@
        "tag": "Intermountain Gas Company",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-international-fiber-corporation",
+       "label": "International Fiber Corporation",
+       "kind": "category"
       },
       {
        "id": "O-international-paper",
@@ -484186,6 +485133,11 @@
        "tag": "LEEDCo",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-lehman-brothers",
+       "label": "Lehman Brothers",
+       "kind": "category"
       },
       {
        "id": "O-leidos-partnership-for-defense-health",
@@ -485199,6 +486151,11 @@
        "kind": "category"
       },
       {
+       "id": "C-meditech",
+       "label": "Meditech",
+       "kind": "category"
+      },
+      {
        "id": "O-medline-industries",
        "label": "Medline Industries",
        "kind": "organization",
@@ -485351,6 +486308,11 @@
        "tag": "Metro-Goldwyn-Mayer",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-mf-global-holdings",
+       "label": "MF Global Holdings",
+       "kind": "category"
       },
       {
        "id": "O-miami-dolphins",
@@ -487805,6 +488767,11 @@
        "letters": 1
       },
       {
+       "id": "C-pinnacle-airlines-corp",
+       "label": "Pinnacle Airlines Corp.",
+       "kind": "category"
+      },
+      {
        "id": "O-pinnacle-treatment-centers",
        "label": "Pinnacle Treatment Centers",
        "kind": "organization",
@@ -489209,6 +490176,11 @@
        "letters": 2
       },
       {
+       "id": "C-rosoboronexport",
+       "label": "Rosoboronexport",
+       "kind": "category"
+      },
+      {
        "id": "O-rossiya-segodnya",
        "label": "Rossiya Segodnya",
        "kind": "organization",
@@ -490372,6 +491344,11 @@
        "letters": 1
       },
       {
+       "id": "C-sony-computer-entertainment-america",
+       "label": "Sony Computer Entertainment America",
+       "kind": "category"
+      },
+      {
        "id": "O-sony-pictures-entertainment",
        "label": "Sony Pictures Entertainment",
        "kind": "organization",
@@ -490960,6 +491937,11 @@
        "tag": "SunCoke Energy",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-sunflower-electric-power-corporation",
+       "label": "Sunflower Electric Power Corporation",
+       "kind": "category"
       },
       {
        "id": "O-sunoco",
@@ -500265,6 +501247,11 @@
        "letters": 1
       },
       {
+       "id": "C-greek-orthodox-archdiocese-of-america",
+       "label": "Greek Orthodox Archdiocese of America",
+       "kind": "category"
+      },
+      {
        "id": "O-green-building-alliance",
        "label": "Green Building Alliance",
        "kind": "organization",
@@ -502587,6 +503574,11 @@
        "letters": 3
       },
       {
+       "id": "C-minnesota-center-for-environmental-advocacy",
+       "label": "Minnesota Center for Environmental Advocacy",
+       "kind": "category"
+      },
+      {
        "id": "O-mission-economic-development-agency",
        "label": "Mission Economic Development Agency",
        "kind": "organization",
@@ -502754,6 +503746,11 @@
        "tag": "Mothers United Against Violence",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-mount-soledad-memorial-association",
+       "label": "Mount Soledad Memorial Association",
+       "kind": "category"
       },
       {
        "id": "O-mountain-gateway",
@@ -507627,6 +508624,11 @@
        "letters": 2
       },
       {
+       "id": "C-universities-space-research-association",
+       "label": "Universities Space Research Association",
+       "kind": "category"
+      },
+      {
        "id": "O-university-of-vermont-medical-center",
        "label": "University of Vermont Medical Center",
        "kind": "organization",
@@ -507894,6 +508896,11 @@
        "tag": "Veterans Community Project",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-veterans-support-organization",
+       "label": "Veterans Support Organization",
+       "kind": "category"
       },
       {
        "id": "O-village-exchange-center",
@@ -508835,6 +509842,11 @@
      "label": "Armenia",
      "kind": "topic",
      "letters": 76
+    },
+    {
+     "id": "C-asaib-ahl-al-haq",
+     "label": "Asaib Ahl al-Haq",
+     "kind": "category"
     },
     {
      "id": "T-australia",
@@ -510136,6 +511148,11 @@
        "label": "Minister of Finance of Canada",
        "kind": "office",
        "letters": 1
+      },
+      {
+       "id": "C-minister-of-foreign-affairs-of-cyprus",
+       "label": "Minister of Foreign Affairs of Cyprus",
+       "kind": "category"
       },
       {
        "id": "C-minister-of-foreign-affairs-of-israel",
