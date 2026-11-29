@@ -398548,6 +398548,709 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-murray-energy-corporation",
+   "label": "Murray Energy Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-htc-corporation",
+   "label": "HTC Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-j-c-flowers-co",
+   "label": "J.C. Flowers & Co",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-murray-calloway-economic-development-corporation",
+   "label": "Murray-Calloway Economic Development Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-kentucky-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-beef-products-incorporated",
+   "label": "Beef Products Incorporated",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-flowserve",
+   "label": "Flowserve",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-research-in-motion",
+   "label": "Research In Motion",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-tech-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-skyhook-wireless",
+   "label": "Skyhook Wireless",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-tech-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-nokia",
+   "label": "Nokia",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-tech-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-wisconsin-department-of-children-and-families",
+   "label": "Wisconsin Department of Children and Families",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-wisconsin-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-crossroads-gps",
+   "label": "Crossroads GPS",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-corelogic",
+   "label": "CoreLogic",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-medco-health-solutions",
+   "label": "Medco Health Solutions",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-instituto-de-banca-y-comercio",
+   "label": "Instituto de Banca y Comercio",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-soffe",
+   "label": "Soffe",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-delta-apparel",
+   "label": "Delta Apparel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-the-corps-network",
+   "label": "The Corps Network",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-central-valley-meat-company",
+   "label": "Central Valley Meat Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-alaska-state-troopers",
+   "label": "Alaska State Troopers",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-alaska-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-elaf-islamic-bank",
+   "label": "Elaf Islamic Bank",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-central-bank-of-iraq",
+   "label": "Central Bank of Iraq",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-counsel-to-the-vice-president",
+   "label": "Counsel to the Vice President",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-executive-office-of-the-president",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-solyndra",
+   "label": "Solyndra",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-malheur-lumber-company",
+   "label": "Malheur Lumber Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-california-state-sheriffs-association",
+   "label": "California State Sheriffs' Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cb-richard-ellis",
+   "label": "CB Richard Ellis",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-association-of-drug-diversion-investigators",
+   "label": "National Association of Drug Diversion Investigators",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-appriss",
+   "label": "Appriss",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colgan-air",
+   "label": "Colgan Air",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-military-postal-service-agency",
+   "label": "Military Postal Service Agency",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-albania-s-ambassador-to-the-united-nations",
+   "label": "Albania's Ambassador to the United Nations",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-anshan-iron-and-steel-group",
+   "label": "Anshan Iron and Steel Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-emergency-management-association",
+   "label": "National Emergency Management Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colorado-office-of-economic-development-and-international-tr",
+   "label": "Colorado Office of Economic Development and International Trade",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colorado-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-minnesota-citizens-concerned-for-life",
+   "label": "Minnesota Citizens Concerned for Life",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pacific-air-forces",
+   "label": "Pacific Air Forces",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-air-force",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-eielson-air-force-base",
+   "label": "Eielson Air Force Base",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-air-force",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -406598,16 +407301,6 @@
        "kind": "member"
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -406624,6 +407317,16 @@
        ],
        "to": 21,
        "letters": 855
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -408694,6 +409397,16 @@
        "letters": 68
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -408715,16 +409428,6 @@
        ],
        "to": 71,
        "letters": 32
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -418233,6 +418936,11 @@
        "letters": 188
       },
       {
+       "id": "C-counsel-to-the-vice-president",
+       "label": "Counsel to the Vice President",
+       "kind": "category"
+      },
+      {
        "id": "O-counselor-to-the-president",
        "label": "Counselor to the President",
        "kind": "office",
@@ -426509,6 +427217,11 @@
        "kind": "category"
       },
       {
+       "id": "C-military-postal-service-agency",
+       "label": "Military Postal Service Agency",
+       "kind": "category"
+      },
+      {
        "id": "C-minneapolis-va-health-care-system",
        "label": "Minneapolis VA Health Care System",
        "kind": "category"
@@ -430889,6 +431602,11 @@
        "kind": "category",
        "children": [
         {
+         "id": "C-alaska-state-troopers",
+         "label": "Alaska State Troopers",
+         "kind": "category"
+        },
+        {
          "id": "O-governor-of-alaska",
          "label": "Governor of Alaska",
          "kind": "organization",
@@ -434724,6 +435442,11 @@
            "kind": "category"
           }
          ]
+        },
+        {
+         "id": "C-colorado-office-of-economic-development-and-international-tr",
+         "label": "Colorado Office of Economic Development and International Trade",
+         "kind": "category"
         },
         {
          "id": "C-colorado-oil-and-gas-conservation-commission",
@@ -438973,6 +439696,11 @@
           {
            "id": "C-monroe-county-medical-center",
            "label": "Monroe County Medical Center",
+           "kind": "category"
+          },
+          {
+           "id": "C-murray-calloway-economic-development-corporation",
+           "label": "Murray-Calloway Economic Development Corporation",
            "kind": "category"
           },
           {
@@ -452170,6 +452898,11 @@
            "kind": "category"
           },
           {
+           "id": "C-wisconsin-department-of-children-and-families",
+           "label": "Wisconsin Department of Children and Families",
+           "kind": "category"
+          },
+          {
            "id": "C-wisconsin-department-of-health-services",
            "label": "Wisconsin Department of Health Services",
            "kind": "category"
@@ -454678,6 +455411,11 @@
            "tag": "Indiana University of Pennsylvania Research Institute",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "C-instituto-de-banca-y-comercio",
+           "label": "Instituto de Banca y Comercio",
+           "kind": "category"
           },
           {
            "id": "O-inter-american-university-of-puerto-rico",
@@ -460395,7 +461133,19 @@
          "id": "T-air-force",
          "label": "Air Force",
          "kind": "topic",
-         "letters": 793
+         "letters": 793,
+         "children": [
+          {
+           "id": "C-eielson-air-force-base",
+           "label": "Eielson Air Force Base",
+           "kind": "category"
+          },
+          {
+           "id": "C-pacific-air-forces",
+           "label": "Pacific Air Forces",
+           "kind": "category"
+          }
+         ]
         },
         {
          "id": "T-arms-trade-treaty",
@@ -464434,6 +465184,11 @@
        "letters": 3
       },
       {
+       "id": "C-california-state-sheriffs-association",
+       "label": "California State Sheriffs' Association",
+       "kind": "category"
+      },
+      {
        "id": "O-calimesa-chamber-of-commerce",
        "label": "Calimesa Chamber of Commerce",
        "kind": "organization",
@@ -465538,6 +466293,11 @@
       {
        "id": "C-corporate-health-care-coalition",
        "label": "Corporate Health Care Coalition",
+       "kind": "category"
+      },
+      {
+       "id": "C-the-corps-network",
+       "label": "The Corps Network",
        "kind": "category"
       },
       {
@@ -469020,6 +469780,11 @@
        "kind": "category"
       },
       {
+       "id": "C-minnesota-citizens-concerned-for-life",
+       "label": "Minnesota Citizens Concerned for Life",
+       "kind": "category"
+      },
+      {
        "id": "O-minnesota-i-94-west-corridor-coalition",
        "label": "Minnesota I-94 West Corridor Coalition",
        "kind": "organization",
@@ -469653,6 +470418,11 @@
        "tag": "National Association of Criminal Defense Lawyers",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-national-association-of-drug-diversion-investigators",
+       "label": "National Association of Drug Diversion Investigators",
+       "kind": "category"
       },
       {
        "id": "O-national-association-of-electrical-distributors",
@@ -470449,6 +471219,11 @@
        "tag": "National Electrical Manufacturers Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-national-emergency-management-association",
+       "label": "National Emergency Management Association",
+       "kind": "category"
       },
       {
        "id": "O-national-energy-assistance-directors-association",
@@ -476666,6 +477441,11 @@
        "letters": 1
       },
       {
+       "id": "C-instituto-de-banca-y-comercio",
+       "label": "Instituto de Banca y Comercio",
+       "kind": "category"
+      },
+      {
        "id": "O-inter-american-university-of-puerto-rico",
        "label": "Inter American University of Puerto Rico",
        "kind": "organization",
@@ -481203,6 +481983,11 @@
        "kind": "category"
       },
       {
+       "id": "C-anshan-iron-and-steel-group",
+       "label": "Anshan Iron and Steel Group",
+       "kind": "category"
+      },
+      {
        "id": "O-anthem",
        "label": "Anthem",
        "kind": "organization",
@@ -481288,6 +482073,11 @@
        "tag": "Appleton Coated",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-appriss",
+       "label": "Appriss",
+       "kind": "category"
       },
       {
        "id": "O-aquabounty-technologies",
@@ -482412,6 +483202,11 @@
        "tag": "Beechcraft",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-beef-products-incorporated",
+       "label": "Beef Products Incorporated",
+       "kind": "category"
       },
       {
        "id": "O-behavioral-health-group",
@@ -483814,6 +484609,11 @@
        "letters": 1
       },
       {
+       "id": "C-cb-richard-ellis",
+       "label": "CB Richard Ellis",
+       "kind": "category"
+      },
+      {
        "id": "O-cbe-group",
        "label": "CBE Group",
        "kind": "organization",
@@ -483937,6 +484737,11 @@
       {
        "id": "C-central-electric-power-cooperative",
        "label": "Central Electric Power Cooperative",
+       "kind": "category"
+      },
+      {
+       "id": "C-central-valley-meat-company",
+       "label": "Central Valley Meat Company",
        "kind": "category"
       },
       {
@@ -484672,6 +485477,11 @@
        "letters": 6
       },
       {
+       "id": "C-colgan-air",
+       "label": "Colgan Air",
+       "kind": "category"
+      },
+      {
        "id": "O-colgate-palmolive",
        "label": "Colgate-Palmolive",
        "kind": "organization",
@@ -485078,6 +485888,11 @@
        "tag": "CoreCivic",
        "filed": true,
        "letters": 34
+      },
+      {
+       "id": "C-corelogic",
+       "label": "CoreLogic",
+       "kind": "category"
       },
       {
        "id": "O-corinthian-colleges",
@@ -485743,6 +486558,11 @@
        "letters": 52
       },
       {
+       "id": "C-delta-apparel",
+       "label": "Delta Apparel",
+       "kind": "category"
+      },
+      {
        "id": "O-deltic-timber-corporation",
        "label": "Deltic Timber Corporation",
        "kind": "organization",
@@ -486017,6 +486837,11 @@
        "letters": 2
       },
       {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
+      },
+      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -486026,11 +486851,6 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
       },
       {
        "id": "C-dr-pepper-snapple-group",
@@ -486396,6 +487216,11 @@
        "tag": "El Paso Natural Gas Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-elaf-islamic-bank",
+       "label": "Elaf Islamic Bank",
+       "kind": "category"
       },
       {
        "id": "O-election-systems-and-software",
@@ -487082,17 +487907,6 @@
        "letters": 2
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -487102,6 +487916,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-entergy",
@@ -488604,6 +489429,11 @@
        "kind": "category"
       },
       {
+       "id": "C-flowserve",
+       "label": "Flowserve",
+       "kind": "category"
+      },
+      {
        "id": "O-fluor-b-w-portsmouth",
        "label": "Fluor-B&W Portsmouth",
        "kind": "organization",
@@ -489117,17 +489947,6 @@
        "letters": 89
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 5
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -489137,6 +489956,17 @@
        "tag": "Genesis HealthCare",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 5
       },
       {
        "id": "O-genesis-toys",
@@ -490496,6 +491326,11 @@
        "letters": 7
       },
       {
+       "id": "C-htc-corporation",
+       "label": "HTC Corporation",
+       "kind": "category"
+      },
+      {
        "id": "O-huawei",
        "label": "Huawei",
        "kind": "organization",
@@ -491146,6 +491981,11 @@
        "tag": "J. Goodison Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-j-c-flowers-co",
+       "label": "J.C. Flowers & Co",
+       "kind": "category"
       },
       {
        "id": "C-j-h-baxter-co",
@@ -492561,6 +493401,11 @@
        "letters": 1
       },
       {
+       "id": "C-malheur-lumber-company",
+       "label": "Malheur Lumber Company",
+       "kind": "category"
+      },
+      {
        "id": "O-mallinckrodt-pharmaceuticals",
        "label": "Mallinckrodt Pharmaceuticals",
        "kind": "organization",
@@ -492980,6 +493825,11 @@
        "tag": "MedAssets",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-medco-health-solutions",
+       "label": "Medco Health Solutions",
+       "kind": "category"
       },
       {
        "id": "O-medieval-times",
@@ -493739,6 +494589,11 @@
        "tag": "Murphy USA",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-murray-energy-corporation",
+       "label": "Murray Energy Corporation",
+       "kind": "category"
       },
       {
        "id": "O-mutual-of-enumclaw-insurance-company",
@@ -498230,6 +499085,11 @@
        "letters": 2
       },
       {
+       "id": "C-soffe",
+       "label": "Soffe",
+       "kind": "category"
+      },
+      {
        "id": "O-sofi-technologies",
        "label": "SoFi Technologies",
        "kind": "organization",
@@ -498277,6 +499137,11 @@
        "tag": "Solvay Specialty Polymers USA",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-solyndra",
+       "label": "Solyndra",
+       "kind": "category"
       },
       {
        "id": "O-sonos",
@@ -499577,6 +500442,11 @@
          "letters": 1
         },
         {
+         "id": "C-nokia",
+         "label": "Nokia",
+         "kind": "category"
+        },
+        {
          "id": "O-nuance-communications",
          "label": "Nuance Communications",
          "kind": "organization",
@@ -499632,6 +500502,11 @@
          "letters": 1
         },
         {
+         "id": "C-research-in-motion",
+         "label": "Research In Motion",
+         "kind": "category"
+        },
+        {
          "id": "O-roblox",
          "label": "Roblox",
          "kind": "organization",
@@ -499683,6 +500558,11 @@
          "tag": "Silicon Graphics",
          "filed": true,
          "letters": 1
+        },
+        {
+         "id": "C-skyhook-wireless",
+         "label": "Skyhook Wireless",
+         "kind": "category"
         },
         {
          "id": "O-stripe",
@@ -506534,6 +507414,11 @@
        "kind": "category"
       },
       {
+       "id": "C-crossroads-gps",
+       "label": "Crossroads GPS",
+       "kind": "category"
+      },
+      {
        "id": "C-csra-alliance-for-fort-gordon",
        "label": "CSRA Alliance for Fort Gordon",
        "kind": "category"
@@ -511959,17 +512844,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -511979,6 +512853,17 @@
        "tag": "Nemours Foundation",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "C-nevada-humanities",
@@ -517110,6 +517995,11 @@
        "kind": "category"
       },
       {
+       "id": "C-albania-s-ambassador-to-the-united-nations",
+       "label": "Albania's Ambassador to the United Nations",
+       "kind": "category"
+      },
+      {
        "id": "C-ambassador-of-colombia-to-the-united-states",
        "label": "Ambassador of Colombia to the United States",
        "kind": "category"
@@ -517190,6 +518080,11 @@
       {
        "id": "C-central-bank-of-iran",
        "label": "Central Bank of Iran",
+       "kind": "category"
+      },
+      {
+       "id": "C-central-bank-of-iraq",
+       "label": "Central Bank of Iraq",
        "kind": "category"
       },
       {
