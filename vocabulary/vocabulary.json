@@ -212368,6 +212368,25 @@
    ]
   },
   {
+   "term_id": "O-planned-parenthood",
+   "label": "Planned Parenthood",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-committee-on-foreign-relations",
    "label": "Senate Committee on Foreign Relations",
    "kind": "organization",
@@ -392889,6 +392908,481 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-society-of-professional-engineering-employees-in-aerospace",
+   "label": "Society of Professional Engineering Employees in Aerospace",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-alliance-for-retired-americans",
+   "label": "Alliance for Retired Americans",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-skagit-county-board-of-commissioners",
+   "label": "Skagit County Board of Commissioners",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-washington-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-interstate-mining-compact-commission",
+   "label": "Interstate Mining Compact Commission",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-state-and-local-government",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-port-of-corpus-christi",
+   "label": "Port of Corpus Christi",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-texas-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-broward-county-school-board",
+   "label": "Broward County School Board",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-hospital-outpatient-payment-panel",
+   "label": "Hospital Outpatient Payment Panel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-centers-for-medicare-and-medicaid-services",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-interagency-working-group",
+   "label": "Interagency Working Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-executive-branch",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-philadelphia-housing-authority",
+   "label": "Philadelphia Housing Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-kingsboro-psychiatric-hospital",
+   "label": "Kingsboro Psychiatric Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-houston-national-cemetery",
+   "label": "Houston National Cemetery",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-veterans-affairs",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-medco",
+   "label": "Medco",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-consumer-watchdog",
+   "label": "Consumer Watchdog",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-association-of-consumer-advocates",
+   "label": "National Association of Consumer Advocates",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-u-s-pirg",
+   "label": "U.S. PIRG",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-wyoming-county-community-hospital",
+   "label": "Wyoming County Community Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-california-housing-finance-agency",
+   "label": "California Housing Finance Agency",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-california-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-commonwealth-foundation-for-public-policy-alternatives",
+   "label": "Commonwealth Foundation for Public Policy Alternatives",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-quadriga-art",
+   "label": "Quadriga Art",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-disabled-veterans-national-foundation",
+   "label": "Disabled Veterans National Foundation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-muslim-public-affairs-council",
+   "label": "Muslim Public Affairs Council",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-society-of-transplant-surgeons",
+   "label": "American Society of Transplant Surgeons",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-columbus-regional-airport-authority",
+   "label": "Columbus Regional Airport Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-no-fear-coalition",
+   "label": "No FEAR Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-whistleblowers-center",
+   "label": "National Whistleblowers Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -398544,6 +399038,17 @@
        "letters": 10
       },
       {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More"
+       ],
+       "to": 4,
+       "letters": 44
+      },
+      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -398554,17 +399059,6 @@
        ],
        "to": 3,
        "letters": 5
-      },
-      {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More"
-       ],
-       "to": 4,
-       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -401437,16 +401931,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -403035,6 +403529,16 @@
        "letters": 68
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -403056,16 +403560,6 @@
        ],
        "to": 71,
        "letters": 32
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -416311,6 +416805,11 @@
            "id": "C-children-s-health-insurance-program",
            "label": "Children's Health Insurance Program",
            "kind": "category"
+          },
+          {
+           "id": "C-hospital-outpatient-payment-panel",
+           "label": "Hospital Outpatient Payment Panel",
+           "kind": "category"
           }
          ]
         },
@@ -419799,6 +420298,11 @@
           "Vlosich"
          ],
          "letters": 3
+        },
+        {
+         "id": "C-houston-national-cemetery",
+         "label": "Houston National Cemetery",
+         "kind": "category"
         },
         {
          "id": "C-hunter-holmes-mcguire-va-medical-center",
@@ -423345,6 +423849,11 @@
      ]
     },
     {
+     "id": "C-interagency-working-group",
+     "label": "Interagency Working Group",
+     "kind": "category"
+    },
+    {
      "id": "C-military-officers",
      "label": "Military officers",
      "kind": "category",
@@ -424636,6 +425145,11 @@
     {
      "id": "C-interstate-commission-for-adult-offender-supervision",
      "label": "Interstate Commission for Adult Offender Supervision",
+     "kind": "category"
+    },
+    {
+     "id": "C-interstate-mining-compact-commission",
+     "label": "Interstate Mining Compact Commission",
      "kind": "category"
     },
     {
@@ -427839,6 +428353,11 @@
            "letters": 3
           },
           {
+           "id": "C-california-housing-finance-agency",
+           "label": "California Housing Finance Agency",
+           "kind": "category"
+          },
+          {
            "id": "O-california-independent-system-operator",
            "label": "California Independent System Operator",
            "kind": "organization",
@@ -429478,6 +429997,11 @@
            "label": "Broward County Board of County Commissioners",
            "kind": "office",
            "letters": 1
+          },
+          {
+           "id": "C-broward-county-school-board",
+           "label": "Broward County School Board",
+           "kind": "category"
           },
           {
            "id": "O-broward-county-supervisor-of-elections",
@@ -439051,6 +439575,11 @@
            "id": "C-westchester-county-executive",
            "label": "Westchester County Executive",
            "kind": "category"
+          },
+          {
+           "id": "C-wyoming-county-community-hospital",
+           "label": "Wyoming County Community Hospital",
+           "kind": "category"
           }
          ]
         },
@@ -439112,6 +439641,11 @@
            "tag": "Empire State Development",
            "filed": true,
            "letters": 5
+          },
+          {
+           "id": "C-kingsboro-psychiatric-hospital",
+           "label": "Kingsboro Psychiatric Hospital",
+           "kind": "category"
           },
           {
            "id": "O-long-island-rail-road",
@@ -440342,6 +440876,11 @@
        "label": "Ohio agencies and organizations",
        "kind": "category",
        "children": [
+        {
+         "id": "C-columbus-regional-airport-authority",
+         "label": "Columbus Regional Airport Authority",
+         "kind": "category"
+        },
         {
          "id": "C-ohio-history-connection",
          "label": "Ohio History Connection",
@@ -441812,6 +442351,11 @@
           {
            "id": "C-pennsylvania-northeast-regional-railroad-authority",
            "label": "Pennsylvania Northeast Regional Railroad Authority",
+           "kind": "category"
+          },
+          {
+           "id": "C-philadelphia-housing-authority",
+           "label": "Philadelphia Housing Authority",
            "kind": "category"
           },
           {
@@ -443647,6 +444191,11 @@
            "kind": "category"
           },
           {
+           "id": "C-port-of-corpus-christi",
+           "label": "Port of Corpus Christi",
+           "kind": "category"
+          },
+          {
            "id": "C-port-of-houston",
            "label": "Port of Houston",
            "kind": "category"
@@ -445368,6 +445917,11 @@
           {
            "id": "C-seattle-tacoma-international-airport",
            "label": "Seattle-Tacoma International Airport",
+           "kind": "category"
+          },
+          {
+           "id": "C-skagit-county-board-of-commissioners",
+           "label": "Skagit County Board of Commissioners",
            "kind": "category"
           },
           {
@@ -455488,6 +456042,11 @@
        "kind": "category"
       },
       {
+       "id": "C-alliance-for-retired-americans",
+       "label": "Alliance for Retired Americans",
+       "kind": "category"
+      },
+      {
        "id": "C-alliance-for-savings-and-investment",
        "label": "Alliance for Savings and Investment",
        "kind": "category"
@@ -456940,6 +457499,11 @@
        "tag": "American Society of Plastic Surgeons",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-american-society-of-transplant-surgeons",
+       "label": "American Society of Transplant Surgeons",
+       "kind": "category"
       },
       {
        "id": "O-american-soybean-association",
@@ -458808,6 +459372,11 @@
        "tag": "Commonwealth Center for Advanced Manufacturing",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-commonwealth-foundation-for-public-policy-alternatives",
+       "label": "Commonwealth Foundation for Public Policy Alternatives",
+       "kind": "category"
       },
       {
        "id": "O-communications-workers-of-america",
@@ -462735,6 +463304,11 @@
        "letters": 1
       },
       {
+       "id": "C-muslim-public-affairs-council",
+       "label": "Muslim Public Affairs Council",
+       "kind": "category"
+      },
+      {
        "id": "C-myakka-river-management-coordinating-council",
        "label": "Myakka River Management Coordinating Council",
        "kind": "category"
@@ -463095,6 +463669,11 @@
        "tag": "National Association of Community Health Centers",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-national-association-of-consumer-advocates",
+       "label": "National Association of Consumer Advocates",
+       "kind": "category"
       },
       {
        "id": "O-national-association-of-convenience-stores",
@@ -466894,6 +467473,11 @@
        "tag": "Society of Independent Gasoline Marketers of America",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-society-of-professional-engineering-employees-in-aerospace",
+       "label": "Society of Professional Engineering Employees in Aerospace",
+       "kind": "category"
       },
       {
        "id": "O-software-and-information-industry-association",
@@ -479235,6 +479819,11 @@
        "letters": 2
       },
       {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
+      },
+      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -479244,11 +479833,6 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
       },
       {
        "id": "O-dr-reddy-s-laboratories",
@@ -482275,17 +482859,6 @@
        "letters": 89
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 5
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -482295,6 +482868,17 @@
        "tag": "Genesis HealthCare",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 5
       },
       {
        "id": "O-genesis-toys",
@@ -486135,6 +486719,11 @@
        "letters": 1
       },
       {
+       "id": "C-medco",
+       "label": "Medco",
+       "kind": "category"
+      },
+      {
        "id": "O-medieval-times",
        "label": "Medieval Times",
        "kind": "organization",
@@ -489400,6 +489989,11 @@
        "tag": "Qingdao Sunsong",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-quadriga-art",
+       "label": "Quadriga Art",
+       "kind": "category"
       },
       {
        "id": "O-quadvest",
@@ -499330,6 +499924,11 @@
        "letters": 2
       },
       {
+       "id": "C-consumer-watchdog",
+       "label": "Consumer Watchdog",
+       "kind": "category"
+      },
+      {
        "id": "O-consumers-union",
        "label": "Consumers Union",
        "kind": "organization",
@@ -499693,6 +500292,11 @@
        "tag": "Disabled American Veterans",
        "filed": true,
        "letters": 17
+      },
+      {
+       "id": "C-disabled-veterans-national-foundation",
+       "label": "Disabled Veterans National Foundation",
+       "kind": "category"
       },
       {
        "id": "C-disciples-justice-action-network",
@@ -504668,6 +505272,11 @@
        "letters": 2
       },
       {
+       "id": "C-national-whistleblowers-center",
+       "label": "National Whistleblowers Center",
+       "kind": "category"
+      },
+      {
        "id": "O-national-wic-association",
        "label": "National WIC Association",
        "kind": "organization",
@@ -504888,17 +505497,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -504908,6 +505506,17 @@
        "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "C-nevada-humanities",
@@ -505152,6 +505761,11 @@
       {
        "id": "C-nextgen-california",
        "label": "NextGen California",
+       "kind": "category"
+      },
+      {
+       "id": "C-no-fear-coalition",
+       "label": "No FEAR Coalition",
        "kind": "category"
       },
       {
@@ -505961,6 +506575,15 @@
        "tag": "Planet Aid",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-planned-parenthood",
+       "label": "Planned Parenthood",
+       "kind": "organization",
+       "names": [
+        "Planned Parenthood"
+       ],
+       "letters": 1
       },
       {
        "id": "O-planned-parenthood-federation-of-america",
@@ -508296,6 +508919,11 @@
        "tag": "U.S. Olympic Committee",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-u-s-pirg",
+       "label": "U.S. PIRG",
+       "kind": "category"
       },
       {
        "id": "O-u-s-pirg-education-fund",

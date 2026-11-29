@@ -27,6 +27,7 @@ TOP = "State and local government"
 NOT_ONE_STATE = {
     "National Governors Association", "State attorneys general", "Public facilities",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
+    "Interstate Mining Compact Commission",
     "State SNAP Agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
     "Governor of Guam", "Governor of the U.S. Virgin Islands", "Governor of Puerto Rico",
     "Puerto Rico Institute of Statistics", "Puerto Rico Department of Correction and Rehabilitation",
