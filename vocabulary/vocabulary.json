@@ -380442,6 +380442,538 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-freedom-from-religion-foundation",
+   "label": "Freedom From Religion Foundation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-special-olympics-pennsylvania",
+   "label": "Special Olympics Pennsylvania",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-bullhead-city",
+   "label": "City of Bullhead City",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-actavis",
+   "label": "Actavis",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ambassador-of-ukraine-to-the-united-states",
+   "label": "Ambassador of Ukraine to the United States",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-the-trevor-project",
+   "label": "The Trevor Project",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-united-states-army-environmental-command",
+   "label": "United States Army Environmental Command",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-army",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-kentucky-coal-association",
+   "label": "Kentucky Coal Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arizona-chamber-of-commerce",
+   "label": "Arizona Chamber of Commerce",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arizona-commerce-authority",
+   "label": "Arizona Commerce Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-east-valley-partnership",
+   "label": "East Valley Partnership",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-greater-phoenix-chamber-of-commerce",
+   "label": "Greater Phoenix Chamber of Commerce",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-greater-phoenix-economic-council",
+   "label": "Greater Phoenix Economic Council",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-greater-phoenix-leadership",
+   "label": "Greater Phoenix Leadership",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-science-foundation-arizona",
+   "label": "Science Foundation Arizona",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-valley-partnership",
+   "label": "Valley Partnership",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-westmarc",
+   "label": "WESTMARC",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-preservation-action",
+   "label": "Preservation Action",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-embassy-of-ireland",
+   "label": "Embassy of Ireland",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-abc-entertainment-group",
+   "label": "ABC Entertainment Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-united-spinal-association",
+   "label": "United Spinal Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-vietnamese-community-of-greater-fort-smith-ar",
+   "label": "Vietnamese Community of Greater Fort Smith/AR",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-action-forum",
+   "label": "American Action Forum",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ottawa-national-forest",
+   "label": "Ottawa National Forest",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-agriculture",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cameco-resources",
+   "label": "Cameco Resources",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-and-borough-of-juneau",
+   "label": "City and Borough of Juneau",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-alaska-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-shuanghui-international-holdings-limited",
+   "label": "Shuanghui International Holdings Limited",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-florida-chief-financial-officer",
+   "label": "Florida Chief Financial Officer",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -390061,6 +390593,16 @@
        "letters": 68
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -390080,16 +390622,6 @@
        ],
        "to": 41,
        "letters": 32
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -400381,6 +400913,11 @@
          "kind": "category"
         },
         {
+         "id": "C-ottawa-national-forest",
+         "label": "Ottawa National Forest",
+         "kind": "category"
+        },
+        {
          "id": "C-resource-advisory-committees",
          "label": "Resource Advisory Committees",
          "kind": "category"
@@ -401507,6 +402044,11 @@
            "label": "III Corps and Fort Hood",
            "kind": "office",
            "letters": 1
+          },
+          {
+           "id": "C-united-states-army-environmental-command",
+           "label": "United States Army Environmental Command",
+           "kind": "category"
           }
          ]
         },
@@ -411409,6 +411951,11 @@
          "kind": "category",
          "children": [
           {
+           "id": "C-city-and-borough-of-juneau",
+           "label": "City and Borough of Juneau",
+           "kind": "category"
+          },
+          {
            "id": "C-city-and-borough-of-sitka",
            "label": "City and Borough of Sitka",
            "kind": "category"
@@ -411576,6 +412123,11 @@
           {
            "id": "C-central-arizona-project",
            "label": "Central Arizona Project",
+           "kind": "category"
+          },
+          {
+           "id": "C-city-of-bullhead-city",
+           "label": "City of Bullhead City",
            "kind": "category"
           },
           {
@@ -411754,6 +412306,41 @@
          "kind": "category",
          "children": [
           {
+           "id": "C-arizona-chamber-of-commerce",
+           "label": "Arizona Chamber of Commerce",
+           "kind": "category"
+          },
+          {
+           "id": "C-arizona-commerce-authority",
+           "label": "Arizona Commerce Authority",
+           "kind": "category"
+          },
+          {
+           "id": "C-east-valley-partnership",
+           "label": "East Valley Partnership",
+           "kind": "category"
+          },
+          {
+           "id": "C-greater-phoenix-chamber-of-commerce",
+           "label": "Greater Phoenix Chamber of Commerce",
+           "kind": "category"
+          },
+          {
+           "id": "C-greater-phoenix-economic-council",
+           "label": "Greater Phoenix Economic Council",
+           "kind": "category"
+          },
+          {
+           "id": "C-greater-phoenix-leadership",
+           "label": "Greater Phoenix Leadership",
+           "kind": "category"
+          },
+          {
+           "id": "C-science-foundation-arizona",
+           "label": "Science Foundation Arizona",
+           "kind": "category"
+          },
+          {
            "id": "O-university-of-arizona",
            "label": "University of Arizona",
            "kind": "organization",
@@ -411763,6 +412350,16 @@
            "tag": "University of Arizona",
            "filed": true,
            "letters": 3
+          },
+          {
+           "id": "C-valley-partnership",
+           "label": "Valley Partnership",
+           "kind": "category"
+          },
+          {
+           "id": "C-westmarc",
+           "label": "WESTMARC",
+           "kind": "category"
           }
          ]
         },
@@ -416782,6 +417379,11 @@
          "label": "Florida Attorney General",
          "kind": "office",
          "letters": 4
+        },
+        {
+         "id": "C-florida-chief-financial-officer",
+         "label": "Florida Chief Financial Officer",
+         "kind": "category"
         },
         {
          "id": "O-governor-of-florida",
@@ -440520,6 +441122,11 @@
        "letters": 1
       },
       {
+       "id": "C-american-action-forum",
+       "label": "American Action Forum",
+       "kind": "category"
+      },
+      {
        "id": "O-american-advertising-federation",
        "label": "American Advertising Federation",
        "kind": "organization",
@@ -446171,6 +446778,11 @@
        "letters": 1
       },
       {
+       "id": "C-kentucky-coal-association",
+       "label": "Kentucky Coal Association",
+       "kind": "category"
+      },
+      {
        "id": "C-kentucky-narcotic-officers-association",
        "label": "Kentucky Narcotic Officers' Association",
        "kind": "category"
@@ -449871,6 +450483,11 @@
        "letters": 5
       },
       {
+       "id": "C-preservation-action",
+       "label": "Preservation Action",
+       "kind": "category"
+      },
+      {
        "id": "O-private-sector-coalition-of-puerto-rico",
        "label": "Private Sector Coalition of Puerto Rico",
        "kind": "organization",
@@ -451426,6 +452043,11 @@
        "letters": 2
       },
       {
+       "id": "C-united-spinal-association",
+       "label": "United Spinal Association",
+       "kind": "category"
+      },
+      {
        "id": "C-united-states-army-warrant-officers-association",
        "label": "United States Army Warrant Officers Association",
        "kind": "category"
@@ -451753,6 +452375,11 @@
        "tag": "Vietnam Veterans of America",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-vietnamese-community-of-greater-fort-smith-ar",
+       "label": "Vietnamese Community of Greater Fort Smith/AR",
+       "kind": "category"
       },
       {
        "id": "O-virginia-association-of-health-plans",
@@ -455928,6 +456555,11 @@
        "letters": 7
       },
       {
+       "id": "C-abc-entertainment-group",
+       "label": "ABC Entertainment Group",
+       "kind": "category"
+      },
+      {
        "id": "O-abc-news",
        "label": "ABC News",
        "kind": "organization",
@@ -456040,6 +456672,11 @@
         "Acquisition Logistics"
        ],
        "letters": 1
+      },
+      {
+       "id": "C-actavis",
+       "label": "Actavis",
+       "kind": "category"
       },
       {
        "id": "O-activision-blizzard",
@@ -459192,6 +459829,11 @@
        "letters": 2
       },
       {
+       "id": "C-cameco-resources",
+       "label": "Cameco Resources",
+       "kind": "category"
+      },
+      {
        "id": "O-canadian-national-railway",
        "label": "Canadian National Railway",
        "kind": "organization",
@@ -459431,17 +460073,6 @@
        "letters": 1
       },
       {
-       "id": "O-cemex",
-       "label": "CEMEX",
-       "kind": "organization",
-       "names": [
-        "CEMEX"
-       ],
-       "tag": "CEMEX",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-cemex-2",
        "label": "Cemex",
        "kind": "organization",
@@ -459451,6 +460082,17 @@
        "tag": "Cemex",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-cemex",
+       "label": "CEMEX",
+       "kind": "organization",
+       "names": [
+        "CEMEX"
+       ],
+       "tag": "CEMEX",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-cengage-group",
@@ -462283,6 +462925,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ensign-group",
+       "label": "Ensign Group",
+       "kind": "category"
+      },
+      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -462292,11 +462939,6 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 2
-      },
-      {
-       "id": "C-ensign-group",
-       "label": "Ensign Group",
-       "kind": "category"
       },
       {
        "id": "O-entergy",
@@ -471961,6 +472603,11 @@
        "letters": 1
       },
       {
+       "id": "C-shuanghui-international-holdings-limited",
+       "label": "Shuanghui International Holdings Limited",
+       "kind": "category"
+      },
+      {
        "id": "O-sibanye-stillwater",
        "label": "Sibanye-Stillwater",
        "kind": "organization",
@@ -480328,6 +480975,11 @@
        "kind": "category"
       },
       {
+       "id": "C-freedom-from-religion-foundation",
+       "label": "Freedom From Religion Foundation",
+       "kind": "category"
+      },
+      {
        "id": "O-freedomworks",
        "label": "FreedomWorks",
        "kind": "organization",
@@ -485758,6 +486410,11 @@
        ]
       },
       {
+       "id": "C-special-olympics-pennsylvania",
+       "label": "Special Olympics Pennsylvania",
+       "kind": "category"
+      },
+      {
        "id": "C-special-operations-association",
        "label": "Special Operations Association",
        "kind": "category"
@@ -486159,6 +486816,11 @@
        "tag": "Transparency International",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-the-trevor-project",
+       "label": "The Trevor Project",
+       "kind": "category"
       },
       {
        "id": "O-tri-county-community-action-program",
@@ -487720,6 +488382,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ambassador-of-ukraine-to-the-united-states",
+       "label": "Ambassador of Ukraine to the United States",
+       "kind": "category"
+      },
+      {
        "id": "O-attorney-general-for-england-and-wales",
        "label": "Attorney General for England and Wales",
        "kind": "office",
@@ -488061,6 +488728,11 @@
        "tag": "Embassy of Iraq",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-embassy-of-ireland",
+       "label": "Embassy of Ireland",
+       "kind": "category"
       },
       {
        "id": "O-embassy-of-israel",
