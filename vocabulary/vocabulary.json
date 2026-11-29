@@ -381291,6 +381291,386 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-argentine-jewish-mutual-association",
+   "label": "Argentine Jewish Mutual Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-edward-hines-jr-va-hospital",
+   "label": "Edward Hines Jr. VA Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-veterans-affairs",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-meat-institute",
+   "label": "American Meat Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-lender-processing-services-inc",
+   "label": "Lender Processing Services, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-snapchat",
+   "label": "Snapchat",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-tech-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-association-of-university-professors",
+   "label": "American Association of University Professors",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-hollywood-foreign-press-association",
+   "label": "Hollywood Foreign Press Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-u-s-army-tacom-life-cycle-management-command",
+   "label": "U.S. Army TACOM Life Cycle Management Command",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-defense",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-urs-corporation",
+   "label": "URS Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-bechtel",
+   "label": "Bechtel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ohio-state-senate",
+   "label": "Ohio State Senate",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-center-for-law-and-justice",
+   "label": "American Center for Law and Justice",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-anderson-county-hospital",
+   "label": "Anderson County Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-hospitals",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-federal-grain-inspection-service",
+   "label": "Federal Grain Inspection Service",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-agriculture",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-port-of-tacoma",
+   "label": "Port of Tacoma",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-washington-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-celsius-holdings-inc",
+   "label": "Celsius Holdings, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-wood-island-life-saving-station-association",
+   "label": "Wood Island Life Saving Station Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-london-metal-exchange",
+   "label": "London Metal Exchange",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-everglades-national-park",
+   "label": "Everglades National Park",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-national-park-service",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-detroit-water-and-sewerage-department",
+   "label": "Detroit Water and Sewerage Department",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-michigan-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -386654,17 +387034,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More"
-       ],
-       "to": 4,
-       "letters": 44
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -386675,6 +387044,17 @@
        ],
        "to": 3,
        "letters": 5
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More"
+       ],
+       "to": 4,
+       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -389398,16 +389778,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -401142,6 +401522,11 @@
          "kind": "category"
         },
         {
+         "id": "C-federal-grain-inspection-service",
+         "label": "Federal Grain Inspection Service",
+         "kind": "category"
+        },
+        {
          "id": "O-food-safety-and-inspection-service",
          "label": "Food Safety and Inspection Service",
          "kind": "office",
@@ -402795,6 +403180,11 @@
         {
          "id": "C-u-s-army-medical-research-institute-of-infectious-diseases",
          "label": "U.S. Army Medical Research Institute of Infectious Diseases",
+         "kind": "category"
+        },
+        {
+         "id": "C-u-s-army-tacom-life-cycle-management-command",
+         "label": "U.S. Army TACOM Life Cycle Management Command",
          "kind": "category"
         },
         {
@@ -406215,6 +406605,11 @@
            "label": "Cape Hatteras National Seashore",
            "kind": "office",
            "letters": 1
+          },
+          {
+           "id": "C-everglades-national-park",
+           "label": "Everglades National Park",
+           "kind": "category"
           }
          ]
         },
@@ -407111,6 +407506,11 @@
         {
          "id": "C-doris-miller-va-medical-center",
          "label": "Doris Miller VA Medical Center",
+         "kind": "category"
+        },
+        {
+         "id": "C-edward-hines-jr-va-hospital",
+         "label": "Edward Hines Jr. VA Hospital",
          "kind": "category"
         },
         {
@@ -422024,6 +422424,11 @@
            "kind": "category"
           },
           {
+           "id": "C-detroit-water-and-sewerage-department",
+           "label": "Detroit Water and Sewerage Department",
+           "kind": "category"
+          },
+          {
            "id": "C-dexter-community-school-district",
            "label": "Dexter Community School District",
            "kind": "category"
@@ -427663,6 +428068,11 @@
            "kind": "category"
           },
           {
+           "id": "C-ohio-state-senate",
+           "label": "Ohio State Senate",
+           "kind": "category"
+          },
+          {
            "id": "C-ohio-tax-credit-authority",
            "label": "Ohio Tax Credit Authority",
            "kind": "category"
@@ -432012,6 +432422,11 @@
           {
            "id": "C-port-of-seattle",
            "label": "Port of Seattle",
+           "kind": "category"
+          },
+          {
+           "id": "C-port-of-tacoma",
+           "label": "Port of Tacoma",
            "kind": "category"
           },
           {
@@ -438461,6 +438876,11 @@
          "letters": 1385,
          "children": [
           {
+           "id": "C-anderson-county-hospital",
+           "label": "Anderson County Hospital",
+           "kind": "category"
+          },
+          {
            "id": "C-ann-robert-h-lurie-children-s-hospital-of-chicago",
            "label": "Ann & Robert H. Lurie Children's Hospital of Chicago",
            "kind": "category"
@@ -441632,6 +442052,11 @@
        "letters": 2
       },
       {
+       "id": "C-american-association-of-university-professors",
+       "label": "American Association of University Professors",
+       "kind": "category"
+      },
+      {
        "id": "O-american-association-of-university-women",
        "label": "American Association of University Women",
        "kind": "organization",
@@ -442229,6 +442654,11 @@
        "tag": "American Maritime Partnership",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-american-meat-institute",
+       "label": "American Meat Institute",
+       "kind": "category"
       },
       {
        "id": "O-american-medical-association",
@@ -442848,6 +443278,11 @@
        "tag": "Area Development Partnership",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-argentine-jewish-mutual-association",
+       "label": "Argentine Jewish Mutual Association",
+       "kind": "category"
       },
       {
        "id": "O-arizona-border-counties-coalition",
@@ -446211,6 +446646,11 @@
       {
        "id": "C-hispanic-association-of-colleges-and-universities",
        "label": "Hispanic Association of Colleges and Universities",
+       "kind": "category"
+      },
+      {
+       "id": "C-hollywood-foreign-press-association",
+       "label": "Hollywood Foreign Press Association",
        "kind": "category"
       },
       {
@@ -459081,6 +459521,11 @@
        "kind": "category"
       },
       {
+       "id": "C-bechtel",
+       "label": "Bechtel",
+       "kind": "category"
+      },
+      {
        "id": "C-bechtel-national-inc",
        "label": "Bechtel National, Inc.",
        "kind": "category"
@@ -460378,6 +460823,11 @@
        "tag": "Celgene",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-celsius-holdings-inc",
+       "label": "Celsius Holdings, Inc.",
+       "kind": "category"
       },
       {
        "id": "O-cemex",
@@ -462245,6 +462695,11 @@
        "letters": 2
       },
       {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
+      },
+      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -462254,11 +462709,6 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
       },
       {
        "id": "O-draftkings",
@@ -463211,11 +463661,6 @@
        "kind": "category"
       },
       {
-       "id": "C-ensign-group",
-       "label": "Ensign Group",
-       "kind": "category"
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -463225,6 +463670,11 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-ensign-group",
+       "label": "Ensign Group",
+       "kind": "category"
       },
       {
        "id": "O-entergy",
@@ -467630,6 +468080,11 @@
       {
        "id": "C-leidos-partnership-for-defense-health",
        "label": "Leidos Partnership for Defense Health",
+       "kind": "category"
+      },
+      {
+       "id": "C-lender-processing-services-inc",
+       "label": "Lender Processing Services, Inc.",
        "kind": "category"
       },
       {
@@ -474584,6 +475039,11 @@
          "letters": 1
         },
         {
+         "id": "C-snapchat",
+         "label": "Snapchat",
+         "kind": "category"
+        },
+        {
          "id": "O-stripe",
          "label": "Stripe",
          "kind": "organization",
@@ -475997,6 +476457,11 @@
        "tag": "Upstart",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-urs-corporation",
+       "label": "URS Corporation",
+       "kind": "category"
       },
       {
        "id": "O-us-airways",
@@ -477723,6 +478188,11 @@
        "tag": "American Cancer Society",
        "filed": true,
        "letters": 7
+      },
+      {
+       "id": "C-american-center-for-law-and-justice",
+       "label": "American Center for Law and Justice",
+       "kind": "category"
       },
       {
        "id": "C-the-american-city-coalition",
@@ -484669,13 +485139,13 @@
        "letters": 1
       },
       {
-       "id": "C-nemours-foundation",
-       "label": "Nemours Foundation",
+       "id": "C-the-nemours-foundation",
+       "label": "The Nemours Foundation",
        "kind": "category"
       },
       {
-       "id": "C-the-nemours-foundation",
-       "label": "The Nemours Foundation",
+       "id": "C-nemours-foundation",
+       "label": "Nemours Foundation",
        "kind": "category"
       },
       {
@@ -488285,6 +488755,11 @@
        "kind": "category"
       },
       {
+       "id": "C-wood-island-life-saving-station-association",
+       "label": "Wood Island Life Saving Station Association",
+       "kind": "category"
+      },
+      {
        "id": "O-woods-hole-oceanographic-institution",
        "label": "Woods Hole Oceanographic Institution",
        "kind": "organization",
@@ -491343,6 +491818,11 @@
        "tag": "League of Arab States",
        "filed": true,
        "letters": 20
+      },
+      {
+       "id": "C-london-metal-exchange",
+       "label": "London Metal Exchange",
+       "kind": "category"
       },
       {
        "id": "C-multinational-joint-task-force",
