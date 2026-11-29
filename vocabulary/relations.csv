@@ -34373,6 +34373,44 @@ C-president-of-the-new-jersey-senate,broader,C-new-jersey-state-officials,prefer
 C-asiasat,broader,C-companies,preferred,local
 C-united-nations-secretary-general,broader,O-united-nations,preferred,local
 C-moffat-county-board-of-county-commissioners,broader,C-colorado-local-government-and-agencies,preferred,local
+C-dwight-d-eisenhower-memorial-commission,broader,C-federal-agencies,preferred,local
+C-vanderbilt-university,broader,C-colleges-and-universities,preferred,local
+C-aba-solutions-inc,broader,C-companies,preferred,local
+C-severstal-north-america-inc,broader,C-companies,preferred,local
+C-bipartisan-legal-advisory-group,broader,C-legislative-branch,preferred,local
+C-center-for-fiscal-accountability,broader,C-associations-and-other-organizations,preferred,local
+C-minister-of-justice-of-spain,broader,C-foreign-governments,preferred,local
+C-alaska-attorney-general,broader,C-alaska-state-officials,preferred,local
+C-alaska-aerospace-corporation,broader,C-alaska-agencies-and-organizations,preferred,local
+C-secretary-general-of-the-united-nations,broader,O-united-nations,preferred,local
+C-association-of-missing-and-exploited-children-s-organization,broader,T-nonprofits,preferred,local
+C-speaker-of-the-illinois-house-of-representatives,broader,C-illinois-state-officials,preferred,local
+C-president-of-the-illinois-senate,broader,C-illinois-state-officials,preferred,local
+C-aaa,broader,C-associations-and-other-organizations,preferred,local
+C-tucson-unified-school-district,broader,C-arizona-local-government-and-agencies,preferred,local
+C-national-candle-association,broader,C-associations-and-other-organizations,preferred,local
+C-mayor-of-vienna,broader,C-virginia-local-government-and-agencies,preferred,local
+C-clinton-city-council,broader,C-iowa-local-government-and-agencies,preferred,local
+C-beef-products-inc,broader,C-companies,preferred,local
+C-north-carolina-metropolitan-mayors-coalition,broader,C-north-carolina-local-government-and-agencies,preferred,local
+C-navy-department-board-of-decorations-and-medals,broader,O-department-of-the-navy,preferred,local
+C-infosys-technologies-limited-inc,broader,C-companies,preferred,local
+C-blue-water-bridge-port-authority,broader,C-michigan-organizations,preferred,local
+C-hbgary-federal,broader,C-companies,preferred,local
+C-berico-technologies,broader,C-companies,preferred,local
+C-hunton-williams,broader,C-companies,preferred,local
+C-change-to-win,broader,C-associations-and-other-organizations,preferred,local
+C-quinsigamond-community-college,broader,C-colleges-and-universities,preferred,local
+C-government-of-afghanistan,broader,C-foreign-governments,preferred,local
+C-boston-scientific,broader,C-companies,preferred,local
+C-nevada-army-national-guard,broader,C-state-of-nevada,preferred,local
+C-league-of-women-voters,broader,C-associations-and-other-organizations,preferred,local
+C-johnson-space-center,broader,O-national-aeronautics-and-space-administration,preferred,local
+C-national-museum-of-the-united-states-air-force,broader,T-air-force,preferred,local
+C-solyndra,broader,C-companies,preferred,local
+C-goodwill,broader,T-nonprofits,preferred,local
+C-the-employment-source,broader,T-nonprofits,preferred,local
+C-wjer-radio,broader,C-companies,preferred,local
 O-the-administration,broader,O-executive-office-of-the-president,preferred,local
 O-united-states-senate,broader,C-legislative-branch,preferred,local
 O-google,broader,C-tech-industry,preferred,local
@@ -34536,6 +34574,7 @@ O-embassy-of-saudi-arabia,broader,C-foreign-governments,preferred,local
 O-soboba-band-of-luise-o-indians,broader,C-california-organizations,preferred,local
 O-overseas-private-investment-corporation,broader,C-independent-agencies-and-commissions,preferred,local
 O-united-states-geological-survey,broader,C-federal-agencies,preferred,local
+O-federal-maritime-commission,broader,C-federal-agencies,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
@@ -36511,7 +36550,6 @@ O-world-health-organization,broader,C-unfiled-organizations,candidate,rule: unre
 O-substance-abuse-and-mental-health-services-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-richard-c-shelby-and-barbara-a-mikulski,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-california-public-utilities-commission,broader,C-unfiled-organizations,candidate,rule: unreviewed
-O-federal-maritime-commission,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-new-york-city-housing-authority,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-national-institute-of-allergy-and-infectious-diseases,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-world-bank,broader,C-unfiled-organizations,candidate,rule: unreviewed
