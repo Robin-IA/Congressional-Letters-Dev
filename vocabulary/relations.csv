@@ -34610,6 +34610,39 @@ C-fisker-automotive,broader,C-companies,preferred,local
 C-kentucky-farm-bureau-federation,broader,C-associations-and-other-organizations,preferred,local
 C-big-blue-bus,broader,C-california-local-government-and-agencies,preferred,local
 C-joint-pow-mia-accounting-command,broader,O-department-of-defense,preferred,local
+C-american-national-standards-institute,broader,C-associations-and-other-organizations,preferred,local
+C-city-of-sanford,broader,C-florida-local-government-and-agencies,preferred,local
+C-westinghouse,broader,C-companies,preferred,local
+C-oregon-national-guard,broader,C-oregon-state-government-agencies,preferred,local
+C-national-league-for-democracy,broader,C-foreign-and-international,preferred,local
+C-austal,broader,C-companies,preferred,local
+C-cnmi-department-of-public-health,broader,C-commonwealth-of-the-northern-mariana-islands,preferred,local
+C-65th-infantry-regiment,broader,O-department-of-the-army,preferred,local
+C-campbell-soup-company,broader,C-companies,preferred,local
+C-recording-industry-association-of-america,broader,C-associations-and-other-organizations,preferred,local
+C-ancestry-com,broader,C-companies,preferred,local
+C-port-of-tacoma,broader,C-washington-local-government-and-agencies,preferred,local
+C-public-lands-council,broader,C-associations-and-other-organizations,preferred,local
+C-montford-point-marines,broader,C-associations-and-other-organizations,preferred,local
+C-mayor-of-atlantic-city,broader,C-new-jersey-agencies-and-organizations,preferred,local
+C-fund-democracy,broader,T-nonprofits,preferred,local
+C-national-tooling-and-machining-association,broader,C-associations-and-other-organizations,preferred,local
+C-alameda-county-family-justice-center,broader,C-california-local-government-and-agencies,preferred,local
+C-village-of-footville,broader,C-wisconsin-local-government-and-agencies,preferred,local
+C-white-house-office-for-health-reform,broader,O-executive-office-of-the-president,preferred,local
+C-southwest-ohio-regional-transit-authority,broader,C-ohio-local-government-and-agencies,preferred,local
+C-navistar-international-corporation,broader,C-auto-industry,preferred,local
+C-maine-military-authority,broader,O-army-national-guard,preferred,local
+C-sitnasuak-native-corporation,broader,C-associations-and-other-organizations,preferred,local
+C-afognak-native-corporation,broader,C-associations-and-other-organizations,preferred,local
+C-west-los-angeles-va-medical-center,broader,O-department-of-veterans-affairs,preferred,local
+C-computing-in-the-core-coalition,broader,C-associations-and-other-organizations,preferred,local
+C-southeast-coastal-ocean-observing-regional-association,broader,C-associations-and-other-organizations,preferred,local
+C-city-of-sierra-madre,broader,C-california-local-government-and-agencies,preferred,local
+C-city-of-arcadia,broader,C-california-local-government-and-agencies,preferred,local
+C-south-jersey-economic-development-district,broader,C-associations-and-other-organizations,preferred,local
+C-danville-regional-medical-center,broader,T-hospitals,preferred,local
+C-precision-metalforming-association,broader,C-associations-and-other-organizations,preferred,local
 O-the-administration,broader,O-executive-office-of-the-president,preferred,local
 O-united-states-senate,broader,C-legislative-branch,preferred,local
 O-google,broader,C-tech-industry,preferred,local
@@ -34772,6 +34805,7 @@ O-missouri-department-of-conservation,broader,C-missouri-state-government-agenci
 O-embassy-of-saudi-arabia,broader,C-foreign-governments,preferred,local
 O-soboba-band-of-luise-o-indians,broader,C-california-organizations,preferred,local
 O-overseas-private-investment-corporation,broader,C-independent-agencies-and-commissions,preferred,local
+O-minerals-management-service,broader,O-department-of-the-interior,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
@@ -36819,7 +36853,6 @@ O-monroe-county-industrial-corporation,broader,C-unfiled-organizations,candidate
 O-michigan-department-of-transportation,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-massachusetts-pension-reserves-investment-management-board,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-prime-minister-of-poland,broader,C-unfiled-recipients,candidate,rule: unreviewed
-O-minerals-management-service,broader,C-unfiled-organizations,candidate,rule: unreviewed
 P-commissioner-simpson,broader,C-unfiled-person,candidate,rule: unreviewed
 O-new-york-state-insurance-department,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-congressional-hispanic-caucus,broader,C-unfiled-organizations,candidate,rule: unreviewed

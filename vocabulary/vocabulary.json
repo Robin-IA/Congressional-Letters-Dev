@@ -175204,25 +175204,6 @@
    ]
   },
   {
-   "term_id": "O-minerals-management-service",
-   "label": "Minerals Management Service",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 3,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "P-commissioner-simpson",
    "label": "Commissioner Simpson",
    "kind": "person",
@@ -212374,6 +212355,25 @@
     {
      "relation": "broader",
      "value": "C-south-carolina-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-minerals-management-service",
+   "label": "Minerals Management Service",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 12,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-interior",
      "status": "preferred",
      "source": "local"
     }
@@ -398225,6 +398225,633 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-american-national-standards-institute",
+   "label": "American National Standards Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-sanford",
+   "label": "City of Sanford",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-westinghouse",
+   "label": "Westinghouse",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-oregon-national-guard",
+   "label": "Oregon National Guard",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-oregon-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-league-for-democracy",
+   "label": "National League for Democracy",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-and-international",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-austal",
+   "label": "Austal",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cnmi-department-of-public-health",
+   "label": "CNMI Department of Public Health",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-commonwealth-of-the-northern-mariana-islands",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-65th-infantry-regiment",
+   "label": "65th Infantry Regiment",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-army",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-campbell-soup-company",
+   "label": "Campbell Soup Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-recording-industry-association-of-america",
+   "label": "Recording Industry Association of America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ancestry-com",
+   "label": "Ancestry.com",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-port-of-tacoma",
+   "label": "Port of Tacoma",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-washington-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-public-lands-council",
+   "label": "Public Lands Council",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-montford-point-marines",
+   "label": "Montford Point Marines",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mayor-of-atlantic-city",
+   "label": "Mayor of Atlantic City",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-jersey-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-fund-democracy",
+   "label": "Fund Democracy",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-tooling-and-machining-association",
+   "label": "National Tooling and Machining Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-alameda-county-family-justice-center",
+   "label": "Alameda County Family Justice Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-california-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-village-of-footville",
+   "label": "Village of Footville",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-wisconsin-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-white-house-office-for-health-reform",
+   "label": "White House Office for Health Reform",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-executive-office-of-the-president",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-southwest-ohio-regional-transit-authority",
+   "label": "Southwest Ohio Regional Transit Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-navistar-international-corporation",
+   "label": "Navistar International Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-auto-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-maine-military-authority",
+   "label": "Maine Military Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-army-national-guard",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sitnasuak-native-corporation",
+   "label": "Sitnasuak Native Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-afognak-native-corporation",
+   "label": "Afognak Native Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-west-los-angeles-va-medical-center",
+   "label": "West Los Angeles VA Medical Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-veterans-affairs",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-computing-in-the-core-coalition",
+   "label": "Computing in the Core Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-southeast-coastal-ocean-observing-regional-association",
+   "label": "Southeast Coastal Ocean Observing Regional Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-sierra-madre",
+   "label": "City of Sierra Madre",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-california-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-arcadia",
+   "label": "City of Arcadia",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-california-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-south-jersey-economic-development-district",
+   "label": "South Jersey Economic Development District",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-danville-regional-medical-center",
+   "label": "Danville Regional Medical Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-hospitals",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-precision-metalforming-association",
+   "label": "Precision Metalforming Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -403880,6 +404507,17 @@
        "letters": 10
       },
       {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More"
+       ],
+       "to": 4,
+       "letters": 44
+      },
+      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -403890,17 +404528,6 @@
        ],
        "to": 3,
        "letters": 5
-      },
-      {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More"
-       ],
-       "to": 4,
-       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -408371,16 +408998,6 @@
        "letters": 68
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -408402,6 +409019,16 @@
        ],
        "to": 71,
        "letters": 32
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -418504,6 +419131,11 @@
        "letters": 22
       },
       {
+       "id": "C-white-house-office-for-health-reform",
+       "label": "White House Office for Health Reform",
+       "kind": "category"
+      },
+      {
        "id": "C-white-house-office-of-intergovernmental-affairs",
        "label": "White House Office of Intergovernmental Affairs",
        "kind": "category"
@@ -419756,7 +420388,14 @@
          ],
          "tag": "Army National Guard",
          "filed": true,
-         "letters": 39
+         "letters": 39,
+         "children": [
+          {
+           "id": "C-maine-military-authority",
+           "label": "Maine Military Authority",
+           "kind": "category"
+          }
+         ]
         },
         {
          "id": "C-assistant-secretary-of-defense-for-health-affairs",
@@ -420159,6 +420798,11 @@
          "filed": true,
          "letters": 977,
          "children": [
+          {
+           "id": "C-65th-infantry-regiment",
+           "label": "65th Infantry Regiment",
+           "kind": "category"
+          },
           {
            "id": "C-aberdeen-proving-ground",
            "label": "Aberdeen Proving Ground",
@@ -424207,6 +424851,17 @@
          "kind": "category"
         },
         {
+         "id": "O-minerals-management-service",
+         "label": "Minerals Management Service",
+         "kind": "organization",
+         "names": [
+          "Minerals Management Service"
+         ],
+         "tag": "Minerals Management Service",
+         "filed": true,
+         "letters": 12
+        },
+        {
          "id": "O-national-capital-memorial-advisory-commission",
          "label": "National Capital Memorial Advisory Commission",
          "kind": "organization",
@@ -425699,6 +426354,11 @@
          "tag": "West Haven VA Medical Center",
          "filed": true,
          "letters": 2
+        },
+        {
+         "id": "C-west-los-angeles-va-medical-center",
+         "label": "West Los Angeles VA Medical Center",
+         "kind": "category"
         },
         {
          "id": "C-white-river-junction-va-medical-center",
@@ -430003,6 +430663,11 @@
      "kind": "category",
      "children": [
       {
+       "id": "C-cnmi-department-of-public-health",
+       "label": "CNMI Department of Public Health",
+       "kind": "category"
+      },
+      {
        "id": "O-commonwealth-health-care-corporation",
        "label": "Commonwealth Health Care Corporation",
        "kind": "organization",
@@ -431048,6 +431713,11 @@
          "kind": "category",
          "children": [
           {
+           "id": "C-alameda-county-family-justice-center",
+           "label": "Alameda County Family Justice Center",
+           "kind": "category"
+          },
+          {
            "id": "C-albion-little-river-fire-protection-district",
            "label": "Albion Little River Fire Protection District",
            "kind": "category"
@@ -431146,6 +431816,11 @@
           {
            "id": "C-city-of-antioch",
            "label": "City of Antioch",
+           "kind": "category"
+          },
+          {
+           "id": "C-city-of-arcadia",
+           "label": "City of Arcadia",
            "kind": "category"
           },
           {
@@ -431804,6 +432479,11 @@
           {
            "id": "C-city-of-scotts-valley",
            "label": "City of Scotts Valley",
+           "kind": "category"
+          },
+          {
+           "id": "C-city-of-sierra-madre",
+           "label": "City of Sierra Madre",
            "kind": "category"
           },
           {
@@ -435296,6 +435976,11 @@
           {
            "id": "C-city-of-riviera-beach-utility-special-district",
            "label": "City of Riviera Beach Utility Special District",
+           "kind": "category"
+          },
+          {
+           "id": "C-city-of-sanford",
+           "label": "City of Sanford",
            "kind": "category"
           },
           {
@@ -443036,6 +443721,11 @@
        "kind": "category",
        "children": [
         {
+         "id": "C-mayor-of-atlantic-city",
+         "label": "Mayor of Atlantic City",
+         "kind": "category"
+        },
+        {
          "id": "C-monmouth-county-clerk",
          "label": "Monmouth County Clerk",
          "kind": "category"
@@ -446348,6 +447038,11 @@
            "kind": "category"
           },
           {
+           "id": "C-southwest-ohio-regional-transit-authority",
+           "label": "Southwest Ohio Regional Transit Authority",
+           "kind": "category"
+          },
+          {
            "id": "C-stark-area-regional-transit-authority",
            "label": "Stark Area Regional Transit Authority",
            "kind": "category"
@@ -447135,6 +447830,11 @@
           {
            "id": "C-oregon-military-department",
            "label": "Oregon Military Department",
+           "kind": "category"
+          },
+          {
+           "id": "C-oregon-national-guard",
+           "label": "Oregon National Guard",
            "kind": "category"
           },
           {
@@ -451120,6 +451820,11 @@
            "kind": "category"
           },
           {
+           "id": "C-port-of-tacoma",
+           "label": "Port of Tacoma",
+           "kind": "category"
+          },
+          {
            "id": "O-port-of-vancouver",
            "label": "Port of Vancouver",
            "kind": "organization",
@@ -451721,6 +452426,11 @@
           {
            "id": "C-village-of-deforest",
            "label": "Village of DeForest",
+           "kind": "category"
+          },
+          {
+           "id": "C-village-of-footville",
+           "label": "Village of Footville",
            "kind": "category"
           },
           {
@@ -458484,6 +459194,11 @@
            "kind": "category"
           },
           {
+           "id": "C-danville-regional-medical-center",
+           "label": "Danville Regional Medical Center",
+           "kind": "category"
+          },
+          {
            "id": "C-ely-bloomenson-community-hospital",
            "label": "Ely-Bloomenson Community Hospital",
            "kind": "category"
@@ -461161,6 +461876,11 @@
        "letters": 1
       },
       {
+       "id": "C-afognak-native-corporation",
+       "label": "Afognak Native Corporation",
+       "kind": "category"
+      },
+      {
        "id": "O-agribusiness-council-of-indiana",
        "label": "Agribusiness Council of Indiana",
        "kind": "organization",
@@ -462471,6 +463191,11 @@
       {
        "id": "C-american-music-therapy-association",
        "label": "American Music Therapy Association",
+       "kind": "category"
+      },
+      {
+       "id": "C-american-national-standards-institute",
+       "label": "American National Standards Institute",
        "kind": "category"
       },
       {
@@ -464853,6 +465578,11 @@
        "tag": "Computer and Communications Industry Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-computing-in-the-core-coalition",
+       "label": "Computing in the Core Coalition",
+       "kind": "category"
       },
       {
        "id": "C-concacaf",
@@ -468824,6 +469554,11 @@
        "letters": 4
       },
       {
+       "id": "C-montford-point-marines",
+       "label": "Montford Point Marines",
+       "kind": "category"
+      },
+      {
        "id": "O-mooretown-rancheria-of-concow-maidu-indians",
        "label": "Mooretown Rancheria of Concow Maidu Indians",
        "kind": "organization",
@@ -470927,6 +471662,11 @@
        "letters": 2
       },
       {
+       "id": "C-national-tooling-and-machining-association",
+       "label": "National Tooling and Machining Association",
+       "kind": "category"
+      },
+      {
        "id": "O-national-treasury-employees-union",
        "label": "National Treasury Employees Union",
        "kind": "organization",
@@ -472204,6 +472944,11 @@
        "letters": 5
       },
       {
+       "id": "C-precision-metalforming-association",
+       "label": "Precision Metalforming Association",
+       "kind": "category"
+      },
+      {
        "id": "O-private-sector-coalition-of-puerto-rico",
        "label": "Private Sector Coalition of Puerto Rico",
        "kind": "organization",
@@ -472321,6 +473066,11 @@
       {
        "id": "C-public-land-solutions",
        "label": "Public Land Solutions",
+       "kind": "category"
+      },
+      {
+       "id": "C-public-lands-council",
+       "label": "Public Lands Council",
        "kind": "category"
       },
       {
@@ -472480,6 +473230,11 @@
        "tag": "Real Estate Roundtable",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-recording-industry-association-of-america",
+       "label": "Recording Industry Association of America",
+       "kind": "category"
       },
       {
        "id": "O-recreational-aviation-foundation",
@@ -473010,6 +473765,11 @@
        "letters": 1
       },
       {
+       "id": "C-sitnasuak-native-corporation",
+       "label": "Sitnasuak Native Corporation",
+       "kind": "category"
+      },
+      {
        "id": "C-small-and-rural-law-enforcement-executives-association",
        "label": "Small and Rural Law Enforcement Executives Association",
        "kind": "category"
@@ -473166,8 +473926,18 @@
        "letters": 1
       },
       {
+       "id": "C-south-jersey-economic-development-district",
+       "label": "South Jersey Economic Development District",
+       "kind": "category"
+      },
+      {
        "id": "C-south-texans-property-rights-association",
        "label": "South Texans' Property Rights Association",
+       "kind": "category"
+      },
+      {
+       "id": "C-southeast-coastal-ocean-observing-regional-association",
+       "label": "Southeast Coastal Ocean Observing Regional Association",
        "kind": "category"
       },
       {
@@ -480749,6 +481519,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ancestry-com",
+       "label": "Ancestry.com",
+       "kind": "category"
+      },
+      {
        "id": "O-anchor-hocking",
        "label": "Anchor Hocking",
        "kind": "organization",
@@ -481293,6 +482068,11 @@
        "letters": 1
       },
       {
+       "id": "C-austal",
+       "label": "Austal",
+       "kind": "category"
+      },
+      {
        "id": "O-authentic-brands-group",
        "label": "Authentic Brands Group",
        "kind": "organization",
@@ -481406,6 +482186,11 @@
          "tag": "Mitsubishi Motors North America",
          "filed": true,
          "letters": 1
+        },
+        {
+         "id": "C-navistar-international-corporation",
+         "label": "Navistar International Corporation",
+         "kind": "category"
         },
         {
          "id": "O-nissan-motor-corporation",
@@ -483201,6 +483986,11 @@
        "kind": "category"
       },
       {
+       "id": "C-campbell-soup-company",
+       "label": "Campbell Soup Company",
+       "kind": "category"
+      },
+      {
        "id": "O-canadian-national-railway",
        "label": "Canadian National Railway",
        "kind": "organization",
@@ -483971,17 +484761,6 @@
        "letters": 4
       },
       {
-       "id": "O-citgo-2",
-       "label": "Citgo",
-       "kind": "organization",
-       "names": [
-        "Citgo"
-       ],
-       "tag": "Citgo",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo",
        "label": "CITGO",
        "kind": "organization",
@@ -483991,6 +484770,17 @@
        "tag": "CITGO",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "Citgo",
+       "kind": "organization",
+       "names": [
+        "Citgo"
+       ],
+       "tag": "Citgo",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-city-of-barnesville-municipal-telephone",
@@ -488697,17 +489487,6 @@
        "letters": 89
       },
       {
-       "id": "O-genesis-healthcare",
-       "label": "Genesis HealthCare",
-       "kind": "organization",
-       "names": [
-        "Genesis HealthCare"
-       ],
-       "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 3
-      },
-      {
        "id": "O-genesis-healthcare-2",
        "label": "Genesis Healthcare",
        "kind": "organization",
@@ -488717,6 +489496,17 @@
        "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-genesis-healthcare",
+       "label": "Genesis HealthCare",
+       "kind": "organization",
+       "names": [
+        "Genesis HealthCare"
+       ],
+       "tag": "Genesis HealthCare",
+       "filed": true,
+       "letters": 3
       },
       {
        "id": "O-genesis-toys",
@@ -493776,17 +494566,6 @@
        "letters": 17
       },
       {
-       "id": "O-the-new-york-times",
-       "label": "The New York Times",
-       "kind": "organization",
-       "names": [
-        "The New York Times"
-       ],
-       "tag": "The New York Times",
-       "filed": true,
-       "letters": 22
-      },
-      {
        "id": "O-new-york-times",
        "label": "New York Times",
        "kind": "organization",
@@ -493796,6 +494575,17 @@
        "tag": "New York Times",
        "filed": true,
        "letters": 69
+      },
+      {
+       "id": "O-the-new-york-times",
+       "label": "The New York Times",
+       "kind": "organization",
+       "names": [
+        "The New York Times"
+       ],
+       "tag": "The New York Times",
+       "filed": true,
+       "letters": 22
       },
       {
        "id": "O-the-new-yorker",
@@ -501699,6 +502489,11 @@
        "letters": 1
       },
       {
+       "id": "C-westinghouse",
+       "label": "Westinghouse",
+       "kind": "category"
+      },
+      {
        "id": "O-weston-solutions",
        "label": "Weston Solutions",
        "kind": "organization",
@@ -507542,6 +508337,11 @@
        "tag": "Full Circle Communities Inc.",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-fund-democracy",
+       "label": "Fund Democracy",
+       "kind": "category"
       },
       {
        "id": "O-futures-without-violence",
@@ -519732,6 +520532,11 @@
      "letters": 50
     },
     {
+     "id": "C-national-league-for-democracy",
+     "label": "National League for Democracy",
+     "kind": "category"
+    },
+    {
      "id": "C-national-liberation-army",
      "label": "National Liberation Army",
      "kind": "category"
@@ -520262,16 +521067,6 @@
        "kind": "organization",
        "names": [
         "Michigan Department of Transportation"
-       ],
-       "status": "candidate",
-       "letters": 3
-      },
-      {
-       "id": "O-minerals-management-service",
-       "label": "Minerals Management Service",
-       "kind": "organization",
-       "names": [
-        "Minerals Management Service"
        ],
        "status": "candidate",
        "letters": 3
