@@ -212380,6 +212380,25 @@
    ]
   },
   {
+   "term_id": "O-amerinet",
+   "label": "Amerinet",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-committee-on-foreign-relations",
    "label": "Senate Committee on Foreign Relations",
    "kind": "organization",
@@ -398852,6 +398871,614 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-atlantic-county",
+   "label": "Atlantic County",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-jersey-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-south-jersey-transportation-planning-organization",
+   "label": "South Jersey Transportation Planning Organization",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-jersey-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-western-climate-initiative",
+   "label": "Western Climate Initiative",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-air-combat-command",
+   "label": "Air Combat Command",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-air-force",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-university-of-nebraska-lincoln",
+   "label": "University of Nebraska-Lincoln",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-knauf",
+   "label": "Knauf",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-commonwealth-fund",
+   "label": "Commonwealth Fund",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-crime-information-center",
+   "label": "National Crime Information Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-federal-bureau-of-investigation",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+   "label": "Blue Ribbon Commission on America's Nuclear Future",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-energy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-center-for-public-integrity",
+   "label": "Center for Public Integrity",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ywca-madison",
+   "label": "YWCA Madison",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-dane-county-taskforce-to-reduce-racial-disparities-in-the-cr",
+   "label": "Dane County Taskforce to Reduce Racial Disparities in the Criminal Justice System",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-wisconsin-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-allegheny-power",
+   "label": "Allegheny Power",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-memorial-hermann-hospital",
+   "label": "Memorial Hermann Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-hospitals",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-texas-medical-center",
+   "label": "Texas Medical Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-hospitals",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-christian-science-monitor",
+   "label": "Christian Science Monitor",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-news-media",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-east-end-helicopter-noise-stakeholders-group",
+   "label": "East End Helicopter Noise Stakeholders Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-northeast-community-college",
+   "label": "Northeast Community College",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-wind-energy-association",
+   "label": "American Wind Energy Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-vermont-division-for-historic-preservation",
+   "label": "Vermont Division for Historic Preservation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-vermont-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-republican-high-tech-task-force",
+   "label": "Senate Republican High Tech Task Force",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-texas-association-of-school-administrators",
+   "label": "Texas Association of School Administrators",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pinellas-county-metropolitan-planning-organization",
+   "label": "Pinellas County Metropolitan Planning Organization",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-next-autoworks-company",
+   "label": "Next Autoworks Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-worker-rights-consortium",
+   "label": "Worker Rights Consortium",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-families-usa",
+   "label": "Families USA",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-global-network-initiative",
+   "label": "Global Network Initiative",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-dow-corning",
+   "label": "Dow Corning",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-globe-metallurgical-inc",
+   "label": "Globe Metallurgical Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-a-power-energy-generation-systems",
+   "label": "A-Power Energy Generation Systems",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cielo-wind-power-lp",
+   "label": "Cielo Wind Power LP",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-house-committee-on-government-reform-and-oversight",
+   "label": "House Committee on Government Reform and Oversight",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-house-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -404507,17 +405134,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More"
-       ],
-       "to": 4,
-       "letters": 44
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -404528,6 +405144,17 @@
        ],
        "to": 3,
        "letters": 5
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More"
+       ],
+       "to": 4,
+       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -406902,6 +407529,16 @@
        "kind": "member"
       },
       {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
+      },
+      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -406918,16 +407555,6 @@
        ],
        "to": 21,
        "letters": 855
-      },
-      {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -407400,16 +408027,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -408998,6 +409625,16 @@
        "letters": 68
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -409019,16 +409656,6 @@
        ],
        "to": 71,
        "letters": 32
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -417605,6 +418232,11 @@
          "letters": 159
         },
         {
+         "id": "C-house-committee-on-government-reform-and-oversight",
+         "label": "House Committee on Government Reform and Oversight",
+         "kind": "category"
+        },
+        {
          "id": "O-house-committee-on-homeland-security",
          "label": "House Committee on Homeland Security",
          "kind": "organization",
@@ -418412,6 +419044,11 @@
          "letters": 122
         }
        ]
+      },
+      {
+       "id": "C-senate-republican-high-tech-task-force",
+       "label": "Senate Republican High Tech Task Force",
+       "kind": "category"
       }
      ]
     },
@@ -420622,6 +421259,11 @@
            "kind": "category"
           },
           {
+           "id": "C-air-combat-command",
+           "label": "Air Combat Command",
+           "kind": "category"
+          },
+          {
            "id": "O-air-force-global-strike-command",
            "label": "Air Force Global Strike Command",
            "kind": "organization",
@@ -421728,6 +422370,11 @@
         {
          "id": "C-argonne-national-laboratory",
          "label": "Argonne National Laboratory",
+         "kind": "category"
+        },
+        {
+         "id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+         "label": "Blue Ribbon Commission on America's Nuclear Future",
          "kind": "category"
         },
         {
@@ -423682,6 +424329,11 @@
           {
            "id": "C-advisory-policy-board",
            "label": "Advisory Policy Board",
+           "kind": "category"
+          },
+          {
+           "id": "C-national-crime-information-center",
+           "label": "National Crime Information Center",
            "kind": "category"
           }
          ]
@@ -436347,6 +436999,11 @@
            "kind": "category"
           },
           {
+           "id": "C-pinellas-county-metropolitan-planning-organization",
+           "label": "Pinellas County Metropolitan Planning Organization",
+           "kind": "category"
+          },
+          {
            "id": "C-pinellas-county-school-district",
            "label": "Pinellas County School District",
            "kind": "category"
@@ -443741,6 +444398,11 @@
          "kind": "category",
          "children": [
           {
+           "id": "C-atlantic-county",
+           "label": "Atlantic County",
+           "kind": "category"
+          },
+          {
            "id": "C-belmar-environmental-commission",
            "label": "Belmar Environmental Commission",
            "kind": "category"
@@ -444180,6 +444842,11 @@
           {
            "id": "C-somerset-county-historical-society",
            "label": "Somerset County Historical Society",
+           "kind": "category"
+          },
+          {
+           "id": "C-south-jersey-transportation-planning-organization",
+           "label": "South Jersey Transportation Planning Organization",
            "kind": "category"
           },
           {
@@ -450857,6 +451524,11 @@
            "kind": "category"
           },
           {
+           "id": "C-vermont-division-for-historic-preservation",
+           "label": "Vermont Division for Historic Preservation",
+           "kind": "category"
+          },
+          {
            "id": "C-vermont-public-service-board",
            "label": "Vermont Public Service Board",
            "kind": "category"
@@ -452342,6 +453014,11 @@
            "label": "Dane County Sheriff's Office (Wisconsin)",
            "kind": "office",
            "letters": 1
+          },
+          {
+           "id": "C-dane-county-taskforce-to-reduce-racial-disparities-in-the-cr",
+           "label": "Dane County Taskforce to Reduce Racial Disparities in the Criminal Justice System",
+           "kind": "category"
           },
           {
            "id": "C-green-bay-austin-straubel-international-airport",
@@ -455608,6 +456285,11 @@
            "kind": "category"
           },
           {
+           "id": "C-northeast-community-college",
+           "label": "Northeast Community College",
+           "kind": "category"
+          },
+          {
            "id": "O-northern-virginia-community-college",
            "label": "Northern Virginia Community College",
            "kind": "organization",
@@ -457307,6 +457989,11 @@
            "tag": "University of Nebraska Medical Center",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "C-university-of-nebraska-lincoln",
+           "label": "University of Nebraska-Lincoln",
+           "kind": "category"
           },
           {
            "id": "O-university-of-nevada-school-of-medicine",
@@ -459286,6 +459973,11 @@
            "kind": "category"
           },
           {
+           "id": "C-memorial-hermann-hospital",
+           "label": "Memorial Hermann Hospital",
+           "kind": "category"
+          },
+          {
            "id": "C-mercyone",
            "label": "MercyOne",
            "kind": "category"
@@ -459409,6 +460101,11 @@
            "tag": "Stony Brook University Hospital",
            "filed": true,
            "letters": 3
+          },
+          {
+           "id": "C-texas-medical-center",
+           "label": "Texas Medical Center",
+           "kind": "category"
           },
           {
            "id": "O-trinity-health",
@@ -461226,6 +461923,11 @@
        "kind": "topic",
        "letters": 492,
        "children": [
+        {
+         "id": "C-christian-science-monitor",
+         "label": "Christian Science Monitor",
+         "kind": "category"
+        },
         {
          "id": "O-modern-healthcare",
          "label": "Modern Healthcare",
@@ -463677,6 +464379,11 @@
        "tag": "American Water Works Association",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-american-wind-energy-association",
+       "label": "American Wind Energy Association",
+       "kind": "category"
       },
       {
        "id": "C-american-israel-public-affairs-committee",
@@ -466349,6 +467056,11 @@
        "letters": 1
       },
       {
+       "id": "C-east-end-helicopter-noise-stakeholders-group",
+       "label": "East End Helicopter Noise Stakeholders Group",
+       "kind": "category"
+      },
+      {
        "id": "O-eastern-arizona-counties-organization",
        "label": "Eastern Arizona Counties Organization",
        "kind": "organization",
@@ -467156,6 +467868,11 @@
       {
        "id": "C-global-fund-to-fight-aids-tuberculosis-and-malaria",
        "label": "Global Fund to Fight AIDS, Tuberculosis and Malaria",
+       "kind": "category"
+      },
+      {
+       "id": "C-global-network-initiative",
+       "label": "Global Network Initiative",
        "kind": "category"
       },
       {
@@ -474340,6 +475057,11 @@
        "kind": "category"
       },
       {
+       "id": "C-texas-association-of-school-administrators",
+       "label": "Texas Association of School Administrators",
+       "kind": "category"
+      },
+      {
        "id": "O-texas-farm-bureau",
        "label": "Texas Farm Bureau",
        "kind": "organization",
@@ -475477,6 +476199,11 @@
        "tag": "Western Business Roundtable",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-western-climate-initiative",
+       "label": "Western Climate Initiative",
+       "kind": "category"
       },
       {
        "id": "O-western-energy-alliance",
@@ -477619,6 +478346,11 @@
        "kind": "category"
       },
       {
+       "id": "C-northeast-community-college",
+       "label": "Northeast Community College",
+       "kind": "category"
+      },
+      {
        "id": "O-northern-virginia-community-college",
        "label": "Northern Virginia Community College",
        "kind": "organization",
@@ -479320,6 +480052,11 @@
        "letters": 1
       },
       {
+       "id": "C-university-of-nebraska-lincoln",
+       "label": "University of Nebraska-Lincoln",
+       "kind": "category"
+      },
+      {
        "id": "O-university-of-nevada-school-of-medicine",
        "label": "University of Nevada School of Medicine",
        "kind": "organization",
@@ -480236,6 +480973,11 @@
        "letters": 1
       },
       {
+       "id": "C-a-power-energy-generation-systems",
+       "label": "A-Power Energy Generation Systems",
+       "kind": "category"
+      },
+      {
        "id": "O-a123-systems",
        "label": "A123 Systems",
        "kind": "organization",
@@ -480984,6 +481726,11 @@
        "letters": 1
       },
       {
+       "id": "C-allegheny-power",
+       "label": "Allegheny Power",
+       "kind": "category"
+      },
+      {
        "id": "O-allegheny-technologies-incorporated",
        "label": "Allegheny Technologies Incorporated",
        "kind": "organization",
@@ -481408,6 +482155,15 @@
        "tag": "Amerijet International",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-amerinet",
+       "label": "Amerinet",
+       "kind": "organization",
+       "names": [
+        "Amerinet"
+       ],
+       "letters": 1
       },
       {
        "id": "O-ameriprise-financial",
@@ -484690,6 +485446,11 @@
        "kind": "category"
       },
       {
+       "id": "C-cielo-wind-power-lp",
+       "label": "Cielo Wind Power LP",
+       "kind": "category"
+      },
+      {
        "id": "O-cigna",
        "label": "Cigna",
        "kind": "organization",
@@ -486407,6 +487168,11 @@
        "letters": 2
       },
       {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
+      },
+      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -486418,8 +487184,8 @@
        "letters": 1
       },
       {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
+       "id": "C-dow-corning",
+       "label": "Dow Corning",
        "kind": "category"
       },
       {
@@ -489696,6 +490462,11 @@
        "letters": 1
       },
       {
+       "id": "C-globe-metallurgical-inc",
+       "label": "Globe Metallurgical Inc.",
+       "kind": "category"
+      },
+      {
        "id": "O-glocoms-inc",
        "label": "Glocoms Inc.",
        "kind": "organization",
@@ -492030,6 +492801,11 @@
        "tag": "KMG Prestige",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-knauf",
+       "label": "Knauf",
+       "kind": "category"
       },
       {
        "id": "O-knife-river-corporation",
@@ -494668,6 +495444,11 @@
        "tag": "Nexstar Media Group",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-next-autoworks-company",
+       "label": "Next Autoworks Company",
+       "kind": "category"
       },
       {
        "id": "O-nextdoor",
@@ -505531,6 +506312,11 @@
        "letters": 1
       },
       {
+       "id": "C-center-for-public-integrity",
+       "label": "Center for Public Integrity",
+       "kind": "category"
+      },
+      {
        "id": "O-center-for-reproductive-rights",
        "label": "Center for Reproductive Rights",
        "kind": "organization",
@@ -506393,6 +507179,11 @@
        "tag": "Committee to Protect Journalists",
        "filed": true,
        "letters": 7
+      },
+      {
+       "id": "C-commonwealth-fund",
+       "label": "Commonwealth Fund",
+       "kind": "category"
       },
       {
        "id": "O-communities-united-for-restorative-youth-justice",
@@ -507777,6 +508568,11 @@
       {
        "id": "C-faith-and-freedom-coalition",
        "label": "Faith and Freedom Coalition",
+       "kind": "category"
+      },
+      {
+       "id": "C-families-usa",
+       "label": "Families USA",
        "kind": "category"
       },
       {
@@ -512339,17 +513135,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -512359,6 +513144,17 @@
        "tag": "Nemours Foundation",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "C-nevada-humanities",
@@ -516946,6 +517742,11 @@
        "letters": 1
       },
       {
+       "id": "C-worker-rights-consortium",
+       "label": "Worker Rights Consortium",
+       "kind": "category"
+      },
+      {
        "id": "O-the-workplace-inc",
        "label": "The WorkPlace, Inc.",
        "kind": "organization",
@@ -517238,6 +518039,11 @@
       {
        "id": "C-youth-villages",
        "label": "Youth Villages",
+       "kind": "category"
+      },
+      {
+       "id": "C-ywca-madison",
+       "label": "YWCA Madison",
        "kind": "category"
       },
       {
