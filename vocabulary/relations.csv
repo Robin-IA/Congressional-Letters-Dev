@@ -23465,7 +23465,7 @@ C-alaska-state-officials,broader,C-state-of-alaska,preferred,local
 O-governor-of-alaska,broader,C-alaska-state-officials,preferred,local
 C-state-of-arizona,broader,C-state-and-local-government,preferred,local
 C-arizona-state-officials,broader,C-state-of-arizona,preferred,local
-C-governor-of-arizona,broader,C-arizona-state-officials,preferred,local
+O-governor-of-arizona,broader,C-arizona-state-officials,preferred,local
 C-california-state-officials,broader,C-state-of-california,preferred,local
 O-governor-of-california,broader,C-california-state-officials,preferred,local
 C-state-of-colorado,broader,C-state-and-local-government,preferred,local
@@ -23481,7 +23481,7 @@ C-georgia-state-officials,broader,C-state-of-georgia,preferred,local
 O-governor-of-georgia,broader,C-georgia-state-officials,preferred,local
 C-state-of-hawaii,broader,C-state-and-local-government,preferred,local
 C-hawaii-state-officials,broader,C-state-of-hawaii,preferred,local
-C-governor-of-hawaii,broader,C-hawaii-state-officials,preferred,local
+O-governor-of-hawaii,broader,C-hawaii-state-officials,preferred,local
 C-state-of-illinois,broader,C-state-and-local-government,preferred,local
 C-illinois-state-officials,broader,C-state-of-illinois,preferred,local
 O-governor-of-illinois,broader,C-illinois-state-officials,preferred,local
@@ -24862,7 +24862,7 @@ C-los-angeles-county-sheriff-s-department,broader,C-california-local-government-
 O-california-state-lands-commission,broader,C-california-state-government-agencies,preferred,local
 C-minnesota-department-of-human-services,broader,C-minnesota-state-government-agencies,preferred,local
 C-rhode-island-department-of-environmental-management,broader,C-rhode-island-agencies-and-organizations,preferred,local
-C-national-science-foundation,broader,C-federal-agencies,preferred,local
+O-national-science-foundation,broader,C-federal-agencies,preferred,local
 O-administration-for-children-and-families,broader,O-department-of-health-and-human-services,preferred,local
 C-veterans-health-administration,broader,O-department-of-veterans-affairs,preferred,local
 O-corporation-for-national-and-community-service,broader,C-federal-agencies,preferred,local
@@ -24893,7 +24893,7 @@ C-disinformation-governance-board,broader,O-department-of-homeland-security,pref
 C-city-of-tupelo,broader,C-mississippi-local-government-and-agencies,preferred,local
 O-outdoor-industry-association,broader,C-associations-and-other-organizations,preferred,local
 O-colorado-wildlife-federation,broader,T-nonprofits,preferred,local
-C-green-bank-observatory,broader,C-national-science-foundation,preferred,local
+C-green-bank-observatory,broader,O-national-science-foundation,preferred,local
 O-vitol,broader,C-companies,preferred,local
 C-puerto-rico-department-of-correction-and-rehabilitation,broader,C-state-and-local-government,preferred,local
 O-office-of-community-services,broader,O-administration-for-children-and-families,preferred,local
@@ -27955,7 +27955,7 @@ O-bright-house-networks,broader,C-companies,preferred,local
 O-american-association-of-neurological-surgeons,broader,C-associations-and-other-organizations,preferred,local
 O-congress-of-neurological-surgeons,broader,C-associations-and-other-organizations,preferred,local
 C-congressional-executive-commission-on-china,broader,C-legislative-branch,preferred,local
-C-ocean-observatories-initiative,broader,C-national-science-foundation,preferred,local
+C-ocean-observatories-initiative,broader,O-national-science-foundation,preferred,local
 C-pacific-northwest-ironworkers-and-employers-apprenticeship-a,broader,C-associations-and-other-organizations,preferred,local
 C-central-council-tlingit-haida-indian-tribes-of-alaska,broader,T-nonprofits,preferred,local
 C-beans-caf-inc,broader,T-nonprofits,preferred,local
@@ -34839,6 +34839,10 @@ O-embassy-of-saudi-arabia,broader,C-foreign-governments,preferred,local
 O-soboba-band-of-luise-o-indians,broader,C-california-organizations,preferred,local
 O-overseas-private-investment-corporation,broader,C-independent-agencies-and-commissions,preferred,local
 O-minerals-management-service,broader,O-department-of-the-interior,preferred,local
+O-national-science-foundation,broader,C-independent-agencies-and-commissions,preferred,local
+O-united-states-geological-survey,broader,O-department-of-the-interior,preferred,local
+O-bonneville-power-administration,broader,O-department-of-energy,preferred,local
+O-federal-maritime-commission,broader,C-independent-agencies-and-commissions,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
@@ -36814,11 +36818,8 @@ M-M001235,broader,C-representatives,preferred,local
 U-mitch-mcconnell-and-harry-reid,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-world-health-organization,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-substance-abuse-and-mental-health-services-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
-O-national-science-foundation,broader,C-unfiled-organizations,candidate,rule: unreviewed
-P-governor-of-arizona,broader,C-unfiled-person,candidate,rule: unreviewed
 U-richard-c-shelby-and-barbara-a-mikulski,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-california-public-utilities-commission,broader,C-unfiled-organizations,candidate,rule: unreviewed
-O-federal-maritime-commission,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-new-york-city-housing-authority,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-national-institute-of-allergy-and-infectious-diseases,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-world-bank,broader,C-unfiled-organizations,candidate,rule: unreviewed
@@ -36832,7 +36833,6 @@ O-department-of-state-office-of-inspector-general,broader,C-unfiled-organization
 O-virginia-department-of-housing-and-community-development,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-veterans-health-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-united-states-international-development-finance-corporation,broader,C-unfiled-organizations,candidate,rule: unreviewed
-O-bonneville-power-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-national-institute-of-standards-and-technology,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-agency-for-toxic-substances-and-disease-registry,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-embassy-of-switzerland,broader,C-unfiled-recipients,candidate,rule: unreviewed
@@ -36842,7 +36842,6 @@ O-connecticut-department-of-transportation,broader,C-unfiled-organizations,candi
 U-embassy-of-india,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-ohio-secretary-of-state,broader,C-unfiled-organizations,candidate,rule: unreviewed
 P-mr-secretary-general,broader,C-unfiled-person,candidate,rule: unreviewed
-P-governor-of-hawaii,broader,C-unfiled-person,candidate,rule: unreviewed
 O-metropolitan-transportation-authority-new-york,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-congress-members,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-house-democratic-caucus,broader,C-unfiled-organizations,candidate,rule: unreviewed
@@ -36862,7 +36861,6 @@ O-california-environmental-protection-agency,broader,C-unfiled-organizations,can
 O-office-of-congressional-workplace-rights,broader,C-unfiled-organizations,candidate,rule: unreviewed
 P-general-alexander,broader,C-unfiled-person,candidate,rule: unreviewed
 P-mr-bahri,broader,C-unfiled-person,candidate,rule: unreviewed
-O-united-states-geological-survey,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-embassy-of-bulgaria,broader,C-unfiled-recipients,candidate,rule: unreviewed
 U-usfws-cottonwood-rule,broader,C-unfiled-recipients,candidate,rule: unreviewed
 U-kofi-annan,broader,C-unfiled-recipients,candidate,rule: unreviewed

@@ -173590,44 +173590,6 @@
    ]
   },
   {
-   "term_id": "O-national-science-foundation",
-   "label": "National Science Foundation",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 30,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
-   "term_id": "P-governor-of-arizona",
-   "label": "Governor of Arizona",
-   "kind": "person",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 30,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-person",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "U-richard-c-shelby-and-barbara-a-mikulski",
    "label": "Richard C. Shelby and Barbara A. Mikulski",
    "kind": "unclassified",
@@ -173667,25 +173629,6 @@
    "source": "letters",
    "uri": "",
    "letters": 29,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
-   "term_id": "O-federal-maritime-commission",
-   "label": "Federal Maritime Commission",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 28,
    "note": "a recipient as the file names give it; not reviewed",
    "relations": [
     {
@@ -174049,25 +173992,6 @@
    ]
   },
   {
-   "term_id": "O-bonneville-power-administration",
-   "label": "Bonneville Power Administration",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 13,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "O-national-institute-of-standards-and-technology",
    "label": "National Institute of Standards and Technology",
    "kind": "organization",
@@ -174272,25 +174196,6 @@
      "value": "C-state-and-local-government",
      "status": "preferred",
      "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "P-governor-of-hawaii",
-   "label": "Governor of Hawaii",
-   "kind": "person",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 10,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-person",
-     "status": "candidate",
-     "source": "rule: unreviewed"
     }
    ]
   },
@@ -174718,25 +174623,6 @@
     {
      "relation": "broader",
      "value": "C-unfiled-person",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
-   "term_id": "O-united-states-geological-survey",
-   "label": "United States Geological Survey",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 5,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
      "status": "candidate",
      "source": "rule: unreviewed"
     }
@@ -212393,6 +212279,126 @@
     {
      "relation": "broader",
      "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-science-foundation",
+   "label": "National Science Foundation",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 99,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    },
+    {
+     "relation": "broader",
+     "value": "C-independent-agencies-and-commissions",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-united-states-geological-survey",
+   "label": "United States Geological Survey",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 55,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-interior",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-governor-of-hawaii",
+   "label": "Governor of Hawaii",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 10,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-hawaii-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-governor-of-arizona",
+   "label": "Governor of Arizona",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 30,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-bonneville-power-administration",
+   "label": "Bonneville Power Administration",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 58,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-energy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-federal-maritime-commission",
+   "label": "Federal Maritime Commission",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 42,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-independent-agencies-and-commissions",
      "status": "preferred",
      "source": "local"
     }
@@ -298458,25 +298464,6 @@
    ]
   },
   {
-   "term_id": "C-governor-of-arizona",
-   "label": "Governor of Arizona",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-arizona-state-officials",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-california-state-officials",
    "label": "California state officials",
    "kind": "category",
@@ -298661,25 +298648,6 @@
     {
      "relation": "broader",
      "value": "C-state-of-hawaii",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-governor-of-hawaii",
-   "label": "Governor of Hawaii",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-hawaii-state-officials",
      "status": "preferred",
      "source": "local"
     }
@@ -305417,25 +305385,6 @@
    ]
   },
   {
-   "term_id": "C-national-science-foundation",
-   "label": "National Science Foundation",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-federal-agencies",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-veterans-health-administration",
    "label": "Veterans Health Administration",
    "kind": "category",
@@ -305714,7 +305663,7 @@
    "relations": [
     {
      "relation": "broader",
-     "value": "C-national-science-foundation",
+     "value": "O-national-science-foundation",
      "status": "preferred",
      "source": "local"
     }
@@ -330300,7 +330249,7 @@
    "relations": [
     {
      "relation": "broader",
-     "value": "C-national-science-foundation",
+     "value": "O-national-science-foundation",
      "status": "preferred",
      "source": "local"
     }
@@ -422378,6 +422327,17 @@
          "kind": "category"
         },
         {
+         "id": "O-bonneville-power-administration",
+         "label": "Bonneville Power Administration",
+         "kind": "organization",
+         "names": [
+          "Bonneville Power Administration"
+         ],
+         "tag": "Bonneville Power Administration",
+         "filed": true,
+         "letters": 58
+        },
+        {
          "id": "O-department-of-energy-office-of-inspector-general",
          "label": "Department of Energy Office of Inspector General",
          "kind": "organization",
@@ -425607,6 +425567,17 @@
          "letters": 6
         },
         {
+         "id": "O-united-states-geological-survey",
+         "label": "United States Geological Survey",
+         "kind": "organization",
+         "names": [
+          "United States Geological Survey"
+         ],
+         "tag": "United States Geological Survey",
+         "filed": true,
+         "letters": 55
+        },
+        {
          "id": "C-united-states-park-police",
          "label": "United States Park Police",
          "kind": "category"
@@ -427688,9 +427659,15 @@
        "kind": "category"
       },
       {
-       "id": "C-national-science-foundation",
+       "id": "O-national-science-foundation",
        "label": "National Science Foundation",
-       "kind": "category",
+       "kind": "organization",
+       "names": [
+        "National Science Foundation"
+       ],
+       "tag": "National Science Foundation",
+       "filed": true,
+       "letters": 99,
        "children": [
         {
          "id": "C-green-bank-observatory",
@@ -428840,6 +428817,17 @@
        "letters": 11
       },
       {
+       "id": "O-federal-maritime-commission",
+       "label": "Federal Maritime Commission",
+       "kind": "organization",
+       "names": [
+        "Federal Maritime Commission"
+       ],
+       "tag": "Federal Maritime Commission",
+       "filed": true,
+       "letters": 42
+      },
+      {
        "id": "C-federal-open-market-committee",
        "label": "Federal Open Market Committee",
        "kind": "category"
@@ -429380,6 +429368,29 @@
        "label": "National Mediation Board",
        "kind": "office",
        "letters": 6
+      },
+      {
+       "id": "O-national-science-foundation",
+       "label": "National Science Foundation",
+       "kind": "organization",
+       "names": [
+        "National Science Foundation"
+       ],
+       "tag": "National Science Foundation",
+       "filed": true,
+       "letters": 99,
+       "children": [
+        {
+         "id": "C-green-bank-observatory",
+         "label": "Green Bank Observatory",
+         "kind": "category"
+        },
+        {
+         "id": "C-ocean-observatories-initiative",
+         "label": "Ocean Observatories Initiative",
+         "kind": "category"
+        }
+       ]
       },
       {
        "id": "O-national-transportation-safety-board",
@@ -432275,9 +432286,10 @@
          "letters": 4
         },
         {
-         "id": "C-governor-of-arizona",
+         "id": "O-governor-of-arizona",
          "label": "Governor of Arizona",
-         "kind": "category"
+         "kind": "office",
+         "letters": 30
         },
         {
          "id": "C-speaker-of-the-arizona-house-of-representatives",
@@ -438386,9 +438398,10 @@
        "kind": "category",
        "children": [
         {
-         "id": "C-governor-of-hawaii",
+         "id": "O-governor-of-hawaii",
          "label": "Governor of Hawaii",
-         "kind": "category"
+         "kind": "office",
+         "letters": 10
         },
         {
          "id": "C-hawaii-attorney-general",
@@ -521576,16 +521589,6 @@
        "letters": 1
       },
       {
-       "id": "O-bonneville-power-administration",
-       "label": "Bonneville Power Administration",
-       "kind": "organization",
-       "names": [
-        "Bonneville Power Administration"
-       ],
-       "status": "candidate",
-       "letters": 13
-      },
-      {
        "id": "O-bremerton-school-district",
        "label": "Bremerton School District",
        "kind": "organization",
@@ -521735,16 +521738,6 @@
        ],
        "status": "candidate",
        "letters": 6
-      },
-      {
-       "id": "O-federal-maritime-commission",
-       "label": "Federal Maritime Commission",
-       "kind": "organization",
-       "names": [
-        "Federal Maritime Commission"
-       ],
-       "status": "candidate",
-       "letters": 28
       },
       {
        "id": "O-federal-retirement-thrift-investment-board",
@@ -521928,16 +521921,6 @@
        "letters": 4
       },
       {
-       "id": "O-national-science-foundation",
-       "label": "National Science Foundation",
-       "kind": "organization",
-       "names": [
-        "National Science Foundation"
-       ],
-       "status": "candidate",
-       "letters": 30
-      },
-      {
        "id": "O-national-security-council",
        "label": "National Security Council",
        "kind": "organization",
@@ -522086,16 +522069,6 @@
        ],
        "status": "candidate",
        "letters": 3
-      },
-      {
-       "id": "O-united-states-geological-survey",
-       "label": "United States Geological Survey",
-       "kind": "organization",
-       "names": [
-        "United States Geological Survey"
-       ],
-       "status": "candidate",
-       "letters": 5
       },
       {
        "id": "O-united-states-international-development-finance-corporation",
@@ -522288,26 +522261,6 @@
        ],
        "status": "candidate",
        "letters": 1
-      },
-      {
-       "id": "P-governor-of-arizona",
-       "label": "Governor of Arizona",
-       "kind": "person",
-       "names": [
-        "Governor of Arizona"
-       ],
-       "status": "candidate",
-       "letters": 30
-      },
-      {
-       "id": "P-governor-of-hawaii",
-       "label": "Governor of Hawaii",
-       "kind": "person",
-       "names": [
-        "Governor of Hawaii"
-       ],
-       "status": "candidate",
-       "letters": 10
       },
       {
        "id": "P-mr-bahri",

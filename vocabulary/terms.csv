@@ -2324,11 +2324,8 @@ U-white-house-chief-of-staff,White House Chief of Staff,organization,body,prefer
 O-house-committee-on-the-judiciary,House Committee on the Judiciary,organization,body,preferred,reviewed,,373,a recipient as the file names give it; not reviewed
 O-united-states-secret-service,United States Secret Service,organization,body,preferred,reviewed,,88,a recipient as the file names give it; not reviewed
 O-substance-abuse-and-mental-health-services-administration,Substance Abuse and Mental Health Services Administration,organization,recipient,candidate,letters,,30,a recipient as the file names give it; not reviewed
-O-national-science-foundation,National Science Foundation,organization,recipient,candidate,letters,,30,a recipient as the file names give it; not reviewed
-P-governor-of-arizona,Governor of Arizona,person,recipient,candidate,letters,,30,a recipient as the file names give it; not reviewed
 U-richard-c-shelby-and-barbara-a-mikulski,Richard C. Shelby and Barbara A. Mikulski,unclassified,recipient,candidate,letters,,29,a recipient as the file names give it; not reviewed
 O-california-public-utilities-commission,California Public Utilities Commission,organization,recipient,candidate,letters,,29,a recipient as the file names give it; not reviewed
-O-federal-maritime-commission,Federal Maritime Commission,organization,recipient,candidate,letters,,28,a recipient as the file names give it; not reviewed
 O-new-york-city-housing-authority,New York City Housing Authority,organization,recipient,candidate,letters,,23,a recipient as the file names give it; not reviewed
 O-national-institute-of-allergy-and-infectious-diseases,National Institute of Allergy and Infectious Diseases,organization,recipient,candidate,letters,,23,a recipient as the file names give it; not reviewed
 O-world-bank,World Bank,organization,recipient,candidate,letters,,22,a recipient as the file names give it; not reviewed
@@ -2345,7 +2342,6 @@ O-department-of-state-office-of-inspector-general,Department of State Office of 
 O-virginia-department-of-housing-and-community-development,Virginia Department of Housing and Community Development,organization,recipient,candidate,letters,,16,a recipient as the file names give it; not reviewed
 O-veterans-health-administration,Veterans Health Administration,organization,recipient,candidate,letters,,15,a recipient as the file names give it; not reviewed
 O-united-states-international-development-finance-corporation,United States International Development Finance Corporation,organization,recipient,candidate,letters,,15,a recipient as the file names give it; not reviewed
-O-bonneville-power-administration,Bonneville Power Administration,organization,recipient,candidate,letters,,13,a recipient as the file names give it; not reviewed
 O-national-institute-of-standards-and-technology,National Institute of Standards and Technology,organization,recipient,candidate,letters,,13,a recipient as the file names give it; not reviewed
 O-agency-for-toxic-substances-and-disease-registry,Agency for Toxic Substances and Disease Registry,organization,recipient,candidate,letters,,13,a recipient as the file names give it; not reviewed
 U-embassy-of-switzerland,Embassy of Switzerland,unclassified,recipient,candidate,letters,,12,a recipient as the file names give it; not reviewed
@@ -2356,7 +2352,6 @@ U-embassy-of-india,Embassy of India,unclassified,recipient,candidate,letters,,11
 O-ohio-secretary-of-state,Ohio Secretary of State,organization,recipient,candidate,letters,,11,a recipient as the file names give it; not reviewed
 P-mr-secretary-general,Mr. Secretary General,person,recipient,candidate,letters,,10,a recipient as the file names give it; not reviewed
 O-national-governors-association,National Governors Association,organization,body,preferred,reviewed,,51,a recipient as the file names give it; not reviewed
-P-governor-of-hawaii,Governor of Hawaii,person,recipient,candidate,letters,,10,a recipient as the file names give it; not reviewed
 O-metropolitan-transportation-authority-new-york,Metropolitan Transportation Authority (New York),organization,recipient,candidate,letters,,10,a recipient as the file names give it; not reviewed
 U-congress-members,Congress Members,unclassified,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-national-geospatial-intelligence-agency,National Geospatial-Intelligence Agency,organization,body,preferred,reviewed,,24,a recipient as the file names give it; not reviewed
@@ -2378,7 +2373,6 @@ O-california-environmental-protection-agency,California Environmental Protection
 O-office-of-congressional-workplace-rights,Office of Congressional Workplace Rights,organization,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
 P-general-alexander,General Alexander,person,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
 P-mr-bahri,Mr. Bahri,person,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
-O-united-states-geological-survey,United States Geological Survey,organization,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
 U-embassy-of-bulgaria,Embassy of Bulgaria,unclassified,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
 U-usfws-cottonwood-rule,Usfws Cottonwood Rule,unclassified,recipient,candidate,letters,,5,a recipient as the file names give it; not reviewed
 U-kofi-annan,Kofi Annan,unclassified,recipient,candidate,letters,,4,a recipient as the file names give it; not reviewed
@@ -3856,6 +3850,12 @@ O-california-state-legislature,California State Legislature,organization,body,pr
 O-south-carolina-state-superintendent-of-education,South Carolina State Superintendent of Education,office,body,preferred,reviewed,,1,
 O-minerals-management-service,Minerals Management Service,organization,body,preferred,reviewed,,12,
 O-amerinet,Amerinet,organization,body,preferred,reviewed,,1,
+O-national-science-foundation,National Science Foundation,organization,body,preferred,reviewed,,99,
+O-united-states-geological-survey,United States Geological Survey,organization,body,preferred,reviewed,,55,
+O-governor-of-hawaii,Governor of Hawaii,office,body,preferred,reviewed,,10,
+O-governor-of-arizona,Governor of Arizona,office,body,preferred,reviewed,,30,
+O-bonneville-power-administration,Bonneville Power Administration,organization,body,preferred,reviewed,,58,
+O-federal-maritime-commission,Federal Maritime Commission,organization,body,preferred,reviewed,,42,
 O-senate-committee-on-foreign-relations,Senate Committee on Foreign Relations,organization,government body,preferred,local,,190,
 O-house-committee-on-foreign-affairs,House Committee on Foreign Affairs,organization,government body,preferred,local,,159,
 O-house-committee-on-homeland-security,House Committee on Homeland Security,organization,government body,preferred,local,,113,
@@ -8372,7 +8372,6 @@ C-state-of-alaska,State of Alaska,category,group,preferred,local,,0,
 C-alaska-state-officials,Alaska state officials,category,group,preferred,local,,0,
 C-state-of-arizona,State of Arizona,category,group,preferred,local,,0,
 C-arizona-state-officials,Arizona state officials,category,group,preferred,local,,0,
-C-governor-of-arizona,Governor of Arizona,category,group,preferred,local,,0,
 C-california-state-officials,California state officials,category,group,preferred,local,,0,
 C-state-of-colorado,State of Colorado,category,group,preferred,local,,0,
 C-colorado-state-officials,Colorado state officials,category,group,preferred,local,,0,
@@ -8383,7 +8382,6 @@ C-state-of-georgia,State of Georgia,category,group,preferred,local,,0,
 C-georgia-state-officials,Georgia state officials,category,group,preferred,local,,0,
 C-state-of-hawaii,State of Hawaii,category,group,preferred,local,,0,
 C-hawaii-state-officials,Hawaii state officials,category,group,preferred,local,,0,
-C-governor-of-hawaii,Governor of Hawaii,category,group,preferred,local,,0,
 C-state-of-illinois,State of Illinois,category,group,preferred,local,,0,
 C-illinois-state-officials,Illinois state officials,category,group,preferred,local,,0,
 C-state-of-indiana,State of Indiana,category,group,preferred,local,,0,
@@ -8737,7 +8735,6 @@ C-florida-national-guard,Florida National Guard,category,group,preferred,local,,
 C-los-angeles-county-sheriff-s-department,Los Angeles County Sheriff's Department,category,group,preferred,local,,0,
 C-minnesota-department-of-human-services,Minnesota Department of Human Services,category,group,preferred,local,,0,
 C-rhode-island-department-of-environmental-management,Rhode Island Department of Environmental Management,category,group,preferred,local,,0,
-C-national-science-foundation,National Science Foundation,category,group,preferred,local,,0,
 C-veterans-health-administration,Veterans Health Administration,category,group,preferred,local,,0,
 C-senate-permanent-subcommittee-on-investigations,Senate Permanent Subcommittee on Investigations,category,group,preferred,local,,0,
 C-puerto-rico-institute-of-statistics,Puerto Rico Institute of Statistics,category,group,preferred,local,,0,
