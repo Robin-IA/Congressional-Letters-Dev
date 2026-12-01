@@ -1409,6 +1409,117 @@ function acronymNote(acro, query) {
       link({ view: 'search', q: top.tag || top.meaning }, null, top.tag || top.meaning), ' itself.') : null);
 }
 
+// --------------------------------------------------------- sort & grouping
+//
+// #1518: the "Letters" panel can be sorted by Relevance (today's order,
+// unchanged), Date, Congressional Member or Topic. Member and Topic also
+// GROUP the results, under a heading per member or per topic; a letter
+// carrying several topic tags is shown under every one of them, not just
+// the first (the "Other" bucket catches letters with none at all).
+//
+// The acronym case is #1518's own example: searching "AI" groups AI, then
+// artificial intelligence, then SI, then super intelligence, because
+// vocabulary/acronyms.csv gives AI and SI the same tag ("Artificial
+// intelligence", #1448). acronymGroups() finds any OTHER acronym sharing a
+// tag with the searched one; classifyForAcronym() then splits each
+// acronym's own letters into "uses the acronym literally" and "spells the
+// meaning out", in that order, before the generic topic grouping picks up
+// whatever is left.
+
+// "literal" (the acronym itself, as a word) or "spelled" (its meaning,
+// spelled out), or null if the text names neither. Deliberately NOT
+// `entry`'s `forms` or `tag`: acronyms.csv lists AI's forms as including
+// "superintelligence" and friends (so a search for AI also surfaces
+// superintelligence letters, and both carry the same tag) — exactly the
+// overlap that would otherwise swallow every SI letter into AI's own
+// groups before SI's turn. Only each acronym's own literal key and its own
+// `meaning` text are its own for grouping; the shared tag is handled
+// separately, as a fallback to the searched acronym (see topicGroupPlan).
+function classifyForAcronym(subject, recipient, entry) {
+  const text = `${subject || ''} ${recipient || ''}`.toLowerCase();
+  const word = new RegExp(`(^|[^a-z0-9])${entry.key.toLowerCase().replace('&', '\\&')}($|[^a-z0-9])`);
+  if (word.test(text)) return 'literal';
+  if (entry.list.some(m => m.meaning && text.includes(m.meaning.toLowerCase()))) return 'spelled';
+  return null;
+}
+
+function acronymGroups(data, acro) {
+  if (!acro || !data || !data.acronyms) return null;
+  const ownTags = new Set(acro.list.map(m => m.tag).filter(Boolean));
+  if (!ownTags.size) return null;
+  const others = Object.keys(data.acronyms)
+    .filter(k => k !== acro.key && data.acronyms[k].some(([, tag]) => tag && ownTags.has(tag)))
+    .map(k => acronymLookup(data, k))
+    .filter(Boolean)
+    .sort((a, b) => (b.list[0]?.n || 0) - (a.list[0]?.n || 0) || a.key.localeCompare(b.key));
+  return [acro, ...others];
+}
+
+// The full grouping plan over every hit (not just the visible slice): a
+// letter can sit in more than one group here (every topic it carries), but
+// is placed in at most one acronym-literal/spelled bucket, first match wins.
+function topicGroupPlan(data, acro, letterHits) {
+  const acroG = acronymGroups(data, acro);
+  const groups = [];
+  const placed = new Set();
+  if (acroG) {
+    const buckets = new Map(acroG.map(entry => [entry.key, { literal: [], spelled: [] }]));
+    for (const h of letterHits) {
+      for (const entry of acroG) {
+        const cls = classifyForAcronym(h[3], h[1], entry);
+        if (cls) { buckets.get(entry.key)[cls].push(h); placed.add(h); break; }
+      }
+    }
+    // A letter tagged with the shared topic but whose own wording didn't
+    // literally or spelled-out name any one acronym in the group defaults
+    // to the acronym actually searched for.
+    const ownTags = new Set(acro.list.map(m => m.tag).filter(Boolean));
+    for (const h of letterHits) {
+      if (placed.has(h)) continue;
+      const tags = h[6] ? h[6].split(',') : [];
+      if (tags.some(t => ownTags.has(t))) { buckets.get(acro.key).spelled.push(h); placed.add(h); }
+    }
+    for (const entry of acroG) {
+      const { literal, spelled } = buckets.get(entry.key);
+      if (literal.length) groups.push({ heading: entry.key, items: literal });
+      if (spelled.length) {
+        const meaning = entry.list[0] ? titleCase(entry.list[0].meaning) : entry.key;
+        groups.push({ heading: meaning, items: spelled });
+      }
+    }
+  }
+  const rest = letterHits.filter(h => !placed.has(h));
+  const byTag = new Map();
+  const other = [];
+  for (const h of rest) {
+    const tags = h[6] ? h[6].split(',').filter(Boolean) : [];
+    if (!tags.length) { other.push(h); continue; }
+    for (const t of tags) {
+      if (!byTag.has(t)) byTag.set(t, []);
+      byTag.get(t).push(h);
+    }
+  }
+  for (const [tag, items] of [...byTag.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+    groups.push({ heading: tag, items });
+  }
+  if (other.length) groups.push({ heading: 'Other', items: other });
+  return groups;
+}
+
+// Each hit once, in the order its group plan gives it — the flat order used
+// to decide what "Show more" reveals next; the groups themselves are built
+// from whichever hits that slice contains (see topicGroupPlan above).
+function topicFlatOrder(groupsPlan) {
+  const seen = new Set();
+  const order = [];
+  for (const g of groupsPlan) {
+    for (const h of g.items) {
+      if (!seen.has(h)) { seen.add(h); order.push(h); }
+    }
+  }
+  return order;
+}
+
 async function viewSearch(query) {
   const needle = (query || '').trim().toLowerCase();
   const runSearch = text => {
@@ -1550,8 +1661,25 @@ async function viewSearch(query) {
   letterHits.sort((a, b) => a[7] - b[7] || bySubject(a) - bySubject(b)
     || (b[2] || 0) - (a[2] || 0) || (b[4] - a[4]));
 
+  // Sort & grouping controls (#1518). Relevance is the order above,
+  // unchanged. The others re-order (and, for Topic, re-group) the full
+  // array before the "Show more" slice below, so paging in more results
+  // still lands in the right place rather than just growing a flat list.
+  const sort = params().get('sort') || 'relevance';
+  const topicPlan = sort === 'topic' ? topicGroupPlan(data, acro, letterHits) : null;
+  const orderedHits = sort === 'date'
+    ? [...letterHits].sort((a, b) => (b[2] || 0) - (a[2] || 0) || (b[4] ? 1 : 0) - (a[4] ? 1 : 0))
+    : sort === 'member'
+      ? [...letterHits].sort((a, b) => {
+        const ma = byId.get(a[0]), mb = byId.get(b[0]);
+        return (ma?.last || '').localeCompare(mb?.last || '') || (ma?.name || '').localeCompare(mb?.name || '');
+      })
+      : sort === 'topic'
+        ? topicFlatOrder(topicPlan)
+        : letterHits;
+
   const limit = shown || 60;
-  const visible = letterHits.slice(0, limit);
+  const visible = orderedHits.slice(0, limit);
 
   // The index stores a pointer rather than the letter's URL, which is by far
   // its longest field. Resolving it means loading the member files for the
@@ -1568,18 +1696,21 @@ async function viewSearch(query) {
     return rows && rows[rowIdx] ? rows[rowIdx] : null;
   };
 
-  const table = el('table', { class: 'letters' },
+  // One table, used both for the plain list (Relevance/Date) and for each
+  // group's mini-table (Member/Topic) — the Member column is redundant and
+  // dropped inside a Member group (#1518).
+  const lettersTable = (rows, showMember = true) => el('table', { class: 'letters' },
     el('thead', {}, el('tr', {},
-      el('th', {}, 'Year'), el('th', {}, 'Member'),
+      el('th', {}, 'Year'), showMember ? el('th', {}, 'Member') : null,
       el('th', {}, 'Sent to'), el('th', {}, 'Scope of letter'), el('th', {}, ''))),
-    el('tbody', {}, ...visible.map(([mid, recipient, year, subject, exact, rowIdx, topics]) => {
+    el('tbody', {}, ...rows.map(([mid, recipient, year, subject, exact, rowIdx, topics]) => {
       const m = byId.get(mid);
       const row = letterOf(mid, rowIdx);
       const href = row ? waybackUrl(row) : null;
       return el('tr', {},
         el('td', { class: 'wh' },
           year ? (exact ? String(year) : `by ${year}`) : '—'),
-        el('td', { class: 'who' }, m ? link({ member: mid }, null, m.name) : '—'),
+        showMember ? el('td', { class: 'who' }, m ? link({ member: mid }, null, m.name) : '—') : null,
         el('td', { class: 'who' }, recipient
           ? link({ to: recipient }, null, recipient)
           : el('span', { class: 'faint' }, 'not named')),
@@ -1598,6 +1729,54 @@ async function viewSearch(query) {
             row && get(row, 'kind') === 'pdf' ? 'Read it' : 'Open')
           : null));
     })));
+
+  // Member and Topic group the visible slice into headed sub-tables
+  // (#1518); Relevance and Date stay a single flat table.
+  let lettersBody;
+  if (sort === 'member') {
+    const byMid = new Map();
+    for (const h of visible) {
+      if (!byMid.has(h[0])) byMid.set(h[0], []);
+      byMid.get(h[0]).push(h);
+    }
+    const groups = [...byMid.entries()]
+      .map(([mid, items]) => ({ mid, name: byId.get(mid)?.name || 'Unknown', items }))
+      .sort((a, b) => {
+        const ma = byId.get(a.mid), mb = byId.get(b.mid);
+        return (ma?.last || '').localeCompare(mb?.last || '') || a.name.localeCompare(b.name);
+      });
+    lettersBody = groups.flatMap(g => [
+      el('h3', {}, link({ member: g.mid }, null, g.name),
+        ' ', el('span', { class: 'faint' }, `(${num(g.items.length)})`)),
+      lettersTable(g.items, false),
+    ]);
+  } else if (sort === 'topic') {
+    const visibleSet = new Set(visible);
+    const groups = topicPlan
+      .map(g => ({ heading: g.heading, items: g.items.filter(h => visibleSet.has(h)) }))
+      .filter(g => g.items.length);
+    lettersBody = groups.flatMap(g => [
+      el('h3', {}, g.heading === 'Other' ? 'Other' : link({ view: 'search', q: g.heading }, null, g.heading),
+        ' ', el('span', { class: 'faint' }, `(${num(g.items.length)})`)),
+      lettersTable(g.items),
+    ]);
+  } else {
+    lettersBody = [lettersTable(visible)];
+  }
+
+  const sortControl = el('div', { class: 'controls' },
+    el('select', {
+      'aria-label': 'Sort by', 'data-key': 'sort',
+      onchange: e => {
+        const next = params();
+        if (e.target.value === 'relevance') next.delete('sort'); else next.set('sort', e.target.value);
+        go(next, true);
+      },
+    },
+      el('option', { value: 'relevance', selected: sort === 'relevance' }, 'Relevance'),
+      el('option', { value: 'date', selected: sort === 'date' }, 'Date'),
+      el('option', { value: 'member', selected: sort === 'member' }, 'Congressional Member'),
+      el('option', { value: 'topic', selected: sort === 'topic' }, 'Topic')));
 
   // Only worth the work, and only worth the visitor's attention, when the
   // search came back thin.
@@ -1634,7 +1813,8 @@ async function viewSearch(query) {
           el('span', { class: 'meta' }, memberBadges(m))))))
     : null;
   const lettersPanel = letterHits.length
-    ? el('div', { class: 'panel', id: 'sr-letters' }, el('h2', { class: 'panel-h' }, 'Letters'), table,
+    ? el('div', { class: 'panel', id: 'sr-letters' }, el('h2', { class: 'panel-h' }, 'Letters'),
+      sortControl, ...lettersBody,
       letterHits.length > limit
         ? el('button', { class: 'more', onclick: () => { shown = limit + 120; render(); } },
           `Show more — ${num(letterHits.length - limit)} more letters`)
