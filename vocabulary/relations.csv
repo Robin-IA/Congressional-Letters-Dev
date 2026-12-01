@@ -23222,16 +23222,20 @@ M-J000294,recipientName,"Nancy Pelosi, Steny H. Hoyer, James E. Clyburn and Hake
 M-P000197,recipientName,"Nancy Pelosi, Steny H. Hoyer and Charles E. Schumer",preferred,reviewed
 M-H000874,recipientName,"Nancy Pelosi, Steny H. Hoyer and Charles E. Schumer",preferred,reviewed
 M-S000148,recipientName,"Nancy Pelosi, Steny H. Hoyer and Charles E. Schumer",preferred,reviewed
+M-S001181,recipientName,Jeanne Shaheen and Rob Portman,preferred,reviewed
+M-P000449,recipientName,Jeanne Shaheen and Rob Portman,preferred,reviewed
+M-M000689,recipientName,John L. Mica and Nick J. Rahall II,preferred,reviewed
+M-R000011,recipientName,John L. Mica and Nick J. Rahall II,preferred,reviewed
+M-M001111,recipientName,Patty Murray and Jeb Hensarling,preferred,reviewed
+M-H001036,recipientName,Patty Murray and Jeb Hensarling,preferred,reviewed
+M-K000363,recipientName,John Kline and George Miller,preferred,reviewed
+M-M000725,recipientName,John Kline and George Miller,preferred,reviewed
 M-R000395,recipientName,"Harold Rogers, Norman D. Dicks, Kay Granger and Nita M. Lowey",preferred,reviewed
 M-D000327,recipientName,"Harold Rogers, Norman D. Dicks, Kay Granger and Nita M. Lowey",preferred,reviewed
 M-G000377,recipientName,"Harold Rogers, Norman D. Dicks, Kay Granger and Nita M. Lowey",preferred,reviewed
 M-L000480,recipientName,"Harold Rogers, Norman D. Dicks, Kay Granger and Nita M. Lowey",preferred,reviewed
 M-I000056,recipientName,Darrell Issa and Joseph I. Lieberman,preferred,reviewed
 M-L000304,recipientName,Darrell Issa and Joseph I. Lieberman,preferred,reviewed
-M-K000363,recipientName,John Kline and George Miller,preferred,reviewed
-M-M000725,recipientName,John Kline and George Miller,preferred,reviewed
-M-S001181,recipientName,Jeanne Shaheen and Rob Portman,preferred,reviewed
-M-P000449,recipientName,Jeanne Shaheen and Rob Portman,preferred,reviewed
 M-I000056,recipientName,"Darrell Issa, Elijah E. Cummings and Jason Chaffetz",preferred,reviewed
 M-C000984,recipientName,"Darrell Issa, Elijah E. Cummings and Jason Chaffetz",preferred,reviewed
 M-C001076,recipientName,"Darrell Issa, Elijah E. Cummings and Jason Chaffetz",preferred,reviewed
@@ -23245,8 +23249,6 @@ M-H000206,recipientName,"Tom Harkin, Michael B. Enzi, Max Baucus and Orrin G. Ha
 M-E000285,recipientName,"Tom Harkin, Michael B. Enzi, Max Baucus and Orrin G. Hatch",preferred,reviewed
 M-B000243,recipientName,"Tom Harkin, Michael B. Enzi, Max Baucus and Orrin G. Hatch",preferred,reviewed
 M-H000338,recipientName,"Tom Harkin, Michael B. Enzi, Max Baucus and Orrin G. Hatch",preferred,reviewed
-M-M001111,recipientName,Patty Murray and Jeb Hensarling,preferred,reviewed
-M-H001036,recipientName,Patty Murray and Jeb Hensarling,preferred,reviewed
 M-J000177,recipientName,Tim Johnson and Richard C. Shelby,preferred,reviewed
 M-S000320,recipientName,Tim Johnson and Richard C. Shelby,preferred,reviewed
 M-B000589,recipientName,"John A. Boehner, Eric Cantor and Daniel E. Lungren",preferred,reviewed
@@ -23272,8 +23274,6 @@ O-fish-and-wildlife-service,recipientName,Environmental Protection Agency and Fi
 M-B000589,recipientName,"John A. Boehner, Eric Cantor and Harold Rogers",preferred,reviewed
 M-C001046,recipientName,"John A. Boehner, Eric Cantor and Harold Rogers",preferred,reviewed
 M-R000395,recipientName,"John A. Boehner, Eric Cantor and Harold Rogers",preferred,reviewed
-M-M000689,recipientName,John L. Mica and Nick J. Rahall II,preferred,reviewed
-M-R000011,recipientName,John L. Mica and Nick J. Rahall II,preferred,reviewed
 M-M001111,recipientName,"Patty Murray, Max Baucus, John F. Kerry, Jon Kyl, Rob Portman, Patrick J. Toomey, Jeb Hensarling, Xavier Becerra, Dave Camp, James E. Clyburn, Fred Upton and Chris Van Hollen",preferred,reviewed
 M-B000243,recipientName,"Patty Murray, Max Baucus, John F. Kerry, Jon Kyl, Rob Portman, Patrick J. Toomey, Jeb Hensarling, Xavier Becerra, Dave Camp, James E. Clyburn, Fred Upton and Chris Van Hollen",preferred,reviewed
 M-K000148,recipientName,"Patty Murray, Max Baucus, John F. Kerry, Jon Kyl, Rob Portman, Patrick J. Toomey, Jeb Hensarling, Xavier Becerra, Dave Camp, James E. Clyburn, Fred Upton and Chris Van Hollen",preferred,reviewed
@@ -34965,6 +34965,155 @@ C-long-lake-central-school-district,broader,C-new-york-local-government-and-agen
 O-university-of-california-los-angeles,broader,C-colleges-and-universities,preferred,local
 O-ward-economic-development-corporation,broader,T-nonprofits,preferred,local
 O-cooper-tire-rubber-company,broader,C-companies,preferred,local
+C-national-iranian-tanker-company,broader,C-companies,preferred,local
+C-islamic-republic-of-iran-shipping-line,broader,C-companies,preferred,local
+C-defense-manpower-data-center,broader,C-federal-agencies,preferred,local
+C-washington-state-office-of-the-superintendent-of-public-inst,broader,C-washington-agencies-and-organizations,preferred,local
+C-special-assistant-to-the-president-for-energy-and-climate-ch,broader,O-executive-office-of-the-president,preferred,local
+C-louisiana-department-of-corrections,broader,C-louisiana-state-government-agencies,preferred,local
+C-human-rights-first,broader,T-nonprofits,preferred,local
+C-open-society-policy-center,broader,T-nonprofits,preferred,local
+C-crime-prevention-and-youth-development-caucus,broader,C-caucuses,preferred,local
+C-army-test-and-evaluation-command,broader,O-department-of-the-army,preferred,local
+C-test-resource-management-center,broader,O-department-of-defense,preferred,local
+C-senate-appropriations-subcommittee-on-commerce-justice-scien,broader,C-senate-committees,preferred,local
+C-caltrain,broader,C-california-local-government-and-agencies,preferred,local
+C-milwaukee-homicide-review-commission,broader,C-wisconsin-local-government-and-agencies,preferred,local
+C-administrative-appeals-office,broader,O-citizenship-and-immigration-services,preferred,local
+C-gulf-coast-funds-management,broader,C-companies,preferred,local
+C-greentech-automotive,broader,C-companies,preferred,local
+C-president-s-commission-on-care-for-america-s-returning-wound,broader,O-executive-office-of-the-president,preferred,local
+C-doe-office-of-science,broader,O-department-of-energy,preferred,local
+C-nuclear-science-advisory-committee,broader,O-department-of-energy,preferred,local
+C-robert-j-dole-va-medical-and-regional-office-center,broader,O-department-of-veterans-affairs,preferred,local
+C-veterans-integrated-service-network-15,broader,C-federal-agencies,preferred,local
+C-free-congress-foundation,broader,T-nonprofits,preferred,local
+C-leadership-institute,broader,T-nonprofits,preferred,local
+C-carnival-cruise-line,broader,C-companies,preferred,local
+C-connecticut-multiple-listing-service,broader,C-associations-and-other-organizations,preferred,local
+C-north-florida-south-georgia-veterans-health-system,broader,O-department-of-veterans-affairs,preferred,local
+C-national-center-for-education-statistics,broader,O-department-of-education,preferred,local
+C-arizona-division-of-emergency-management,broader,C-arizona-agencies-and-organizations,preferred,local
+C-center-of-excellence-for-research-for-unmanned-aircraft-syst,broader,C-colleges-and-universities,preferred,local
+C-president-of-kenya,broader,C-foreign-governments,preferred,local
+C-dignity-health,broader,T-hospitals,preferred,local
+C-california-hospital-association,broader,C-associations-and-other-organizations,preferred,local
+C-california-association-of-public-hospitals-and-health-system,broader,C-associations-and-other-organizations,preferred,local
+C-sacramento-county-public-health-department,broader,C-california-local-government-and-agencies,preferred,local
+C-sutter-medical-center,broader,T-hospitals,preferred,local
+C-american-dance-therapy-association,broader,C-associations-and-other-organizations,preferred,local
+C-california-emergency-management-agency,broader,C-california-state-government-agencies,preferred,local
+C-association-of-jewish-family-and-children-s-agencies,broader,C-associations-and-other-organizations,preferred,local
+C-national-alliance-to-end-sexual-violence,broader,C-associations-and-other-organizations,preferred,local
+C-national-coalition-against-domestic-violence,broader,C-associations-and-other-organizations,preferred,local
+C-national-coalition-of-anti-violence-programs,broader,C-associations-and-other-organizations,preferred,local
+C-national-council-of-jewish-women,broader,C-associations-and-other-organizations,preferred,local
+C-national-council-of-the-churches-of-christ,broader,C-associations-and-other-organizations,preferred,local
+C-national-council-of-women-s-organizations,broader,C-associations-and-other-organizations,preferred,local
+C-national-legal-aid-and-defender-association,broader,C-associations-and-other-organizations,preferred,local
+C-national-network-to-end-domestic-violence,broader,C-associations-and-other-organizations,preferred,local
+C-national-organization-of-sisters-of-color-ending-sexual-assa,broader,C-associations-and-other-organizations,preferred,local
+C-national-women-s-political-caucus,broader,C-associations-and-other-organizations,preferred,local
+C-pennsylvania-coalition-against-rape,broader,C-associations-and-other-organizations,preferred,local
+C-iowa-coalition-against-sexual-assault,broader,C-associations-and-other-organizations,preferred,local
+C-international-association-of-forensic-nurses,broader,C-associations-and-other-organizations,preferred,local
+C-a-call-to-men,broader,T-nonprofits,preferred,local
+C-americans-overseas-domestic-violence-crisis-center,broader,T-nonprofits,preferred,local
+C-asian-and-pacific-islander-institute,broader,T-nonprofits,preferred,local
+C-black-women-s-health-imperative,broader,T-nonprofits,preferred,local
+C-break-the-cycle,broader,T-nonprofits,preferred,local
+C-casa-de-esperanza,broader,T-nonprofits,preferred,local
+C-church-women-united,broader,T-nonprofits,preferred,local
+C-connecticut-sexual-assault-crisis-services,broader,T-nonprofits,preferred,local
+C-disciples-justice-action-network,broader,T-nonprofits,preferred,local
+C-disciples-women-of-the-christian-church,broader,T-nonprofits,preferred,local
+C-faith-trust-institute,broader,T-nonprofits,preferred,local
+C-feminist-majority,broader,T-nonprofits,preferred,local
+C-fox-valley-voices-of-men,broader,T-nonprofits,preferred,local
+C-institute-on-domestic-violence-in-the-african-american-commu,broader,T-nonprofits,preferred,local
+C-jewish-women-international,broader,T-nonprofits,preferred,local
+C-legal-momentum,broader,T-nonprofits,preferred,local
+C-national-center-for-victims-of-crime,broader,T-nonprofits,preferred,local
+C-national-resource-sharing-project,broader,T-nonprofits,preferred,local
+C-rape-abuse-incest-national-network,broader,T-nonprofits,preferred,local
+C-sargent-shriver-national-center-on-poverty-law,broader,T-nonprofits,preferred,local
+C-service-women-s-action-network,broader,T-nonprofits,preferred,local
+C-sexuality-information-and-education-council-of-the-u-s,broader,T-nonprofits,preferred,local
+C-the-women-of-color-network,broader,T-nonprofits,preferred,local
+C-united-methodist-general-board-of-church-society,broader,T-nonprofits,preferred,local
+C-united-methodist-women,broader,T-nonprofits,preferred,local
+C-whisper-n-thunder-inc,broader,T-nonprofits,preferred,local
+C-women-s-information-network,broader,T-nonprofits,preferred,local
+C-women-s-law-project,broader,T-nonprofits,preferred,local
+C-north-american-association-of-central-cancer-registries,broader,C-associations-and-other-organizations,preferred,local
+C-puerto-rico-department-of-health,broader,C-state-and-local-government,preferred,local
+O-bloomberg-l-p,broader,C-companies,preferred,local
+O-tennis-channel,broader,C-companies,preferred,local
+C-alliance-for-savings-and-investment,broader,C-associations-and-other-organizations,preferred,local
+O-veterans-support-organization,broader,T-nonprofits,preferred,local
+C-north-carolina-division-of-marine-fisheries,broader,C-north-carolina-state-government-agencies,preferred,local
+C-north-carolina-fisheries-association,broader,C-associations-and-other-organizations,preferred,local
+C-mf-global-holdings,broader,C-companies,preferred,local
+C-epsilon,broader,C-companies,preferred,local
+C-u-s-conference-of-mayors,broader,C-associations-and-other-organizations,preferred,local
+C-national-association-of-development-organizations,broader,C-associations-and-other-organizations,preferred,local
+C-arizona-wilderness-coalition,broader,C-associations-and-other-organizations,preferred,local
+C-greek-orthodox-archdiocese-of-america,broader,T-nonprofits,preferred,local
+O-blue-ribbon-commission-on-america-s-nuclear-future,broader,C-federal-agencies,preferred,local
+C-prairie-island-indian-community,broader,C-associations-and-other-organizations,preferred,local
+C-minister-of-foreign-affairs-of-cyprus,broader,C-foreign-governments,preferred,local
+C-minnesota-center-for-environmental-advocacy,broader,T-nonprofits,preferred,local
+O-plaintiffs-steering-committee,broader,C-associations-and-other-organizations,preferred,local
+C-missouri-clean-water-commission,broader,C-missouri-state-government-agencies,preferred,local
+C-nebraska-department-of-environmental-quality,broader,C-nebraska-agencies-and-organizations,preferred,local
+C-pequot-capital-management,broader,C-investment-companies,preferred,local
+O-global-network-initiative,broader,C-associations-and-other-organizations,preferred,local
+C-healthy-economy-now,broader,C-associations-and-other-organizations,preferred,local
+C-asaib-ahl-al-haq,broader,C-foreign-and-international,preferred,local
+C-house-appropriations-subcommittee-on-state-foreign-operation,broader,C-house-committees,preferred,local
+C-senate-appropriations-subcommittee-on-state-foreign-operatio,broader,C-senate-committees,preferred,local
+C-mount-soledad-memorial-association,broader,T-nonprofits,preferred,local
+C-bernard-l-madoff-investment-securities,broader,C-companies,preferred,local
+C-lehman-brothers,broader,C-companies,preferred,local
+C-massachusetts-historical-commission,broader,C-massachusetts-state-government-agencies,preferred,local
+C-meditech,broader,C-companies,preferred,local
+C-bank-of-china,broader,C-companies,preferred,local
+C-agricultural-bank-of-china,broader,C-companies,preferred,local
+C-industrial-and-commercial-bank-of-china,broader,C-companies,preferred,local
+C-china-investment-corporation,broader,C-companies,preferred,local
+C-universities-space-research-association,broader,T-nonprofits,preferred,local
+C-sunflower-electric-power-corporation,broader,C-companies,preferred,local
+O-university-of-louisiana-at-lafayette,broader,C-colleges-and-universities,preferred,local
+C-southern-association-of-colleges-and-schools,broader,C-associations-and-other-organizations,preferred,local
+C-international-fiber-corporation,broader,C-companies,preferred,local
+O-sony-computer-entertainment-america,broader,C-companies,preferred,local
+C-denison-mines,broader,C-companies,preferred,local
+C-pinnacle-airlines-corp,broader,C-companies,preferred,local
+O-colgan-air,broader,C-companies,preferred,local
+C-society-of-professional-engineering-employees-in-aerospace,broader,C-associations-and-other-organizations,preferred,local
+C-skagit-county-board-of-commissioners,broader,C-washington-local-government-and-agencies,preferred,local
+C-interstate-mining-compact-commission,broader,C-state-and-local-government,preferred,local
+C-port-of-corpus-christi,broader,C-texas-local-government-and-agencies,preferred,local
+C-broward-county-school-board,broader,C-florida-local-government-and-agencies,preferred,local
+C-hospital-outpatient-payment-panel,broader,O-centers-for-medicare-and-medicaid-services,preferred,local
+C-interagency-working-group,broader,C-executive-branch,preferred,local
+C-philadelphia-housing-authority,broader,C-pennsylvania-local-government-and-agencies,preferred,local
+C-kingsboro-psychiatric-hospital,broader,C-new-york-state-government-agencies,preferred,local
+C-houston-national-cemetery,broader,O-department-of-veterans-affairs,preferred,local
+C-medco,broader,C-companies,preferred,local
+C-consumer-watchdog,broader,T-nonprofits,preferred,local
+C-national-association-of-consumer-advocates,broader,C-associations-and-other-organizations,preferred,local
+C-u-s-pirg,broader,T-nonprofits,preferred,local
+C-wyoming-county-community-hospital,broader,C-new-york-local-government-and-agencies,preferred,local
+C-california-housing-finance-agency,broader,C-california-state-government-agencies,preferred,local
+C-commonwealth-foundation-for-public-policy-alternatives,broader,C-associations-and-other-organizations,preferred,local
+C-quadriga-art,broader,C-companies,preferred,local
+C-disabled-veterans-national-foundation,broader,T-nonprofits,preferred,local
+O-planned-parenthood,broader,T-nonprofits,preferred,local
+C-muslim-public-affairs-council,broader,C-associations-and-other-organizations,preferred,local
+C-columbus-regional-airport-authority,broader,C-ohio-agencies-and-organizations,preferred,local
+C-no-fear-coalition,broader,T-nonprofits,preferred,local
+C-national-whistleblowers-center,broader,T-nonprofits,preferred,local
 C-american-association-of-people-with-disabilities,broader,T-nonprofits,preferred,local
 C-national-institute-on-aging,broader,O-national-institutes-of-health,preferred,local
 O-long-island-power-authority,broader,C-new-york-state-government-agencies,preferred,local
@@ -35227,7 +35376,6 @@ C-portage-lakers-snowmobile-club,broader,C-associations-and-other-organizations,
 C-shuanghui-group,broader,C-companies,preferred,local
 C-ohio-housing-finance-agency,broader,C-ohio-state-government-agencies,preferred,local
 C-puerto-rico-planning-board,broader,T-puerto-rico,preferred,local
-O-blue-ribbon-commission-on-america-s-nuclear-future,broader,C-federal-agencies,preferred,local
 O-private-fuel-storage,broader,C-companies,preferred,local
 C-congressional-bi-partisan-privacy-caucus,broader,C-caucuses,preferred,local
 O-greater-chicago-food-depository,broader,T-nonprofits,preferred,local
@@ -35238,7 +35386,6 @@ O-league-of-women-voters,broader,C-associations-and-other-organizations,preferre
 O-solyndra,broader,C-companies,preferred,local
 O-argonaut-ventures-i,broader,C-companies,preferred,local
 O-george-kaiser-family-foundation,broader,T-nonprofits,preferred,local
-O-veterans-support-organization,broader,T-nonprofits,preferred,local
 O-stryker-corporation,broader,C-companies,preferred,local
 O-integrated-management-resources-group,broader,C-companies,preferred,local
 O-colorado-association-of-conservation-districts,broader,C-associations-and-other-organizations,preferred,local
@@ -35290,7 +35437,6 @@ O-washington-surgi-clinic,broader,C-companies,preferred,local
 C-weekly-standard,broader,T-news-media,preferred,local
 O-carrier-iq,broader,C-companies,preferred,local
 C-inter-american-court-of-human-rights,broader,C-international-organizations,preferred,local
-O-sony-computer-entertainment-america,broader,C-companies,preferred,local
 O-american-wind-energy-association,broader,C-associations-and-other-organizations,preferred,local
 O-pima-council-on-aging,broader,T-nonprofits,preferred,local
 O-palmetto-gba,broader,C-companies,preferred,local
@@ -35311,8 +35457,6 @@ O-sustainable-forestry-initiative,broader,C-associations-and-other-organizations
 O-american-tree-farm-system,broader,C-associations-and-other-organizations,preferred,local
 O-tokyo-electric-power-company,broader,C-companies,preferred,local
 O-international-swaps-and-derivatives-association,broader,C-associations-and-other-organizations,preferred,local
-O-bloomberg-l-p,broader,C-companies,preferred,local
-O-tennis-channel,broader,C-companies,preferred,local
 C-human-smuggling-and-trafficking-center,broader,O-department-of-state,preferred,local
 O-cabeza-prieta-national-wildlife-refuge,broader,C-federal-agencies,preferred,local
 C-pakistan-citizens-damages-compensation-fund,broader,C-foreign-governments,preferred,local
@@ -35337,10 +35481,8 @@ C-international-telecommunication-union,broader,C-international-organizations,pr
 O-puerto-rico-college-of-physicians-and-surgeons,broader,C-associations-and-other-organizations,preferred,local
 C-enterprise-rent-a-car,broader,C-companies,preferred,local
 C-fox-entertainment,broader,C-companies,preferred,local
-O-university-of-louisiana-at-lafayette,broader,C-colleges-and-universities,preferred,local
 O-central-susquehanna-builders-association,broader,C-associations-and-other-organizations,preferred,local
 C-government-of-bahrain,broader,C-foreign-governments,preferred,local
-C-nebraska-department-of-environmental-quality,broader,C-nebraska-agencies-and-organizations,preferred,local
 O-ymca,broader,T-nonprofits,preferred,local
 O-rocky-mountain-farmers-union,broader,C-associations-and-other-organizations,preferred,local
 O-air-education-and-training-command,broader,O-department-of-the-air-force,preferred,local
@@ -35448,7 +35590,6 @@ C-pinellas-county-metropolitan-planning-organization,broader,C-florida-local-gov
 O-next-autoworks-company,broader,C-companies,preferred,local
 O-amerinet,broader,C-companies,preferred,local
 O-worker-rights-consortium,broader,T-nonprofits,preferred,local
-O-global-network-initiative,broader,C-associations-and-other-organizations,preferred,local
 O-dow-corning,broader,C-companies,preferred,local
 O-globe-metallurgical-inc,broader,C-companies,preferred,local
 O-a-power-energy-generation-systems,broader,C-companies,preferred,local

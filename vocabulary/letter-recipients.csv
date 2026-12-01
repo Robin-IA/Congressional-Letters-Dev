@@ -60,6 +60,7 @@ SHFMKPPZW6WSWU4GWXCWFMBCZTPCJBM5,NBCUniversal,"address block read (#357): ""Dear
 BSHJZKKS6UA4UNVUD5ATTGFNAIUN2W2E,Airlines for America,"address block read (#357): ""Dear Mr. Calio"" is Airlines for America"
 KCYIJKQU3Y6Y3VNIGNTRP5OU3LBZUVZX,Airlines for America,"address block read (#357): ""Dear Mr. Calio"" is Airlines for America"
 COY7RQ6SGHDR7D3GTGCQQXZ2VRICXL2U,Department of Veterans Affairs,"read from the text of the letter (the Mac, parallel readers, 108th)"
+QFNOQVTFSIHXK4Y2T5KNJ34HGZM5BAUR,Department of Veterans Affairs,"address block read (#357): ""Dear Mr. Griffin"" is Department of Veterans Affairs"
 2KTPQTIVHGDOSONM3WPATLZGGWHHY6S3,Department of Veterans Affairs,"address block read (#357): ""Dear Mr. Clark"" is Department of Veterans Affairs"
 AOV5A2Z5WOYT3WWDPIG3LACQFV3MSTLJ,Department of Veterans Affairs,"address block read (#357): ""Dear Mr. Griffin"" is Department of Veterans Affairs"
 FDODHUQTDRSLFRHFET2ZGPPLDKJSJOOZ,Department of Veterans Affairs,"address block read (#357): ""Dear Mr. Sullivan"" is Department of Veterans Affairs"
@@ -77,8 +78,6 @@ J4SL4TL7JHBZW3MUL3JO76CFVWBYOCX6,Department of Defense,"address block read (#357
 KIBZQQCSIS3E3A7VN4DKIDGDRUJ4OAVY,Port Authority of New York and New Jersey,"address block read (#357): ""Dear Mr. Foye"" is Port Authority of New York and New Jersey"
 H5ZCKCX3NJWNGWCQDBUFXBTX4QOWVK6W,Metropolitan Transportation Authority (New York),"address block read (#357): ""Dear Mr. Foye"" is Metropolitan Transportation Authority (New York)"
 4Y2Y2SCIUZGD4TCGLN3TQYBZT75JOZQW,Environmental Protection Agency,"address block read (#357): ""Dear Mr. Johnson"" is Environmental Protection Agency"
-2GG4IXLO55FJDBNVY3A35HXLC7DQN7KD,Houston Works USA,"address block read (#357): ""Dear Mr. Green"" is Houston Works USA"
-ZX7IWHWQZO4IMSWGAMRYVXDTQXFSBNT2,Lyft,"address block read (#357): ""Dear Mr. Green"" is Lyft"
 ZIHQ42SUKQNCFWHAVCYLAOXK73U65YQX,Citadel,"address block read (#357): ""Dear Mr. Griffin"" is Citadel"
 CTUL44JFGSRPH3X34YKOYW6M3PQCTHLF,Lyft,"address block read (#357): ""Dear Mr. Green"" is Lyft"
 OIZDGBEGETO2KN544YS7BFZY7T7DD74G,New England Fishery Management Council,"read from the text of the letter (the Mac, parallel readers, 108th)"
@@ -303,9 +302,6 @@ GATED2BVVUDZRBCGPKSPL32G4CMCWUUO,House Committee on Natural Resources,"#349, Rob
 WP6RV2IBYX5SFLESO7TDBIPVEZOH5KWI,House Committee on Ways and Means,"#349, Robin's rule: the 112th Congress's only member named Camp (Dave Camp, House); the address block names House Committee on Ways and Means"
 ENTNRRUNWJJEWIPQ7RCZAXI6JO3N5PYB,House Committee on Oversight,"#349, Robin's rule: the 112th Congress's only member named Issa (Darrell Issa, House); the address block names House Committee on Oversight"
 LO2ZX2KNHOER2DSW6XCLHKOIGNVKPABO,"Senate Committee on Health, Education, Labor, and Pensions","#349, Robin's rule: the 112th Congress's only member named Harkin (Tom Harkin, Senate); the address block names Senate Committee on Health, Education, Labor, and Pensions"
-2UXGOH2YQ6L5CCDD74CZDUUJRDL23Q3J,Senate Committee on Environment and Public Works,"#349, Robin's rule: the 112th Congress's only member named Boxer (Barbara Boxer, Senate); the address block names Senate Committee on Environment and Public Works"
-3VBCYHLZSMBUEK56G4YBKWRQ5ZSL2E4V,"Senate Committee on Health, Education, Labor, and Pensions","#349, Robin's rule: the 112th Congress's only member named Harkin (Tom Harkin, Senate); the address block names Senate Committee on Health, Education, Labor, and Pensions"
-4W6IYVZNK3A3CMU6NZTU6NDLT5IVEX3I,House Committee on Appropriations,"#349, Robin's rule: the 112th Congress's only member named Kingston (Jack Kingston, House); the address block names House Committee on Appropriations"
 V33XRUG2PFFLREKFIGLQGH72SKLNIGHX,House Committee on Appropriations,"#349, Robin's rule: the 115th Congress's only member named Culberson (John Abney Culberson, House); the address block names House Committee on Appropriations"
 UOAI4F36MLUXJU3WATAKIOUEM75PSIMI,House Committee on Appropriations,"#349, Robin's rule: the 115th Congress's only member named Dent (Charles W. Dent, House); the address block names House Committee on Appropriations"
 Z3ALJTDO23SJMX7RS4YDHRGSM2XHIW7F,House Committee on Armed Services,"#349, Robin's rule: the 115th Congress's only member named Thornberry (Mac Thornberry, House); the address block names House Committee on Armed Services"
@@ -360,7 +356,6 @@ LXY4O2LGAKZFL5V2YYFVPH4BYCEVK772,House Committee on Oversight,"#364: Tom Davis c
 RIXBO6VZFUPNXZCRILQYDMHXS4EKQVX4,Senate Committee on Appropriations,"corrected by hand (#364): the address block names the Energy and Water appropriations subcommittee; Domenici chaired it, not the full committee the chairs list gave"
 LT5YRKIROFUSMYLLQIZFEKIPFUB5RA6P,Young And Oberstar,"read from the text of the letter (the Mac, parallel readers, 108th)"
 MKJNQLR3CZPYKZ4MVJ32GJKHRFDQTJB4,Senate Committee on Armed Services,"#364: Carl Levin chaired Senate Committee on Armed Services in the 112th Congress (data/committee-chairs.csv); the letter is to Chair Levin, 2012-11-19"
-4RHSTSM6PCS65OJHJTJWCFKXIJP6HO3D,Senate Committee on Energy and Natural Resources,"#364: Jeff Bingaman chaired Senate Committee on Energy and Natural Resources in the 112th Congress (data/committee-chairs.csv); the letter is to Chair Bingaman, 2011-09-19"
 BOQPZ452VCX4QJ34U7BFIUWJIBZVU6YZ,"Senate Committee on Banking, Housing, and Urban Affairs","#364: Tim Johnson chaired Senate Committee on Banking, Housing, and Urban Affairs in the 112th Congress (data/committee-chairs.csv); the letter is to Chair Johnson, 2011-11-22"
 RPLCZOE6UET2JXQDG7UHCEG3EFZMIISM,Senate Committee on Homeland Security and Governmental Affairs,"#364: Ron Johnson chaired Senate Committee on Homeland Security and Governmental Affairs in the 115th Congress (data/committee-chairs.csv); the letter is to Chair Johnson, 2018-09-20"
 Y3X24HMTH2ZKDBPTSSOXXAIV4FDZRWNZ,House Committee on Ethics,"#364: Susan W. Brooks chaired House Committee on Ethics in the 115th Congress (data/committee-chairs.csv); the letter is to Chair Brooks, 2017-12-08"
@@ -18282,7 +18277,6 @@ VIMH7TNPBIUQL3EJGE7BYUGNBR6U7CSO,Chief Administrative Officer of the House,"read
 VMPQBYBPT63RFUPCUEW6DVPMPQZJ76V4,Association of Oregon Counties,"read by the PC (held on #1356), filed by the Mac"
 VOPZVHAEKWLUNIGN7OKXTUOSH4F63YHZ,VA New Jersey Health Care System,"read by the PC (held on #1356), filed by the Mac"
 RGSX55W3J3T3H3QFVXSUIU6SF2RDOTBG,Department of Health and Human Services,"read by the PC, kept by the Mac (#1344 shared letter / #1357 supplement)"
-4T24I2OKFLK4CTS4BWDCYZBIPVAO2D7F,Army Corps of Engineers,"address block read (#97 held names): Colonel Leady, District Engineer, Army Corps of Engineers Sacramento District; from Hatch"
 A5ISQL7ML5ABHTO7ODLDR6GBJFRPV7TR,Army Corps of Engineers,"address block read (#97 held names): Colonel Handura, Sacramento District, Army Corps of Engineers"
 SDZ5DHJXGI5ZH3DPUZ7FZXVUGQCSEUK7,American Council on Education,"address block read (#97 held names): President Mitchell, American Council on Education (Warnock 2023)"
 LYBOKRBCAGQGXZRSGHBEJ36N36KN4CY4,Department of State Office of Inspector General,"address block read (#97 held names): Four IGs in block order: State OIG (Shaw), DoD OIG (O'Donnell), USAID OIG (Ullom, filed to USAID: no OIG term), SIGAR (Sopko)"
@@ -18336,7 +18330,6 @@ A4YWFFJX2T24IDY2NNIZXKOCKTEEQLMN,Department of Labor Office of Inspector General
 2VBKVVXDJPGGOO2PSSKONS7LY7HPZVKQ,International Longshore and Warehouse Union,"address block read (#97 held names): John Fageaux Jr., President, Marine Clerks Association Local 63 OCU (ILWU); Stephen Berry, Harbor Employers negotiator. ILWU used for the local"
 OWO5LGIZQ6I5PA26CSPZCSWVIDKU2V7G,Harbor Employers Association,"address block read (#97 held names): Stephen Berry, Harbor Employers Association; John Fageaux Jr., ILWU Local 63 OCU (address-block order Berry, Fageaux)"
 KV2LSUYTZWIIG6NNHITYBDDFJ47SCNEL,International Longshore and Warehouse Union,"address block read (#97 held names): John Fageaux Jr., ILWU Local 63 OCU; Stephen Berry, Harbor Employers Association"
-3O7AU7W2LKRXSGZNI5ELAFG4B5YXQIUO,Fisher House Foundation,"address block read (#97 held names): Kenneth Fisher, Chairman, Board of Trustees, Fisher House Foundation"
 EIAPEWXH52ZQN2UA4ZIWBZN5SMZIX6HO,Border Patrol,"address block read (#97 held names): Chief Michael J. Fisher, U.S. Border Patrol"
 DV7KKM7N4FFQWMYF5VOCDE6CPWCZ2WDC,Border Patrol,"address block read (#97 held names): Chief Michael J. Fisher, U.S. Border Patrol"
 7DQ2SSOGO765LOHACRBFISUAQRWNHI4G,Beaumont Health,"address block read (#97 held names): John Fox, President and CEO, Beaumont Health"
@@ -65588,6 +65581,598 @@ P3EZLJEJOB2XRBLYGSN47B63ACCVFD4R,Department of Agriculture,address block and sal
 P3IWBOUI3F2SRYYOVNJUNBQQ4JXCPXUL,Securities and Exchange Commission,address block and salutation
 P3NPDRCTXIVWXZOBOMH6DBQEVMSQ7AWG,Richard J. Durbin and Chuck Grassley,address block and salutation
 OFXRUZIR2YTEPMCA5W7E6VGFYKCPUFCW,Office of Science and Technology Policy,the address block
+YWEE4VZOYF3EDNIG7KFKUWXJHE4P4ZIG,Department of the Treasury,address block
+YWI5AEY2ZJK2LOK3E3WEICGMGFZUCJIA,The President,address block
+YWIPBXNVFU3CNKP5CGZG5HSF46OPJ7GZ,Department of Transportation,address block
+YWJFYXJYYNUNGNZW75RCEN7JDMTH3SJV,Patrick J. Leahy,address block
+YWQAZ2PNJV2V7HVL6TTSIE5GNJ4USMZD,Environmental Protection Agency,address block
+YXBOEG36UABVMQUPJY4KE3ACATQYTWKE,Office of Management and Budget,address block
+YXVZ3CGGDNOFWSWLT2IRVKCVFZ7CFIK3,Department of the Interior,address block
+YXW4NSPKG72OAWUUFT56FIK7ZFFBBXJL,Under Secretary of Defense for Personnel and Readiness,address block
+YYFNQZWOLNGVJ7B3MQZKMVHEF4MEJ7H3,Department of Education,address block
+YYG4EFOAVH34TKEAXX7AK4WGAXY62Z3K,Department of Agriculture,address block
+YYGCZOD4WVV57BQK2ERF4WFJIB2IVJZU,Rand Paul,address block
+YYJHSS2AD3LNH46EB6SF3VVRQP24H2FG,Department of Energy,address block
+YYVOHOWY7R5TK7K6EJUMCQY4W5ZTUYTA,The President,address block
+YZAYLX2RQUOEKG52SEE5Z5GUSWIXHGOE,The President,address block
+YZD5WTZMJJMDPDGFRGP2VSCFEFHUUO7L,United States Mission to the United Nations,address block
+YZJ4DT7NTRCZARJDPZVQ2IOJJVYHAWJG,Department of the Navy,address block
+YZJSCF3K2JP7DD4HLGG2PKDE33SEXFRK,Civil Rights Division,address block
+YZLCJRH73XVFY57EBXMSTO5OFXZC7Z7Z,The President,address block
+YZNHQURQP3RSI3VM26V7TYKAK2TFBQUD,Congressional leadership,salutation
+Z2UBVF55UU7TOHMDRTO3ILQNMMNWPRQO,The President,address block
+Z36WX4FRW2F45ZVLF2FNVK6UUVPE3OBR,The President,address block
+Z3NU3QE5GMSOA2WZL3TNKHFPL2HRDN2X,Department of the Army,address block
+Z453KEUWT7W3LIYHYKIH2KH6PZYFGFJU,Barbara A. Mikulski and Richard C. Shelby,address block
+Z47EID3RWQP4FTEE755RBKRJRBYL3HQ5,Department of Transportation,address block
+Z4CVQY53MWOB66QMUTDGPSN27XTJ3EXC,Pedro R. Pierluisi,address block
+Z4DBYHI6XNFKKECR7HU35KYMYJ656ZOW,The President,address block
+Z4EUVSNKCHLMI6QBF6JW2TRPLROWLS2P,MNsure,address block
+Z4JCGZ3B4TBIRW2EIMU544V4RADFHZX5,Department of State,address block
+Z4NO7VC7OSGC3NP3E7KOT2XNWZAJ2ZWS,Department of Agriculture,address block
+Z4SCPGQIS6EDTOAFX4KHETCCTCATKFZK,Department of Justice,address block
+Z4TH6STNTPW3EPYUNYYSARNQWFL2WSXC,Food and Drug Administration,address block
+Z5M5XZUNRXZ6XKIK2IQECUJU3NF5ZWUJ,Department of Health and Human Services,address block
+Z6B4XTZFYJBHJB5AQYIJCHYDNSOFUHML,The President,address block
+Z6GXNJY62MLANEZBD25VDNIX5JCCA3NL,Department of State Office of Inspector General,address block
+Z6MXXBMJP7TFAP54B4P7VHC5ZX77EGW3,United States Mission to the United Nations,address block
+Z6OEN2DLEGJ2NWDACLQW3YRB7LF2ASW4,Department of Justice,address block
+Z6TJ5XRLNBNTMD36PRG2PIMF5R35RAUI,Department of State,address block
+Z752CIQ6XFBIHWEH6DC7HEZXPA2U4VUM,The President,address block
+Z7E2S6FVNOWASRXWZR2G73QUHKAGSIXD,Small Business Administration,address block
+Z7RKU3K5Y6DUEYF5UFVWLYLO7V3QXYGV,The President,address block
+Z7VW5OKZHSUVTGONYCOES4SZQZSMMMWI,Senate Committee on Finance,address block
+Z7YPLFZ4WOPB7WFQQBI7IKHH5BUJXMNV,Citizenship and Immigration Services,address block
+ZA2XBJ5ARBWAK3ZYBCHKSVOVAUYKF744,Dean Heller and Susan M. Collins,address block
+ZA5UEU4BHGBFOK4E55CAKS54YMKKRSZ4,The President,address block
+ZA6D3XCCZ34YLR3H33LTLW4YOWUIKBZC,Department of Justice,address block
+ZAFAQDRJGCC7ABJYPVZWBBMZWBVUMZLM,The President,address block
+ZAIBHVQHUY2BKMAIXT44KFA2PFHKRIPX,The President,address block
+ZARGAL7IOTPRIJNEC6WIZJ4E636ABT5M,Office of Management and Budget,address block
+ZBMNO3MENN5V5V67CZBTN5WFC2DYBE2U,Department of Education,address block
+ZBZ3ZRST6QL7GYHRF6SWEK3JP7WRBKBP,Robert J. Dole VA Medical and Regional Office Center,address block
+ZCASVIVJ3GLHYCQ5Y4KE6XKSZWVHSRN4,Department of Defense and Department of Defense Inspector General,address block
+ZCDIEI5GT6LOBRTRWSGJ5ROFWXE3VJ6Q,Department of State,address block
+ZCGKOE7QXENQUTGGBGKWQ5JD3HHFGJP2,Food and Drug Administration,address block
+ZCH4QGNVNAO5BQYJANZ45NE3DZPBDS6I,Treasury Inspector General for Tax Administration,address block
+ZCJWEFIE6ZYYLA25BRVKMHI6AGFA6EHL,United Nations,address block
+ZCQDMXZZUZJHRCHWMF5ZLLTBBPGZLPAI,Department of Defense,address block
+ZCQFKS3E6OAFYIHIKZOLCC22QPQJLD42,The President,address block
+ZD3BSWABH3LDPVV4HXJKMU47CCN7OKEN,Federal Aviation Administration,address block
+ZDEAHUVTEIFK6V6TEJEYFCN3TFRZ55G2,Risk Management Agency and Department of Agriculture,address block
+ZDKMMWTVVNE5PWM64D6OSSHSIBBVA2ZS,Department of Agriculture and Federal Communications Commission,address block
+ZE7PSDLWCS7DH6RO5AHHS4VXDAY3XEV4,"Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Max Baucus, Orrin G. Hatch, Dave Camp and Sander M. Levin",address block
+ZEGILM6A3VF4MUQDLTVBCJQH5XEYGKHH,"Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",address block
+ZEGP2FQKVISEDM7X7GMDQQ6QI7RZEXSJ,United Nations,salutation
+ZEKJ6HDLAPN6IVDZJAAUHZ3B4KSH7KN3,Department of Labor,address block
+ZEMNHQXM2TUMTPP5QM537IU6SVVDYPEC,The President,address block
+ZEOJEUDPEAMW7OU5SZLIGSZAIY65D4YP,Department of Commerce,address block
+ZESABU6RUU5KRFYBEJI5YAF6GAPFA2WX,John McCain and Kelly Ayotte,address block
+ZF2L4OBWCNBJIGSEP5YA3LRUA4HRYRRX,Al Franken,address block
+ZF6TJMSZUQCBUCAVB4ZUG3ZFQENUFNV6,Department of Veterans Affairs,address block
+ZFBHKGOLJKVFX43OH62X2W3HM7HSOK37,John A. Boehner,address block
+ZFI2TC4IXY45NHGG7MV4CTEHX256MWY4,Department of Veterans Affairs,address block
+ZFJ6H643TENF25275E2PR76VTOOTCWGP,Federal Communications Commission,salutation
+ZFVN4MKPHWSA4B63AB347OLRXWBH7JAB,Environmental Protection Agency,address block
+ZFWR6BLCMZMJMTIB7SFYETYKP42TWVV4,Mayor of the District of Columbia and Council of the District of Columbia,address block
+ZFZ6OATLO6PYFTSM6Z2BNAZYGMSNROC6,"Carl Levin, James M. Inhofe, Howard P. ""Buck"" McKeon and Adam Smith",address block
+ZG5YTU5TYHQ55M4Y5AGX35QPCP6T2IGM,The President,address block
+ZGCXHCMK3VGYU6YOTXVX5KZAZR3YMQOW,Tim Johnson and Mike Crapo,address block
+ZGKTCMGRU65SNPHX5PAAIOPFL6QMVX7C,Department of Education,address block
+ZGKXGFAWPSFVWPFVG2TAJZVY2A6OCYQA,Food and Drug Administration,address block
+ZH45OSTXSARHTH6T2XCO7UWHEHWNOHHN,Arizona Division of Emergency Management,address block
+ZH7CRDI7RUNGQJQAB5ZMQF75I54MRESY,The President,address block
+ZHFCCRPQOKO42G2JBX3RXP6BYFQF3YQZ,Government Accountability Office,address block
+ZI2HVJ5XAXJIM6BCH3JNPMYNCWCHW65I,Environmental Protection Agency,address block
+ZIGFDAUMYNRGK5QS6DW5EQVNKMJSOTQ5,Mayor of the District of Columbia and Council of the District of Columbia,salutation
+ZIIDRVLJIP4XRIFLRSRNATLZVE5VPC5Z,Department of Transportation,address block
+ZIILR66UKYEROAG2CS3GKFOBDCLQBRVB,Tomah VA Medical Center,address block
+ZIKFTHYGO73QXWVTFVUGY7FWLZEAZGIL,John A. Boehner and Harry Reid,address block
+ZIXLLEKSZ7ITVBVUMLX5Y5I55T7GL3KX,John A. Boehner and Nancy Pelosi,address block
+ZJD4AQH5C65MKNUV4TKCLWQCID7DC7DN,The President,address block
+ZJH6KZDCNL3XBVP2G5UKI33OFE6LNM7Q,The President,address block
+ZJP66FMK2SNQSPBUKZ4PWMSBICANROP3,The President,address block
+ZK7BIVYFIMLDFJPB24KOWEMARKHC7MNL,Environmental Protection Agency,address block
+ZKODKC5GTBE3DF2NPAREGJRW7NP6HFLP,Nuclear Regulatory Commission,address block
+ZKXLLYXXKED5OVY4VSRNZQIB4G3TUCVE,John A. Boehner and Nancy Pelosi,address block
+ZKZPZMBGP36TRSJGFN33ZHZ5GEF5KJHC,(no recipient),salutation
+ZL5E3WBLZO5UHNN5VRFWU6FB53PB3YNF,Thomas R. Carper,address block
+ZLFK7Y3YVNHPBSIPIXO53SQEGUR5D5BT,Bank of America and Discover Financial Services,address block
+ZLJPMQ7WVLN3BRTYMDNFUSQDJ7VWDYUW,Department of Veterans Affairs,address block
+ZLNPMP3EHQHWQJI5Z3KYVOZXNLUFJMFK,Department of Defense,address block
+ZMCVHIBDI5G6BCHA3CBJ3U3TCEWU5KRP,"Harold Rogers, Nita M. Lowey, John R. Carter and David E. Price",address block
+ZMJMF5DO6QOCWO676MVMJAZQRCPAELT7,Department of Defense,address block
+ZMO7U6QJUJ7KRXCC5TVBM7LIVZLEGUYY,Government Accountability Office,address block
+ZMPYSTSY6RPJWBLZDBVG24QRN47LBO4S,Government Accountability Office and Department of Health and Human Services,address block
+ZMXTMP6R3WTX3UCEKVD2YZZI2YYBIJ7N,Department of Energy,address block
+ZNF36ACXIBKG7CDYDWOOW2NTTABU2BLX,Animal and Plant Health Inspection Service,address block
+ZNHBR7HGRE7LM2J64TNBK4T7U77SY6IC,"Edward J. Markey, Richard J. Durbin, John D. Rockefeller, IV and Richard Blumenthal",address block
+ZNI4R2NMGGQIARQXVGUO5JAZY76ICSQG,Federal Communications Commission,address block
+ZNIT5OSCBVRHFRXR7L56NGBUGMWG4NAI,The President,address block
+ZNOH6A3C2GJFX4MUYLSSS2MHJPFFSSIM,Department of Veterans Affairs,address block
+ZNOKP6XJFH465EBNR3IFPDOI34AV62PU,Rob Bishop,"address block: addressed to the member's legislative director, Fred Ferguson"
+ZO63ARYQ26J3PQESHBDRTZBIV7DI35GZ,Association of American Railroads,address block
+ZO7ZOBJYWAT44SVO2TWMGDXMTDNGDO55,The President,address block
+ZOA2EEYR7ILXK63YYNGEWI3OB4XPMDK5,Orrin G. Hatch,salutation
+ZOEC47M74VG5TKNLD5LCDANXE7UHEA62,Federal Emergency Management Agency,address block
+ZOOLPQZTBB7MMHMVA2S6PPIBXPIXR3RW,Federal Aviation Administration,address block
+ZOUFDZQ2CRJAV7YGZRLZIJJUMGXGHJ2H,The President,address block
+ZOYCHDR6VXLAH4IFVV5WMDQ2UDHSW3BR,Federal Trade Commission and Department of Justice,address block
+ZQ7PXRK2QXJWILTJYQ7G5YADXF25VH4Y,Conservation Colorado,address block
+ZQAEIQJGNOF3TVT6COXZM3USO64FOCQD,Harry Reid and Mitch McConnell,address block
+ZQDSJALF7BZZ5X4QCHUYACBO5HGAQ3M2,Jeb Hensarling and Maxine Waters,address block
+ZQPG4UKJPBRPTKENDIUGDFXD7A6MPRPJ,Michael K. Simpson and James P. Moran,address block
+ZQU3CYTA6ZWMT5OHK3BTINXAVJRBWRT3,Chief Administrative Officer of the House,address block
+ZRUPKLJC3OEWUNSALM56TGPOCGJFZPLL,Federal Communications Commission,address block
+ZSK3Q3BR2SW4XYW6FTHNSNZ2IYNWGR3I,Department of Health and Human Services,address block
+ZSQNYE3IYWNMAD2JFKPUGXZOEBYXGCIB,United States House of Representatives,"salutation: Dear Colleague, an open letter to fellow House members"
+ZSS4ZW6VFX2ATPJBL64PSNTRNRNHUVA4,Federal Energy Regulatory Commission,address block
+ZSV73LWYCOMSTQ2XCOSNABPKEQ6ASSFP,Department of Veterans Affairs,"address block: addressed to the Louis A. Johnson VA Medical Center director, folded under the Department"
+ZTAF7T5JXJNVRRBKLT44YYDZQBQK3B2J,Department of the Treasury,address block
+ZTGKGHABOAOPZWZMK54TNN2XFNQR3PDZ,The President,address block
+ZTPFWWGL6AVRLKFAHQV4HIBB5OEE3U7Y,"Barbara A. Mikulski, Richard C. Shelby, Jack Reed and Lisa Murkowski",address block
+ZTPYDX5YWLKCB2LGWDKC3X3DMOCRZLYL,Department of Health and Human Services,address block
+ZTUCY65OZZHVV7SCBV4Z4Y4QZNKZPF4F,Department of Transportation and Federal Aviation Administration,address block
+ZU5PGU5W7SXHIPCC5FNWZ4REBYMEBIXD,Department of the Interior,address block
+ZUFNTP2ZOBHOQQHA72XP64N5ELHWMPMW,Jeb Hensarling and Maxine Waters,address block
+ZUMHSDFDMX6GZKKHZZZ6WCJL2QJ4JO55,Department of Labor,address block
+ZUY3VE7NCATJIK3A2QEHJ23V65YIIO6N,Tony Cárdenas,salutation
+ZV554OQ7EVEA7BXSHQHL3PEFPUBTIZRP,President of Kenya,address block
+ZVECBONNDBAGIFHVHRM5G3I7TBPWIKS5,Department of Health and Human Services,address block
+ZW23CRG472PDCEIQY2REGXQGSSVM3NUB,Securities and Exchange Commission,address block
+ZWJYVOYX44UJYJK3R3OQOAUKVGGXEKKV,Department of Justice,address block
+ZWRQXD76VTEWSCTCKZJAPDYOSZVLXR2H,The President,address block
+ZX4CZKYLNJFUW7IX6PDHXTPBAXAQEHN2,Department of Housing and Urban Development,address block
+ZX4ZAIJRN5MKDZUDCVHQJ4DKRVG35SH4,Office of the US Trade Representative,address block
+ZX7IWHWQZO4IMSWGAMRYVXDTQXFSBNT2,Lyft,address block
+ZXBLR4NBAKP56H2SS4RUXNAUXZHG2B4A,Department of the Interior,address block
+ZXC46J2NLG245IXHMKPURXXM652UABTI,Department of Veterans Affairs,address block
+ZXLNLBWNEHVCQBI6E54J6NUJZ6LTMYSE,Government Accountability Office,address block
+ZXT23ELT55SA7MCCSYBA7VS5ZIBIDDJM,The President,address block
+ZXWYIXFLOHRFSXU2KPTQYNT47GT4LT4W,Federal Aviation Administration,address block
+ZYFS7BX3XJZQ4TDGIFLZFI43C4IB7342,Department of Veterans Affairs,address block and salutation
+ZYGWIWQDBB4OFDOGDIM2O4SU3KIFVFZC,Department of Justice and Department of Homeland Security,address block and salutation
+ZYLF5PSISPNHE66GU4AN64TAIOCSGR3I,Federal Emergency Management Agency,address block
+ZYQLWRY2SCW7YLF3C3YSZ2K7RFMRYKAY,National Football League,address block and salutation
+ZYX2LLZEEXZWJID2MRWBQPQ32Q66PCER,Dignity Health,"address block and salutation (addressed to Ms. Laurie Harting, Senior VP of Operations, Dignity Health)"
+ZYZOYVRYZQ5JCXQ3LZNKPFIUC37NAGU7,The President,address block and salutation
+ZZEHBQYL5QU5KN23UYTU627T5N37OIJO,National Credit Union Administration,address block and salutation
+ZZJODMUIWBNTYPWI35NZRTJTP45WX6BU,Office of Management and Budget,address block and salutation
+ZZJWM4KQZC7XPGPLSL4LLVZQPP3I3XTP,"Ron Barber, Diana DeGette, Doris O. Matsui, Grace F. Napolitano and Paul Tonko","address block (The Honorable Ron Barber, Diana DeGette, Doris Matsui, Grace Napolitano, and Paul Tonko)"
+ZZMG3K3WN3MEL3OADKPWX4RSRETUQGMU,John A. Boehner,address block and salutation
+ZZQ4ZRXUZWUKDCEJRVMB5HTI4AJV7NY5,Prime Minister of Serbia,address block and salutation
+ZZQRNCEHDSZ2DVD3FNS7SHQFRSXSZRNU,Department of State and Department of Homeland Security,address block and salutation
+ZZRHGEHPEZ5ZWFYB2ZYK7ZXNERV5CCBA,Department of Veterans Affairs,address block and salutation
+ZZZ4HDNWMUIGXJZ6JIIG3CSKN23BI56W,Department of Labor,address block and salutation
+22GTVO2O7I5UQFJOIBJEBJLS7S4BBAIP,John F. Kerry,address block and salutation
+22K7V56VJSEBLYLDBYKPRN72KQSSIMHM,Department of Health and Human Services and Centers for Disease Control,address block and salutation
+22RCDBJI7NQM6V5YKYBK7XLFKLNF5ANK,"Department of the Interior, Governor of California, Department of Commerce and California Natural Resources Agency",address block and salutation
+22TA4CUCVZA4CNK2SC45MHTRT36SP3NE,Department of Energy,address block and salutation
+2345GNRC4X65JAMNIB6QRIFWLK2P55DZ,Frank R. Wolf,salutation (addressed 'Dear Mr. Wolf')
+235M2DBV27MWGHSNCPBBW6IVNJBVTC2Y,Raúl M. Grijalva,address block and salutation
+237HUN5DACEHKDTVWOLMVEROWQQUXT34,Zoe Lofgren,address block and salutation
+23OORTQMKW4TLIXXHHU4WNKUPBGLOLDY,Government Accountability Office,address block and salutation
+23P3GZE553QIDBBYJ4FRGNW2JJNGGRXW,The President,address block and salutation
+23ZCG54VJZ4TRMMQ3ASDHP4SFNPK2QMA,The Vice President,address block and salutation
+24H6PRFPDMF6SU7EIN3MTBNP6DNVRMAC,Mark Begich,address block and salutation
+24XE7MENAN4VS4ZBFE3AW66TH7LNBMFK,Cuban Interests Section,address block and salutation
+25BIO3W5ZZCGP5S7T37O3C7WD2FRA6G7,United States Postal Service,address block and salutation
+25EL3KX4DVH6YEMA6VWGJRHPSOOLYHCG,Department of Justice and Department of Defense,address block and salutation
+26MYNJK4QAXL6S26SCQY7UXBRCML36M4,The President,address block and salutation
+26X5QZ3MKJE3YNFBKLMALOQH34H5GYOP,The President,address block and salutation
+27NUQLADCZPYOL3JRFXKU5E5SOKHUCMZ,The President,address block and salutation
+27QV2EN2QXRYOUKFDWECBHOUW7PCSTYX,Richard Blumenthal,address block and salutation
+27SAY4B2JFFUOEA32F3K6C5743X5TYSO,Department of Justice,address block and salutation
+2A5OFDN3Q5MMZCOTBGIQDAQYG2JND5UO,National Oceanic and Atmospheric Administration,address block and salutation
+2ACUFXQRMMKOE6I5N2NEFFONAKTEHVUN,San Carlos Apache Tribe,address block and salutation
+2AHGTAHDIHANKCGJWHOQ5DNMCQ62B2K4,National Institutes of Health and Centers for Disease Control,address block and salutation
+2ANVGXNIZXHA5HR6QYFMN7B4IORUIZHO,Department of Health and Human Services,address block and salutation
+2ARWEIHQXBKVTQVY35WNS5CGSLVMOTPR,Mayor of New York City,address block and salutation
+2BKDNQIGHIGAG74MMOSPKOBGYCATVNPR,Internal Revenue Service,address block and salutation
+2C3K3IDRXMC7VDOODEOG3STHVTJNCWG7,Department of Defense,address block and salutation
+2CBRJGWT4LP2CQZ4L5GZUVDJ4QAUNHIV,Frank R. Wolf,address block and salutation
+2CHDEIBQL3FURUM23YPOHWOJWLXIZI3A,Ron Johnson,salutation
+2D5FDRHGCMQDGCKZNHW5X5C4JXEYZPYR,John A. Boehner and Nancy Pelosi,address block and salutation
+2D7OBDPQVXU2U5BN3IRVDMN7M7REWPOF,Federal Communications Commission and Antitrust Division,address block and salutation
+2DHC4HTSNTF44D6UMBSBA2QTWXOZU4GT,Department of Veterans Affairs,address block and salutation
+2DR5WF5FPAVLE267IVYAUE2ER4ZAWRX2,Food and Drug Administration,address block and salutation
+2E7U5FSKAKG5JFKF7FHGRC5GLQ7BJ5FX,The President,address block and salutation
+2EC4NMP45AHD3FFDC3H5DCMVBI7UEBKV,Environmental Protection Agency,address block and salutation
+2EEXTUZNYCQZP2KPQXV5EIDVLVQLKG7H,Charles F. Bass and Jim Matheson,address block and salutation
+2EJTNGGUJPEMKIMSHLUFJQEDLZJHGLZP,"Barbara Boxer, James M. Inhofe, John L. Mica and Nick J. Rahall II",address block and salutation
+2ETC657V23KS4SBYQXUG7RJ76SBI5VKH,Department of Health and Human Services,address block
+2EUWTDDSJ3Y47DWX4ORLACRJZ3OT5J3N,Army Corps of Engineers,address block
+2FAVBR6WWRK3PRFRRJUCJHXYPS63VWZP,Department of the Air Force,address block
+2FMKHITSQNCAIMDAFXQDELBRRYW7YUAD,Government Accountability Office,address block
+2FOWFE2UCNWWI3YTVSSCJRNRATAEPKMJ,Peter J. Roskam,address block
+2G7SV2S6LVO275E7A4TPKDSV5RPG5ADW,Commodity Futures Trading Commission,address block
+2GAETJ2E4H4Z76GQM6CSHF4MKZJ4WWLG,Office of National Drug Control Policy,address block
+2GBHLCDEBMZLIRRXUOVVN7YDLCXXL6EU,(no recipient),salutation
+2GEAVV6AN4TN4CHE7DRJGY7ERMJXQJDK,Federal Trade Commission,address block
+2GG4IXLO55FJDBNVY3A35HXLC7DQN7KD,Houston Works USA,address block
+2GNDOFWVOBDUOVSU2MNNICZUXF7JEIP7,"Richard J. Durbin, Peter A. DeFazio, André Carson, Tim Ryan and Louise McIntosh Slaughter",address block / salutation
+2GPO343ZDJDDV74XMYHRYWWK5D5CZ623,National Oceanic and Atmospheric Administration,address block
+2H6KWCSNBKSEJVXKE5MOIFITCAAH434S,Eric Cantor,address block
+2H6WXXSPODDAQ423Y2442X76ZN3EVEAC,"Howard P. ""Buck"" McKeon, Adam Smith, Carl Levin and John McCain",address block
+2HCEIBZLX7Z33Y6UDZVSFKHBZIQVH5DE,"Debbie Stabenow, Pat Roberts, Frank D. Lucas and Collin C. Peterson",address block
+2HGEAZKRQ2OPPDSYOSVC2TVXRYGMNCW7,Forest Service,salutation
+2I2UL2PH7H3XNH44GTJ54FXSGKKBT7KZ,Department of Agriculture,salutation
+2IG4BQKTPVVPCROVDE27NO7H46S56HW4,Department of the Navy,salutation
+2IMN6HVWWQXK6MSL55CSNEF2QAN6UEE2,Department of the Air Force,salutation
+2ISS5KTKTDUO3Y36LYKFSVCB5QSPWZRJ,MF Global Holdings,salutation
+2K5HZXKXMWKAK7BE3QCDOAWIZFF4TYPX,Department of State,salutation
+2K6DIEIURUD7PXST2FITB5UXCB36EOTW,Department of Justice,salutation
+2KCEF2KAE4XB5KCCR6ZGYCEOAZYEB2VH,Doc Hastings and Rob Bishop,address block
+2KSSYRYMLG7MYB4W2SC6A67LVVDWI5MR,Transportation Security Administration,salutation
+2KWDNAVK6VLO7YO5GON6K55OVBZCP5IY,John Garamendi,address block
+2L3C2DJID2Y4RHVGCEDPXL76AJELHCNF,Department of Defense,address block
+2L4PE2D7F7T4ZBAUWLTIVQPWQ7YYXKIN,The President,address block
+2LPAZSULDE47WYEBNVWFWJX6ZKQFBD2U,John A. Boehner and Nancy Pelosi,address block
+2LSXKWI45YJVCD47FZQPGLR3BEORFFYM,Securities and Exchange Commission,address block
+2MCNJW37RLWYAZENMKDY53XJANEN7DNU,General Services Administration,salutation
+2MTOHFWUUPVKB3FTD6YMGDDGSCZL3AOJ,Office of Management and Budget,salutation
+2MTZA5H6FVP64BKKQZLRALK75JK2S5WA,Environmental Protection Agency,salutation
+2MWXSM6TTPNDEZDF4SCZE2JOBKUZ54OW,President of the United Nations General Assembly,address block
+2NLWADRS3OUSYPRZVA3DZBL6OKCEJTEP,Office of Personnel Management,salutation
+2NWGSD4QKOXARC7TUL4MCOYJ77ORAHSG,United States House of Representatives,salutation
+2ODUWFXGYRKBLDD7HY3KOHZVFJUAOMIA,Federal Trade Commission,salutation
+2OEJ3RMH35ZNIF5VGZGSLNFBGCXADGQD,American Federation of Government Employees,salutation
+2ONQUZBOWQNQIZQ3HZXP3KMJKXHRIBHO,Department of Labor,salutation
+2OOWVI4QE7OTFVKDSQZKVMNFWT45NJ4E,John A. Boehner and Nancy Pelosi,address block
+2P7YUPH4QVYUSJKARGQFUKUBAFPAKGGJ,Office of the US Trade Representative,address block
+2PZRYT224ZKAX5QXKSHF3IUA5KVHMESC,Department of Justice,address block
+2QTKDXXU2ZKGKS3R4A2EWDFV4BFKDGB2,Department of Defense,address block
+2R6U6WR2TAYT7FH5CPRKD3DJW3IF2FHK,Department of Defense,address block
+2RHUY4GK6VHJIX6P76WQ65BAXIHTSR5E,President pro Tempore of the California State Senate,salutation
+2SGAE752SUZJEONPSDKJ7DLIYAGC2SPZ,Department of Agriculture,salutation
+2SUYTDIOOGOXA6VH7NLWN5ZNCQ6D5P4Q,Commodity Futures Trading Commission,address block
+2T3JV7NAFQTXAUZC5YDECSM3Y4FP7MMS,Tim Johnson,salutation
+2UCHAWZRG6I2IEEV6TAJGYHWAVEQZLYY,Carl Levin and John McCain,salutation
+2UF3CSOORW6W3KKNBDDJ7FUWR5H4TDZ5,Office of Management and Budget,salutation
+2UFQWNKX6CMFHEPN4UYQ2OPF3OYHLES4,General Motors,address block and salutation
+2UXGOH2YQ6L5CCDD74CZDUUJRDL23Q3J,"Barbara Boxer, James M. Inhofe, John L. Mica and Nick J. Rahall II",address block and salutation
+2V6QO5ZDGINVWFH4652MVTQH3OUTM6JI,John A. Boehner and Harry Reid,salutation
+2V7UGJLY3Y4BVB53GTEDRYEJIG7ELG2T,Jeanne Shaheen and Rob Portman,salutation
+2VEFW6JICUAZ7VKM3EJWI3275QW73S2I,Department of Health and Human Services and Centers for Medicare and Medicaid Services,address block and salutation
+2W3LKNNBDUGTN52POBY6Y5NUYKVGEFWV,Department of the Interior,address block and salutation
+2WKKXJVXOFNMJP7GZ5QMJCG66OVOFFCS,Greek Orthodox Archdiocese of America,address block and salutation
+2WQB5BVOOC7G4TPGE4PMJCJ32LZUYIAP,Blue Ribbon Commission on America's Nuclear Future,address block and salutation
+2WZHHABNNF76JPUUSI6XGNIJVZKVPTOX,Department of Justice,address block and salutation
+2Y4S3TRVWIM6HRU37I7IEJEX626AEHIR,Minister of Foreign Affairs of Cyprus,address block and salutation
+2YCYPUA6VRKMXV5QABWEU4W6O4TMMZMZ,Environmental Protection Agency,address block and salutation
+2YFCZNGDG62CF5CHQDDAEQBCT4FLRAYM,Plaintiffs Steering Committee,address block and salutation
+2YPHO4DGRHVZNGK2WZGBRZNPVASLRQBJ,Department of Health and Human Services,address block and salutation
+2YZMGPVKK657JRGJGSB2SNUOWKN2PTDD,Embassy of Egypt,address block and salutation
+2ZQTXSIET3UB65Y5CBIXGDNBGBURMZTY,John A. Boehner and Nancy Pelosi,salutation
+2ZSBKKZDA6IDP2E7ORPTSGO3IMBYTUST,Department of Justice,address block and salutation
+2ZSNB3GGJVVM55KYXP272CRZPUYQKPA2,Federal Reserve System,address block and salutation
+2ZTYXKZPJVOLYB4GZX72XIR4PIF7MIWB,John A. Boehner and Nancy Pelosi,salutation
+32DUOOCTU6VGYSNCTZRGT4BULZ3SHT3I,Army Corps of Engineers,address block and salutation
+32DZIO4AKCOHJEFVKGHPE2LJ7CLNERVX,The President,address block and salutation
+32JNAL62T2MJEN4KTAFCUB4LMOGWWDYX,Environmental Protection Agency,address block and salutation
+32WQYO2SCZ5IVKK3RDVLE2TH3RCI3BOW,Department of Homeland Security,address block and salutation
+33CKN2PRLYAPOCFXTXOMMPDB5EAO2SCT,Securities and Exchange Commission,address block and salutation
+33GBTG5AUPB6DGWZHGEUJJDAWFW3WQVR,Christopher H. Smith,salutation
+33I23Z4LYTZSSIR63C2C33NLSFUXX2CC,Department of Veterans Affairs,address block and salutation
+33XI2V4RR5QFEM5F4DLAVGMNGV34YCWF,John A. Boehner,address block and salutation
+3454ALYTV6VYRC4YGRJQW7LKQYAFKR2R,AARP,address block and salutation
+34N35KPHVVFAAYIGIXBWQ2SZCPHTCJE5,Department of Justice,address block and salutation
+34TIJHKKWQITICCLDOASJ5L4U3XLRDZX,Federal Housing Finance Agency,address block and salutation
+34WK63D3TY7X2NBCKWHALIBA7BERBDCK,"Patrick J. Leahy, Kay Granger, Lindsey Graham and Nita M. Lowey",address block and salutation
+34XK3GJLVUJW3VTHRIY6D6GTWNXL2MTA,American Academy of Family Physicians,address block and salutation
+35I6MEB7C75TXUK32EWEMDRMVGXGGEKT,John A. Boehner and Nancy Pelosi,salutation
+35L3CWSQ46C6KI2SM73ZXJZOAFOIT6ED,Department of Justice,address block and salutation
+36KRWXGB4JVTICDDK3MBYSOHZ7WOP5BM,The President,address block and salutation
+36UHJKRHTDLVOJ427AFJAEFU7XYQUJC5,Securities and Exchange Commission,address block and salutation
+36XO7ZIIZXUTYFI3WHK3QPOXJ3PLWOC3,Postal Regulatory Commission,address block and salutation
+37P4SET3UHKJ4IWMOVTOMFKYDAYUOIGK,Federal Reserve System,address block and salutation
+37ZZXIODLUMXAML6YUEDOOEQEA4YVQMW,Governor of Florida,address block and salutation
+3A67SIVGI22PUCOFQDNP6AUVPA4ZISOX,Department of Energy,address block and salutation
+3AHJHQKDORUDBG5ST53RLUDHZU23L3U5,Denny Rehberg and Rosa L. DeLauro,salutation
+3AJB6YGDAU6GVP2M2XNGGJ6XOQP2SI44,John L. Mica and Nick J. Rahall II,salutation
+3BFNQ42KTZGW6HLY55MXW2Q6WDAG6WXB,Securities and Exchange Commission,address block and salutation
+3BVXLCTZCTNSLWG2TOZSXF5ETXXVGJS7,United States International Trade Commission,address block and salutation
+3BXF3FHMKMKFL5CGL6CYWMWOLSJRAHJE,Mayor of New York City,address block and salutation
+3C6EPOY5CFAC2CJKRSM5YWSZYBBIPUB4,Environmental Protection Agency,address block and salutation
+3CIVU5VPLGDH4HFPFZGN6LYKB7IFEROJ,Massachusetts Historical Commission,address block and salutation
+3D5VZOQDN6PAXAAEF6QYU3LSH7MUZYV7,The President,address block and salutation
+3D7EJ4ZDLP3GQTJWELBJRTKU4TNZMYCQ,The President,address block and salutation
+3DKJVAPK536ORPWZ4T7TYSB6KLJIKR53,Federal Reserve System,address block and salutation
+3DLMGPYM5BTYBPYT6I3UHBWUAPOTJ326,Federal Communications Commission,address block and salutation
+3DNK7RWLMJW5FT32LUQZM3STRBYIRFZI,Department of Housing and Urban Development,address block and salutation
+3E25SCPKPUFHV3O7XBSMDRVRY3SWN6BH,Fish and Wildlife Service,address block and salutation
+3ERZJ6WKM6QIFBZESDNJ2YTZ464KTOOK,Department of State,address block and salutation
+3EW3G6LO4HQUXK3FZU3AKLY52PREZWXZ,Securities and Exchange Commission,address block and salutation
+3FEWSLBV52OS76KXLEAXDYANWJXINB4X,Department of Transportation,address block and salutation
+3FMEGVSDY7YXU7DBG7G44BTX4MXDKYH7,Office of the US Trade Representative,address block and salutation
+3FPGXLKIZDM6672Y45O5YUHAL7TW6BYT,The President,address block and salutation
+3FYE3VTAZ3Y6PCTI64O7AGFKDNA6JDUC,Federal Emergency Management Agency,address block and salutation
+3H3EX2VNRYTICLCGE27LRSM6VQF4UZNS,Jeb Hensarling and Patty Murray,address block and salutation
+3HCMWQASHR7LZBKXJ6VK4MGXRY4QQJP3,The President,address block and salutation
+3HRE5KCA7NR2LLGJZL2PMPX34QOM7JVC,Department of Health and Human Services,address block and salutation
+3I7ON7NHX2HN6NUBBV5YJGVYOGV6OWNB,Department of the Army,address block and salutation
+3IBQANJWHEQKVGLF7PZIPHYFXRVVZSBD,Judicial Conference of the United States,salutation ('Presiding Officer of the Judicial Conference')
+3ICPOLMW4PBTSNOARJXPQAID4KOOU4NX,Department of Defense Inspector General,address block and salutation
+3IDEPSIWWKHN2ES3LUWFVDHATLKGYLWI,The President,address block and salutation
+3JBJMGR36CAQF5CUU4S2K5CY77LCZDQV,The President,address block and salutation
+3JOVFHKWBX5EPZE7CCMHCNJCDTJXRZSR,The President,address block and salutation
+3KIYGOT5JKDI3RNTXJGGLZXE45JOGRCF,The President,address block and salutation
+3KWIUS7FSXP6M6RXXIWQ4MQ6MWNNADEW,Spencer Bachus and Barney Frank,address block and salutation
+3L2AUGWQW3QAQGQTLMYAY2WEYB6CXGAI,Federal Communications Commission,address block and salutation
+3L33MUNC6GEVPCVCZ6IHWGNMOEKLFYF3,"Bureau of Alcohol, Tobacco, Firearms and Explosives",address block and salutation
+3L57BCDSQRCKWHHSYYFD62VX52OQXWWZ,Nuclear Regulatory Commission,address block and salutation
+3LFDQ7UURRQ45B4MEQONOUCOWBRNXPLV,Office of Congressional Ethics,address block and salutation
+3LQUF75M6GMG7VLSVPWML3ESGZC4BPGV,Army Corps of Engineers,address block and salutation
+3LRWD6KLF4L55NGXRUWONDVJHSQ6XFOX,Daniel K. Inouye and Thad Cochran,address block and salutation
+3M4KJ3CQLQYYEFEKXBERKKITVWM36BWI,"John D. Rockefeller, IV",address block and salutation
+3MTAA4BRMKS6TPCFQZXFU2TBXURSWYNX,United States Postal Service,address block and salutation
+3NBOOIIZ4CPSIDDCBIGUR2RWVW4RBURX,John Kline,salutation
+3NF5V2R7XOZYX7B7EJKULP5YRQDR5UYN,Carl Levin,salutation
+3NQHKXSMMJJ2HKGRICXC26L4MEQ7JYGS,Department of Defense,address block and salutation
+3NRKTGK4YDBW6YGHBN5PVWJEWXKKVD4A,Universities Space Research Association,address block and salutation
+3O534OHNJ5P5DC35YCXU456Q7NOWXWJU,Department of the Interior,address block and salutation
+3O7AU7W2LKRXSGZNI5ELAFG4B5YXQIUO,Fisher House Foundation,address block and salutation
+3OERIZKXIM6L6S7YCF2X47Q4TP33DZ4W,Department of Justice,address block and salutation
+3OPKZGPR4NBZLWTVC2YF2JZPNSK6QJ2O,John A. Boehner and Nancy Pelosi,address block and salutation
+3P3S3DQDCUWXP35C5LXR576EREACTADX,Jeb Hensarling,address block and salutation
+3PLHIWSRPQLPP25W4U5HKBSAE255KUHT,Daniel K. Inouye and Thad Cochran,address block and salutation
+3PTVCUNUPMPJPOLP6O7WLAEVITJBWU6S,Department of Agriculture,address block and salutation
+3QECKYZSWXWYBFTL4NKPKMAL6THKTSC3,Postal Regulatory Commission,address block and salutation
+3QOAVVPLPKTGGSJCEETKSGTL3MGDCDTG,Office of the US Trade Representative,address block and salutation
+3R66ELCPTW6KVRAGNOYFFX3D6S3S4QLN,Democratic National Committee,address block and salutation
+3RBXQGKIIGZMLEW2PVBISPB3TCLZSJRQ,Federal Housing Finance Agency,address block and salutation
+3RGARLOD7XPSOAYCG5YIUF4ATAVP37XK,Department of Justice,address block and salutation
+3RJM3FB2HAOY7CW4K3OZHMG7PK3AQWT5,Department of Homeland Security,address block and salutation
+3RXKOWZAQYAGJNH7TC4N3WW5OYUQWEE7,National Oceanic and Atmospheric Administration,address block and salutation
+3RYEXWVEO4JM4OLYTSEWGGFZFLDEOWDQ,Chuck Grassley,salutation
+3SDM7WSZ7QQE2QHIGUPK6QZEOBLDIP2M,The President,address block and salutation
+3SZCRE7H2JATZDDLRUGIU5BKHTBRMS4O,The Vice President,address block and salutation
+3T3EC3Y57EEHKGUWEHKO2P7D6EWYZYJI,Department of Homeland Security,"address block (The Honorable Janet Napolitano, Secretary, Department of Homeland Security)"
+3T463YEHV5UWBATUSY2DLIK6PAA2BHIE,John L. Mica,address block and salutation
+3T6RATLFJPJDFKSMLAXHCMDS2ALMZJOG,Jeffrey M. Landry,address block and salutation
+3TOHAITUGFMIBY2YP2BSUPLQS2WQWCVC,National Institute for Occupational Safety and Health,address block and salutation
+3TX76WUDCMDTX7W6QM6A2AXLIE3GFZZY,Department of Transportation,address block and salutation
+3UCBYMG4JDN2KYE5Q7KGD4X23IXJOTGB,The President,address block
+3URAJYPMWFKFZBC6XSHIY4NFN4TDYVOL,International Fiber Corporation,address block
+3V2SMSFXEE3O2UXJG5SX75BHIIG4F5WK,Harold Rogers and Frank R. Wolf,address block (two inside addresses) and salutation
+3V3XIJKLNINSZAV4TX3C4VIMDXTLSL43,The President,address block
+3V6CYSLZ24SDE32BRSMK25UGSCSI76RQ,United States Postal Service,address block
+3VBCYHLZSMBUEK56G4YBKWRQ5ZSL2E4V,Tom Harkin,address block and salutation
+3VRGTJAWEONFY4FQM6347NLDHMKDBJKD,John A. Boehner and Eric Cantor,address block and salutation
+3VZ7IFRJVFIPRWJGSLAF5WFEJMTGOFV2,Darrell Issa and Jason Chaffetz,address block (two inside addresses) and salutation
+3WTG6S3NMEYA4XW2WPV6ORGR4PXCDJP4,The President,address block
+3WXYTNUAE36YGARO4LGSBY2RM2QPOB65,(no recipient),"mail-merge/form letter addressed to 'Eighth Congressional District Artist,' a class of eligible student artists, not an individual addressee"
+3WZ32IQW6LGPX7UEWA2G2GN22BOX2L2L,Jeb Hensarling and Patty Murray,address block and salutation
+3XCDGQ2FKC4KNLTKHIM57SHA3DHVKTU5,Herb Kohl and Roy Blunt,address block (two inside addresses) and salutation
+3YGDLRP6GMACUW66KJARM2CHKROB543T,Immigration and Customs Enforcement,address block and salutation
+3YL5JFEKTG6EZTVAQVWUZYZBX7SR5K7R,Gilead,"address block and salutation (addressed to the company's Chairman/CEO, recipient recorded as the company per vocabulary rule)"
+3YWSSUITCVWLS2EEL53Y5O4IS5Z6WJ7H,Forest Service,address block and salutation
+3Z6Q2LY2KRQL727PCX2JGEMZC5YZWYJL,Tom Harkin and Richard C. Shelby,address block (two inside addresses) and salutation
+3ZMM2O63WZIEVI2YB2CMISTEBXVJP6GD,Governor of Kentucky,address block and salutation
+3ZOBV3VW36MGKPP7LGG7DV7TGTEGBVJU,Federal Housing Finance Agency and Fannie Mae,address block (two inside addresses) and salutation
+3ZWCIU7EQNYWDSANBR7KGI46W5MWJUGR,The President,address block
+3ZZSATWG6F5YFVHDUMYSNPKVMVHN5A75,Sony Computer Entertainment America,address block and salutation
+423XW2OKONVOZU3LBCL6WYWJHXTUKDPX,Denny Rehberg and Rosa L. DeLauro,address block (two inside addresses) and salutation
+4246CABP3SHGRMLIC6VJ36D5ULMES6N6,Department of the Interior,address block and salutation
+42DPGGLXVFOEXW75F7G563YS6YINYOA5,Ron Johnson,address block and salutation
+42ELKYMIX6QTBUZ5CR6YV25GH2U3TSJL,"Daniel K. Inouye, Thad Cochran, Richard J. Durbin and Jerry Moran",address block (four inside addresses) and salutation
+42FMZYWXMU5N4ZALF2EREXSV6UMFMWUP,United States Sentencing Commission,address block and salutation
+42TY3VRFQGHZQHOGXRYWIHLSLVYDKNJ7,United States Postal Service,address block and salutation
+42XX3OKWQLDICWUSXXJ7XGIVTJ2KFZ3B,Debbie Stabenow and Carl Levin,address block and salutation
+43G7MNOXJF3QNBHHOL5ZJ4DRGKPUYED2,Illinois Attorney General,address block and salutation
+43LAMZDUGTSIXEOUE2EOBPJB65KKMUBJ,Pinnacle Airlines Corp.,address block and salutation
+43VGZ6C3WLO5JE74MCMSDM4YINJ7BXQ5,The President,address block and salutation
+444VWSW3657BFNHB2LV4VNPIZ4FTZY2W,Patty Murray and Jeb Hensarling,address block (two inside addresses) and salutation
+447RVCSMYV5DTP6FJMTMLWP3N7CUAVWV,The President,"posting metadata address block (no dateline or address block visible in the captured OCR text, which opens directly with the salutation)"
+45HA2BYFCRWSJJQNYHC2CWBVI46JEZEU,Governor of Virginia,address block and salutation
+45KFMCTB2FC4DCPNVNIZTDQBHWTBA26U,Harry Reid and Mitch McConnell,address block (two inside addresses) and salutation
+45NVUCE2XU4QV67G2FERBTZVMS2BQRP5,The President,address block
+45OTIVVUCOB5IN56UQYVXTC2LTI5QEDJ,The President,address block and salutation
+45PQWXXJ7P7LSJSLWYUUXXEOYPS344GJ,Consumer Financial Protection Bureau,address block and salutation
+45RXWUS5YH2FIWDDHWRERZYBAP5MZPWU,Carolyn B. Maloney,address block and salutation
+46EVTBCE43RVM3FERXYETYB7JMCXWBXK,Securities and Exchange Commission,address block and salutation
+46HPGDHZUYSMEP7AHVLYTJEUUIG4LOB2,Army Corps of Engineers,address block and salutation
+46LJ26QGMZGS66ESXYCXFWDAHM3ORY7T,"Bureau of Alcohol, Tobacco, Firearms and Explosives",address block and salutation
+46TGF7KNNZGG2KEPQ4DBCOIUK7H7AEM7,Daniel K. Inouye and Thad Cochran,address block (two inside addresses) and salutation
+46U77SIKR6XZC4VWBW7ZRTBQXLQJHTHT,(no recipient),"open letter addressed to 'Lake St. Clair Stakeholders,' a class/community group, not an individual addressee"
+46ZSH4BYIA4VKSFGN2N6GG3QUALANYTZ,Federal Communications Commission,address block and salutation
+47BLEYC3XV2RZ6FMOFXAM4SVPYNUITD6,Federal Emergency Management Agency,address block and salutation
+47JCEV4T4ZB32W3KSY2APY6BRXPEJHIC,Department of Labor,address block
+47VNTSTLORM7YI6FKBVVQYJ4AAHB6GEG,Department of Transportation,address block
+4AD4IDODI5HRDUW2PQYYV5XDF54EAPW3,Federal Aviation Administration,address block
+4AYQRRAPNGAWKWIGLT4EX4NCI46ZFZND,"John Kline, Duncan Hunter, George Miller and Dale E. Kildee",address block + salutation
+4AYYIACTCK7VZSCAK7TEJSQEL3T6LHDU,Jeff Denham,address block
+4B4WB52LGC53HF4JU6WOFZWT3X4EX62D,Department of Homeland Security,address block
+4B7PVA2CWWC2S2LI74T34GWQ2HHPSDSF,Doc Hastings and Tom McClintock,address block
+4BLWGIXOCEPIUPW7RNUMDTE3FIE2ZZOW,Environmental Protection Agency,address block
+4BRC34IY2N56662OEFOGJNGEZP4VW4JT,Maria Cantwell,address block
+4CA3DVFXGQVWA5W25CCPEVQPNZK5WPQJ,Patty Murray and Jeb Hensarling,address block
+4CCFMUUU37H6DQTPWJFCUXCTVTEBMDPU,The President,address block
+4CUZU5B6C76XDT2GZ5L65JHYU6T5DHA4,Department of State,address block
+4CWFKH6JJVKMZNSCWVAF7TJDHVADBWE3,Max Baucus,address block
+4DFATHOHX7YLBER3M3HRR3YV5XH5YOP7,Environmental Protection Agency,address block
+4DLAXSY7DWU5Z67XOD4Z6OPTOULRJWEQ,Food and Drug Administration,address block
+4DMHL7US6UW4LSDFPCZSXJPSRUES4ODF,Department of the Interior,address block
+4DMKXPNKTFR2AYR4FELDJHHOSYX5H27L,Bernard Sanders,address block
+4DQZWQCICJC3Y4EZFA7WUXG65NZZW4Q3,Department of Agriculture,address block
+4EHKL3LQQ3NQ7YADHNZUUVERWPWGA5XZ,Federal Communications Commission,address block
+4EILA6KQGPRMWMW3J56X7JIW6ISEJIUG,Governor of Florida,address block
+4F2AWQ5MK6YTUWPWAYCFMU2OCL4UE2BT,Rick Larsen,address block
+4FBSYHUO5BV7NLJQHRTL7BAPEXXO5V77,Department of Defense,address block
+4FFRSDVDEV3G4IM52PZ6L7NZTS574UTU,Department of Justice Office of Inspector General,address block
+4FRH7ELJ5PF3KYQNBHCPQJQHRJ7R34XO,Berkshire Hathaway Inc.,address block
+4FWHKTYQFNT4PT6YYY5EIRX2BKTKSIEF,Chuck Grassley,address block
+4G36XIHTLQNZK7DFANOLT2CTLZY2IAFQ,Department of State,address block
+4G4UEY5VYB4HRZ26T6R2NWVXBM5Q3MSD,Department of Health and Human Services,address block
+4GLE5YDJHDAXLJGIR6545RY2ARZVTCMZ,The President,address block
+4GNOYJNJJTTIQQVBTVIY5YEE6T3PXSGY,Michael K. Simpson and James P. Moran,address block
+4GS4NUUYIFQHW7A3LL7EAAVFBIP66JKP,Department of Health and Human Services,address block
+4H2F4XDRLNYSPYDU4BS4L4FUCRQDIH5B,The President,address block
+4H7ZELMCHJXXMUE6SXLWFOYNKKQUAGIV,Doc Hastings and Edward J. Markey,address block
+4HQK6HCSJWYJFWIDLNPYKHQT4CGLAZ3S,The President,address block
+4HX642VNC5PQZUNLFEYBPETG3XEODHFK,Department of Defense,"content: salutation reads ""Dear Mr. Secretary,"" with the Department of Defense named in the body"
+4I6ZEJ4ECCJS25VXWCPOEO6TIDL2UAJQ,The Speaker of the House,address block
+4I7F27NFCQOI5MQJSXSEVQZEXBOE4JC3,Department of Veterans Affairs,address block
+4IXZ664HFMJUW6FZH6T2XLGC7QGIYLED,"John Barrasso, Michael B. Enzi and Cynthia M. Lummis",address block
+4J46IT4E7JRT3XY7BSO53OJVFE7KOGOW,Environmental Protection Agency,address block
+4JIU27JLMLXSSOT4VXWXUOYCYAFZDXK3,Office of Management and Budget,address block
+4JJNPWMFIGWLQXSVL4KW22KGQ5MGZNI7,Susan M. Collins,address block
+4JYENK5NTRPYUQJV726YVSA3TGXBRFYY,Harry Reid,address block
+4K27ZJ5ZSAS5KYWUYUQSEFEPFNVU344K,Department of the Interior,address block
+4KGZYZ2WDNSZI4NB5WN4GY4T5N6SE3LO,Department of State,address block
+4KJZH26X37UODY4LK5447MJM7CHVG5HF,"Bureau of Alcohol, Tobacco, Firearms and Explosives",address block
+4KO3O5XN6G6LJD6GMKXFEQOKMQBIAJJU,The President,address block
+4LAKBBV56WJCHIHYNPZNDAT734Q3C5IO,"Fred Upton, Tom Harkin, Henry A. Waxman and Michael B. Enzi",address block
+4LHAIND3N3KVAIFK5IQCODB4Y3TX4INO,Veterans Benefits Administration,address block
+4LIKZEJR2W64VH2BNSPWIAPTQMXY2YEL,Office of Management and Budget,address block
+4LLDD2ZXRYOF7BKP6FCZLKLROYXIOINA,The President,address block
+4LW7CJZ4BLI63UPNSIUF4JFFTLYJ4BI5,Department of Health and Human Services,address block
+4LWNMSVOXBR6LTHDBVQRCESFBD5RMUQ4,Department of Education and Department of Labor,address block and salutation
+4LXST7SP4IRZUBRMZF6JRUXFCAHI5MCT,Department of Veterans Affairs,address block and salutation
+4LYISYBGVQ7OWY2PZU3JNEESV5SNGJMX,Civil Rights Division,address block and salutation
+4M6NSHFJY7FL7VC722IKLRWEUOEFKVQB,Shell,address block and salutation
+4MPMMNNLJSPRHSRL2YRFDEHMPWDT7QPV,Department of Defense,address block and salutation
+4MTN5Z3Y7JTGDJVLBXWJEAGPTJJS2ATK,Environmental Protection Agency,address block and salutation
+4OM4ALQZDYRAQ46F7V4BBXNFURS4CO3C,Department of Labor,address block and salutation
+4OMF2TZEHV6NNZV6V3LYO7Y3UFZ5JSWV,Barbara Boxer and James M. Inhofe,address block and salutation
+4ON274Z4QXCZJ2VOLAXSGU62FRIELM2F,Federal Housing Finance Agency,address block and salutation
+4P6ZWPTDBMOGDSYQJ4623Z4Q33ZN62VG,Department of State and United States Mission to the United Nations,address block and salutation
+4PXPQ24K3QYDZO6Y73UCGB2SSZ4ADL4U,Department of Health and Human Services,address block and salutation
+4Q2SXDBCKZEXTHL5Y2J4TCSA4AGXXKV6,Department of the Treasury,address block and salutation
+4QBCLW6NGSI543AFWBXIIG6UI6D24M2J,John A. Boehner and Eric Cantor,address block and salutation
+4QSMQORAFNUMTMMGFXEEKKOU6NLULAPM,United States Postal Service,address block and salutation
+4QWHEE46KVZ3JUSRH65CP5DCFMOOBRJS,Fish and Wildlife Service,address block and salutation
+4RB6ZLZC6U4L74LB666Z3OGGOZCDNTO7,Department of Health and Human Services,address block and salutation
+4RECSTXMWOAY7JQUD7WMJ7SRTRSFUMVB,Joint Select Committee on Deficit Reduction,"salutation (address block names all 12 members; salutation reads ""Dear Members of the Joint Select Committee on Deficit Reduction"")"
+4RHSTSM6PCS65OJHJTJWCFKXIJP6HO3D,Jeff Bingaman and Lisa Murkowski,address block and salutation
+4S3NWQSYGVY4RCKRVG5XKZQNGNPL62JQ,The President,address block and salutation
+4SC3QK57N456X6BUQJ3REOB2Q4T4WDFF,United States Postal Service,address block and salutation
+4SRQGMVA5XL3DGTXJG5MWZZ7KN5XZE73,Department of Energy and Office of River Protection,address block and salutation
+4SZJFTFZIAWOGT24FCVRDMDQP5ATUUVS,Securities and Exchange Commission,address block and salutation
+4T24I2OKFLK4CTS4BWDCYZBIPVAO2D7F,Army Corps of Engineers,address block and salutation
+4TBJRHUDK4W5N4VFDIUO3DBSIF62NNI5,The President,address block and salutation
+4TEBT3LJTFLTE72NURES25F2CBQLOBCP,The President,address block and salutation
+4TMJTRFFOODVRJ4NQNX2WYDMQO434V26,Fred Upton,"salutation (""Dear Chairman Upton""); As recipient"
+4TPZMRCFZ5FZW5K2GBHUHXKLBYXZOICI,Federal Communications Commission,address block and salutation
+4TVUAOHIB24WKCAHKDKATXK6FVJNGOIK,Office of the US Trade Representative,address block and salutation
+4TX6FOXRTZ4CXRCQ4QBZKMSC5MMB4ZVY,Department of Justice,address block and salutation
+4TYCYZLTHAWKTH55TIKFVCFE3DQMWVGD,Army Corps of Engineers,address block and salutation
+4TZLYTKLDQ7GQJBPDT7UIJQ5B5EPCS4N,American Society of Colon and Rectal Surgeons,address block and salutation
+4U3AUUQO6TBAG7YQXNHUVJE43NNIZPBJ,Congressional leadership,"salutation (""Dear Majority Leader Reid and Minority Leader McConnell""); As recipient"
+4UOG2TELRSV4YHPTUORXLPCMTWC6UWZL,The President,address block and salutation
+4UVUAU3HYKZMIKUPRY6XYY7YRVBBGE3S,The President,address block and salutation
+4VFLI6V5QQ7DZLOCJQRARRXU7TITZILA,Jeff Bingaman and Lisa Murkowski,address block and salutation
+4VVSZPZYOGZ4X2CPIOAQLFH3ONHUWWRP,Department of Veterans Affairs,address block and salutation
+4VX2W53S2MUBSUXOXNP2Y6FB2H5H6FWZ,Port of Corpus Christi,address block and salutation
+4W6IYVZNK3A3CMU6NZTU6NDLT5IVEX3I,Jack Kingston and Sam Farr,address block and salutation
+4Y6ESE5BPRTE2MA245SDTVWZQB3YLQA5,Federal Highway Administration,address block and salutation
+4YGPPC6TOYJ622V2ZIXXRBJFMB45BBM6,Federal Aviation Administration,address block and salutation
+4ZBUTZWNUEY57SYIFW3PDIFL7CGJLWCI,The President,address block and salutation
+4ZGRBKB6KOQCBJCHY5CV7MYLK2P5SBR4,World Wide Web Consortium,"salutation (""Dear World Wide Web Consortium Tracking Protection Working Group"")"
+4ZIT5BQVROIUU3JPW455WFCUESO3OOOD,Department of State,address block and salutation
+4ZRMC4Q2TXBLJVZDK6HWD7JW3BTJEXKU,Department of Labor,address block and salutation
+4ZRSRWMCRWYLHUCQZR4HGONEADQKNNX2,Delta Air Lines,address block and salutation
+4ZTCYH7SRI5C4PHO2SEPIN7NR2DB2BEB,Department of Energy,address block and salutation
+524PYMJ4ML6QXWCOMGXOUC3BFK3VGFOR,Jack Kingston and Frank D. Lucas,address block and salutation
+52CPBAH4XDSVJO74ETESZW4HVTDFXYHL,Fred Upton and Henry A. Waxman,address block and salutation
+52CTWMBTLOWNZADVCR32CGCPDHA5SAU2,John L. Mica,"salutation (""Dear Mr. Chairman""); As recipient"
+52IGAMSZNUUB4CE7V6SXZRP5SWQ5DSGK,Customs and Border Protection,address block and salutation
+52LM3KHTUJORTI7QWDME4YW2HGM4TE6L,Harry Reid,salutation and address block
+52ZQT67JZ35ELMJRQMPKBE3Q3IY4U3WX,Department of Energy,salutation
+536V7HOR7YTEIL4ZSMYOMCEFJJJRXSEL,Federal Insurance Office,salutation
+53KQQTGKZ4QTZHR4K3FXWLKJSKRWNFPB,The Speaker of the House,salutation ('Dear Mr. Speaker')
+53O2IJEVZE7AZOCTVJMKEW6XGF2UBB26,Department of Health and Human Services,salutation
+53XLX6LCGWII6ZUL6WQNHP3DV5GZMCUG,The New York Times,salutation and address block
+5423Y3HDB22AS5P2U4ZLHTUDUZVKXLTF,Governor of Florida,salutation and address block
+546KTSKVZ4BCNE2LJ2FGOZKFJP3PRQIG,Harry Reid and Mitch McConnell,address block and salutation
+54AZM2NKNC6TDU5LNU74OORRSBGZJ7SG,Environmental Protection Agency,salutation
+54RBJSFDLGLDCUBLE6INMSKATRKZ2BS2,Department of Veterans Affairs,salutation
+54TSY7YL5NAGRL3S4B32MZGKB3CDJLB7,Kay Bailey Hutchison,salutation
+554PK3QYH6JOMWHLTCM7DVZ6CKJZA5IH,Centers for Medicare and Medicaid Services,salutation
+55GJMXBJMVDD3WGGHN7UGD3IN6RUWSG3,Department of Veterans Affairs,salutation
+55IA5DLK2XGZB3PTEMWCNFO4ZO27GZEC,United States Postal Service,salutation and address block
+566SOKKARBNBTGTYL7DJ57VGUYGJDJDP,John A. Boehner,salutation
+56CT47ZOQUNBIDNWBUHICFMVKJ2RQ2PA,"Department of Agriculture, Department of Health and Human Services and Federal Trade Commission",salutation and address block
+56TDBBIISY5TNTET2F2VH2PGSJ23GNES,Department of State,salutation and address block
+56YLYCJXK4CYFWXBZPHE6DDYC2VV2F4P,Securities and Exchange Commission,salutation and address block
+57B7ZG3CINFBKANCPAOXX35G6Z3TQQYG,Food and Nutrition Service,salutation and address block
+57FCGEJ3TNDHQ4EGFE2RLGNISRHWDBPI,Federal Emergency Management Agency,salutation and address block
+57JHFKCSH4JO2VPNVD4SPVF4I3XQTX3U,The President,salutation
+57KCRUPPMOKFJALIBIC5K2VPEKAVZRBO,Harry Reid and Mitch McConnell,salutation
+5AAC2ZS7BTLDDBNMOAGLFNIBINZHF7RR,Department of State and Office of the US Trade Representative,salutation and address block
+5AATSP5PMNREO54MYU35CGVRSDLHEOE7,Department of the Treasury,address block
+5AL3G5AHWTIFFBQ7ECLGXUOS3YA2MHUH,The President,salutation and address block
+5AYKFMSN4IBNBQU7QOQXTZ33VW42RXBF,Bernard Sanders,salutation
+5B5JLVBN3EFYMBDCD2FJIJK47D2S37NP,Department of State,salutation
+5BERVBRMRBUKLTEN4N3R63VZZQJZJM4P,Michael K. Simpson,salutation and address block
+5BS4W3FCL4XS7F43BNDY7CSIDO23GZ2C,Social Security Administration,salutation and address block
+5BSRATGRBL7UR7L4BHQCXCEVSX2HW54S,Metropolitan Washington Airports Authority,salutation and address block
+5BWI52CS3KQL7L5AZLFAYDHYGHYG6JRQ,Ballard Spahr,salutation and address block
+5C46T4F6AJWVCBSTHC2DKEVOBEQT4WM3,The President and Department of State,salutation and address block
+5CCVX253GG3VWA3TBNY6WXQ3BJKTQXHJ,Commodity Futures Trading Commission,salutation and address block
+5DNX7CTQG5OYVSEA6B45WGSPC7BM2H6D,Governor of New York,salutation
+5E6W4ZCXYCFY2EDJLTP6TFVH6KKS7T4B,The President,salutation and address block
+5EQN7TKEDHTRTQTMH2LPNEBBBEQSC3R2,Jeff Miller,salutation and address block
+5FKLWDYDCFS2ZXAF2AYACEJMF3WUB54J,The President and Federal Emergency Management Agency,salutation and address block
+5G7QGOKPIPIBJXZ5K6TF2DUAG46PLFIA,Federal Communications Commission,salutation and address block
+5GFTUDAAA7QZ4GNPAOJDKDWLZ7UDDTBO,Department of the Air Force,salutation and address block
+5GVC3Y6YDCEHVMXPB7Z2LEDH6BLVPBQ7,Federal Trade Commission,salutation and address block
+5HIGZKBHVBG5DL6RNZF6YJZ2RXMYYE2K,Immigration and Customs Enforcement,salutation and address block
+5I52BLG4TH2ORWWVVPH6TMBGGJOFIGAY,The President,salutation and address block
+5IBI2OQPKABIFVZSO46V3FPK3K3BE2EU,Department of Health and Human Services,salutation and address block
+5IOMYIOGR23ITR6PHM7CKVUCPD457SR4,Department of Health and Human Services,salutation and address block
+5JCRYMT7VJXWWI4XVJFQ6LSH5WN5GM24,Department of Transportation,salutation and address block
+5JFXATJRMQBRDI2H7JCR6SVVV6E6KNHR,Federal Energy Regulatory Commission,salutation and address block
+5JTPFE44F2CDS2CDV5WZSEOU37YLSEEO,Department of Defense,salutation and address block
+5K4KZAN64ZLOMG7OQ4ZAS4YUDHBYSX3A,Department of Veterans Affairs,salutation and address block
+5KAMOUZDYCONUK7FMJEHQ34XZZTCOFFW,Department of the Army,address block
+5KHDOO4DMLKBITKB4JTVLSBWXENEZH6N,Internal Revenue Service,address block
+5KIXL7EYTRWV6M4WJ7T6CRFDH5JAY4GQ,Chris Van Hollen and Bruce L. Braley,salutation
+5KSPAPUTVA2TXPNY27BIS6TIOCIK5QMU,Department of Justice,address block
+5KWQTV3PR3RT4YNZUISL3RKNHEZZCAFU,Department of Veterans Affairs,address block
+5L2CYM7CAQSGYAVUVX5GH4XSMKO7PL5N,Bank of America,address block
+5LDGBTCLTG7NQ5OSJWKEDL2QUXH6AZYX,Jeff Flake,address block
+5LPCAIHF5T5SHHN4X62LSW6CUG3GTJJJ,Radio Free Asia,address block
+5LUQ4KAQNW6UIGDGKW5WMBQANR6DEIBF,"John A. Boehner, Eric Cantor, Nancy Pelosi and Steny H. Hoyer",address block
+5M2XY74G7SKQSBCJ7LU4QJ6TH6POCR3W,Eric Cantor,address block
+5MBSW5J5ZRD4SVTCQ4EFRX72DSMZQLX6,Federal Housing Finance Agency,address block
+5MN7KH2Q77F46WQC5ZJXWUAJ2C4PZSL6,Paul A. Gosar,salutation
+5MVXUV3IZ4JL62CXP6NYOD4V635KTQSN,John Kline and John A. Boehner,address block
+5MYETMBWHVCKEOWFEGO7N6AN2LIZN4IP,Army Corps of Engineers,salutation
+5N4GCZWSBMHOWBLDHPF3A5CT6MNTYQM5,"Howard P. ""Buck"" McKeon and Adam Smith",address block
+5NUUU4HRGLYJ6OYOWROD5COWSQOSTCT6,Forest Service,salutation
+5NWE7DJSFNBBWKR7WQEB7FVJ5BMUMBQD,Charles F. Bass,salutation
+5O5K3AIKWUTWPJJKBVB3TWTV6DWHYO72,The President,address block
+5OPP4JFID2553ZAPR5OU3OU63XZKOZNP,"Daniel K. Inouye, Thad Cochran, Barbara A. Mikulski and Kay Bailey Hutchison",address block
+5OUMJCWRZQV53A6B7HD3OQPYDIMJKXRZ,The President,address block
+5OX7236PNLWMIBBVL3JZ3E2NNDEI2ARH,United States Postal Service,salutation
+5PGXRU5SDO2VYDAXQCIKDMQMKUWUSSIZ,The President,address block
+5PRM6DCE2VYTBWLK25TQGQAKWMVYVM7B,Todd Rokita,salutation
+5PVGNOJKIAEAJASOBASNKR7PNUQARCLB,"Daniel K. Inouye, Tom Harkin, Thad Cochran and Richard C. Shelby",address block
+5Q22PY6ND2CKLXO4AW72FD63JFSSAXOO,Department of Defense,address block
+5Q2PQVCW6GYQPFRUHGJ4AT6DHRJF2ZLU,Federal Emergency Management Agency,address block
+5QFG632NHXMKTLNNVJMLNHL5H7T34ZQY,Immigration and Customs Enforcement,address block
+5QLP5HVQMIXJXICANMB4SYP5AZIMBEYO,Quadriga Art,address block
+5R2PAAMDAMAXRTSUZ3HLCVEGVQBL4IAN,John Kline and George Miller,address block
+5RGQY7AAGXSUVIEGAWQRNTTFRBKZOZY5,"John L. Mica, John D. Rockefeller, IV, Nick J. Rahall II and Kay Bailey Hutchison",address block
+5ROPULAW5LPZUC7RCJHWOWQJULA6KLZQ,Department of Transportation and Federal Highway Administration,address block
+5S7NZMXMDQALTAP62WKHTAR3VVACST3W,Peter Welch,salutation
+5SARMCD2XYEKALD5IT2DJP7EPJSS5BDB,The President,address block
+5SEEBZZYNNZAHHGUIYB6A2WUEGHK463K,Tim Huelskamp,salutation
+5SK2SWVGK3F5Z3QCNTZKGC5T4ZLIOFHT,Department of Homeland Security Office of Inspector General,address block
+5SOA5AZAIJELCXEHPGGWJ63LXDGNGGNZ,Maria Cantwell,salutation
+5SW3HJUNPQST4JMKCO7RKRRM64EG2ACP,Department of Veterans Affairs,address block
+5T3V6NN6OHNRARMVLKOMQHWJJUFC7PKA,Supreme Court of the United States,address block
+5THKQC7CJ3F26FUWCUEPIMFDJJMTHQC3,Department of Health and Human Services,address block
+5ULYNLZRML4KUXWFWE4LEWNVARXLKJOM,Department of Justice,address block
+5VBR6YOX6XA5IUHKNXM4Z4AN53ZHTGIR,Department of Energy,address block
+5VCHLDT7PPDVPOMTTOLATWFK5ZAZ2OLA,Frank D. Lucas and Collin C. Peterson,address block
+5VKS55VA4CW2D47WYL2OQZEY4YZEF3LG,Wisconsin Legislature,address block
+5VKXGBWFJL2WQZERNIVUCRDFOEITVVTD,Department of Transportation,address block
+5VNZY2JE4XN3INZUANDABXG56FTSNF35,Office of Management and Budget,address block
+5VPKHXZ6BSCC4OQWWPTL6VOBSWPX6VOW,Internal Revenue Service,address block
+5VVHTVARAPUDIJKDPJICABLAFXR66MZA,Michael K. Simpson and James P. Moran,address block
+5WFONWEN3P4M33PI4XKOWV7EVXOCO7ME,Centers for Medicare and Medicaid Services,address block
 US7L35J2CZHMQH5OFTPAKGLQLSOD65SD,Department of Veterans Affairs,address block / salutation
 USKXXSC3MZ7WGQ4MKCE26YP5SELXMOLG,Doug Collins,address block / salutation
 USRDZQYSTZOOU3ECZL7FPGQP7ZT54ASS,Ohio Environmental Protection Agency,address block / salutation
@@ -67308,7 +67893,6 @@ QDO4XJ4S7AZKYFIWZKBC5UKA2WQVB6DE,Department of the Interior,address block
 QDWAETT23CFVGDSL36EHLPW2RJBGFM2A,Department of Homeland Security,address block
 QEVRNVSUBYUHWQ7C5YKQ53ZKRRSW4BWY,Department of Veterans Affairs,address block
 QFA6CRW46XG5IPD2TULW53LY6MHEGCKQ,Federal Election Commission,address block
-QFNOQVTFSIHXK4Y2T5KNJ34HGZM5BAUR,Department of Veterans Affairs,address block
 QFPASEW7EP6N4MKGLXXBDTBRZPSDI2MI,Tom Harkin,address block
 QFX3Z473545XMTAKN3Z43LAH6MJWTDLH,Department of Justice,address block
 QFYIVKOLFMBDTVR3BIAXFK7JQE5XXSZ7,International Longshore and Warehouse Union,address block
