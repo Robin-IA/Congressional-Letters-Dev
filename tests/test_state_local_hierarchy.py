@@ -25,7 +25,7 @@ TOP = "State and local government"
 # What may sit directly under the top: bodies of no one state, the territories
 # (not yet arranged; see #1421), and two terms that are two places at once.
 NOT_ONE_STATE = {
-    "National Governors Association", "State attorneys general", "Public facilities",
+    "National Governors Association", "Western Governors Association", "State attorneys general", "Public facilities",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
     "State SNAP Agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
     "Governor of Guam", "Governor of the U.S. Virgin Islands", "Governor of Puerto Rico",
