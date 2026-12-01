@@ -2341,7 +2341,6 @@ U-embassy-of-the-people-s-republic-of-china,Embassy of the People's Republic of 
 O-tennessee-valley-authority,Tennessee Valley Authority,organization,recipient,candidate,letters,,40,a recipient as the file names give it; not reviewed
 O-treasury-inspector-general-for-tax-administration,Treasury Inspector General for Tax Administration,organization,recipient,candidate,letters,,39,a recipient as the file names give it; not reviewed
 O-world-health-organization,World Health Organization,organization,recipient,candidate,letters,,38,a recipient as the file names give it; not reviewed
-O-administrative-office-of-the-united-states-courts,Administrative Office of the United States Courts,organization,recipient,candidate,letters,,37,a recipient as the file names give it; not reviewed
 O-senate-committee-on-energy-and-natural-resources,Senate Committee on Energy and Natural Resources,organization,body,preferred,reviewed,,222,a recipient as the file names give it; not reviewed
 O-bureau-of-ocean-energy-management,Bureau of Ocean Energy Management,organization,recipient,candidate,letters,,37,a recipient as the file names give it; not reviewed
 O-national-economic-council,National Economic Council,organization,recipient,candidate,letters,,36,a recipient as the file names give it; not reviewed
@@ -2373,7 +2372,6 @@ U-barbara-boxer-and-james-m-inhofe,Barbara Boxer and James M. Inhofe,unclassifie
 O-federal-retirement-thrift-investment-board,Federal Retirement Thrift Investment Board,organization,recipient,candidate,letters,,17,a recipient as the file names give it; not reviewed
 O-defense-base-closure-and-realignment-commission,Defense Base Closure and Realignment Commission,organization,recipient,candidate,letters,,16,a recipient as the file names give it; not reviewed
 O-virginia-department-of-housing-and-community-development,Virginia Department of Housing and Community Development,organization,recipient,candidate,letters,,16,a recipient as the file names give it; not reviewed
-O-national-governors-association,National Governors Association,organization,recipient,candidate,letters,,15,a recipient as the file names give it; not reviewed
 O-national-institute-of-standards-and-technology,National Institute of Standards and Technology,organization,recipient,candidate,letters,,15,a recipient as the file names give it; not reviewed
 O-ohio-secretary-of-state,Ohio Secretary of State,organization,recipient,candidate,letters,,15,a recipient as the file names give it; not reviewed
 U-mcdonald-s,McDonald's,organization,body,preferred,reviewed,,28,a recipient as the file names give it; not reviewed
@@ -2398,7 +2396,6 @@ U-congress-members,Congress Members,unclassified,recipient,candidate,letters,,9,
 O-office-of-management-and-budget-and-department-of-health-and,Office of Management and Budget and Department of Health and Human Services,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-federal-insurance-office,Federal Insurance Office,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-united-states-transportation-command,United States Transportation Command,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
-O-national-geospatial-intelligence-agency,National Geospatial-Intelligence Agency,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-house-democratic-caucus,House Democratic Caucus,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-united-states-agency-for-global-media,United States Agency for Global Media,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
 O-california-employment-development-department,California Employment Development Department,organization,recipient,candidate,letters,,8,a recipient as the file names give it; not reviewed
@@ -2407,7 +2404,6 @@ O-united-states-central-command,United States Central Command,organization,recip
 O-national-institute-on-drug-abuse,National Institute on Drug Abuse,organization,recipient,candidate,letters,,7,a recipient as the file names give it; not reviewed
 O-united-states-trustee-program,United States Trustee Program,organization,recipient,candidate,letters,,7,a recipient as the file names give it; not reviewed
 U-michael-bloomberg,Michael Bloomberg,unclassified,recipient,candidate,letters,,6,a recipient as the file names give it; not reviewed
-O-house-committee-on-science-space-and-technology,"House Committee on Science, Space, and Technology",organization,recipient,candidate,letters,,6,a recipient as the file names give it; not reviewed
 O-kansas-city-va-medical-center,Kansas City VA Medical Center,organization,recipient,candidate,letters,,6,a recipient as the file names give it; not reviewed
 O-va-st-louis-health-care-system,VA St. Louis Health Care System,organization,recipient,candidate,letters,,6,a recipient as the file names give it; not reviewed
 U-ohio-attorney-general,Ohio Attorney General,unclassified,recipient,candidate,letters,,6,a recipient as the file names give it; not reviewed
@@ -2469,7 +2465,6 @@ O-united-states-forces-afghanistan,United States Forces-Afghanistan,organization
 O-covid-19-health-equity-task-force,COVID-19 Health Equity Task Force,organization,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
 U-acting-pardon-attorney-sargent-burns,Acting Pardon Attorney Sargent-Burns,unclassified,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
 U-and-james-p-mcgovern,and James P. McGovern,unclassified,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
-P-governor-of-oregon,Governor of Oregon,person,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
 O-unicef,UNICEF,organization,abbreviation,candidate,letters,,3,a recipient as the file names give it; not reviewed
 U-usfws-cottonwood-rule,Usfws Cottonwood Rule,unclassified,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
 O-maryland-department-of-housing-and-community-development,Maryland Department of Housing and Community Development,organization,recipient,candidate,letters,,3,a recipient as the file names give it; not reviewed
@@ -2580,12 +2575,14 @@ O-governor-of-ohio,Governor of Ohio,organization,body,preferred,reviewed,,98,
 O-governor-of-new-jersey,Governor of New Jersey,organization,body,preferred,reviewed,,106,
 P-omar-al-bashir,Omar al-Bashir,person,person,preferred,reviewed,,10,
 O-smithsonian-institution,Smithsonian Institution,organization,body,preferred,reviewed,,56,
+O-administrative-office-of-the-united-states-courts,Administrative Office of the United States Courts,organization,body,preferred,reviewed,,95,
 O-house-permanent-select-committee-on-intelligence,House Permanent Select Committee on Intelligence,organization,body,preferred,reviewed,,148,
 P-kamala-harris,Kamala Harris,person,person,preferred,reviewed,,3,
 P-richard-myers,Richard Myers,person,person,preferred,reviewed,,1,
 O-united-states-capitol-police,United States Capitol Police,organization,body,preferred,reviewed,,84,
 O-miami-international-airport,Miami International Airport,organization,body,preferred,reviewed,,12,
 P-benjamin-netanyahu,Benjamin Netanyahu,person,person,preferred,reviewed,,2,
+O-governor-of-oregon,Governor of Oregon,office,body,preferred,reviewed,,8,
 O-santa-monica-airport,Santa Monica Airport,organization,body,preferred,reviewed,,23,
 O-library-of-congress,Library of Congress,organization,body,preferred,reviewed,,49,
 O-corporation-for-public-broadcasting,Corporation for Public Broadcasting,organization,body,preferred,reviewed,,28,
@@ -2701,6 +2698,7 @@ O-financial-industry-regulatory-authority,Financial Industry Regulatory Authorit
 O-international-boundary-and-water-commission,International Boundary and Water Commission,organization,body,preferred,reviewed,,58,
 O-east-carolina-university-police-department,East Carolina University Police Department,organization,body,preferred,reviewed,,2,
 O-house-committee-on-small-business,House Committee on Small Business,organization,body,preferred,reviewed,,65,
+O-house-committee-on-science-space-and-technology,"House Committee on Science, Space, and Technology",office,body,preferred,reviewed,,6,
 O-metro-regional-transit-authority-ohio,METRO Regional Transit Authority (Ohio),organization,body,preferred,reviewed,,1,
 O-mayor-of-san-marcos-texas,Mayor of San Marcos (Texas),organization,body,preferred,reviewed,,1,
 O-new-york-state-department-of-environmental-conservation,New York State Department of Environmental Conservation,organization,body,preferred,reviewed,,38,
@@ -3158,6 +3156,8 @@ O-joint-review-panel-for-the-deep-geologic-repository,Joint Review Panel for the
 O-virginia-attorney-general,Virginia Attorney General,office,body,preferred,reviewed,,11,
 O-public-company-accounting-oversight-board,Public Company Accounting Oversight Board,organization,body,preferred,reviewed,,21,
 O-office-of-national-drug-control-policy,Office of National Drug Control Policy,organization,body,preferred,reviewed,,174,
+O-national-geospatial-intelligence-agency,National Geospatial-Intelligence Agency,organization,body,preferred,reviewed,,24,
+O-national-governors-association,National Governors Association,organization,body,preferred,reviewed,,64,
 O-united-states-commission-on-civil-rights,United States Commission on Civil Rights,organization,body,preferred,reviewed,,38,
 O-ncaa,NCAA,organization,body,preferred,reviewed,,35,
 O-office-of-science-and-technology-policy,Office of Science and Technology Policy,organization,body,preferred,reviewed,,101,
@@ -10279,14 +10279,12 @@ C-justice-and-civil-rights,Justice and civil rights,category,group,preferred,loc
 C-security-and-foreign-affairs,Security and foreign affairs,category,group,preferred,local,,0,
 C-technology-and-infrastructure,Technology and infrastructure,category,group,preferred,local,,0,
 C-federal-agencies,Federal agencies,category,group,preferred,local,,0,
-C-national-geospatial-intelligence-agency,National Geospatial-Intelligence Agency,category,group,preferred,local,,0,
 C-independent-agencies-and-commissions,Independent agencies and commissions,category,group,preferred,local,,0,
 C-inspectors-general,Inspectors general,category,group,preferred,local,,0,
 C-government-corporations,Government corporations,category,group,preferred,local,,0,
 C-companies,Companies,category,group,preferred,local,,0,
 C-associations-and-other-organizations,Associations and other organizations,category,group,preferred,local,,0,
 C-international-organizations,International organizations,category,group,preferred,local,,0,
-C-national-governors-association,National Governors Association,category,group,preferred,local,,0,
 C-foreign-leaders,Foreign leaders,category,group,preferred,local,,0,
 C-military-officers,Military officers,category,group,preferred,local,,0,
 C-international-officials,International officials,category,group,preferred,local,,0,
@@ -10364,7 +10362,6 @@ C-state-of-ohio,State of Ohio,category,group,preferred,local,,0,
 C-ohio-state-officials,Ohio state officials,category,group,preferred,local,,0,
 C-state-of-oregon,State of Oregon,category,group,preferred,local,,0,
 C-oregon-state-officials,Oregon state officials,category,group,preferred,local,,0,
-C-governor-of-oregon,Governor of Oregon,category,group,preferred,local,,0,
 C-state-of-pennsylvania,State of Pennsylvania,category,group,preferred,local,,0,
 C-pennsylvania-state-officials,Pennsylvania state officials,category,group,preferred,local,,0,
 C-tennessee-state-officials,Tennessee state officials,category,group,preferred,local,,0,
@@ -10892,7 +10889,6 @@ C-congressional-internet-caucus,Congressional Internet Caucus,category,group,pre
 C-job-corps,Job Corps,category,group,preferred,local,,0,
 C-president-of-the-palestinian-authority,President of the Palestinian Authority,category,group,preferred,local,,0,
 C-department-of-state-office-of-inspector-general,Department of State Office of Inspector General,category,group,preferred,local,,0,
-C-administrative-office-of-the-united-states-courts,Administrative Office of the United States Courts,category,group,preferred,local,,0,
 C-united-states-central-command,United States Central Command,category,group,preferred,local,,0,
 C-embassy-of-the-democratic-republic-of-the-congo,Embassy of the Democratic Republic of the Congo,category,group,preferred,local,,0,
 C-embassy-of-nicaragua,Embassy of Nicaragua,category,group,preferred,local,,0,

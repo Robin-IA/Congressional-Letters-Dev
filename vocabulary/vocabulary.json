@@ -186225,25 +186225,6 @@
    ]
   },
   {
-   "term_id": "O-administrative-office-of-the-united-states-courts",
-   "label": "Administrative Office of the United States Courts",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 37,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "O-senate-committee-on-energy-and-natural-resources",
    "label": "Senate Committee on Energy and Natural Resources",
    "kind": "organization",
@@ -187001,25 +186982,6 @@
    ]
   },
   {
-   "term_id": "O-national-governors-association",
-   "label": "National Governors Association",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 15,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "O-national-institute-of-standards-and-technology",
    "label": "National Institute of Standards and Technology",
    "kind": "organization",
@@ -187506,25 +187468,6 @@
    ]
   },
   {
-   "term_id": "O-national-geospatial-intelligence-agency",
-   "label": "National Geospatial-Intelligence Agency",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 8,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
    "term_id": "O-house-democratic-caucus",
    "label": "House Democratic Caucus",
    "kind": "organization",
@@ -187671,25 +187614,6 @@
     {
      "relation": "broader",
      "value": "C-unfiled-recipients",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
-   "term_id": "O-house-committee-on-science-space-and-technology",
-   "label": "House Committee on Science, Space, and Technology",
-   "kind": "organization",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 6,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-organizations",
      "status": "candidate",
      "source": "rule: unreviewed"
     }
@@ -188909,25 +188833,6 @@
     {
      "relation": "broader",
      "value": "C-unfiled-recipients",
-     "status": "candidate",
-     "source": "rule: unreviewed"
-    }
-   ]
-  },
-  {
-   "term_id": "P-governor-of-oregon",
-   "label": "Governor of Oregon",
-   "kind": "person",
-   "facet": "recipient",
-   "status": "candidate",
-   "source": "letters",
-   "uri": "",
-   "letters": 3,
-   "note": "a recipient as the file names give it; not reviewed",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-unfiled-person",
      "status": "candidate",
      "source": "rule: unreviewed"
     }
@@ -194737,6 +194642,55 @@
    ]
   },
   {
+   "term_id": "O-administrative-office-of-the-united-states-courts",
+   "label": "Administrative Office of the United States Courts",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 95,
+   "note": "",
+   "relations": [
+    {
+     "relation": "recipientName",
+     "value": "Department of Justice and Administrative Office of the United States Courts",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Administrative Office of the United States Courts, United States Court of Appeals for the First Circuit, United States Court of Appeals for the Second Circuit, United States Court of Appeals for the Third Circuit, United States Court of Appeals for the Fourth Circuit, United States Court of Appeals for the Fifth Circuit, United States Court of Appeals for the Sixth Circuit, United States Court of Appeals for the Seventh Circuit, United States Court of Appeals for the Eighth Circuit, United States Court of Appeals for the Ninth Circuit, United States Court of Appeals for the Tenth Circuit, United States Court of Appeals for the Eleventh Circuit, United States Court of Appeals for the District of Columbia Circuit and United States Court of Appeals for the Federal Circuit",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Administrative Office of the United States Courts and Judicial Conference of the United States",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Judicial Conference of the United States and Administrative Office of the United States Courts",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Supreme Court of the United States and Administrative Office of the United States Courts",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-judicial-branch",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-house-permanent-select-committee-on-intelligence",
    "label": "House Permanent Select Committee on Intelligence",
    "kind": "organization",
@@ -194895,6 +194849,49 @@
      "value": "Prime Minister Netanyahu",
      "status": "preferred",
      "source": "reviewed"
+    }
+   ]
+  },
+  {
+   "term_id": "O-governor-of-oregon",
+   "label": "Governor of Oregon",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 8,
+   "note": "",
+   "relations": [
+    {
+     "relation": "recipientName",
+     "value": "Governor of Oregon, Oregon State Treasurer, President of the Oregon Senate and Speaker of the Oregon House of Representatives",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Governor of Oregon and Oregon Department of Transportation",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Governor of Oregon and Oregon Military Department",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Governor of Oregon, President of the Oregon Senate and Speaker of the Oregon House of Representatives",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-oregon-state-officials",
+     "status": "preferred",
+     "source": "local"
     }
    ]
   },
@@ -197828,6 +197825,31 @@
     {
      "relation": "altLabel",
      "value": "House Small Business Committee",
+     "status": "preferred",
+     "source": "local"
+    },
+    {
+     "relation": "broader",
+     "value": "C-house-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-house-committee-on-science-space-and-technology",
+   "label": "House Committee on Science, Space, and Technology",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 6,
+   "note": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "House Science, Space, and Technology Committee",
      "status": "preferred",
      "source": "local"
     },
@@ -208377,6 +208399,50 @@
     {
      "relation": "broader",
      "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-geospatial-intelligence-agency",
+   "label": "National Geospatial-Intelligence Agency",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 24,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-defense",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-governors-association",
+   "label": "National Governors Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 64,
+   "note": "",
+   "relations": [
+    {
+     "relation": "recipientName",
+     "value": "Department of Transportation, Army Corps of Engineers and National Governors Association",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-state-and-local-government",
      "status": "preferred",
      "source": "local"
     }
@@ -345281,25 +345347,6 @@
    ]
   },
   {
-   "term_id": "C-national-geospatial-intelligence-agency",
-   "label": "National Geospatial-Intelligence Agency",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "O-department-of-defense",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-independent-agencies-and-commissions",
    "label": "Independent agencies and commissions",
    "kind": "category",
@@ -345408,25 +345455,6 @@
     {
      "relation": "broader",
      "value": "C-foreign-and-international",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-national-governors-association",
-   "label": "National Governors Association",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-state-and-local-government",
      "status": "preferred",
      "source": "local"
     }
@@ -346890,25 +346918,6 @@
     {
      "relation": "broader",
      "value": "C-state-of-oregon",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-governor-of-oregon",
-   "label": "Governor of Oregon",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-oregon-state-officials",
      "status": "preferred",
      "source": "local"
     }
@@ -356940,25 +356949,6 @@
     {
      "relation": "broader",
      "value": "C-inspectors-general",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-administrative-office-of-the-united-states-courts",
-   "label": "Administrative Office of the United States Courts",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-judicial-branch",
      "status": "preferred",
      "source": "local"
     }
@@ -437736,6 +437726,16 @@
        "letters": 4
       },
       {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
+      },
+      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -437756,16 +437756,6 @@
        ],
        "to": 26,
        "letters": 855
-      },
-      {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -438296,16 +438286,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -449846,6 +449836,13 @@
          "letters": 44
         },
         {
+         "id": "O-house-committee-on-science-space-and-technology",
+         "label": "House Committee on Science, Space, and Technology",
+         "kind": "office",
+         "tag": "House Committee on Science, Space, and Technology",
+         "letters": 6
+        },
+        {
          "id": "O-house-committee-on-small-business",
          "label": "House Committee on Small Business",
          "kind": "organization",
@@ -453563,9 +453560,15 @@
          "letters": 10
         },
         {
-         "id": "C-national-geospatial-intelligence-agency",
+         "id": "O-national-geospatial-intelligence-agency",
          "label": "National Geospatial-Intelligence Agency",
-         "kind": "category"
+         "kind": "organization",
+         "names": [
+          "National Geospatial-Intelligence Agency"
+         ],
+         "tag": "National Geospatial-Intelligence Agency",
+         "filed": true,
+         "letters": 24
         },
         {
          "id": "C-national-reconnaissance-office",
@@ -464011,9 +464014,20 @@
      ]
     },
     {
-     "id": "C-administrative-office-of-the-united-states-courts",
+     "id": "O-administrative-office-of-the-united-states-courts",
      "label": "Administrative Office of the United States Courts",
-     "kind": "category"
+     "kind": "organization",
+     "names": [
+      "Administrative Office of the United States Courts",
+      "Administrative Office of the United States Courts and Judicial Conference of the United States",
+      "Administrative Office of the United States Courts, United States Court of Appeals for the First Circuit, United States Court of Appeals for the Second Circuit, United States Court of Appeals for the Third Circuit, United States Court of Appeals for the Fourth Circuit, United States Court of Appeals for the Fifth Circuit, United States Court of Appeals for the Sixth Circuit, United States Court of Appeals for the Seventh Circuit, United States Court of Appeals for the Eighth Circuit, United States Court of Appeals for the Ninth Circuit, United States Court of Appeals for the Tenth Circuit, United States Court of Appeals for the Eleventh Circuit, United States Court of Appeals for the District of Columbia Circuit and United States Court of Appeals for the Federal Circuit",
+      "Department of Justice and Administrative Office of the United States Courts",
+      "Judicial Conference of the United States and Administrative Office of the United States Courts",
+      "Supreme Court of the United States and Administrative Office of the United States Courts"
+     ],
+     "tag": "Administrative Office of the United States Courts",
+     "filed": true,
+     "letters": 95
     },
     {
      "id": "T-courts",
@@ -464614,9 +464628,16 @@
      "kind": "category"
     },
     {
-     "id": "C-national-governors-association",
+     "id": "O-national-governors-association",
      "label": "National Governors Association",
-     "kind": "category"
+     "kind": "organization",
+     "names": [
+      "Department of Transportation, Army Corps of Engineers and National Governors Association",
+      "National Governors Association"
+     ],
+     "tag": "National Governors Association",
+     "filed": true,
+     "letters": 64
     },
     {
      "id": "O-president-of-the-senate-of-puerto-rico",
@@ -482640,9 +482661,10 @@
        "kind": "category",
        "children": [
         {
-         "id": "C-governor-of-oregon",
+         "id": "O-governor-of-oregon",
          "label": "Governor of Oregon",
-         "kind": "category"
+         "kind": "office",
+         "letters": 8
         },
         {
          "id": "O-oregon-secretary-of-state",
@@ -527250,17 +527272,6 @@
        "letters": 4
       },
       {
-       "id": "O-citgo",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo-2",
        "label": "Citgo",
        "kind": "organization",
@@ -527270,6 +527281,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-citgo",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-city-of-barnesville-municipal-telephone",
@@ -529285,11 +529307,6 @@
        "letters": 3
       },
       {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -529299,6 +529316,11 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
       },
       {
        "id": "O-dow-corning",
@@ -530547,17 +530569,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -530567,6 +530578,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -532977,17 +532999,6 @@
        "letters": 110
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 6
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -532997,6 +533008,17 @@
        "tag": "Genesis HealthCare",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 6
       },
       {
        "id": "O-genesis-toys",
@@ -539240,17 +539262,6 @@
        "letters": 17
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 72
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -539260,6 +539271,17 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 29
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 72
       },
       {
        "id": "O-the-new-yorker",
@@ -555820,17 +555842,6 @@
        "letters": 5
       },
       {
-       "id": "O-freedom-from-religion-foundation",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-freedom-from-religion-foundation-2",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -555840,6 +555851,17 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-freedom-from-religion-foundation",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -570652,16 +570674,6 @@
        "letters": 24
       },
       {
-       "id": "O-administrative-office-of-the-united-states-courts",
-       "label": "Administrative Office of the United States Courts",
-       "kind": "organization",
-       "names": [
-        "Administrative Office of the United States Courts"
-       ],
-       "status": "candidate",
-       "letters": 37
-      },
-      {
        "id": "O-advisory-council-on-historic-preservation",
        "label": "Advisory Council on Historic Preservation",
        "kind": "organization",
@@ -571124,16 +571136,6 @@
        "letters": 45
       },
       {
-       "id": "O-house-committee-on-science-space-and-technology",
-       "label": "House Committee on Science, Space, and Technology",
-       "kind": "organization",
-       "names": [
-        "House Committee on Science, Space, and Technology"
-       ],
-       "status": "candidate",
-       "letters": 6
-      },
-      {
        "id": "O-house-democratic-caucus",
        "label": "House Democratic Caucus",
        "kind": "organization",
@@ -571292,26 +571294,6 @@
        ],
        "status": "candidate",
        "letters": 36
-      },
-      {
-       "id": "O-national-geospatial-intelligence-agency",
-       "label": "National Geospatial-Intelligence Agency",
-       "kind": "organization",
-       "names": [
-        "National Geospatial-Intelligence Agency"
-       ],
-       "status": "candidate",
-       "letters": 8
-      },
-      {
-       "id": "O-national-governors-association",
-       "label": "National Governors Association",
-       "kind": "organization",
-       "names": [
-        "National Governors Association"
-       ],
-       "status": "candidate",
-       "letters": 15
       },
       {
        "id": "O-national-institute-of-allergy-and-infectious-diseases",
@@ -571770,16 +571752,6 @@
        ],
        "status": "candidate",
        "letters": 1
-      },
-      {
-       "id": "P-governor-of-oregon",
-       "label": "Governor of Oregon",
-       "kind": "person",
-       "names": [
-        "Governor of Oregon"
-       ],
-       "status": "candidate",
-       "letters": 3
       },
       {
        "id": "P-mayor-of-minneapolis",
