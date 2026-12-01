@@ -15,6 +15,19 @@ opens from the Wayback Machine.
 templates, tests, decisions and issues live here; the sites are built from it
 and published by script. Nothing published is edited by hand.
 
+## What the site is built on
+
+The published site itself is static HTML, CSS and vanilla JavaScript — no
+framework, no bundler, no server. One `app.js` reads static JSON (`index.json`
+plus one file per member) and renders every view from it; the CSS is inline in
+the page. Full-text search is [Pagefind](https://pagefind.app/)'s pre-generated
+static index, loaded client-side. GitHub Pages serves the whole thing as files.
+
+The build pipeline that produces those files is Python (harvesting, parsing,
+classification, rendering, publishing — see `build/`), plus a small Node step
+to generate the Pagefind search index and a Swift helper for on-device OCR.
+None of that ships to the browser; see "Building and publishing" below.
+
 ## Where it is published
 
 The same build is published to two accounts, every time:
