@@ -25,12 +25,14 @@ TOP = "State and local government"
 # What may sit directly under the top: bodies of no one state, the territories
 # (not yet arranged; see #1421), and two terms that are two places at once.
 NOT_ONE_STATE = {
-    "National Governors Association", "State attorneys general", "Public facilities",
+    "National Governors Association", "Western Governors Association", "State attorneys general", "Public facilities",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
+    "Interstate Mining Compact Commission",
     "State SNAP Agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
     "Governor of Guam", "Governor of the U.S. Virgin Islands", "Governor of Puerto Rico",
     "Puerto Rico Institute of Statistics", "Puerto Rico Department of Correction and Rehabilitation",
     "President of the Senate of Puerto Rico", "Speaker of the House of Representatives of Puerto Rico",
+    "Puerto Rico Department of Health",
     # Letters from Oregon and from Maine; Ohio and Washington. One term each,
     # so it cannot go under one state until it is split (#1421).
     "City of Portland", "Adams County Board of Commissioners",
