@@ -1050,8 +1050,8 @@ function fullTextPanel(query) {
     const res = await pf.search(query);
     const total = res.results.length;
     status.textContent = total
-      ? `${num(total)} letters contain “${query}”. About two thirds of letters have readable text; scans are read by OCR.`
-      : `No letter’s text contains “${query}”. About two thirds of letters have readable text.`;
+      ? `${num(total)} letters contain “${query}”.`
+      : `No letter’s text contains “${query}”.`;
     let next = 0;
     const more = el('button', { class: 'more', type: 'button' });
     const page = async () => {
