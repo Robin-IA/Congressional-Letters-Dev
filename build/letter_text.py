@@ -29,6 +29,7 @@ Run directly for counts:  python build/letter_text.py
 from __future__ import annotations
 
 import csv
+import functools
 import json
 import re
 import sys
@@ -168,6 +169,7 @@ def related() -> list[tuple[str, str, str]]:
 REVIEWS = ROOT / "vocabulary" / "reviews.csv"
 
 
+@functools.lru_cache(maxsize=None)
 def organizations_to_file_under() -> set[str]:
     """The reviewed organizations a letter can carry as a topic by hand.
 
@@ -196,6 +198,7 @@ def organizations_to_file_under() -> set[str]:
     return out
 
 
+@functools.lru_cache(maxsize=None)
 def members_to_file_under() -> set[str]:
     """A sitting member of Congress, named as the letter's own subject.
 
