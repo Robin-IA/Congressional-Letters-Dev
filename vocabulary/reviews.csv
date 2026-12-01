@@ -6609,6 +6609,7 @@ Credit Suisse,1,merge,Credit Suisse,,organization,Banking industry,"a recipient 
 Investment Company Institute,1,merge,Investment Company Institute,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Organization for International Investment,1,merge,Organization for International Investment,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Governor of West Virginia,1,merge,Governor of West Virginia,,office,West Virginia state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Governor of North Carolina,1,merge,Governor of North Carolina,,office,North Carolina state officials,"referenced by officeholder/joint rows (McCrory, Cooper, Easley) but never itself filed as an office; bare-category collision fixed the same way as other states (#1502 merge)",accepted
 Darin LaHood and Raja Krishnamoorthi,1,joint,L000585;K000391,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Embassy of Jordan,1,merge,Embassy of Jordan,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 California State Assembly Communications and Conveyance Committee,1,merge,California State Assembly Communications and Conveyance Committee,,organization,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -19288,6 +19289,544 @@ United States Mission to the Organisation for Economic Co-operation and Developm
 City of Tempe,1,merge,City of Tempe,,organization,Arizona local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Oregon Coast Community College,1,merge,Oregon Coast Community College,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Municipal Authority of Westmoreland County,1,merge,Municipal Authority of Westmoreland County,,organization,Pennsylvania local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Institute of Child Health and Human Development,1,merge,National Institute of Child Health and Human Development,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Institutes of Health and National Institute of Child Health and Human Development,1,joint,National Institutes of Health;National Institute of Child Health and Human Development,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Zogenix Inc.,1,merge,Zogenix Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rio Grande Water Conservation District,1,merge,Rio Grande Water Conservation District,,organization,Colorado local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Fish and Wildlife Service, Bureau of Land Management, Forest Service, National Park Service and Bureau of Reclamation",1,joint,Fish and Wildlife Service;Bureau of Land Management;Forest Service;National Park Service;Bureau of Reclamation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Friends of Cedar Mesa,1,merge,Friends of Cedar Mesa,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Motorcyclist Association,1,merge,American Motorcyclist Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Corporación del Proyecto ENLACE del Caño Martín Peña,1,merge,Corporación del Proyecto ENLACE del Caño Martín Peña,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+AK Steel Corporation,1,merge,AK Steel Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minnesota Department of Commerce,1,merge,Minnesota Department of Commerce,,organization,Minnesota state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minneapolis VA Health Care System,1,merge,Minneapolis VA Health Care System,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jack Reed and Lisa Murkowski,1,joint,R000122;M001153,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Embassy of Brazil,1,merge,Embassy of Brazil,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bi-State Development Agency,1,merge,Bi-State Development Agency,,organization,Missouri local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Miami-Dade Aviation Department,1,merge,Miami-Dade Aviation Department,,organization,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Texas Department of Insurance,1,merge,Texas Department of Insurance,,organization,Texas state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Cutler Naval Air Station,1,merge,Cutler Naval Air Station,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+State Troopers Fraternal Association of New Jersey,1,merge,State Troopers Fraternal Association of New Jersey,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Network for Manufacturing Innovation,1,merge,National Network for Manufacturing Innovation,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Research Council,1,merge,National Research Council,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Parker Hannifin,1,merge,Parker Hannifin,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Center for Ecological Analysis and Synthesis,1,merge,National Center for Ecological Analysis and Synthesis,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ingalls Shipbuilding,1,merge,Ingalls Shipbuilding,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government of Qatar,1,merge,Government of Qatar,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Student Veterans of America,1,merge,Student Veterans of America,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Peterson Institute for International Economics,1,merge,Peterson Institute for International Economics,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Poseidon Resources,1,merge,Poseidon Resources,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ozark Rivers Heritage Foundation,1,merge,Ozark Rivers Heritage Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Bankruptcy Conference,1,merge,National Bankruptcy Conference,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bill Shuster and Nick J. Rahall II,1,joint,S001154;R000011,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Information Technology and Innovation Foundation,1,merge,Information Technology and Innovation Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Randy Hultgren and Derek Kilmer,1,joint,H001059;K000381,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Office of the Under Secretary of Defense (Comptroller),1,merge,Office of the Under Secretary of Defense (Comptroller),,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Office of the Under Secretary of Defense (Comptroller) and Department of Defense Office of Inspector General,1,joint,Office of the Under Secretary of Defense (Comptroller);Department of Defense Office of Inspector General,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Public Investors Arbitration Bar Association,1,merge,Public Investors Arbitration Bar Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Secretary-General of the United Nations,1,merge,Secretary-General of the United Nations,,office,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Community Development Administrator, City of Fargo",1,merge,"Community Development Administrator, City of Fargo",,office,North Dakota local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+North Dakota State University,1,merge,North Dakota State University,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Secretary of the Air Force,1,merge,Secretary of the Air Force,,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Columbus Metropolitan Housing Authority,1,merge,Columbus Metropolitan Housing Authority,,organization,Ohio local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Patrick J. Leahy and Lindsey Graham,1,joint,L000174;G000359,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+UNCF,1,merge,UNCF,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+The Education Trust,1,merge,The Education Trust,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Frank R. Wolf and Chaka Fattah,1,joint,W000672;F000043,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Small Business Coalition for Affordable Healthcare,1,merge,Small Business Coalition for Affordable Healthcare,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of the Navy and Chief of Naval Operations,1,joint,Department of the Navy;Chief of Naval Operations,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+New York State Energy Research and Development Authority,1,merge,New York State Energy Research and Development Authority,,organization,New York state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Colorado Oil and Gas Conservation Commission,1,merge,Colorado Oil and Gas Conservation Commission,,organization,Colorado agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jeff Miller and Michael H. Michaud,1,joint,M001144;M001149,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Justice and National Oceanic and Atmospheric Administration,1,joint,Department of Justice;National Oceanic and Atmospheric Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Surgeon General and Environmental Protection Agency,1,joint,Surgeon General;Environmental Protection Agency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Governor of Iowa,17,merge,Governor of Iowa,,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Governor of Montana,9,merge,Governor of Montana,,organization,Montana state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Jack Kingston, Nita M. Lowey and Rosa L. DeLauro",1,joint,R000395;K000220;L000480;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Ron Kind and Thomas E. Petri,1,joint,K000188;P000265,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Fuze Beverage, LLC",1,merge,"Fuze Beverage, LLC",,organization,Companies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Debbie Stabenow and Thad Cochran,1,joint,S000770;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Bill Shuster and Nick J. Rahall II,1,joint,S001154;R000011,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+South Texans' Property Rights Association,1,merge,South Texans' Property Rights Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"James B. Renacci, Kurt Schrader, Lynn Jenkins and Jim Costa",1,joint,R000586;S001180;J000290;C001059,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"John K. Delaney, John C. Carney Jr. and James A. Himes",1,joint,D000620;C001083;H001047,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Richard J. Durbin and Thad Cochran,1,joint,D000563;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+The Trevor Project,1,merge,The Trevor Project,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Office of the United States Trade Representative,1,merge,Office of the United States Trade Representative,,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+HIV Medicine Association,1,merge,HIV Medicine Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Barbara Boxer, Tom Coburn and Lois Capps",1,joint,B000711;C000560;C001036,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Advanced Lightweight Materials Manufacturing Innovation Institute,1,merge,Advanced Lightweight Materials Manufacturing Innovation Institute,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Barbara Boxer and Tom Coburn,1,joint,B000711;C000560,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Veterans Integrated Service Network 18,1,merge,Veterans Integrated Service Network 18,,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Association of Community Colleges,1,merge,American Association of Community Colleges,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Association of State Colleges and Universities,1,merge,American Association of State Colleges and Universities,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of Ecuador,1,merge,President of Ecuador,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jack Kingston and Rosa L. DeLauro,1,joint,K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Computer Sciences Corporation,1,merge,Computer Sciences Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Enroll America,1,merge,Enroll America,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Strengthen Social Security Coalition,1,merge,Strengthen Social Security Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Tim Johnson and Jeff Merkley,1,joint,J000177;M001176,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Transportation and Department of Housing and Urban Development,1,joint,Department of Transportation;Department of Housing and Urban Development,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Grand Forks Housing Authority,1,merge,Grand Forks Housing Authority,,organization,North Dakota local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Department of State, Department of the Treasury and Department of Commerce",1,joint,Department of State;Department of the Treasury;Department of Commerce,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Food and Drug Administration, National Oceanic and Atmospheric Administration and Office of the US Trade Representative",1,joint,Food and Drug Administration;National Oceanic and Atmospheric Administration;Office of the US Trade Representative,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Demos,1,merge,Demos,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+New Balance Athletic Shoe Inc.,1,merge,New Balance Athletic Shoe Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National ICE Council,1,merge,National ICE Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Army Corps of Engineers and Fish and Wildlife Service,1,joint,Army Corps of Engineers;Fish and Wildlife Service,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Organized Village of Saxman IRA Council,1,merge,Organized Village of Saxman IRA Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Council on Environmental Quality and Office of Science and Technology Policy,1,joint,Council on Environmental Quality;Office of Science and Technology Policy,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Prime Minister of the Bahamas,1,merge,Prime Minister of the Bahamas,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pete Olson and Robert E. Latta,1,joint,O000168;L000566,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Red Bull North America,1,merge,Red Bull North America,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Air Force Sergeants Association,1,merge,Air Force Sergeants Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"The Chamber (Reno, Sparks, and Northern Nevada)",1,merge,"The Chamber (Reno, Sparks, and Northern Nevada)",,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Woodring Regional Airport,1,merge,Woodring Regional Airport,,organization,Oklahoma local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Vance Air Force Base,1,merge,Vance Air Force Base,,organization,Department of the Air Force,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cameron LNG,1,merge,Cameron LNG,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Aircraft Owners and Pilots Association,1,merge,Aircraft Owners and Pilots Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Regional Airline Association,1,merge,Regional Airline Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Association of Airport Executives,1,merge,American Association of Airport Executives,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Airports Council International - North America,1,merge,Airports Council International - North America,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+UI LABS,1,merge,UI LABS,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Clark County Sheriff's Department,1,merge,Clark County Sheriff's Department,,office,Nevada local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government of El Salvador,1,merge,Government of El Salvador,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government of Honduras,1,merge,Government of Honduras,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Justice and Federal Deposit Insurance Corporation,1,joint,Department of Justice;Federal Deposit Insurance Corporation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Maryland State Police,1,merge,Maryland State Police,,organization,Maryland state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Constellation Energy,1,merge,Constellation Energy,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Intercontinental Exchange,1,merge,Intercontinental Exchange,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Missing In America Project,1,merge,Missing In America Project,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rolling Thunder,1,merge,Rolling Thunder,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Coalition for Homeless Veterans,1,merge,National Coalition for Homeless Veterans,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Funeral Directors Association,1,merge,National Funeral Directors Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Edward Hines, Jr. VA Medical Center",1,merge,"Edward Hines, Jr. VA Medical Center",,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Argentine Jewish Mutual Association (AMIA),1,merge,Argentine Jewish Mutual Association (AMIA),,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Economic Research Associates,1,merge,National Economic Research Associates,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minnesota Student Legislative Coalition,1,merge,Minnesota Student Legislative Coalition,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+African Union,1,merge,African Union,,organization,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Al-Qaida,1,merge,Al-Qaida,,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Oklahoma State Department of Education,1,merge,Oklahoma State Department of Education,,organization,Oklahoma state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Budget Conference Committee,1,merge,Budget Conference Committee,,organization,Joint committees,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Algonquin Gas Transmission,1,merge,Algonquin Gas Transmission,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+White River Junction VA Medical Center,1,merge,White River Junction VA Medical Center,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Muslim Brotherhood,1,merge,Muslim Brotherhood,,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government of Australia,1,merge,Government of Australia,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of California, California Natural Resources Agency, Department of Commerce, Environmental Protection Agency and Department of the Interior",1,joint,Governor of California;California Natural Resources Agency;Department of Commerce;Environmental Protection Agency;Department of the Interior,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Government of Afghanistan,1,merge,Government of Afghanistan,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ocean Grove Camp Meeting Association,1,merge,Ocean Grove Camp Meeting Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Outer Banks Lighthouse Society,1,merge,Outer Banks Lighthouse Society,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bureau of Western Hemisphere Affairs,1,merge,Bureau of Western Hemisphere Affairs,,office,Department of State,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Jon Tester and John Barrasso,1,joint,T000464;B001261,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Dave Camp and Sander M. Levin,1,joint,C000071;L000263,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Greater East End Management District,1,merge,Greater East End Management District,,organization,Texas local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mary L. Landrieu and Mazie K. Hirono,1,joint,L000550;H001042,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Clif Bar & Co,1,merge,Clif Bar & Co,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Stewart-Haas Racing,1,merge,Stewart-Haas Racing,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Burlington Northern Santa Fe,1,merge,Burlington Northern Santa Fe,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Connecticut Department of Veterans Affairs,1,merge,Connecticut Department of Veterans Affairs,,organization,Connecticut state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Tennessee Walking Horse National Celebration,1,merge,Tennessee Walking Horse National Celebration,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Performance Show Horse Association,1,merge,Performance Show Horse Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Coalition for Producer Education,1,merge,National Coalition for Producer Education,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+John Shimkus and Paul Tonko,1,joint,S000364;T000469,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Freedom Group,1,merge,Freedom Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Nita M. Lowey, Jack Kingston and Rosa L. DeLauro",1,joint,R000395;L000480;K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Shuanghui International Holdings Limited,1,merge,Shuanghui International Holdings Limited,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+McInnis Cement,1,merge,McInnis Cement,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Carolina Panthers,1,merge,Carolina Panthers,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Federation of State High School Associations,1,merge,National Federation of State High School Associations,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Third Way,1,merge,Third Way,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Gila County Board of Supervisors,1,merge,Gila County Board of Supervisors,,office,Arizona local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Henry A. Waxman and Sheldon Whitehouse,1,joint,W000215;W000802,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"SeaWorld Entertainment, Inc.",1,merge,"SeaWorld Entertainment, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Washington Mills Hennepin Inc.,1,merge,Washington Mills Hennepin Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+MALDEF,1,merge,MALDEF,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+United We Dream,1,merge,United We Dream,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+NDLON,1,merge,NDLON,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Paul D. Ryan, Patty Murray, Chris Van Hollen and Jeff Sessions",1,joint,R000570;M001111;V000128;S001141,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Newark Public Schools,1,merge,Newark Public Schools,,office,New Jersey state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Advisory Policy Board,1,merge,Advisory Policy Board,,office,Federal Bureau of Investigation,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sikh Coalition,1,merge,Sikh Coalition,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of the Treasury and Centers for Medicare and Medicaid Services,1,joint,Department of the Treasury;Centers for Medicare and Medicaid Services,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Michael K. Simpson and James P. Moran,1,joint,S001148;M000933,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Lower Columbia College,1,merge,Lower Columbia College,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Adhikaar,1,merge,Adhikaar,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Asian American Legal Defense and Education Fund,1,merge,Asian American Legal Defense and Education Fund,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Asian American Bar Association of New York,1,merge,Asian American Bar Association of New York,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Asian Americans for Equality,1,merge,Asian Americans for Equality,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Asian Pacific American Labor Alliance,1,merge,Asian Pacific American Labor Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Chinese-American Planning Council,1,merge,Chinese-American Planning Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Chinese Progressive Association,1,merge,Chinese Progressive Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Coalition for Asian American Children & Families,1,merge,Coalition for Asian American Children & Families,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Greater Chinatown Community Association,1,merge,Greater Chinatown Community Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Kalusugan Coalition,1,merge,Kalusugan Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Korean Community Services of Metropolitan New York,1,merge,Korean Community Services of Metropolitan New York,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Korean American Family Service Center,1,merge,Korean American Family Service Center,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Korean Americans for Political Advancement,1,merge,Korean Americans for Political Advancement,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+MinKwon Center for Community Action,1,merge,MinKwon Center for Community Action,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+OCA-NY,1,merge,OCA-NY,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+South Asian Council for Social Services,1,merge,South Asian Council for Social Services,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+YWCA of Queens,1,merge,YWCA of Queens,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Credit.com,1,merge,Credit.com,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Peterson Institute for International Economics,1,merge,Peterson Institute for International Economics,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Acadia Corporation,1,merge,Acadia Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Mary L. Landrieu, Mark Udall, Lisa Murkowski and Rob Portman",1,joint,L000550;U000038;M001153;P000449,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Justice Office of Special Investigations,1,merge,Department of Justice Office of Special Investigations,,organization,Department of Justice,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Muscular Dystrophy Coordinating Committee,1,merge,Muscular Dystrophy Coordinating Committee,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Fred Upton, Henry A. Waxman, Joseph R. Pitts and Frank Pallone, Jr.",1,joint,U000031;W000215;P000373;P000034,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Barbara A. Mikulski, Harold Rogers, Richard C. Shelby and Nita M. Lowey",1,joint,M000702;R000395;S000320;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Bernard Sanders, Richard Burr, Jeff Miller, Michael H. Michaud and John McCain",1,joint,S000033;B001135;M001144;M001149;M000303,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+National Youth Science Foundation,1,merge,National Youth Science Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+VA Waco Regional Office,1,merge,VA Waco Regional Office,,office,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harry Reid, Mitch McConnell, Richard J. Durbin and John Cornyn",1,joint,R000146;M000355;D000563;C001056,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Alabama Power,1,merge,Alabama Power,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fish and Wildlife Service and National Oceanic and Atmospheric Administration,1,joint,Fish and Wildlife Service;National Oceanic and Atmospheric Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Utah Outdoor Business Network,1,merge,Utah Outdoor Business Network,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Southeast Louisiana Flood Protection Authority - East,1,merge,Southeast Louisiana Flood Protection Authority - East,,organization,Louisiana local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Caribbean Coral Reef Institute,1,merge,Caribbean Coral Reef Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Coral Reef Institute,1,merge,National Coral Reef Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Hawaii Coral Reef Initiative,1,merge,Hawaii Coral Reef Initiative,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Western Pacific Coral Reef Institute,1,merge,Western Pacific Coral Reef Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of the Senate (Democratic Republic of the Congo),1,merge,President of the Senate (Democratic Republic of the Congo),,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Speaker of the National Assembly (Democratic Republic of the Congo),1,merge,Speaker of the National Assembly (Democratic Republic of the Congo),,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of the Senate (Democratic Republic of the Congo) and Speaker of the National Assembly (Democratic Republic of the Congo),1,joint,President of the Senate (Democratic Republic of the Congo);Speaker of the National Assembly (Democratic Republic of the Congo),,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mary L. Landrieu and David Vitter,1,joint,L000550;V000127,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Northern Virginia Technology Council,1,merge,Northern Virginia Technology Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Marinette Marine Corporation,1,merge,Marinette Marine Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Stanley Furniture Industries, Inc.",1,merge,"Stanley Furniture Industries, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jack Reed and Lisa Murkowski,1,joint,R000122;M001153,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+The City Mission,1,merge,The City Mission,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Utah Environmental Congress,1,merge,Utah Environmental Congress,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Mental Health Counselors Association,1,merge,American Mental Health Counselors Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Connecticut",21,merge,"Governor of Connecticut",,organization,Connecticut state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Southern Utah Wilderness Alliance,1,merge,Southern Utah Wilderness Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ozinga Brothers Inc.,1,merge,Ozinga Brothers Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+All Aboard Florida,1,merge,All Aboard Florida,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+African Union,1,merge,African Union,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+All Aboard Florida,1,merge,All Aboard Florida,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Alliance to End Hunger,1,merge,Alliance to End Hunger,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bread for the World,1,merge,Bread for the World,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Zydus Pharmaceuticals USA Inc.,1,merge,Zydus Pharmaceuticals USA Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+World Medical Association,1,merge,World Medical Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Office of Emergency Services,1,merge,California Office of Emergency Services,,office,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Michael C. Burgess and Eliot L. Engel,1,joint,B001248;E000179,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Thomas R. Carper and Tom Coburn,1,joint,C000174;C000560,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Regional Greenhouse Gas Initiative,1,merge,Regional Greenhouse Gas Initiative,,organization,Independent agencies and commissions,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Southern Utah Wilderness Alliance,1,merge,Southern Utah Wilderness Alliance,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Association of School Psychologists,1,merge,National Association of School Psychologists,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+African Union,1,merge,African Union,,organization,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Promontory Group,1,merge,Promontory Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Connecticut Department of Developmental Services,1,merge,Connecticut Department of Developmental Services,,organization,Connecticut state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Providence Hood River Memorial Hospital,1,merge,Providence Hood River Memorial Hospital,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cover Oregon,1,merge,Cover Oregon,,organization,Oregon state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+New NY Bridge Community Benefits Program,1,merge,New NY Bridge Community Benefits Program,,organization,New York state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cannon Ball Elementary School,1,merge,Cannon Ball Elementary School,,organization,North Dakota local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Petroleos de Venezuela, S.A.",1,merge,"Petroleos de Venezuela, S.A.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mi Pueblo,1,merge,Mi Pueblo,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Palermo's Pizza,1,merge,Palermo's Pizza,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayors Against Illegal Guns,1,merge,Mayors Against Illegal Guns,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mark L. Pryor and Roy Blunt,1,joint,P000590;B000575,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Southern Arizona VA Health Care System,1,merge,Southern Arizona VA Health Care System,,organization,Veterans Health Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Veterans Health Administration and Southern Arizona VA Health Care System,1,joint,Veterans Health Administration;Southern Arizona VA Health Care System,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+ICE Office of the Public Advocate,1,merge,ICE Office of the Public Advocate,,office,Immigration and Customs Enforcement,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Midstream Partners LP,1,merge,American Midstream Partners LP,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Finger Lakes Veterans Advocacy Council,1,merge,Finger Lakes Veterans Advocacy Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Canandaigua VA Medical Center,1,merge,Canandaigua VA Medical Center,,organization,Veterans Health Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Eric Cantor and Steny H. Hoyer",1,joint,B000589;P000197;C001046;H000874,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Barbara A. Mikulski, Harold Rogers, Richard C. Shelby and Nita M. Lowey",1,joint,M000702;R000395;S000320;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Friends of Eagle Island,1,merge,Friends of Eagle Island,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Utah Rivers Council,1,merge,Utah Rivers Council,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Marine Corps League,1,merge,Marine Corps League,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cianbro Companies,1,merge,Cianbro Companies,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Rockstar, Inc.",1,merge,"Rockstar, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pan Am Railways,1,merge,Pan Am Railways,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Sea-3, Inc.",1,merge,"Sea-3, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Calvary Hospital,1,merge,Calvary Hospital,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rasmuson Foundation,1,merge,Rasmuson Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Office of the National Coordinator for Health Information Technology and Centers for Medicare and Medicaid Services,1,joint,Office of the National Coordinator for Health Information Technology;Centers for Medicare and Medicaid Services,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+NERA Economic Consulting,1,merge,NERA Economic Consulting,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Alaska VA Healthcare System,1,merge,Alaska VA Healthcare System,,office,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Forest Service and Bureau of Land Management,1,joint,Forest Service;Bureau of Land Management,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Executive Office of the President and Environmental Protection Agency,1,joint,Executive Office of the President;Environmental Protection Agency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+National Register of Historic Places and National Historic Landmarks Program,1,merge,National Register of Historic Places and National Historic Landmarks Program,,office,National Park Service,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rosoboronexport,1,merge,Rosoboronexport,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Federal Emergency Management Agency, Customs and Border Protection and Immigration and Customs Enforcement",1,joint,Federal Emergency Management Agency;Customs and Border Protection;Immigration and Customs Enforcement,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mashantucket Pequot Tribal Nation,1,merge,Mashantucket Pequot Tribal Nation,,organization,Native Americans,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mohegan Tribe of Indians of Connecticut,1,merge,Mohegan Tribe of Indians of Connecticut,,organization,Native Americans,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Stark Area Regional Transit Authority,1,merge,Stark Area Regional Transit Authority,,organization,Ohio local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ron Wyden and Orrin G. Hatch,1,joint,W000779;H000338,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Patrick J. Leahy and Lindsey Graham,1,joint,L000174;G000359,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Living Essentials,1,merge,Living Essentials,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government Accountability Office and Department of Health and Human Services Office of Inspector General,1,joint,Government Accountability Office;Department of Health and Human Services Office of Inspector General,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Reno Department of Veterans Affairs Regional Office,1,merge,Reno Department of Veterans Affairs Regional Office,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Homeland Security and Department of Transportation,1,joint,Department of Homeland Security;Department of Transportation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Israeli Consulate in Philadelphia,1,merge,Israeli Consulate in Philadelphia,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Branson Airport,1,merge,Branson Airport,,organization,Missouri agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Joe Garcia and Rodney Davis,1,joint,G000573;D000619,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of the Navy and Chief of Naval Operations,1,joint,Department of the Navy;Chief of Naval Operations,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Alaska State Archives,1,merge,Alaska State Archives,,organization,Alaska agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Alaska Railroad Corporation,1,merge,Alaska Railroad Corporation,,organization,Alaska agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jeff Denham and Corrine Brown,1,joint,D000612;B000911,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Executive Office of the President",784,merge,"Executive Office of the President",,organization,Federal agencies,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Bureau of Indian Affairs",27,merge,"Bureau of Indian Affairs",,organization,Department of the Interior,"the recipient label as the files already name it; already reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Florida East Coast Industries,1,merge,Florida East Coast Industries,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Richard Hudson and Robert Pittenger,1,joint,H001067;P000606,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Raul Ruiz and Thomas J. Rooney,1,joint,R000599;R000583,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Environmental Protection Agency and Department of Labor,1,joint,Environmental Protection Agency;Department of Labor,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+California Senate Committee on Public Safety,1,merge,California Senate Committee on Public Safety,,organization,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Assembly Committee on Public Safety,1,merge,California Assembly Committee on Public Safety,,organization,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Senate Committee on Public Safety and California Assembly Committee on Public Safety,1,joint,California Senate Committee on Public Safety;California Assembly Committee on Public Safety,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Jack Kingston and Rosa L. DeLauro,1,joint,K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Organic Trade Association,1,merge,Organic Trade Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Harry Reid and Ron Wyden,1,joint,R000146;W000779,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mark L. Pryor and Roy Blunt,1,joint,P000590;B000575,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Harry Reid, John A. Boehner, Mitch McConnell and Nancy Pelosi",1,joint,R000146;B000589;M000355;P000197,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Harry Reid, Mitch McConnell, John A. Boehner and Nancy Pelosi",1,joint,R000146;M000355;B000589;P000197,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Public Investors Arbitration Bar Association,1,merge,Public Investors Arbitration Bar Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Med Prep Consulting, Inc.",1,merge,"Med Prep Consulting, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Yale-New Haven Hospital,1,merge,Yale-New Haven Hospital,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Harry Reid, Mitch McConnell, Nancy Pelosi, Barbara A. Mikulski, Harold Rogers, Richard C. Shelby and Nita M. Lowey",1,joint,B000589;R000146;M000355;P000197;M000702;R000395;S000320;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Speaker of the Georgia House of Representatives,1,merge,Speaker of the Georgia House of Representatives,,office,Georgia state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President Pro Tempore of the Georgia Senate,1,merge,President Pro Tempore of the Georgia Senate,,office,Georgia state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+UI LABS,1,merge,UI LABS,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Freeport-McMoRan,1,merge,Freeport-McMoRan,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Catholics for Choice,1,merge,Catholics for Choice,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Center for Reproductive Rights,1,merge,Center for Reproductive Rights,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Partnership for Women & Families,1,merge,National Partnership for Women & Families,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Population Institute,1,merge,Population Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ken Calvert and James P. Moran,1,joint,C000059;M000933,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+President of the Democratic Republic of the Congo,1,merge,President of the Democratic Republic of the Congo,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Prime Minister of the Democratic Republic of the Congo,1,merge,Prime Minister of the Democratic Republic of the Congo,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Burn Pits 360,1,merge,Burn Pits 360,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sergeant Sullivan Center,1,merge,Sergeant Sullivan Center,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Nita M. Lowey, Ken Calvert and James P. Moran",1,joint,R000395;L000480;C000059;M000933,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Jack Kingston, Nita M. Lowey and Rosa L. DeLauro",1,joint,R000395;K000220;L000480;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Defense and United States Agency for International Development,1,joint,Department of Defense;United States Agency for International Development,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Standard Chartered Bank,1,merge,Standard Chartered Bank,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Board of Airport Commissioners,1,merge,Board of Airport Commissioners,,office,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+The California State University,1,merge,The California State University,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Antimicrobial Innovation Alliance,1,merge,Antimicrobial Innovation Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Employers for Flexibility in Health Care (E-FLEX) Coalition,1,merge,Employers for Flexibility in Health Care (E-FLEX) Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Dave Camp and Sander M. Levin,1,joint,C000071;L000263,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Nevada Department of Business and Industry,1,merge,Nevada Department of Business and Industry,,organization,Nevada agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Franklin Capital Group,1,merge,Franklin Capital Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Debbie Stabenow and Thad Cochran,1,joint,S000770;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Delaware North,1,merge,Delaware North,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ileana Ros-Lehtinen and Gerald E. Connolly,1,joint,R000435;C001078,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Dave Camp and Frank D. Lucas,1,joint,C000071;L000491,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Red Bull,1,merge,Red Bull,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Council for Affordable Health Coverage,1,merge,Council for Affordable Health Coverage,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Coalition on Health Care,1,merge,National Coalition on Health Care,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Compass Healthcare Advisors,1,merge,Compass Healthcare Advisors,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Corporate Health Care Coalition,1,merge,Corporate Health Care Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Midwest Business Group on Health,1,merge,Midwest Business Group on Health,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+ThedaCare Center for Healthcare Value,1,merge,ThedaCare Center for Healthcare Value,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wisconsin Collaborative for Healthcare Quality,1,merge,Wisconsin Collaborative for Healthcare Quality,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wisconsin Medical Society,1,merge,Wisconsin Medical Society,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wisconsin Health Information Organization,1,merge,Wisconsin Health Information Organization,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tammy Baldwin and John Thune,1,joint,B001230;T000250,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Florida East Coast Industries,1,merge,Florida East Coast Industries,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Accenture,1,merge,Accenture,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+CGI Federal,1,merge,CGI Federal,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Warren Steel Holdings,1,merge,Warren Steel Holdings,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Turner Grain Merchandising,1,merge,Turner Grain Merchandising,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Harold Rogers and Jack Kingston,1,joint,R000395;K000220,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Coalition on the Environment and Jewish Life,1,merge,Coalition on the Environment and Jewish Life,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jewish Council for Public Affairs,1,merge,Jewish Council for Public Affairs,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Henry A. Waxman and Sheldon Whitehouse,1,joint,W000215;W000802,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Devin Nunes and Charles B. Rangel,1,joint,N000181;R000053,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Doc Hastings and Peter A. DeFazio,1,joint,H000329;D000191,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Central Intelligence Agency and Office of the Director of National Intelligence,1,joint,Central Intelligence Agency;Office of the Director of National Intelligence,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Governor of Connecticut",21,merge,"Governor of Connecticut",,organization,Connecticut state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Alliance for Retired Americans,1,merge,Alliance for Retired Americans,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Latinos for a Secure Retirement,1,merge,Latinos for a Secure Retirement,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tonawanda Coke Corporation,1,merge,Tonawanda Coke Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Speaker of the Georgia House of Representatives and President Pro Tempore of the Georgia Senate,1,joint,Speaker of the Georgia House of Representatives;President Pro Tempore of the Georgia Senate,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Association of Farmworker Opportunity Programs,1,merge,Association of Farmworker Opportunity Programs,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of the Democratic Republic of the Congo and Prime Minister of the Democratic Republic of the Congo,1,joint,President of the Democratic Republic of the Congo;Prime Minister of the Democratic Republic of the Congo,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"MPHJ Technology Investments, LLC",1,merge,"MPHJ Technology Investments, LLC",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Mars, Incorporated",1,merge,"Mars, Incorporated",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Jon Tester,1,joint,S000033;T000464,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Bill Cassidy and Danny K. Davis,1,joint,C001075;D000096,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Prime Minister of Denmark,1,merge,Prime Minister of Denmark,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+City of Apache Junction,1,merge,City of Apache Junction,,organization,Arizona local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jeff Flake and Paul A. Gosar,1,joint,F000444;G000565,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Dave Camp and Sander M. Levin,1,joint,C000071;L000263,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Los Angeles Times,1,merge,Los Angeles Times,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+League of Rural Voters,1,merge,League of Rural Voters,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Richard J. Durbin, Thad Cochran, C. W. Bill Young and Peter J. Visclosky",1,joint,D000563;C000567;Y000031;V000108,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Frank R. Wolf and Chaka Fattah,1,joint,W000672;F000043,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Medora Grazing Association,1,merge,Medora Grazing Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Grand Junction Economic Partnership,1,merge,Grand Junction Economic Partnership,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fort Huachuca,1,merge,Fort Huachuca,,organization,Department of the Army,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Defense and Department of Agriculture,1,joint,Department of Defense;Department of Agriculture,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Puerto Rico Department of Health,1,merge,Puerto Rico Department of Health,,organization,Puerto Rico,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Puerto Rico Hospital Association,1,merge,Puerto Rico Hospital Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Centers for Disease Control and Department of Homeland Security,1,joint,Centers for Disease Control;Department of Homeland Security,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Southern Utah Wilderness Alliance,1,merge,Southern Utah Wilderness Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jack Kingston and Rosa L. DeLauro,1,joint,K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Joseph R. Pitts and Frank Pallone, Jr.",1,joint,P000373;P000034,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Joint Base Elmendorf-Richardson,1,merge,Joint Base Elmendorf-Richardson,,organization,Department of Defense,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fort Wainwright,1,merge,Fort Wainwright,,organization,Department of the Army,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Broward County Public Schools,1,merge,Broward County Public Schools,,organization,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Broward Human Trafficking Coalition,1,merge,Broward Human Trafficking Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+House Majority Leader,1,merge,House Majority Leader,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+House Majority Whip,1,merge,House Majority Whip,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"The Speaker of the House, House Majority Leader and House Majority Whip",1,joint,The Speaker of the House;House Majority Leader;House Majority Whip,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+NASA Glenn Research Center,1,merge,NASA Glenn Research Center,,organization,National Aeronautics and Space Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Naval Surface Warfare Center,1,merge,Naval Surface Warfare Center,,organization,Department of the Navy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Senate Majority Leader,1,merge,Senate Majority Leader,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Senate Majority Leader and The Speaker of the House,1,joint,Senate Majority Leader;The Speaker of the House,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+LEAD Coalition,1,merge,LEAD Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+NFL Players Association,1,merge,NFL Players Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Football League and NFL Players Association,1,joint,National Football League;NFL Players Association,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Centers for Disease Control, Department of Homeland Security and Department of Transportation",1,joint,Centers for Disease Control;Department of Homeland Security;Department of Transportation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Indiana Congressional Delegation,1,merge,Indiana Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Waco VA Regional Office,1,merge,Waco VA Regional Office,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Eric Cantor and Kevin McCarthy",1,joint,B000589;C001046;M001165,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+American Midstream,1,merge,American Midstream,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Kentucky Coal Association,1,merge,Kentucky Coal Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Consortium for Citizens with Disabilities,1,merge,Consortium for Citizens with Disabilities,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+SniperHill,1,merge,SniperHill,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Advisory Policy Board,1,merge,Advisory Policy Board,,office,Federal Bureau of Investigation,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mendocino County Board of Supervisors,1,merge,Mendocino County Board of Supervisors,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Coalition for Mental Health Recovery,1,merge,National Coalition for Mental Health Recovery,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Environmental Resources Management,1,merge,Environmental Resources Management,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+International Holocaust Remembrance Alliance,1,merge,International Holocaust Remembrance Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Independent Living Partnership,1,merge,Independent Living Partnership,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Congressional Fire Services Institute,1,merge,Congressional Fire Services Institute,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+David G. Reichert and John K. Delaney,1,joint,R000578;D000620,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Carl Levin and James M. Inhofe,1,joint,L000261;I000024,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Bill Shuster, Nick J. Rahall II, Jeff Denham and Corrine Brown",1,joint,S001154;R000011;D000612;B000911,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Barbara A. Mikulski, Richard C. Shelby, Tom Harkin and Jerry Moran",1,joint,M000702;S000320;H000206;M000934,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Republican Governors Association,1,merge,Republican Governors Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bernard Sanders and Richard Burr,1,joint,S000033;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Region 9 Economic Development District of Southwest Colorado,1,merge,Region 9 Economic Development District of Southwest Colorado,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+High Country Citizens' Alliance,1,merge,High Country Citizens' Alliance,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Scott R. Tipton and Michael F. Bennet,1,joint,T000470;B001267,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Frank D. Lucas, Collin C. Peterson, Debbie Stabenow and Thad Cochran",1,joint,L000491;P000258;S000770;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Americans for Job Security,1,merge,Americans for Job Security,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Coalition to Reduce Spending,1,merge,Coalition to Reduce Spending,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cost of Government Center,1,merge,Cost of Government Center,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Council on Citizens Against Government Waste,1,merge,Council on Citizens Against Government Waste,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of New York City and New York City Police Department,1,joint,Mayor of New York City;New York City Police Department,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Dave Camp, Sander M. Levin, Ron Wyden and Orrin G. Hatch",1,joint,C000071;L000263;W000779;H000338,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Jack Kingston and Rosa L. DeLauro,1,joint,K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+House Committee on Transportation and Infrastructure and Senate Committee on Environment and Public Works,1,joint,House Committee on Transportation and Infrastructure;Senate Committee on Environment and Public Works,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+American Alliance of Airport Police Officers,1,merge,American Alliance of Airport Police Officers,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Los Angeles Airport Peace Officers Association,1,merge,Los Angeles Airport Peace Officers Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Port Authority Police Benevolent Association Inc.,1,merge,Port Authority Police Benevolent Association Inc.,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Department of Housing and Urban Development, Federal Housing Finance Agency, Federal Reserve, Federal Deposit Insurance Corporation, Office of the Comptroller of the Currency and Securities and Exchange Commission",1,joint,Department of Housing and Urban Development;Federal Housing Finance Agency;Federal Reserve;Federal Deposit Insurance Corporation;Office of the Comptroller of the Currency;Securities and Exchange Commission,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+San Francisco Airport Community Roundtable,1,merge,San Francisco Airport Community Roundtable,,organization,California organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Louisiana Department of Veterans Affairs,1,merge,Louisiana Department of Veterans Affairs,,organization,Louisiana agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ohio Department of Health,1,merge,Ohio Department of Health,,organization,Ohio agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Santa Monica Bay Restoration Commission,1,merge,Santa Monica Bay Restoration Commission,,organization,California organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ferguson Police Department,1,merge,Ferguson Police Department,,organization,Missouri local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+John R. Carter and David E. Price,1,joint,C001051;P000523,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Homeland Security and Transportation Security Administration,1,joint,Department of Homeland Security;Transportation Security Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Paul D. Ryan, Chris Van Hollen, Patty Murray and Jeff Sessions",1,joint,R000570;V000128;M001111;S001141,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Department of Defense, Department of Homeland Security and Office of Management and Budget",1,joint,Department of Defense;Department of Homeland Security;Office of Management and Budget,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Bethlehem Steel,1,merge,Bethlehem Steel,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+University Innovation Alliance,1,merge,University Innovation Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Eastman Chemical Company,1,merge,Eastman Chemical Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Freedom Industries,1,merge,Freedom Industries,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Detroit Water and Sewerage Department,1,merge,Detroit Water and Sewerage Department,,organization,Michigan local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"James B. Renacci, Kurt Schrader, Lynn Jenkins and Jim Costa",1,joint,R000586;S001180;J000290;C001059,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Alliance for Retired Americans,1,merge,Alliance for Retired Americans,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Hispanic Council on Aging,1,merge,National Hispanic Council on Aging,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Raul Ruiz and Thomas J. Rooney,1,joint,R000599;R000583,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Harry Reid, Mitch McConnell, John A. Boehner and Nancy Pelosi",1,joint,R000146;M000355;B000589;P000197,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Startup Tucson,1,merge,Startup Tucson,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Doctors for America,1,merge,Doctors for America,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of Uganda,1,merge,President of Uganda,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Access Carroll,1,merge,Access Carroll,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Patty Murray and Jeff Sessions,1,joint,M001111;S001141,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Embassy of China,1,merge,Embassy of China,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Foster Farms,1,merge,Foster Farms,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+New Hanover Regional Medical Center,1,merge,New Hanover Regional Medical Center,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"The President, John A. Boehner and Harry Reid",1,joint,The President;B000589;R000146,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Bill Shuster, Duncan Hunter and Nick J. Rahall II",1,joint,S001154;H001048;R000011,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Jeff Miller and Michael H. Michaud,1,joint,M001144;M001149,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Freedom from Religion Foundation,1,merge,Freedom from Religion Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Navy Exchange Service Command,1,merge,Navy Exchange Service Command,,organization,Department of the Navy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Spaceport America,1,merge,Spaceport America,,organization,New Mexico agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Council of the District of Columbia,1,merge,Council of the District of Columbia,,organization,District of Columbia local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of the District of Columbia and Council of the District of Columbia,1,joint,Mayor of the District of Columbia;Council of the District of Columbia,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Delta Stewardship Council,1,merge,Delta Stewardship Council,,organization,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Teaming With Wildlife,1,merge,Teaming With Wildlife,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Asian Carp Regional Coordination Council,1,merge,Asian Carp Regional Coordination Council,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Winston-Salem VA Regional Office,1,merge,Winston-Salem VA Regional Office,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Harry Reid and John A. Boehner,1,joint,R000146;B000589,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Prescott VA Medical Center,1,merge,Prescott VA Medical Center,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Semantic Compaction Systems,1,merge,Semantic Compaction Systems,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Izembek National Wildlife Refuge,1,merge,Izembek National Wildlife Refuge,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Academy of Elder Law Attorneys,1,merge,National Academy of Elder Law Attorneys,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Harry Reid, Barbara A. Mikulski, Harold Rogers, Mitch McConnell, Nancy Pelosi, Richard C. Shelby and Nita M. Lowey",1,joint,B000589;R000146;M000702;R000395;M000355;P000197;S000320;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Muslim Brotherhood,1,merge,Muslim Brotherhood,,organization,Foreign political parties,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Public Utility Commission of Texas,1,merge,Public Utility Commission of Texas,,organization,Texas state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harry Reid, John A. Boehner and The President",1,joint,R000146;B000589;The President,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Deputy Commandant of the Marine Corps for Manpower and Reserve Affairs,1,merge,Deputy Commandant of the Marine Corps for Manpower and Reserve Affairs,,office,Department of the Navy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Southwest Key Programs,1,merge,Southwest Key Programs,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Senate Steering Committee,1,merge,Senate Steering Committee,,office,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Artspace, Inc.",1,merge,"Artspace, Inc.",,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Franklin Mountains Wilderness Coalition,1,merge,Franklin Mountains Wilderness Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Frontera Alliance,1,merge,Frontera Alliance,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"U.S. Investigations Services, Inc.",1,merge,"U.S. Investigations Services, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Advanced Manufacturing Partnership for Southern California,1,merge,Advanced Manufacturing Partnership for Southern California,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Psychological Association Practice Organization,1,merge,American Psychological Association Practice Organization,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Ron Barber, Diana DeGette, Doris O. Matsui, Grace F. Napolitano and Paul Tonko",1,joint,B001279;D000197;M001163;N000179;T000469,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Department of Health and Human Services, Department of Homeland Security, Department of the Treasury and Internal Revenue Service",1,joint,Department of Health and Human Services;Department of Homeland Security;Department of the Treasury;Internal Revenue Service,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Dave Camp and Sander M. Levin,1,joint,C000071;L000263,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Transportation Safety Board of Canada,1,merge,Transportation Safety Board of Canada,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Chellie Pingree and Michael H. Michaud,1,joint,P000597;M001149,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Jack Kingston and Rosa L. DeLauro,1,joint,K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Maria Cantwell and James E. Risch,1,joint,C000127;R000584,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Nita M. Lowey, Jack Kingston and Rosa L. DeLauro",1,joint,R000395;L000480;K000220;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Centers for Disease Control and Federal Aviation Administration,1,joint,Centers for Disease Control;Federal Aviation Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Coalition for Evidence-Based Policy,1,merge,Coalition for Evidence-Based Policy,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Todd Young and John K. Delaney,1,joint,Y000064;D000620,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Center on Juvenile and Criminal Justice,1,merge,Center on Juvenile and Criminal Justice,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Great Old Broads for Wilderness,1,merge,Great Old Broads for Wilderness,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Blue Shield of California,1,merge,Blue Shield of California,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Anthem Blue Cross California,1,merge,Anthem Blue Cross California,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Blue Shield of California and Anthem Blue Cross California,1,joint,Blue Shield of California;Anthem Blue Cross California,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Darrell Issa and Elijah E. Cummings,1,joint,I000056;C000984,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Samsung Electronics Co., Ltd.",1,merge,"Samsung Electronics Co., Ltd.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Gulf Coast Ecosystem Restoration Council,1,merge,Gulf Coast Ecosystem Restoration Council,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+26.4.26 Foundation,1,merge,26.4.26 Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Fred Upton, Henry A. Waxman, Joseph R. Pitts and Frank Pallone, Jr.",1,joint,U000031;W000215;P000373;P000034,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Carl Levin and James M. Inhofe,1,joint,L000261;I000024,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Council of the District of Columbia,1,merge,Council of the District of Columbia,,organization,District of Columbia local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of the District of Columbia and Council of the District of Columbia,1,joint,Mayor of the District of Columbia;Council of the District of Columbia,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Arizona Rock Products Association,1,merge,Arizona Rock Products Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Robert Menendez and Bob Corker,1,joint,M000639;C001071,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+University of Alaska Southeast,1,merge,University of Alaska Southeast,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Alliance to Save Energy,1,merge,Alliance to Save Energy,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Council for an Energy-Efficient Economy,1,merge,American Council for an Energy-Efficient Economy,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Homeland Security and Transportation Security Administration,1,joint,Department of Homeland Security;Transportation Security Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Puerto Rico Olympic Committee,1,merge,Puerto Rico Olympic Committee,,organization,Puerto Rico,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Bernard Sanders, Richard Burr, Jeff Miller, Michael H. Michaud and John McCain",1,joint,S000033;B001135;M001144;M001149;M000303,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+National Black Chamber of Commerce,1,merge,National Black Chamber of Commerce,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Greg Walden and Anna G. Eshoo,1,joint,W000791;E000215,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Control Arms,1,merge,Control Arms,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Connecticut",21,merge,"Governor of Connecticut",,organization,Connecticut state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+All Aboard Florida,1,merge,All Aboard Florida,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
 National Institutes of Health and Centers for Disease Control,1,joint,National Institutes of Health;Centers for Disease Control,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 House Sovereignty Caucus,1,merge,House Sovereignty Caucus,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Rob Portman, John D. Rockefeller, IV, Glenn Thompson and Tim Ryan",1,joint,P000449;R000361;T000467;R000577,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -19432,6 +19971,90 @@ Population Council,1,merge,Population Council,,organization,Nonprofits,"a recipi
 Guttmacher Institute,1,merge,Guttmacher Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Advocates for Youth,1,merge,Advocates for Youth,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Sexuality Information and Education Council of the United States,1,merge,Sexuality Information and Education Council of the United States,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Disability Rights Wisconsin,1,merge,Disability Rights Wisconsin,,organization,Wisconsin organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Civil Liberties Union of Wisconsin,1,merge,American Civil Liberties Union of Wisconsin,,organization,Wisconsin organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Lord's Resistance Army,1,merge,Lord's Resistance Army,,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"AMT, The Association For Manufacturing Technology",1,merge,"AMT, The Association For Manufacturing Technology",,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Academy of Elder Law Attorneys,1,merge,National Academy of Elder Law Attorneys,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Elder Law Foundation,1,merge,National Elder Law Foundation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bureau of Western Hemisphere Affairs,1,merge,Bureau of Western Hemisphere Affairs,,office,Department of State,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Riverside County Office of Education,1,merge,Riverside County Office of Education,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Port of Pascagoula,1,merge,Port of Pascagoula,,organization,Mississippi local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fort McDowell Yavapai Nation,1,merge,Fort McDowell Yavapai Nation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Consumer Financial Protection Bureau and Department of Labor,1,joint,Consumer Financial Protection Bureau;Department of Labor,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+President of the Democratic Republic of the Congo,1,merge,President of the Democratic Republic of the Congo,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Prime Minister of the Democratic Republic of the Congo,1,merge,Prime Minister of the Democratic Republic of the Congo,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of the Democratic Republic of the Congo and Prime Minister of the Democratic Republic of the Congo,1,joint,President of the Democratic Republic of the Congo;Prime Minister of the Democratic Republic of the Congo,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Eric Cantor and Steny H. Hoyer",1,joint,B000589;P000197;C001046;H000874,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Bill Shuster, Nick J. Rahall II, Jeff Denham and Corrine Brown",1,joint,S001154;R000011;D000612;B000911,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+President of the Rhode Island Senate,1,merge,President of the Rhode Island Senate,,office,State of Rhode Island,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of Neptune Township,1,merge,Mayor of Neptune Township,,office,New Jersey local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Lisa Murkowski, Mark Begich and Don Young",1,joint,M001153;B001265;Y000033,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Ventura County Transportation Commission,1,merge,Ventura County Transportation Commission,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Advanced Lightweight Material Manufacturing Innovation Institute,1,merge,Advanced Lightweight Material Manufacturing Innovation Institute,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Darrell Issa and Elijah E. Cummings,1,joint,I000056;C000984,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Army Surgeon General,1,merge,Army Surgeon General,,office,Department of the Army,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cape Lookout National Seashore,1,merge,Cape Lookout National Seashore,,organization,National Park Service,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Indian River County Chamber of Commerce,1,merge,Indian River County Chamber of Commerce,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Society of Transplant Surgeons,1,merge,American Society of Transplant Surgeons,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Barbara Boxer, Tom Coburn and Lois Capps",1,joint,B000711;C000560;C001036,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Educational Credit Management Corporation,1,merge,Educational Credit Management Corporation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Debbie Stabenow and Thad Cochran,1,joint,S000770;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+California Capital Financial Development Corporation,1,merge,California Capital Financial Development Corporation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ron Wyden and Orrin G. Hatch,1,joint,W000779;H000338,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"James B. Renacci, Kurt Schrader, Lynn Jenkins and Jim Costa",1,joint,R000586;S001180;J000290;C001059,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Tim Johnson and Mike Crapo,1,joint,J000177;C000880,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Michael K. Simpson, Ken Calvert, Marcy Kaptur and James P. Moran",1,joint,S001148;C000059;K000009;M000933,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Gulf of the Farallones National Marine Sanctuary,1,merge,Gulf of the Farallones National Marine Sanctuary,,organization,National Oceanic and Atmospheric Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Congressional Kidney Caucus,1,merge,Congressional Kidney Caucus,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Kentucky Chemical Demilitarization Citizens' Advisory Commission,1,merge,Kentucky Chemical Demilitarization Citizens' Advisory Commission,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Chemical Destruction Community Advisory Board,1,merge,Chemical Destruction Community Advisory Board,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Attorney General of Minnesota,1,merge,Attorney General of Minnesota,,office,Minnesota state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Legislative Commission on Minnesota Sports Facilities,1,merge,Legislative Commission on Minnesota Sports Facilities,,office,Minnesota agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minneapolis City Council,1,merge,Minneapolis City Council,,office,Minnesota local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minnesota Sports Facilities Authority,1,merge,Minnesota Sports Facilities Authority,,office,Minnesota agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Minnesota, Attorney General of Minnesota, Legislative Commission on Minnesota Sports Facilities, Mayor of Minneapolis, Minneapolis City Council and Minnesota Sports Facilities Authority",1,joint,Governor of Minnesota;Attorney General of Minnesota;Legislative Commission on Minnesota Sports Facilities;Mayor of Minneapolis;Minneapolis City Council;Minnesota Sports Facilities Authority,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Association of State and Territorial Health Officials,1,merge,Association of State and Territorial Health Officials,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Association of County and City Health Officials,1,merge,National Association of County and City Health Officials,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Trust for America's Health,1,merge,Trust for America's Health,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Phil Gingrey and Gene Green,1,joint,G000550;G000410,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Ann Kirkpatrick and Paul A. Gosar,1,joint,K000368;G000565,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Foster Farms,1,merge,Foster Farms,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Environmental Protection Agency, Department of Energy and Office of Management and Budget",1,joint,Environmental Protection Agency;Department of Energy;Office of Management and Budget,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Richard J. Durbin and Thad Cochran,1,joint,D000563;C000567,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Genuine Alaska Pollock Producers,1,merge,Genuine Alaska Pollock Producers,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+TennCare,1,merge,TennCare,,organization,Tennessee agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of Escondido,1,merge,Mayor of Escondido,,office,City of Escondido,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Office of the Federal Register,1,merge,Office of the Federal Register,,organization,National Archives and Records Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+President of the Senate of Haiti,1,merge,President of the Senate of Haiti,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Department of the Navy, Department of the Army and Department of the Air Force",1,joint,Department of the Navy;Department of the Army;Department of the Air Force,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Tony Cárdenas and Ileana Ros-Lehtinen,1,joint,C001097;R000435,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Department of Transportation, Department of Homeland Security, Department of Justice and Federal Communications Commission",1,joint,Department of Transportation;Department of Homeland Security;Department of Justice;Federal Communications Commission,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Sesame Place,1,merge,Sesame Place,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+White House Chief of Staff and Department of Justice,1,joint,White House Chief of Staff;Department of Justice,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Association for Behavioral Health and Wellness,1,merge,Association for Behavioral Health and Wellness,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Ron Barber, Diana DeGette, Doris O. Matsui, Grace F. Napolitano and Paul Tonko",1,joint,B001279;D000197;M001163;N000179;T000469,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",1,joint,B001255;F000456;C001075;M001192;S001176,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Dr Pepper Snapple Group,1,merge,Dr Pepper Snapple Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tonawanda Coke Corporation,1,merge,Tonawanda Coke Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Frances Perkins Center,1,merge,Frances Perkins Center,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Kevin McCarthy, Steny H. Hoyer, Harold Rogers, Nita M. Lowey, Rodney P. Frelinghuysen and Peter J. Visclosky",1,joint,B000589;P000197;M001165;H000874;R000395;L000480;F000372;V000108,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+U.S. Army Environmental Command,1,merge,U.S. Army Environmental Command,,office,Department of Defense,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of South Sudan,1,merge,President of South Sudan,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Northwest Virginia Regional Drug/Gang Task Force,1,merge,Northwest Virginia Regional Drug/Gang Task Force,,organization,Virginia agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Iowa Emergency Response Commission,1,merge,Iowa Emergency Response Commission,,organization,Iowa state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"The President, Harry Reid, Mitch McConnell, John A. Boehner and Nancy Pelosi",1,joint,The President;R000146;M000355;B000589;P000197,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Transportation for America,1,merge,Transportation for America,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Whatcom County Hearing Examiner,1,merge,Whatcom County Hearing Examiner,,office,Washington local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"BBC Broadcasting, Inc.",1,merge,"BBC Broadcasting, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Congressional Black Caucus Spouses,1,merge,Congressional Black Caucus Spouses,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rainier Beach United Methodist Church,1,merge,Rainier Beach United Methodist Church,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Southern Forest Heritage Museum,1,merge,Southern Forest Heritage Museum,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Connecticut",21,merge,"Governor of Connecticut",,organization,Connecticut state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Bureau of Indian Affairs",27,merge,"Bureau of Indian Affairs",,organization,Department of the Interior,"the recipient label as the files already name it; already reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Republican Governors Association",1,merge,"Republican Governors Association",,organization,National Governors Association,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Governor of Iowa",17,merge,"Governor of Iowa",,organization,Iowa state officials,"the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
 Sutter Butte Flood Control Agency,1,merge,Sutter Butte Flood Control Agency,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 URS Corporation,1,merge,URS Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Financial Stability Board,1,merge,Financial Stability Board,,organization,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -20540,3 +21163,342 @@ Columbus Regional Airport Authority,1,merge,Columbus Regional Airport Authority,
 No FEAR Coalition,1,merge,No FEAR Coalition,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 National Whistleblowers Center,1,merge,National Whistleblowers Center,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "National Weather Service",10,merge,"National Weather Service",,organization,"Federal agencies","the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Puerto Rico Planning Board,1,merge,Puerto Rico Planning Board,,organization,Puerto Rico,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Blue Ribbon Commission on America's Nuclear Future,1,merge,Blue Ribbon Commission on America's Nuclear Future,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Private Fuel Storage,1,merge,Private Fuel Storage,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Congressional Bi-Partisan Privacy Caucus,1,merge,Congressional Bi-Partisan Privacy Caucus,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Norman D. Dicks, Kay Granger and Nita M. Lowey",1,joint,R000395;D000327;G000377;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Darrell Issa and Joseph I. Lieberman,1,joint,I000056;L000304,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+John Kline and George Miller,1,joint,K000363;M000725,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Greater Chicago Food Depository,1,merge,Greater Chicago Food Depository,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sanford Police Department,1,merge,Sanford Police Department,,organization,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Jeanne Shaheen and Rob Portman,1,joint,S001181;P000449,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Darrell Issa, Elijah E. Cummings and Jason Chaffetz",1,joint,I000056;C000984;C001076,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+South Central VA Health Care Network,1,merge,South Central VA Health Care Network,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ministry of Trade of Iraq,1,merge,Ministry of Trade of Iraq,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Harold Rogers and Norman D. Dicks,1,joint,R000395;D000327,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Spencer Bachus and Scott Garrett,1,joint,B000013;G000548,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+League of Women Voters,1,merge,League of Women Voters,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Solyndra,1,merge,Solyndra,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Argonaut Ventures I,1,merge,Argonaut Ventures I,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+George Kaiser Family Foundation,1,merge,George Kaiser Family Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fred Upton and Cliff Stearns,1,joint,U000031;S000822,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Tom Harkin, Michael B. Enzi, Max Baucus and Orrin G. Hatch",1,joint,H000206;E000285;B000243;H000338,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Patty Murray and Jeb Hensarling,1,joint,M001111;H001036,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Vanderbilt University,1,merge,Vanderbilt University,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Veterans Support Organization,1,merge,Veterans Support Organization,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Stryker Corporation,1,merge,Stryker Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Integrated Management Resources Group,1,merge,Integrated Management Resources Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Colorado Association of Conservation Districts,1,merge,Colorado Association of Conservation Districts,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tim Johnson and Richard C. Shelby,1,joint,J000177;S000320,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Eric Cantor and Daniel E. Lungren",1,joint,B000589;C001046;L000517,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Lamar Smith, John Conyers, Jr., Daniel E. Lungren and Robert A. Brady",1,joint,S000583;C000714;L000517;B001227,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of Commerce and United States Patent and Trademark Office,1,joint,Department of Commerce;United States Patent and Trademark Office,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+ION Solutions,1,merge,ION Solutions,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Oncology Supply,1,merge,Oncology Supply,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Howard P. ""Buck"" McKeon and Adam Smith",1,joint,B000589;P000197;M000508;S000510,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Saxby Chambliss, Tom Coburn and Mike Crapo",1,joint,C000286;C000560;C000880,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Environmental Protection Agency and Nuclear Regulatory Commission,1,joint,Environmental Protection Agency;Nuclear Regulatory Commission,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Environmental Protection Agency and Fish and Wildlife Service,1,joint,Environmental Protection Agency;Fish and Wildlife Service,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Colorado Court of Appeals,1,merge,Colorado Court of Appeals,,office,Colorado state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Colorado Supreme Court,1,merge,Colorado Supreme Court,,office,Colorado state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Appalachian Power Company,1,merge,Appalachian Power Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Eric Cantor and Harold Rogers",1,joint,B000589;C001046;R000395,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+John L. Mica and Nick J. Rahall II,1,joint,M000689;R000011,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Patty Murray, Max Baucus, John F. Kerry, Jon Kyl, Rob Portman, Patrick J. Toomey, Jeb Hensarling, Xavier Becerra, Dave Camp, James E. Clyburn, Fred Upton and Chris Van Hollen",1,joint,M001111;B000243;K000148;K000352;P000449;T000461;H001036;B000287;C000071;C000537;U000031;V000128,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Doc Hastings, Edward J. Markey, Tom McClintock and Grace F. Napolitano",1,joint,H000329;M000133;M001177;N000179,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Fred Upton, Joseph R. Pitts, Henry A. Waxman and Frank Pallone, Jr.",1,joint,U000031;P000373;W000215;P000034,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Federal Reserve, Office of the Comptroller of the Currency, Federal Deposit Insurance Corporation, Office of Thrift Supervision and Consumer Financial Protection Bureau",1,joint,Federal Reserve;Office of the Comptroller of the Currency;Federal Deposit Insurance Corporation;Office of Thrift Supervision;Consumer Financial Protection Bureau,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Al-Qaida",1,merge,"Al-Qaida",,organization,"Foreign and international","a named party in the letter's text (Mac reading, 106th-115th)",accepted
+"Bureau of Reclamation",58,merge,"Bureau of Reclamation",,organization,"Department of the Interior","the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Bonneville Power Administration",41,merge,"Bonneville Power Administration",,organization,"Department of Energy","the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+"Office of Management and Budget, Department of the Interior and Bureau of Reclamation",1,joint,Office of Management and Budget;Department of the Interior;Bureau of Reclamation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Governor of Arizona",1,merge,"Governor of Arizona",,organization,Arizona state officials,"the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Governor of Hawaii",1,merge,"Governor of Hawaii",,organization,Hawaii state officials,"the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"National Science Foundation",55,merge,"National Science Foundation",,organization,"Federal agencies","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"United States Geological Survey",1,merge,"United States Geological Survey",,organization,"Federal agencies","the recipient label as the files already name it; reviewed many times as a target but never its own candidate row (Mac reading, 106th-115th)",accepted
+Fort Monroe Authority,1,merge,Fort Monroe Authority,,organization,Companies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tom Latham and John W. Olver,1,joint,L000111;O000085,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Office of Child Care,1,merge,Office of Child Care,,office,Administration for Children and Families,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Diaper Bank,1,merge,Diaper Bank,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mayor of Climax (Georgia),1,merge,Mayor of Climax (Georgia),,office,Georgia local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Arizona Electric Power Cooperative,1,merge,Arizona Electric Power Cooperative,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mead Products,1,merge,Mead Products,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+John A. Boehner and John L. Mica,1,joint,B000589;M000689,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mo Money Taxes,1,merge,Mo Money Taxes,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Afghanistan National Environmental Protection Agency,1,merge,Afghanistan National Environmental Protection Agency,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+U.S. Attorney for the District of Nevada,1,merge,U.S. Attorney for the District of Nevada,,office,Department of Justice,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Max Baucus, Xavier Becerra and Dave Camp",1,joint,B000243;B000287;C000071,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Barbara A. Mikulski and Kay Bailey Hutchison,1,joint,M000702;H001016,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Jeb Hensarling and David Dreier,1,joint,H001036;D000492,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Atrocities Prevention Board,1,merge,Atrocities Prevention Board,,office,Executive Office of the President,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+David S. Wyman Institute for Holocaust Studies,1,merge,David S. Wyman Institute for Holocaust Studies,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cardno Entrix,1,merge,Cardno Entrix,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Naval Medical Center Portsmouth,1,merge,Naval Medical Center Portsmouth,,office,Department of the Navy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Direct Air,1,merge,Direct Air,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Emdeon,1,merge,Emdeon,,organization,Companies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Health Care Anti-Fraud Association,1,merge,National Health Care Anti-Fraud Association,,organization,Companies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Peter J. Roskam and John C. Carney Jr.,1,joint,R000580;C001083,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mike Crapo and John F. Kerry,1,joint,C000880;K000148,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Pinellas County Sheriff's Office,1,merge,Pinellas County Sheriff's Office,,office,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wing Luke Museum of the Asian Pacific American Experience,1,merge,Wing Luke Museum of the Asian Pacific American Experience,,organization,Museums,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minnesota National Guard,1,merge,Minnesota National Guard,,organization,Minnesota state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Association of Village Council Presidents,1,merge,Association of Village Council Presidents,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Arab Banking Corporation,1,merge,Arab Banking Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Federal Reserve, Department of the Treasury and Office of the Comptroller of the Currency",1,joint,Federal Reserve;Department of the Treasury;Office of the Comptroller of the Currency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Families of Continental Flight 3407,1,merge,Families of Continental Flight 3407,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+MF Global,1,merge,MF Global,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+URL Pharma,1,merge,URL Pharma,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American College of Rheumatology,1,merge,American College of Rheumatology,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Civic Federation,1,merge,Civic Federation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Porter Novelli,1,merge,Porter Novelli,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Spencer Bachus, Barney Frank, Scott Garrett and Maxine Waters",1,joint,B000013;F000339;G000548;W000187,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Coalition for Government Procurement,1,merge,Coalition for Government Procurement,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+The Speaker of the House and House Majority Leader,1,joint,The Speaker of the House;House Majority Leader,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Save the Michaels of the World,1,merge,Save the Michaels of the World,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Richard J. Durbin and House Committee on Appropriations,1,joint,D000563;House Committee on Appropriations,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Families USA,1,merge,Families USA,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Beef Products, Inc.",1,merge,"Beef Products, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+BHP Billiton,1,merge,BHP Billiton,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Operation Free,1,merge,Operation Free,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Valassis Direct Mail,1,merge,Valassis Direct Mail,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Newspaper Association of America,1,merge,Newspaper Association of America,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National League for Democracy,1,merge,National League for Democracy,,organization,Foreign political parties,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Univision Network,1,merge,Univision Network,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+First Baptist Church of Bethlehem,1,merge,First Baptist Church of Bethlehem,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Research and Innovative Technology Administration,1,merge,Research and Innovative Technology Administration,,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Federal Transit Administration and Research and Innovative Technology Administration,1,joint,Federal Transit Administration;Research and Innovative Technology Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Brian P. Bilbray and Carolyn B. Maloney,1,joint,B000461;M000087,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Prime Minister of Ethiopia,1,merge,Prime Minister of Ethiopia,,office,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Washington Surgi-Clinic,1,merge,Washington Surgi-Clinic,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Weekly Standard,1,merge,Weekly Standard,,organization,News media,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Carrier IQ,1,merge,Carrier IQ,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Inter-American Court of Human Rights,1,merge,Inter-American Court of Human Rights,,organization,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sony Computer Entertainment America,1,merge,Sony Computer Entertainment America,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harold Rogers, Denny Rehberg, Norman D. Dicks and Rosa L. DeLauro",1,joint,R000395;R000571;D000327;D000216,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+American Wind Energy Association,1,merge,American Wind Energy Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Daniel K. Inouye, Thad Cochran, Tim Johnson and Mark Kirk",1,joint,I000025;C000567;J000177;K000360,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Pima Council on Aging,1,merge,Pima Council on Aging,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Lamar Smith and John Conyers, Jr.",1,joint,S000583;C000714,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mary L. Landrieu and Daniel Coats,1,joint,L000550;C000542,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Palmetto GBA,1,merge,Palmetto GBA,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Chick-fil-A,1,merge,Chick-fil-A,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Twentieth Century Fox Television,1,merge,Twentieth Century Fox Television,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Breitburn Energy,1,merge,Breitburn Energy,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+InfoCision Management Corporation,1,merge,InfoCision Management Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Naval Criminal Investigative Service,1,merge,Naval Criminal Investigative Service,,organization,Department of the Navy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pass the Balanced Budget Amendment,1,merge,Pass the Balanced Budget Amendment,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+House Franking Commission,1,merge,House Franking Commission,,organization,House committees,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Daniel E. Lungren and Robert A. Brady",1,joint,B000589;P000197;L000517;B001227,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+McNair Scholars Program,1,merge,McNair Scholars Program,,organization,Department of Education,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+President of the Illinois Senate,1,merge,President of the Illinois Senate,,office,Illinois state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Illinois Senate Republican Leader,1,merge,Illinois Senate Republican Leader,,office,Illinois state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Speaker of the Illinois House of Representatives,1,merge,Speaker of the Illinois House of Representatives,,office,Illinois state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Illinois House Republican Leader,1,merge,Illinois House Republican Leader,,office,Illinois state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Forest Stewardship Council,1,merge,Forest Stewardship Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sustainable Forestry Initiative,1,merge,Sustainable Forestry Initiative,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Tree Farm System,1,merge,American Tree Farm System,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tokyo Electric Power Company,1,merge,Tokyo Electric Power Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+International Swaps and Derivatives Association,1,merge,International Swaps and Derivatives Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Bloomberg L.P.,1,merge,Bloomberg L.P.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Tennis Channel,1,merge,Tennis Channel,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Human Smuggling and Trafficking Center,1,merge,Human Smuggling and Trafficking Center,,organization,Department of State,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cabeza Prieta National Wildlife Refuge,1,merge,Cabeza Prieta National Wildlife Refuge,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pakistan Citizens' Damages Compensation Fund,1,merge,Pakistan Citizens' Damages Compensation Fund,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Arizona Hospital Association,1,merge,Arizona Hospital Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Academic Pediatric Association,1,merge,Academic Pediatric Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"AIDS Alliance for Children, Youth, and Families",1,merge,"AIDS Alliance for Children, Youth, and Families",,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Pediatric Society,1,merge,American Pediatric Society,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Society of Pediatric Nephrology,1,merge,American Society of Pediatric Nephrology,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Thoracic Society,1,merge,American Thoracic Society,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Association of Medical School Pediatric Department Chairs,1,merge,Association of Medical School Pediatric Department Chairs,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Child Neurology Society,1,merge,Child Neurology Society,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Elizabeth Glaser Pediatric AIDS Foundation,1,merge,Elizabeth Glaser Pediatric AIDS Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Association of Pediatric Nurse Practitioners,1,merge,National Association of Pediatric Nurse Practitioners,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",1,merge,"North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pediatric Pharmacy Advocacy Group,1,merge,Pediatric Pharmacy Advocacy Group,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Society for Adolescent Health and Medicine,1,merge,Society for Adolescent Health and Medicine,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Society for Pediatric Research,1,merge,Society for Pediatric Research,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Mike Rogers, Anna G. Eshoo and Edward J. Markey",1,joint,R000572;E000215;M000133,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Columbia River Crossing,1,merge,Columbia River Crossing,,organization,Washington agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Candle Association,1,merge,National Candle Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wind Capital Group,1,merge,Wind Capital Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Emergency Management Agency,1,merge,California Emergency Management Agency,,organization,California agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+International Telecommunication Union,1,merge,International Telecommunication Union,,organization,International organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+John F. Kerry and Richard G. Lugar,1,joint,K000148;L000504,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Department of the Treasury and Federal Housing Finance Agency,1,joint,Department of the Treasury;Federal Housing Finance Agency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Puerto Rico College of Physicians and Surgeons,1,merge,Puerto Rico College of Physicians and Surgeons,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Enterprise Rent-A-Car,1,merge,Enterprise Rent-A-Car,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fox Entertainment,1,merge,Fox Entertainment,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+University of Louisiana at Lafayette,1,merge,University of Louisiana at Lafayette,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Justice and Commodity Futures Trading Commission,1,joint,Department of Justice;Commodity Futures Trading Commission,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Barbara Boxer, John L. Mica, James M. Inhofe and Nick J. Rahall II",1,joint,B000711;M000689;I000024;R000011,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Eric Cantor and Dave Camp",1,joint,B000589;C001046;C000071,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Central Susquehanna Builders Association,1,merge,Central Susquehanna Builders Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Howard P. ""Buck"" McKeon, Joe Wilson, Adam Smith and Susan A. Davis",1,joint,M000508;W000795;S000510;D000598,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Food and Drug Administration and Federal Communications Commission,1,joint,Food and Drug Administration;Federal Communications Commission,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Government of Bahrain,1,merge,Government of Bahrain,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Nebraska Department of Environmental Quality,1,merge,Nebraska Department of Environmental Quality,,organization,Nebraska agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+YMCA,1,merge,YMCA,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Rocky Mountain Farmers Union,1,merge,Rocky Mountain Farmers Union,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Air Education and Training Command,1,merge,Air Education and Training Command,,office,Department of the Air Force,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Barbara Boxer, Max Baucus, John D. Rockefeller, IV, Richard J. Durbin, Tim Johnson, Charles E. Schumer, Bill Nelson, Robert Menendez, James M. Inhofe, David Vitter, Richard C. Shelby, Orrin G. Hatch, Kay Bailey Hutchison and John Hoeven",1,joint,B000711;B000243;R000361;D000563;J000177;S000148;N000032;M000639;I000024;V000127;S000320;H000338;H001016;H001061,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"REM Engineering Co., Inc.",1,merge,"REM Engineering Co., Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Automatic Sync Technologies, LLC",1,merge,"Automatic Sync Technologies, LLC",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Foxconn,1,merge,Foxconn,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fair Labor Association,1,merge,Fair Labor Association,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Sunoptics,1,merge,Sunoptics,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Hilbert College,1,merge,Hilbert College,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Daemen College,1,merge,Daemen College,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Doc Hastings and John Fleming,1,joint,H000329;F000456,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Navy League,1,merge,Navy League,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Government of Nova Scotia,1,merge,Government of Nova Scotia,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pacific West Commercial Corporation,1,merge,Pacific West Commercial Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Alliance to End Homelessness,1,merge,National Alliance to End Homelessness,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Dean Heller and Richard Burr,1,joint,H001041;B001135,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Henry A. Waxman and G. K. Butterfield,1,joint,W000215;B001251,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Citizen Stamp Advisory Committee,1,merge,Citizen Stamp Advisory Committee,,office,United States Postal Service,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+St. Jude Children's Research Hospital,1,merge,St. Jude Children's Research Hospital,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Air Force Times,1,merge,Air Force Times,,organization,News media,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Directed Electronics,1,merge,Directed Electronics,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Merrill Lynch,1,merge,Merrill Lynch,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Commodity Markets Oversight Coalition,1,merge,Commodity Markets Oversight Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Governor of Arkansas,1,merge,Governor of Arkansas,,office,State of Arkansas,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Wisconsin Supreme Court,1,merge,Wisconsin Supreme Court,,office,Wisconsin state officials,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Americans for Limited Government,1,merge,Americans for Limited Government,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Democratic Institute,1,merge,National Democratic Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+International Republican Institute,1,merge,International Republican Institute,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"State of Florida",1,merge,"State of Florida",,organization,"State and local government","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Herb Kohl, Roy Blunt, Jack Kingston and Sam Farr",1,joint,K000305;B000575;K000220;F000030,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Life Science Alley,1,merge,Life Science Alley,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Houston National Cemetery,1,merge,Houston National Cemetery,,organization,National Cemetery Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+John A. Boehner and John L. Mica,1,joint,B000589;M000689,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"Patrick J. Leahy, Lindsey Graham, Kay Granger and Nita M. Lowey",1,joint,L000174;G000359;G000377;L000480,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Boston Scientific Corporation,1,merge,Boston Scientific Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"C.R. Bard, Inc.",1,merge,"C.R. Bard, Inc.",,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Eric Cantor, Kevin McCarthy, Nancy Pelosi, Steny H. Hoyer and James E. Clyburn",1,joint,B000589;C001046;M001165;P000197;H000874;C000537,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+American Association of Poison Control Centers,1,merge,American Association of Poison Control Centers,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Harry Reid, Mitch McConnell, Nancy Pelosi and John A. Boehner",1,joint,R000146;M000355;P000197;B000589,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+ING Direct,1,merge,ING Direct,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Daniel K. Inouye and Mary L. Landrieu,1,joint,I000025;L000550,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Blue Star Museums,1,merge,Blue Star Museums,,organization,National Endowment for the Arts,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Blue Star Families,1,merge,Blue Star Families,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Massachusetts State Police,1,merge,Massachusetts State Police,,organization,Massachusetts state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Center for Policy Analysis,1,merge,National Center for Policy Analysis,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Department of Labor, Department of Health and Human Services and Department of the Treasury",1,joint,Department of Labor;Department of Health and Human Services;Department of the Treasury,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+EAGLE-Net Alliance,1,merge,EAGLE-Net Alliance,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Colgan Air,1,merge,Colgan Air,,organization,Airlines,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pinnacle Airlines,1,merge,Pinnacle Airlines,,organization,Airlines,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+City of Waterville,1,merge,City of Waterville,,organization,Ohio local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Totem Ocean Trailer Express,1,merge,Totem Ocean Trailer Express,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pine Bluff Arsenal,1,merge,Pine Bluff Arsenal,,organization,Department of the Army,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Robert P. Casey, Jr. and Patrick J. Toomey",1,joint,C001070;T000461,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Sacramento Employment and Training Agency,1,merge,Sacramento Employment and Training Agency,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+New Jersey Housing and Mortgage Finance Agency,1,merge,New Jersey Housing and Mortgage Finance Agency,,organization,New Jersey state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Hardest Hit Fund,1,merge,Hardest Hit Fund,,office,Department of the Treasury,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Minnesota National Guard,1,merge,Minnesota National Guard,,organization,Minnesota state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Paul D. Ryan and Chris Van Hollen,1,joint,R000570;V000128,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Patty Murray and Jeb Hensarling,1,joint,M001111;H001036,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Tom McClintock and Grace F. Napolitano,1,joint,M001177;N000179,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Darrell Issa and Chuck Grassley,1,joint,I000056;G000386,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Barbara A. Mikulski and Kay Bailey Hutchison,1,joint,M000702;H001016,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Augusta Resource Corporation,1,merge,Augusta Resource Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Melanoma Research Alliance,1,merge,Melanoma Research Alliance,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Veterans Heritage Center,1,merge,American Veterans Heritage Center,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Passport Center,1,merge,National Passport Center,,office,Department of State,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fisker Automotive,1,merge,Fisker Automotive,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"John A. Boehner, Nancy Pelosi, Daniel E. Lungren and Robert A. Brady",1,joint,B000589;P000197;L000517;B001227,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+"John L. Mica, Thomas E. Petri, Nick J. Rahall II and Jerry F. Costello",1,joint,M000689;P000265;R000011;C000794,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Kentucky Farm Bureau Federation,1,merge,Kentucky Farm Bureau Federation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Big Blue Bus,1,merge,Big Blue Bus,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Joint POW/MIA Accounting Command,1,merge,Joint POW/MIA Accounting Command,,organization,Department of Defense,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American National Standards Institute,1,merge,American National Standards Institute,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+City of Sanford,1,merge,City of Sanford,,organization,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Westinghouse,1,merge,Westinghouse,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Daniel K. Inouye, Thad Cochran, Tom Harkin and Richard C. Shelby",1,joint,I000025;C000567;H000206;S000320,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+John L. Mica and Frank A. LoBiondo,1,joint,M000689;L000554,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Debbie Stabenow and Pat Roberts,1,joint,S000770;R000307,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Oregon National Guard,1,merge,Oregon National Guard,,organization,Oregon state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National League for Democracy,1,merge,National League for Democracy,,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Austal,1,merge,Austal,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Federal Trade Commission and Energy Information Administration,1,joint,Federal Trade Commission;Energy Information Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+CNMI Department of Public Health,1,merge,CNMI Department of Public Health,,organization,Commonwealth of the Northern Mariana Islands,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+65th Infantry Regiment,1,merge,65th Infantry Regiment,,organization,Department of the Army,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Department of Homeland Security and Department of Commerce,1,joint,Department of Homeland Security;Department of Commerce,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Campbell Soup Company,1,merge,Campbell Soup Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Recording Industry Association of America,1,merge,Recording Industry Association of America,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Ancestry.com,1,merge,Ancestry.com,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Port of Tacoma,1,merge,Port of Tacoma,,organization,Washington local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Dave Camp and Max Baucus,1,joint,C000071;B000243,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Public Lands Council,1,merge,Public Lands Council,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Montford Point Marines,1,merge,Montford Point Marines,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"David Obey, Daniel K. Inouye, Thad Cochran and Jerry Lewis",1,joint,O000007;I000025;C000567;L000274,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Mayor of Atlantic City,1,merge,Mayor of Atlantic City,,organization,New Jersey agencies and organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Mitch McConnell and Jon Kyl,1,joint,M000355;K000352,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Fund Democracy,1,merge,Fund Democracy,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Tooling and Machining Association,1,merge,National Tooling and Machining Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Alameda County Family Justice Center,1,merge,Alameda County Family Justice Center,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Village of Footville,1,merge,Village of Footville,,organization,Wisconsin local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"James Oberstar, John L. Mica, Peter A. DeFazio and John J. Duncan, Jr.",1,joint,O000006;M000689;D000191;D000533,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+White House Office for Health Reform,1,merge,White House Office for Health Reform,,office,Executive Office of the President,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Fortney Pete Stark and John Lewis,1,joint,S000810;L000287,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Southwest Ohio Regional Transit Authority,1,merge,Southwest Ohio Regional Transit Authority,,organization,Ohio local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Navistar International Corporation,1,merge,Navistar International Corporation,,organization,Auto industry,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Maine Military Authority,1,merge,Maine Military Authority,,organization,Army National Guard,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Daniel K. Inouye, Thad Cochran, Tim Johnson and Kay Bailey Hutchison",1,joint,I000025;C000567;J000177;H001016,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+Sitnasuak Native Corporation,1,merge,Sitnasuak Native Corporation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Afognak Native Corporation,1,merge,Afognak Native Corporation,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+West Los Angeles VA Medical Center,1,merge,West Los Angeles VA Medical Center,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Computing in the Core Coalition,1,merge,Computing in the Core Coalition,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Southeast Coastal Ocean Observing Regional Association,1,merge,Southeast Coastal Ocean Observing Regional Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+City of Sierra Madre,1,merge,City of Sierra Madre,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+City of Arcadia,1,merge,City of Arcadia,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+South Jersey Economic Development District,1,merge,South Jersey Economic Development District,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Danville Regional Medical Center,1,merge,Danville Regional Medical Center,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"State of Florida",1,merge,"State of Florida",,organization,"State and local government","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Minerals Management Service",1,merge,"Minerals Management Service",,organization,"Department of the Interior","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+Precision Metalforming Association,1,merge,Precision Metalforming Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Atlantic County,1,merge,Atlantic County,,organization,New Jersey local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+South Jersey Transportation Planning Organization,1,merge,South Jersey Transportation Planning Organization,,organization,New Jersey local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Western Climate Initiative,1,merge,Western Climate Initiative,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Air Combat Command,1,merge,Air Combat Command,,organization,Department of the Air Force,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+University of Nebraska-Lincoln,1,merge,University of Nebraska-Lincoln,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Knauf,1,merge,Knauf,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Commonwealth Fund,1,merge,Commonwealth Fund,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+National Crime Information Center,1,merge,National Crime Information Center,,organization,Federal Bureau of Investigation,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Blue Ribbon Commission on America's Nuclear Future,1,merge,Blue Ribbon Commission on America's Nuclear Future,,organization,Department of Energy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Center for Public Integrity,1,merge,Center for Public Integrity,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Nancy Pelosi and John Spratt,1,joint,P000197;S000749,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+YWCA Madison,1,merge,YWCA Madison,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Dane County Taskforce to Reduce Racial Disparities in the Criminal Justice System,1,merge,Dane County Taskforce to Reduce Racial Disparities in the Criminal Justice System,,organization,Wisconsin local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Allegheny Power,1,merge,Allegheny Power,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Memorial Hermann Hospital,1,merge,Memorial Hermann Hospital,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Texas Medical Center,1,merge,Texas Medical Center,,organization,Hospitals,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Christian Science Monitor,1,merge,Christian Science Monitor,,organization,News media,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+East End Helicopter Noise Stakeholders Group,1,merge,East End Helicopter Noise Stakeholders Group,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Northeast Community College,1,merge,Northeast Community College,,organization,Colleges and universities,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+American Wind Energy Association,1,merge,American Wind Energy Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Vermont Division for Historic Preservation,1,merge,Vermont Division for Historic Preservation,,organization,Vermont state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Senate Republican High Tech Task Force,1,merge,Senate Republican High Tech Task Force,,organization,Committees,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Texas Association of School Administrators,1,merge,Texas Association of School Administrators,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Pinellas County Metropolitan Planning Organization,1,merge,Pinellas County Metropolitan Planning Organization,,organization,Florida local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Next Autoworks Company,1,merge,Next Autoworks Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Amerinet,1,merge,Amerinet,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Worker Rights Consortium,1,merge,Worker Rights Consortium,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Families USA,1,merge,Families USA,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Global Network Initiative,1,merge,Global Network Initiative,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Dow Corning,1,merge,Dow Corning,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Globe Metallurgical Inc.,1,merge,Globe Metallurgical Inc.,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+A-Power Energy Generation Systems,1,merge,A-Power Energy Generation Systems,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Cielo Wind Power LP,1,merge,Cielo Wind Power LP,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+House Committee on Government Reform and Oversight,1,merge,House Committee on Government Reform and Oversight,,organization,House committees,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+"Committee on Foreign Investment in the United States",1,merge,"Committee on Foreign Investment in the United States",,organization,"Department of the Treasury","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"National Science Foundation",1,merge,"National Science Foundation",,organization,"Independent agencies and commissions","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"United States Geological Survey",1,merge,"United States Geological Survey",,organization,"Department of the Interior","the recipient label as the files already name it; a bare category/candidate-spelling term collides with the preferred ""U.S. Geological Survey"" term (Mac reading, 106th-115th)",accepted
+"Governor of Hawaii",1,merge,"Governor of Hawaii",,office,"Hawaii state officials","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Governor of Arizona",1,merge,"Governor of Arizona",,office,"Arizona state officials","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Federal Reserve System",1,merge,"Federal Reserve System",,organization,"Independent agencies and commissions","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Trust for America's Health",1,merge,"Trust for America's Health",,organization,"Nonprofits","the recipient label as the files already name it; a bare category term collides with it in the pipeline's terms.csv (Mac reading, 106th-115th)",accepted
+"Al-Qaida",1,merge,"Al-Qaida",,organization,"Foreign and international","a named party in the letter's text (Mac reading, 106th-115th)",accepted
+"Bonneville Power Administration",1,merge,"Bonneville Power Administration",,organization,"Department of Energy","the recipient label as the files already name it; a candidate-status term collides with the preferred organization term (Mac reading, 106th-115th)",accepted
+"Federal Maritime Commission",1,merge,"Federal Maritime Commission",,organization,"Independent agencies and commissions","the recipient label as the files already name it; a candidate-status term collides with the preferred organization term (Mac reading, 106th-115th)",accepted
