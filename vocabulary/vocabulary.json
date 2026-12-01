@@ -212247,6 +212247,120 @@
    ]
   },
   {
+   "term_id": "O-bonneville-power-administration",
+   "label": "Bonneville Power Administration",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 58,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-energy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-governor-of-arizona",
+   "label": "Governor of Arizona",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 78,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-arizona-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-governor-of-hawaii",
+   "label": "Governor of Hawaii",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 26,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-hawaii-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-science-foundation",
+   "label": "National Science Foundation",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 99,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-united-states-geological-survey",
+   "label": "United States Geological Survey",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 55,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-wind-capital-group",
+   "label": "Wind Capital Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 2,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-minerals-management-service",
    "label": "Minerals Management Service",
    "kind": "organization",
@@ -212279,107 +212393,6 @@
     {
      "relation": "broader",
      "value": "C-companies",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "O-national-science-foundation",
-   "label": "National Science Foundation",
-   "kind": "organization",
-   "facet": "body",
-   "status": "preferred",
-   "source": "reviewed",
-   "uri": "",
-   "letters": 99,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-federal-agencies",
-     "status": "preferred",
-     "source": "local"
-    },
-    {
-     "relation": "broader",
-     "value": "C-independent-agencies-and-commissions",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "O-united-states-geological-survey",
-   "label": "United States Geological Survey",
-   "kind": "organization",
-   "facet": "body",
-   "status": "preferred",
-   "source": "reviewed",
-   "uri": "",
-   "letters": 55,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "O-department-of-the-interior",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "O-governor-of-hawaii",
-   "label": "Governor of Hawaii",
-   "kind": "office",
-   "facet": "body",
-   "status": "preferred",
-   "source": "reviewed",
-   "uri": "",
-   "letters": 10,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-hawaii-state-officials",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "O-governor-of-arizona",
-   "label": "Governor of Arizona",
-   "kind": "office",
-   "facet": "body",
-   "status": "preferred",
-   "source": "reviewed",
-   "uri": "",
-   "letters": 30,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-arizona-state-officials",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "O-bonneville-power-administration",
-   "label": "Bonneville Power Administration",
-   "kind": "organization",
-   "facet": "body",
-   "status": "preferred",
-   "source": "reviewed",
-   "uri": "",
-   "letters": 58,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "O-department-of-energy",
      "status": "preferred",
      "source": "local"
     }
@@ -397663,6 +397676,2716 @@
    ]
   },
   {
+   "term_id": "C-puerto-rico-planning-board",
+   "label": "Puerto Rico Planning Board",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-puerto-rico",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+   "label": "Blue Ribbon Commission on America's Nuclear Future",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    },
+    {
+     "relation": "broader",
+     "value": "O-department-of-energy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-private-fuel-storage",
+   "label": "Private Fuel Storage",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-congressional-bi-partisan-privacy-caucus",
+   "label": "Congressional Bi-Partisan Privacy Caucus",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-caucuses",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-greater-chicago-food-depository",
+   "label": "Greater Chicago Food Depository",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sanford-police-department",
+   "label": "Sanford Police Department",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-south-central-va-health-care-network",
+   "label": "South Central VA Health Care Network",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-veterans-affairs",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ministry-of-trade-of-iraq",
+   "label": "Ministry of Trade of Iraq",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-league-of-women-voters",
+   "label": "League of Women Voters",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-solyndra",
+   "label": "Solyndra",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-argonaut-ventures-i",
+   "label": "Argonaut Ventures I",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-george-kaiser-family-foundation",
+   "label": "George Kaiser Family Foundation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-vanderbilt-university",
+   "label": "Vanderbilt University",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-veterans-support-organization",
+   "label": "Veterans Support Organization",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-stryker-corporation",
+   "label": "Stryker Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-integrated-management-resources-group",
+   "label": "Integrated Management Resources Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colorado-association-of-conservation-districts",
+   "label": "Colorado Association of Conservation Districts",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ion-solutions",
+   "label": "ION Solutions",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-oncology-supply",
+   "label": "Oncology Supply",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colorado-court-of-appeals",
+   "label": "Colorado Court of Appeals",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colorado-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colorado-supreme-court",
+   "label": "Colorado Supreme Court",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colorado-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-appalachian-power-company",
+   "label": "Appalachian Power Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-fort-monroe-authority",
+   "label": "Fort Monroe Authority",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-office-of-child-care",
+   "label": "Office of Child Care",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-administration-for-children-and-families",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-diaper-bank",
+   "label": "Diaper Bank",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mayor-of-climax-georgia",
+   "label": "Mayor of Climax (Georgia)",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-georgia-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arizona-electric-power-cooperative",
+   "label": "Arizona Electric Power Cooperative",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mead-products",
+   "label": "Mead Products",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mo-money-taxes",
+   "label": "Mo Money Taxes",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-afghanistan-national-environmental-protection-agency",
+   "label": "Afghanistan National Environmental Protection Agency",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-u-s-attorney-for-the-district-of-nevada",
+   "label": "U.S. Attorney for the District of Nevada",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-justice",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-atrocities-prevention-board",
+   "label": "Atrocities Prevention Board",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-executive-office-of-the-president",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-david-s-wyman-institute-for-holocaust-studies",
+   "label": "David S. Wyman Institute for Holocaust Studies",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cardno-entrix",
+   "label": "Cardno Entrix",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-naval-medical-center-portsmouth",
+   "label": "Naval Medical Center Portsmouth",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-navy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-direct-air",
+   "label": "Direct Air",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-emdeon",
+   "label": "Emdeon",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-health-care-anti-fraud-association",
+   "label": "National Health Care Anti-Fraud Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pinellas-county-sheriff-s-office",
+   "label": "Pinellas County Sheriff's Office",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-florida-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-wing-luke-museum-of-the-asian-pacific-american-experience",
+   "label": "Wing Luke Museum of the Asian Pacific American Experience",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-museums",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-minnesota-national-guard",
+   "label": "Minnesota National Guard",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-minnesota-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-association-of-village-council-presidents",
+   "label": "Association of Village Council Presidents",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arab-banking-corporation",
+   "label": "Arab Banking Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-families-of-continental-flight-3407",
+   "label": "Families of Continental Flight 3407",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mf-global",
+   "label": "MF Global",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-url-pharma",
+   "label": "URL Pharma",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-college-of-rheumatology",
+   "label": "American College of Rheumatology",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-civic-federation",
+   "label": "Civic Federation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-porter-novelli",
+   "label": "Porter Novelli",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-coalition-for-government-procurement",
+   "label": "Coalition for Government Procurement",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-save-the-michaels-of-the-world",
+   "label": "Save the Michaels of the World",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-families-usa",
+   "label": "Families USA",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-beef-products-inc",
+   "label": "Beef Products, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-bhp-billiton",
+   "label": "BHP Billiton",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-operation-free",
+   "label": "Operation Free",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-valassis-direct-mail",
+   "label": "Valassis Direct Mail",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-newspaper-association-of-america",
+   "label": "Newspaper Association of America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-league-for-democracy",
+   "label": "National League for Democracy",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-political-parties",
+     "status": "preferred",
+     "source": "local"
+    },
+    {
+     "relation": "broader",
+     "value": "C-foreign-and-international",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-univision-network",
+   "label": "Univision Network",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-first-baptist-church-of-bethlehem",
+   "label": "First Baptist Church of Bethlehem",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-research-and-innovative-technology-administration",
+   "label": "Research and Innovative Technology Administration",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-prime-minister-of-ethiopia",
+   "label": "Prime Minister of Ethiopia",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-washington-surgi-clinic",
+   "label": "Washington Surgi-Clinic",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-weekly-standard",
+   "label": "Weekly Standard",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-news-media",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-carrier-iq",
+   "label": "Carrier IQ",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-inter-american-court-of-human-rights",
+   "label": "Inter-American Court of Human Rights",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sony-computer-entertainment-america",
+   "label": "Sony Computer Entertainment America",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-wind-energy-association",
+   "label": "American Wind Energy Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pima-council-on-aging",
+   "label": "Pima Council on Aging",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-palmetto-gba",
+   "label": "Palmetto GBA",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-chick-fil-a",
+   "label": "Chick-fil-A",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-twentieth-century-fox-television",
+   "label": "Twentieth Century Fox Television",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-breitburn-energy",
+   "label": "Breitburn Energy",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-infocision-management-corporation",
+   "label": "InfoCision Management Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-naval-criminal-investigative-service",
+   "label": "Naval Criminal Investigative Service",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-navy",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pass-the-balanced-budget-amendment",
+   "label": "Pass the Balanced Budget Amendment",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-house-franking-commission",
+   "label": "House Franking Commission",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-house-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-mcnair-scholars-program",
+   "label": "McNair Scholars Program",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-education",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-president-of-the-illinois-senate",
+   "label": "President of the Illinois Senate",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-illinois-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-illinois-senate-republican-leader",
+   "label": "Illinois Senate Republican Leader",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-illinois-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-speaker-of-the-illinois-house-of-representatives",
+   "label": "Speaker of the Illinois House of Representatives",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-illinois-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-illinois-house-republican-leader",
+   "label": "Illinois House Republican Leader",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-illinois-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-forest-stewardship-council",
+   "label": "Forest Stewardship Council",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sustainable-forestry-initiative",
+   "label": "Sustainable Forestry Initiative",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-tree-farm-system",
+   "label": "American Tree Farm System",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-tokyo-electric-power-company",
+   "label": "Tokyo Electric Power Company",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-international-swaps-and-derivatives-association",
+   "label": "International Swaps and Derivatives Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-bloomberg-l-p",
+   "label": "Bloomberg L.P.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-tennis-channel",
+   "label": "Tennis Channel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-human-smuggling-and-trafficking-center",
+   "label": "Human Smuggling and Trafficking Center",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-state",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-cabeza-prieta-national-wildlife-refuge",
+   "label": "Cabeza Prieta National Wildlife Refuge",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-federal-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pakistan-citizens-damages-compensation-fund",
+   "label": "Pakistan Citizens' Damages Compensation Fund",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-arizona-hospital-association",
+   "label": "Arizona Hospital Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-academic-pediatric-association",
+   "label": "Academic Pediatric Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-aids-alliance-for-children-youth-and-families",
+   "label": "AIDS Alliance for Children, Youth, and Families",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-pediatric-society",
+   "label": "American Pediatric Society",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-society-of-pediatric-nephrology",
+   "label": "American Society of Pediatric Nephrology",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-american-thoracic-society",
+   "label": "American Thoracic Society",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-association-of-medical-school-pediatric-department-chairs",
+   "label": "Association of Medical School Pediatric Department Chairs",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-child-neurology-society",
+   "label": "Child Neurology Society",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-elizabeth-glaser-pediatric-aids-foundation",
+   "label": "Elizabeth Glaser Pediatric AIDS Foundation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-association-of-pediatric-nurse-practitioners",
+   "label": "National Association of Pediatric Nurse Practitioners",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-north-american-society-for-pediatric-gastroenterology-hepato",
+   "label": "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pediatric-pharmacy-advocacy-group",
+   "label": "Pediatric Pharmacy Advocacy Group",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-society-for-adolescent-health-and-medicine",
+   "label": "Society for Adolescent Health and Medicine",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-society-for-pediatric-research",
+   "label": "Society for Pediatric Research",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-columbia-river-crossing",
+   "label": "Columbia River Crossing",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-washington-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-candle-association",
+   "label": "National Candle Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-california-emergency-management-agency",
+   "label": "California Emergency Management Agency",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-california-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-international-telecommunication-union",
+   "label": "International Telecommunication Union",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-puerto-rico-college-of-physicians-and-surgeons",
+   "label": "Puerto Rico College of Physicians and Surgeons",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-enterprise-rent-a-car",
+   "label": "Enterprise Rent-A-Car",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-fox-entertainment",
+   "label": "Fox Entertainment",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-university-of-louisiana-at-lafayette",
+   "label": "University of Louisiana at Lafayette",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-central-susquehanna-builders-association",
+   "label": "Central Susquehanna Builders Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-government-of-bahrain",
+   "label": "Government of Bahrain",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-nebraska-department-of-environmental-quality",
+   "label": "Nebraska Department of Environmental Quality",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-nebraska-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ymca",
+   "label": "YMCA",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-rocky-mountain-farmers-union",
+   "label": "Rocky Mountain Farmers Union",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-air-education-and-training-command",
+   "label": "Air Education and Training Command",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-the-air-force",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-rem-engineering-co-inc",
+   "label": "REM Engineering Co., Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-automatic-sync-technologies-llc",
+   "label": "Automatic Sync Technologies, LLC",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-foxconn",
+   "label": "Foxconn",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-fair-labor-association",
+   "label": "Fair Labor Association",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-sunoptics",
+   "label": "Sunoptics",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-hilbert-college",
+   "label": "Hilbert College",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-daemen-college",
+   "label": "Daemen College",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-navy-league",
+   "label": "Navy League",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-government-of-nova-scotia",
+   "label": "Government of Nova Scotia",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-pacific-west-commercial-corporation",
+   "label": "Pacific West Commercial Corporation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-alliance-to-end-homelessness",
+   "label": "National Alliance to End Homelessness",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-citizen-stamp-advisory-committee",
+   "label": "Citizen Stamp Advisory Committee",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-united-states-postal-service",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-st-jude-children-s-research-hospital",
+   "label": "St. Jude Children's Research Hospital",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-air-force-times",
+   "label": "Air Force Times",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-news-media",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-directed-electronics",
+   "label": "Directed Electronics",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-merrill-lynch",
+   "label": "Merrill Lynch",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-commodity-markets-oversight-coalition",
+   "label": "Commodity Markets Oversight Coalition",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-governor-of-arkansas",
+   "label": "Governor of Arkansas",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-state-of-arkansas",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-wisconsin-supreme-court",
+   "label": "Wisconsin Supreme Court",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-wisconsin-state-officials",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-americans-for-limited-government",
+   "label": "Americans for Limited Government",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-national-democratic-institute",
+   "label": "National Democratic Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-international-republican-institute",
+   "label": "International Republican Institute",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "C-life-science-alley",
    "label": "Life Science Alley",
    "kind": "category",
@@ -398024,25 +400747,6 @@
    ]
   },
   {
-   "term_id": "C-minnesota-national-guard",
-   "label": "Minnesota National Guard",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-minnesota-state-government-agencies",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-augusta-resource-corporation",
    "label": "Augusta Resource Corporation",
    "kind": "category",
@@ -398265,25 +400969,6 @@
     {
      "relation": "broader",
      "value": "C-oregon-state-government-agencies",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-national-league-for-democracy",
-   "label": "National League for Democracy",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-foreign-and-international",
      "status": "preferred",
      "source": "local"
     }
@@ -398974,25 +401659,6 @@
    ]
   },
   {
-   "term_id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
-   "label": "Blue Ribbon Commission on America's Nuclear Future",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "O-department-of-energy",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-center-for-public-integrity",
    "label": "Center for Public Integrity",
    "kind": "category",
@@ -399164,25 +401830,6 @@
    ]
   },
   {
-   "term_id": "C-american-wind-energy-association",
-   "label": "American Wind Energy Association",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-associations-and-other-organizations",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-vermont-division-for-historic-preservation",
    "label": "Vermont Division for Historic Preservation",
    "kind": "category",
@@ -399280,25 +401927,6 @@
   {
    "term_id": "C-worker-rights-consortium",
    "label": "Worker Rights Consortium",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "T-nonprofits",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-families-usa",
-   "label": "Families USA",
    "kind": "category",
    "facet": "group",
    "status": "preferred",
@@ -407478,16 +410106,6 @@
        "kind": "member"
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -407504,6 +410122,16 @@
        ],
        "to": 21,
        "letters": 855
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -407976,16 +410604,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -409574,16 +412202,6 @@
        "letters": 68
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
-       ],
-       "to": 1,
-       "letters": 1
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -409605,6 +412223,16 @@
        ],
        "to": 71,
        "letters": 32
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger"
+       ],
+       "to": 1,
+       "letters": 1
       },
       {
        "id": "M-R000409",
@@ -417312,6 +419940,11 @@
        "letters": 24
       },
       {
+       "id": "C-congressional-bi-partisan-privacy-caucus",
+       "label": "Congressional Bi-Partisan Privacy Caucus",
+       "kind": "category"
+      },
+      {
        "id": "T-congressional-biofuels-caucus",
        "label": "Congressional Biofuels Caucus",
        "kind": "topic",
@@ -418409,6 +421042,11 @@
          "letters": 525
         },
         {
+         "id": "C-house-franking-commission",
+         "label": "House Franking Commission",
+         "kind": "category"
+        },
+        {
          "id": "O-house-permanent-select-committee-on-intelligence",
          "label": "House Permanent Select Committee on Intelligence",
          "kind": "organization",
@@ -419080,6 +421718,11 @@
        "label": "Assistant to the President for Homeland Security and Counterterrorism",
        "kind": "office",
        "letters": 2
+      },
+      {
+       "id": "C-atrocities-prevention-board",
+       "label": "Atrocities Prevention Board",
+       "kind": "category"
       },
       {
        "id": "O-commission-on-combating-drug-addiction-and-the-opioid-crisis",
@@ -419894,6 +422537,11 @@
        "kind": "category"
       },
       {
+       "id": "C-blue-ribbon-commission-on-america-s-nuclear-future",
+       "label": "Blue Ribbon Commission on America's Nuclear Future",
+       "kind": "category"
+      },
+      {
        "id": "C-broadband-opportunity-council",
        "label": "Broadband Opportunity Council",
        "kind": "category"
@@ -419911,6 +422559,11 @@
       {
        "id": "C-bureau-of-energy-resources",
        "label": "Bureau of Energy Resources",
+       "kind": "category"
+      },
+      {
+       "id": "C-cabeza-prieta-national-wildlife-refuge",
+       "label": "Cabeza Prieta National Wildlife Refuge",
        "kind": "category"
       },
       {
@@ -421213,6 +423866,11 @@
            "kind": "category"
           },
           {
+           "id": "C-air-education-and-training-command",
+           "label": "Air Education and Training Command",
+           "kind": "category"
+          },
+          {
            "id": "O-air-force-global-strike-command",
            "label": "Air Force Global Strike Command",
            "kind": "organization",
@@ -421620,6 +424278,11 @@
            "letters": 2
           },
           {
+           "id": "C-naval-criminal-investigative-service",
+           "label": "Naval Criminal Investigative Service",
+           "kind": "category"
+          },
+          {
            "id": "C-naval-district-washington",
            "label": "Naval District Washington",
            "kind": "category"
@@ -421627,6 +424290,11 @@
           {
            "id": "C-naval-hospital-beaufort",
            "label": "Naval Hospital Beaufort",
+           "kind": "category"
+          },
+          {
+           "id": "C-naval-medical-center-portsmouth",
+           "label": "Naval Medical Center Portsmouth",
            "kind": "category"
           },
           {
@@ -422201,6 +424869,11 @@
          "letters": 13
         },
         {
+         "id": "C-mcnair-scholars-program",
+         "label": "McNair Scholars Program",
+         "kind": "category"
+        },
+        {
          "id": "O-national-advisory-committee-on-institutional-quality-and-int",
          "label": "National Advisory Committee on Institutional Quality and Integrity",
          "kind": "organization",
@@ -422699,6 +425372,11 @@
          "filed": true,
          "letters": 83,
          "children": [
+          {
+           "id": "C-office-of-child-care",
+           "label": "Office of Child Care",
+           "kind": "category"
+          },
           {
            "id": "O-office-of-community-services",
            "label": "Office of Community Services",
@@ -424458,6 +427136,11 @@
          "kind": "category"
         },
         {
+         "id": "C-u-s-attorney-for-the-district-of-nevada",
+         "label": "U.S. Attorney for the District of Nevada",
+         "kind": "category"
+        },
+        {
          "id": "O-u-s-attorney-for-the-eastern-district-of-missouri",
          "label": "U.S. Attorney for the Eastern District of Missouri",
          "kind": "office",
@@ -425007,6 +427690,11 @@
         {
          "id": "C-global-criminal-justice-office",
          "label": "Global Criminal Justice Office",
+         "kind": "category"
+        },
+        {
+         "id": "C-human-smuggling-and-trafficking-center",
+         "label": "Human Smuggling and Trafficking Center",
          "kind": "category"
         },
         {
@@ -425565,17 +428253,6 @@
          "label": "U.S. Geological Survey",
          "kind": "office",
          "letters": 6
-        },
-        {
-         "id": "O-united-states-geological-survey",
-         "label": "United States Geological Survey",
-         "kind": "organization",
-         "names": [
-          "United States Geological Survey"
-         ],
-         "tag": "United States Geological Survey",
-         "filed": true,
-         "letters": 55
         },
         {
          "id": "C-united-states-park-police",
@@ -426653,6 +429330,11 @@
          "tag": "Salt Lake City VA Health Care System",
          "filed": true,
          "letters": 2
+        },
+        {
+         "id": "C-south-central-va-health-care-network",
+         "label": "South Central VA Health Care Network",
+         "kind": "category"
         },
         {
          "id": "C-south-texas-veterans-health-care-system",
@@ -427963,6 +430645,11 @@
        "kind": "category"
       },
       {
+       "id": "C-research-and-innovative-technology-administration",
+       "label": "Research and Innovative Technology Administration",
+       "kind": "category"
+      },
+      {
        "id": "C-rocky-mountain-regional-va-medical-center",
        "label": "Rocky Mountain Regional VA Medical Center",
        "kind": "category"
@@ -428131,6 +430818,17 @@
        "id": "C-united-states-fire-administration",
        "label": "United States Fire Administration",
        "kind": "category"
+      },
+      {
+       "id": "O-united-states-geological-survey",
+       "label": "United States Geological Survey",
+       "kind": "organization",
+       "names": [
+        "United States Geological Survey"
+       ],
+       "tag": "United States Geological Survey",
+       "filed": true,
+       "letters": 55
       },
       {
        "id": "O-united-states-interagency-council-on-homelessness",
@@ -429370,29 +432068,6 @@
        "letters": 6
       },
       {
-       "id": "O-national-science-foundation",
-       "label": "National Science Foundation",
-       "kind": "organization",
-       "names": [
-        "National Science Foundation"
-       ],
-       "tag": "National Science Foundation",
-       "filed": true,
-       "letters": 99,
-       "children": [
-        {
-         "id": "C-green-bank-observatory",
-         "label": "Green Bank Observatory",
-         "kind": "category"
-        },
-        {
-         "id": "C-ocean-observatories-initiative",
-         "label": "Ocean Observatories Initiative",
-         "kind": "category"
-        }
-       ]
-      },
-      {
        "id": "O-national-transportation-safety-board",
        "label": "National Transportation Safety Board",
        "kind": "organization",
@@ -429902,6 +432577,11 @@
        "filed": true,
        "letters": 1491,
        "children": [
+        {
+         "id": "C-citizen-stamp-advisory-committee",
+         "label": "Citizen Stamp Advisory Committee",
+         "kind": "category"
+        },
         {
          "id": "C-citizens-stamp-advisory-committee",
          "label": "Citizens' Stamp Advisory Committee",
@@ -432288,8 +434968,13 @@
         {
          "id": "O-governor-of-arizona",
          "label": "Governor of Arizona",
-         "kind": "office",
-         "letters": 30
+         "kind": "organization",
+         "names": [
+          "Governor of Arizona"
+         ],
+         "tag": "Governor of Arizona",
+         "filed": true,
+         "letters": 78
         },
         {
          "id": "C-speaker-of-the-arizona-house-of-representatives",
@@ -432358,6 +435043,11 @@
          ]
         }
        ]
+      },
+      {
+       "id": "C-governor-of-arkansas",
+       "label": "Governor of Arkansas",
+       "kind": "category"
       }
      ]
     },
@@ -432371,6 +435061,11 @@
        "label": "California agencies and organizations",
        "kind": "category",
        "children": [
+        {
+         "id": "C-california-emergency-management-agency",
+         "label": "California Emergency Management Agency",
+         "kind": "category"
+        },
         {
          "id": "C-california-local-government-and-agencies",
          "label": "California local government and agencies",
@@ -435793,6 +438488,11 @@
          "kind": "category"
         },
         {
+         "id": "C-colorado-court-of-appeals",
+         "label": "Colorado Court of Appeals",
+         "kind": "category"
+        },
+        {
          "id": "C-colorado-general-assembly",
          "label": "Colorado General Assembly",
          "kind": "category"
@@ -435800,6 +438500,11 @@
         {
          "id": "C-colorado-secretary-of-state",
          "label": "Colorado Secretary of State",
+         "kind": "category"
+        },
+        {
+         "id": "C-colorado-supreme-court",
+         "label": "Colorado Supreme Court",
          "kind": "category"
         },
         {
@@ -437021,6 +439726,11 @@
            "kind": "category"
           },
           {
+           "id": "C-pinellas-county-sheriff-s-office",
+           "label": "Pinellas County Sheriff's Office",
+           "kind": "category"
+          },
+          {
            "id": "C-polk-city-florida",
            "label": "Polk City, Florida",
            "kind": "category"
@@ -437064,6 +439774,11 @@
           {
            "id": "C-portmiami",
            "label": "PortMiami",
+           "kind": "category"
+          },
+          {
+           "id": "C-sanford-police-department",
+           "label": "Sanford Police Department",
            "kind": "category"
           },
           {
@@ -437899,6 +440614,11 @@
            "letters": 3
           },
           {
+           "id": "C-mayor-of-climax-georgia",
+           "label": "Mayor of Climax (Georgia)",
+           "kind": "category"
+          },
+          {
            "id": "C-metropolitan-atlanta-rapid-transit-authority",
            "label": "Metropolitan Atlanta Rapid Transit Authority",
            "kind": "category"
@@ -438400,8 +441120,13 @@
         {
          "id": "O-governor-of-hawaii",
          "label": "Governor of Hawaii",
-         "kind": "office",
-         "letters": 10
+         "kind": "organization",
+         "names": [
+          "Governor of Hawaii"
+         ],
+         "tag": "Governor of Hawaii",
+         "filed": true,
+         "letters": 26
         },
         {
          "id": "C-hawaii-attorney-general",
@@ -439174,6 +441899,26 @@
          "tag": "Illinois General Assembly",
          "filed": true,
          "letters": 8
+        },
+        {
+         "id": "C-illinois-house-republican-leader",
+         "label": "Illinois House Republican Leader",
+         "kind": "category"
+        },
+        {
+         "id": "C-illinois-senate-republican-leader",
+         "label": "Illinois Senate Republican Leader",
+         "kind": "category"
+        },
+        {
+         "id": "C-president-of-the-illinois-senate",
+         "label": "President of the Illinois Senate",
+         "kind": "category"
+        },
+        {
+         "id": "C-speaker-of-the-illinois-house-of-representatives",
+         "label": "Speaker of the Illinois House of Representatives",
+         "kind": "category"
         }
        ]
       }
@@ -443982,6 +446727,11 @@
        "label": "Nebraska agencies and organizations",
        "kind": "category",
        "children": [
+        {
+         "id": "C-nebraska-department-of-environmental-quality",
+         "label": "Nebraska Department of Environmental Quality",
+         "kind": "category"
+        },
         {
          "id": "C-nebraska-local-government-and-agencies",
          "label": "Nebraska local government and agencies",
@@ -452224,6 +454974,11 @@
        "kind": "category",
        "children": [
         {
+         "id": "C-columbia-river-crossing",
+         "label": "Columbia River Crossing",
+         "kind": "category"
+        },
+        {
          "id": "C-columbia-river-gorge-commission",
          "label": "Columbia River Gorge Commission",
          "kind": "category"
@@ -453338,6 +456093,11 @@
          "tag": "Governor of Wisconsin",
          "filed": true,
          "letters": 121
+        },
+        {
+         "id": "C-wisconsin-supreme-court",
+         "label": "Wisconsin Supreme Court",
+         "kind": "category"
         }
        ]
       }
@@ -455107,6 +457867,11 @@
            "letters": 1
           },
           {
+           "id": "C-daemen-college",
+           "label": "Daemen College",
+           "kind": "category"
+          },
+          {
            "id": "O-dakota-county-technical-college",
            "label": "Dakota County Technical College",
            "kind": "organization",
@@ -455630,6 +458395,11 @@
            "tag": "Herzing University",
            "filed": true,
            "letters": 3
+          },
+          {
+           "id": "C-hilbert-college",
+           "label": "Hilbert College",
+           "kind": "category"
           },
           {
            "id": "C-hillsdale-college",
@@ -457863,6 +460633,11 @@
            "kind": "category"
           },
           {
+           "id": "C-university-of-louisiana-at-lafayette",
+           "label": "University of Louisiana at Lafayette",
+           "kind": "category"
+          },
+          {
            "id": "O-university-of-maine",
            "label": "University of Maine",
            "kind": "organization",
@@ -458511,6 +461286,11 @@
            "letters": 1
           },
           {
+           "id": "C-vanderbilt-university",
+           "label": "Vanderbilt University",
+           "kind": "category"
+          },
+          {
            "id": "C-vaughn-college",
            "label": "Vaughn College",
            "kind": "category"
@@ -458957,6 +461737,11 @@
         {
          "id": "C-ringling-museum-of-art",
          "label": "Ringling Museum of Art",
+         "kind": "category"
+        },
+        {
+         "id": "C-wing-luke-museum-of-the-asian-pacific-american-experience",
+         "label": "Wing Luke Museum of the Asian Pacific American Experience",
          "kind": "category"
         }
        ]
@@ -461937,6 +464722,11 @@
        "letters": 492,
        "children": [
         {
+         "id": "C-air-force-times",
+         "label": "Air Force Times",
+         "kind": "category"
+        },
+        {
          "id": "C-christian-science-monitor",
          "label": "Christian Science Monitor",
          "kind": "category"
@@ -461951,6 +464741,11 @@
          "tag": "Modern Healthcare",
          "filed": true,
          "letters": 2
+        },
+        {
+         "id": "C-weekly-standard",
+         "label": "Weekly Standard",
+         "kind": "category"
         }
        ]
       },
@@ -462280,6 +465075,11 @@
          "kind": "category"
         },
         {
+         "id": "C-puerto-rico-planning-board",
+         "label": "Puerto Rico Planning Board",
+         "kind": "category"
+        },
+        {
          "id": "C-puerto-rico-public-private-partnerships-authority",
          "label": "Puerto Rico Public-Private Partnerships Authority",
          "kind": "category"
@@ -462443,6 +465243,11 @@
        "tag": "AASA The School Superintendents Association",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-academic-pediatric-association",
+       "label": "Academic Pediatric Association",
+       "kind": "category"
       },
       {
        "id": "O-academy-of-managed-care-pharmacy",
@@ -463402,6 +466207,11 @@
        "letters": 1
       },
       {
+       "id": "C-american-college-of-rheumatology",
+       "label": "American College of Rheumatology",
+       "kind": "category"
+      },
+      {
        "id": "O-american-college-of-surgeons",
        "label": "American College of Surgeons",
        "kind": "organization",
@@ -463958,6 +466768,11 @@
        "letters": 5
       },
       {
+       "id": "C-american-pediatric-society",
+       "label": "American Pediatric Society",
+       "kind": "category"
+      },
+      {
        "id": "O-american-petroleum-institute",
        "label": "American Petroleum Institute",
        "kind": "organization",
@@ -464280,6 +467095,11 @@
        "letters": 4
       },
       {
+       "id": "C-american-society-of-pediatric-nephrology",
+       "label": "American Society of Pediatric Nephrology",
+       "kind": "category"
+      },
+      {
        "id": "O-american-society-of-plastic-surgeons",
        "label": "American Society of Plastic Surgeons",
        "kind": "organization",
@@ -464361,6 +467181,16 @@
        "letters": 1
       },
       {
+       "id": "C-american-thoracic-society",
+       "label": "American Thoracic Society",
+       "kind": "category"
+      },
+      {
+       "id": "C-american-tree-farm-system",
+       "label": "American Tree Farm System",
+       "kind": "category"
+      },
+      {
        "id": "O-american-trucking-associations",
        "label": "American Trucking Associations",
        "kind": "organization",
@@ -464417,6 +467247,11 @@
       {
        "id": "C-americans-for-job-security",
        "label": "Americans for Job Security",
+       "kind": "category"
+      },
+      {
+       "id": "C-americans-for-limited-government",
+       "label": "Americans for Limited Government",
        "kind": "category"
       },
       {
@@ -464570,6 +467405,11 @@
        "tag": "Arizona Border Counties Coalition",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-arizona-hospital-association",
+       "label": "Arizona Hospital Association",
+       "kind": "category"
       },
       {
        "id": "O-arizona-mining-association",
@@ -464826,6 +467666,11 @@
        "letters": 7
       },
       {
+       "id": "C-association-of-medical-school-pediatric-department-chairs",
+       "label": "Association of Medical School Pediatric Department Chairs",
+       "kind": "category"
+      },
+      {
        "id": "O-association-of-metropolitan-water-agencies",
        "label": "Association of Metropolitan Water Agencies",
        "kind": "organization",
@@ -465021,6 +467866,11 @@
        "tag": "Association of University Technology Managers",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-association-of-village-council-presidents",
+       "label": "Association of Village Council Presidents",
+       "kind": "category"
       },
       {
        "id": "O-association-of-western-pulp-and-paper-workers",
@@ -465693,6 +468543,11 @@
        "letters": 1
       },
       {
+       "id": "C-central-susquehanna-builders-association",
+       "label": "Central Susquehanna Builders Association",
+       "kind": "category"
+      },
+      {
        "id": "O-centro-ecuatoriano-norteamericano-de-cuenca",
        "label": "Centro Ecuatoriano Norteamericano de Cuenca",
        "kind": "organization",
@@ -465810,6 +468665,11 @@
        "tag": "Chief Warrant Officers Association of the U.S. Coast Guard",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-child-neurology-society",
+       "label": "Child Neurology Society",
+       "kind": "category"
       },
       {
        "id": "O-child-welfare-league-of-america",
@@ -465967,6 +468827,11 @@
        "letters": 2
       },
       {
+       "id": "C-coalition-for-government-procurement",
+       "label": "Coalition for Government Procurement",
+       "kind": "category"
+      },
+      {
        "id": "O-coalition-for-humane-immigrant-rights-of-los-angeles",
        "label": "Coalition for Humane Immigrant Rights of Los Angeles",
        "kind": "organization",
@@ -466078,6 +468943,11 @@
       {
        "id": "C-college-sports-commission",
        "label": "College Sports Commission",
+       "kind": "category"
+      },
+      {
+       "id": "C-colorado-association-of-conservation-districts",
+       "label": "Colorado Association of Conservation Districts",
        "kind": "category"
       },
       {
@@ -466209,6 +469079,11 @@
       {
        "id": "C-commissioned-officers-association-of-the-u-s-public-health-s",
        "label": "Commissioned Officers Association of the U.S. Public Health Service",
+       "kind": "category"
+      },
+      {
+       "id": "C-commodity-markets-oversight-coalition",
+       "label": "Commodity Markets Oversight Coalition",
        "kind": "category"
       },
       {
@@ -466895,6 +469770,11 @@
        "letters": 3
       },
       {
+       "id": "C-david-s-wyman-institute-for-holocaust-studies",
+       "label": "David S. Wyman Institute for Holocaust Studies",
+       "kind": "category"
+      },
+      {
        "id": "O-dayton-development-coalition",
        "label": "Dayton Development Coalition",
        "kind": "organization",
@@ -467296,6 +470176,11 @@
        "letters": 1
       },
       {
+       "id": "C-families-of-continental-flight-3407",
+       "label": "Families of Continental Flight 3407",
+       "kind": "category"
+      },
+      {
        "id": "C-family-business-coalition",
        "label": "Family Business Coalition",
        "kind": "category"
@@ -467585,6 +470470,11 @@
        "tag": "Food Products Association",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-forest-stewardship-council",
+       "label": "Forest Stewardship Council",
+       "kind": "category"
       },
       {
        "id": "C-fort-mcdowell-yavapai-nation",
@@ -469101,6 +471991,11 @@
        "letters": 2
       },
       {
+       "id": "C-international-swaps-and-derivatives-association",
+       "label": "International Swaps and Derivatives Association",
+       "kind": "category"
+      },
+      {
        "id": "O-international-union-of-bricklayers-and-allied-craftworkers",
        "label": "International Union of Bricklayers and Allied Craftworkers",
        "kind": "organization",
@@ -469575,6 +472470,11 @@
        "tag": "League of United Latin American Citizens",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-league-of-women-voters",
+       "label": "League of Women Voters",
+       "kind": "category"
       },
       {
        "id": "C-learning-disabilities-association-of-america",
@@ -470948,6 +473848,11 @@
        "letters": 5
       },
       {
+       "id": "C-national-association-of-pediatric-nurse-practitioners",
+       "label": "National Association of Pediatric Nurse Practitioners",
+       "kind": "category"
+      },
+      {
        "id": "O-national-association-of-police-organizations",
        "label": "National Association of Police Organizations",
        "kind": "organization",
@@ -471251,6 +474156,11 @@
        "tag": "National Cable Television Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-national-candle-association",
+       "label": "National Candle Association",
+       "kind": "category"
       },
       {
        "id": "O-national-cattlemen-s-beef-association",
@@ -472501,6 +475411,11 @@
        "letters": 1
       },
       {
+       "id": "C-navy-league",
+       "label": "Navy League",
+       "kind": "category"
+      },
+      {
        "id": "C-nc-global-transpark-economic-development-region",
        "label": "NC Global TransPark Economic Development Region",
        "kind": "category"
@@ -472730,6 +475645,11 @@
        "letters": 4
       },
       {
+       "id": "C-newspaper-association-of-america",
+       "label": "Newspaper Association of America",
+       "kind": "category"
+      },
+      {
        "id": "O-nez-perce-tribe",
        "label": "Nez Perce Tribe",
        "kind": "organization",
@@ -472819,6 +475739,11 @@
        "tag": "North American Securities Administrators Association",
        "filed": true,
        "letters": 6
+      },
+      {
+       "id": "C-north-american-society-for-pediatric-gastroenterology-hepato",
+       "label": "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",
+       "kind": "category"
       },
       {
        "id": "O-north-american-spine-society",
@@ -473400,6 +476325,11 @@
        "letters": 1
       },
       {
+       "id": "C-pass-the-balanced-budget-amendment",
+       "label": "Pass the Balanced Budget Amendment",
+       "kind": "category"
+      },
+      {
        "id": "O-patients-equal-access-coalition",
        "label": "Patients Equal Access Coalition",
        "kind": "organization",
@@ -473442,6 +476372,11 @@
        "tag": "Peace Officers Research Association of California",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-pediatric-pharmacy-advocacy-group",
+       "label": "Pediatric Pharmacy Advocacy Group",
+       "kind": "category"
       },
       {
        "id": "O-pennsylvania-association-of-community-bankers",
@@ -473837,6 +476772,11 @@
        "letters": 2
       },
       {
+       "id": "C-puerto-rico-college-of-physicians-and-surgeons",
+       "label": "Puerto Rico College of Physicians and Surgeons",
+       "kind": "category"
+      },
+      {
        "id": "C-puerto-rico-hospital-association",
        "label": "Puerto Rico Hospital Association",
        "kind": "category"
@@ -474098,6 +477038,11 @@
       {
        "id": "C-rochester-area-chamber-of-commerce",
        "label": "Rochester Area Chamber of Commerce",
+       "kind": "category"
+      },
+      {
+       "id": "C-rocky-mountain-farmers-union",
+       "label": "Rocky Mountain Farmers Union",
        "kind": "category"
       },
       {
@@ -474547,6 +477492,11 @@
        "letters": 3
       },
       {
+       "id": "C-society-for-adolescent-health-and-medicine",
+       "label": "Society for Adolescent Health and Medicine",
+       "kind": "category"
+      },
+      {
        "id": "O-society-for-human-resource-management",
        "label": "Society for Human Resource Management",
        "kind": "organization",
@@ -474567,6 +477517,11 @@
        "tag": "Society for Maternal-Fetal Medicine",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-society-for-pediatric-research",
+       "label": "Society for Pediatric Research",
+       "kind": "category"
       },
       {
        "id": "O-society-for-women-s-health-research",
@@ -474948,6 +477903,11 @@
        "tag": "Sustainable Fisheries Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-sustainable-forestry-initiative",
+       "label": "Sustainable Forestry Initiative",
+       "kind": "category"
       },
       {
        "id": "O-swift",
@@ -477168,6 +480128,11 @@
        "letters": 1
       },
       {
+       "id": "C-daemen-college",
+       "label": "Daemen College",
+       "kind": "category"
+      },
+      {
        "id": "O-dakota-county-technical-college",
        "label": "Dakota County Technical College",
        "kind": "organization",
@@ -477691,6 +480656,11 @@
        "tag": "Herzing University",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-hilbert-college",
+       "label": "Hilbert College",
+       "kind": "category"
       },
       {
        "id": "C-hillsdale-college",
@@ -479924,6 +482894,11 @@
        "kind": "category"
       },
       {
+       "id": "C-university-of-louisiana-at-lafayette",
+       "label": "University of Louisiana at Lafayette",
+       "kind": "category"
+      },
+      {
        "id": "O-university-of-maine",
        "label": "University of Maine",
        "kind": "organization",
@@ -480570,6 +483545,11 @@
        "tag": "Valencia College",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-vanderbilt-university",
+       "label": "Vanderbilt University",
+       "kind": "category"
       },
       {
        "id": "C-vaughn-college",
@@ -482423,6 +485403,11 @@
        "letters": 1
       },
       {
+       "id": "C-appalachian-power-company",
+       "label": "Appalachian Power Company",
+       "kind": "category"
+      },
+      {
        "id": "O-appleton-coated",
        "label": "Appleton Coated",
        "kind": "organization",
@@ -482465,6 +485450,11 @@
        "tag": "Aquila Resources",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-arab-banking-corporation",
+       "label": "Arab Banking Corporation",
+       "kind": "category"
       },
       {
        "id": "O-arajet",
@@ -482593,6 +485583,11 @@
        "letters": 2
       },
       {
+       "id": "C-argonaut-ventures-i",
+       "label": "Argonaut Ventures I",
+       "kind": "category"
+      },
+      {
        "id": "O-ariad-pharmaceuticals",
        "label": "ARIAD Pharmaceuticals",
        "kind": "organization",
@@ -482602,6 +485597,11 @@
        "tag": "ARIAD Pharmaceuticals",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-arizona-electric-power-cooperative",
+       "label": "Arizona Electric Power Cooperative",
+       "kind": "category"
       },
       {
        "id": "O-armored-republic-holdings-inc",
@@ -483053,6 +486053,11 @@
          "letters": 2
         }
        ]
+      },
+      {
+       "id": "C-automatic-sync-technologies-llc",
+       "label": "Automatic Sync Technologies, LLC",
+       "kind": "category"
       },
       {
        "id": "O-autozone",
@@ -483568,6 +486573,11 @@
        "letters": 3
       },
       {
+       "id": "C-beef-products-inc",
+       "label": "Beef Products, Inc.",
+       "kind": "category"
+      },
+      {
        "id": "O-behavioral-health-group",
        "label": "Behavioral Health Group",
        "kind": "organization",
@@ -483701,6 +486711,11 @@
        "tag": "BGI",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-bhp-billiton",
+       "label": "BHP Billiton",
+       "kind": "category"
       },
       {
        "id": "O-bi-incorporated",
@@ -483908,6 +486923,11 @@
       {
        "id": "C-blinkrx",
        "label": "BlinkRx",
+       "kind": "category"
+      },
+      {
+       "id": "C-bloomberg-l-p",
+       "label": "Bloomberg L.P.",
        "kind": "category"
       },
       {
@@ -484291,6 +487311,11 @@
        "tag": "Breitbart News Network",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-breitburn-energy",
+       "label": "Breitburn Energy",
+       "kind": "category"
       },
       {
        "id": "O-bridge-international-academies",
@@ -484858,6 +487883,11 @@
        "letters": 6
       },
       {
+       "id": "C-cardno-entrix",
+       "label": "Cardno Entrix",
+       "kind": "category"
+      },
+      {
        "id": "C-career-education-corporation",
        "label": "Career Education Corporation",
        "kind": "category"
@@ -484927,6 +487957,11 @@
        "tag": "Carolina Panthers",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-carrier-iq",
+       "label": "Carrier IQ",
+       "kind": "category"
       },
       {
        "id": "O-case-farms-processing-inc",
@@ -485342,6 +488377,11 @@
        "tag": "Chicago Tribune",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-chick-fil-a",
+       "label": "Chick-fil-A",
+       "kind": "category"
       },
       {
        "id": "O-childcare-network",
@@ -487038,6 +490078,16 @@
        "letters": 2
       },
       {
+       "id": "C-direct-air",
+       "label": "Direct Air",
+       "kind": "category"
+      },
+      {
+       "id": "C-directed-electronics",
+       "label": "Directed Electronics",
+       "kind": "category"
+      },
+      {
        "id": "O-directv",
        "label": "DIRECTV",
        "kind": "organization",
@@ -488231,17 +491281,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -488253,6 +491292,17 @@
        "letters": 4
       },
       {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-entergy",
        "label": "Entergy",
        "kind": "organization",
@@ -488262,6 +491312,11 @@
        "tag": "Entergy",
        "filed": true,
        "letters": 10
+      },
+      {
+       "id": "C-enterprise-rent-a-car",
+       "label": "Enterprise Rent-A-Car",
+       "kind": "category"
       },
       {
        "id": "O-envigo",
@@ -489872,6 +492927,11 @@
        "letters": 5
       },
       {
+       "id": "C-fox-entertainment",
+       "label": "Fox Entertainment",
+       "kind": "category"
+      },
+      {
        "id": "O-fox-insurance-company",
        "label": "Fox Insurance Company",
        "kind": "organization",
@@ -489903,6 +492963,11 @@
        "tag": "Fox Television Stations",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-foxconn",
+       "label": "Foxconn",
+       "kind": "category"
       },
       {
        "id": "O-foxconn-technology-group",
@@ -491990,6 +495055,11 @@
        "letters": 2
       },
       {
+       "id": "C-infocision-management-corporation",
+       "label": "InfoCision Management Corporation",
+       "kind": "category"
+      },
+      {
        "id": "C-ing-direct",
        "label": "ING Direct",
        "kind": "category"
@@ -492097,6 +495167,11 @@
        "tag": "Insys Therapeutics",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-integrated-management-resources-group",
+       "label": "Integrated Management Resources Group",
+       "kind": "category"
       },
       {
        "id": "O-integrated-oncology",
@@ -492234,6 +495309,11 @@
        "tag": "Invitation Homes",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-ion-solutions",
+       "label": "ION Solutions",
+       "kind": "category"
       },
       {
        "id": "O-iowa-interstate-railroad",
@@ -494108,6 +497188,11 @@
        "letters": 2
       },
       {
+       "id": "C-mead-products",
+       "label": "Mead Products",
+       "kind": "category"
+      },
+      {
        "id": "O-measureone",
        "label": "MeasureOne",
        "kind": "organization",
@@ -494280,6 +497365,11 @@
        "letters": 1
       },
       {
+       "id": "C-merrill-lynch",
+       "label": "Merrill Lynch",
+       "kind": "category"
+      },
+      {
        "id": "O-meta-facebook",
        "label": "Meta (Facebook)",
        "kind": "organization",
@@ -494314,6 +497404,11 @@
        "tag": "Metro-Goldwyn-Mayer",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-mf-global",
+       "label": "MF Global",
+       "kind": "category"
       },
       {
        "id": "C-mi-pueblo",
@@ -494499,6 +497594,11 @@
        "tag": "Mitsubishi Heavy Industries",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-mo-money-taxes",
+       "label": "Mo Money Taxes",
+       "kind": "category"
       },
       {
        "id": "O-mobile-telesystems",
@@ -495979,6 +499079,11 @@
        "letters": 1
       },
       {
+       "id": "C-oncology-supply",
+       "label": "Oncology Supply",
+       "kind": "category"
+      },
+      {
        "id": "O-one-american-news-network",
        "label": "One American News Network",
        "kind": "organization",
@@ -496247,6 +499352,11 @@
        "letters": 2
       },
       {
+       "id": "C-pacific-west-commercial-corporation",
+       "label": "Pacific West Commercial Corporation",
+       "kind": "category"
+      },
+      {
        "id": "O-pacificsource-health-plans",
        "label": "PacificSource Health Plans",
        "kind": "organization",
@@ -496321,6 +499431,11 @@
        "tag": "Pall Life Sciences",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-palmetto-gba",
+       "label": "Palmetto GBA",
+       "kind": "category"
       },
       {
        "id": "C-pan-am-railways",
@@ -496992,6 +500107,11 @@
        "kind": "category"
       },
       {
+       "id": "C-porter-novelli",
+       "label": "Porter Novelli",
+       "kind": "category"
+      },
+      {
        "id": "C-poseidon-resources",
        "label": "Poseidon Resources",
        "kind": "category"
@@ -497173,6 +500293,11 @@
        "tag": "Private equity firms (several)",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "C-private-fuel-storage",
+       "label": "Private Fuel Storage",
+       "kind": "category"
       },
       {
        "id": "C-pro-air",
@@ -497824,6 +500949,11 @@
        "tag": "Relevant Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-rem-engineering-co-inc",
+       "label": "REM Engineering Co., Inc.",
+       "kind": "category"
       },
       {
        "id": "O-remington-vernick-engineers",
@@ -499438,6 +502568,11 @@
        "letters": 3
       },
       {
+       "id": "C-solyndra",
+       "label": "Solyndra",
+       "kind": "category"
+      },
+      {
        "id": "O-sonos",
        "label": "Sonos",
        "kind": "organization",
@@ -499447,6 +502582,11 @@
        "tag": "Sonos",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-sony-computer-entertainment-america",
+       "label": "Sony Computer Entertainment America",
+       "kind": "category"
       },
       {
        "id": "O-sony-pictures-entertainment",
@@ -499966,6 +503106,11 @@
        "letters": 2
       },
       {
+       "id": "C-stryker-corporation",
+       "label": "Stryker Corporation",
+       "kind": "category"
+      },
+      {
        "id": "O-sturm-ruger-company",
        "label": "Sturm, Ruger & Company",
        "kind": "organization",
@@ -500063,6 +503208,11 @@
        "tag": "Sunoco",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-sunoptics",
+       "label": "Sunoptics",
+       "kind": "category"
       },
       {
        "id": "O-swedish-match",
@@ -501086,6 +504236,11 @@
        "letters": 9
       },
       {
+       "id": "C-tennis-channel",
+       "label": "Tennis Channel",
+       "kind": "category"
+      },
+      {
        "id": "O-terex",
        "label": "Terex",
        "kind": "organization",
@@ -501380,6 +504535,11 @@
        "tag": "Tokio Marine Insurance Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-tokyo-electric-power-company",
+       "label": "Tokyo Electric Power Company",
+       "kind": "category"
       },
       {
        "id": "C-toll-brothers",
@@ -501944,6 +505104,11 @@
        "kind": "category"
       },
       {
+       "id": "C-twentieth-century-fox-television",
+       "label": "Twentieth Century Fox Television",
+       "kind": "category"
+      },
+      {
        "id": "O-twenty-first-century-fox",
        "label": "Twenty-First Century Fox",
        "kind": "organization",
@@ -502353,6 +505518,11 @@
        "letters": 2
       },
       {
+       "id": "C-univision-network",
+       "label": "Univision Network",
+       "kind": "category"
+      },
+      {
        "id": "C-unusual-machines",
        "label": "Unusual Machines",
        "kind": "category"
@@ -502372,6 +505542,11 @@
        "tag": "Upstart",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-url-pharma",
+       "label": "URL Pharma",
+       "kind": "category"
       },
       {
        "id": "O-urs-corporation",
@@ -502436,6 +505611,11 @@
       {
        "id": "C-uveye",
        "label": "UVeye",
+       "kind": "category"
+      },
+      {
+       "id": "C-valassis-direct-mail",
+       "label": "Valassis Direct Mail",
        "kind": "category"
       },
       {
@@ -503031,6 +506211,11 @@
        "letters": 27
       },
       {
+       "id": "C-washington-surgi-clinic",
+       "label": "Washington Surgi-Clinic",
+       "kind": "category"
+      },
+      {
        "id": "O-the-washington-times",
        "label": "The Washington Times",
        "kind": "organization",
@@ -503429,6 +506614,15 @@
        "kind": "category"
       },
       {
+       "id": "O-wind-capital-group",
+       "label": "Wind Capital Group",
+       "kind": "organization",
+       "names": [
+        "Wind Capital Group"
+       ],
+       "letters": 2
+      },
+      {
        "id": "O-windstream",
        "label": "Windstream",
        "kind": "organization",
@@ -503733,6 +506927,16 @@
      ]
     },
     {
+     "id": "C-emdeon",
+     "label": "Emdeon",
+     "kind": "category"
+    },
+    {
+     "id": "C-fort-monroe-authority",
+     "label": "Fort Monroe Authority",
+     "kind": "category"
+    },
+    {
      "id": "C-fuze-beverage-llc",
      "label": "Fuze Beverage, LLC",
      "kind": "category"
@@ -503774,6 +506978,11 @@
      "tag": "MedStar Health",
      "filed": true,
      "letters": 1
+    },
+    {
+     "id": "C-national-health-care-anti-fraud-association",
+     "label": "National Health Care Anti-Fraud Association",
+     "kind": "category"
     },
     {
      "id": "T-nonprofits",
@@ -504132,6 +507341,11 @@
        "tag": "Aid for Friends",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-aids-alliance-for-children-youth-and-families",
+       "label": "AIDS Alliance for Children, Youth, and Families",
+       "kind": "category"
       },
       {
        "id": "O-aids-care-group",
@@ -506879,6 +510093,11 @@
        "letters": 1
       },
       {
+       "id": "C-civic-federation",
+       "label": "Civic Federation",
+       "kind": "category"
+      },
+      {
        "id": "O-clean-ocean-action",
        "label": "Clean Ocean Action",
        "kind": "organization",
@@ -507898,6 +511117,11 @@
        "letters": 1
       },
       {
+       "id": "C-diaper-bank",
+       "label": "Diaper Bank",
+       "kind": "category"
+      },
+      {
        "id": "O-diocese-of-buffalo",
        "label": "Diocese of Buffalo",
        "kind": "organization",
@@ -508307,6 +511531,11 @@
        "letters": 1
       },
       {
+       "id": "C-elizabeth-glaser-pediatric-aids-foundation",
+       "label": "Elizabeth Glaser Pediatric AIDS Foundation",
+       "kind": "category"
+      },
+      {
        "id": "O-elizabeth-river-project",
        "label": "Elizabeth River Project",
        "kind": "organization",
@@ -508552,6 +511781,11 @@
        "letters": 1
       },
       {
+       "id": "C-fair-labor-association",
+       "label": "Fair Labor Association",
+       "kind": "category"
+      },
+      {
        "id": "C-fairplay",
        "label": "Fairplay",
        "kind": "category"
@@ -508759,6 +511993,11 @@
       {
        "id": "C-first-72",
        "label": "First 72+",
+       "kind": "category"
+      },
+      {
+       "id": "C-first-baptist-church-of-bethlehem",
+       "label": "First Baptist Church of Bethlehem",
        "kind": "category"
       },
       {
@@ -509208,6 +512447,11 @@
        "letters": 1
       },
       {
+       "id": "C-george-kaiser-family-foundation",
+       "label": "George Kaiser Family Foundation",
+       "kind": "category"
+      },
+      {
        "id": "C-georgia-conservancy",
        "label": "Georgia Conservancy",
        "kind": "category"
@@ -509435,6 +512679,11 @@
        "tag": "Greater Boston Food Bank",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-greater-chicago-food-depository",
+       "label": "Greater Chicago Food Depository",
+       "kind": "category"
       },
       {
        "id": "O-greater-dominion-church",
@@ -510578,6 +513827,11 @@
        "tag": "International Planned Parenthood Federation",
        "filed": true,
        "letters": 9
+      },
+      {
+       "id": "C-international-republican-institute",
+       "label": "International Republican Institute",
+       "kind": "category"
       },
       {
        "id": "O-international-spy-museum",
@@ -512174,6 +515428,11 @@
        "letters": 2
       },
       {
+       "id": "C-national-alliance-to-end-homelessness",
+       "label": "National Alliance to End Homelessness",
+       "kind": "category"
+      },
+      {
        "id": "O-national-association-of-chronic-disease-directors",
        "label": "National Association of Chronic Disease Directors",
        "kind": "organization",
@@ -512462,6 +515721,11 @@
       {
        "id": "C-national-defense-committee",
        "label": "National Defense Committee",
+       "kind": "category"
+      },
+      {
+       "id": "C-national-democratic-institute",
+       "label": "National Democratic Institute",
        "kind": "category"
       },
       {
@@ -513148,17 +516412,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -513168,6 +516421,17 @@
        "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "C-nevada-humanities",
@@ -513721,6 +516985,11 @@
        "letters": 3
       },
       {
+       "id": "C-operation-free",
+       "label": "Operation Free",
+       "kind": "category"
+      },
+      {
        "id": "C-operation-restoration",
        "label": "Operation Restoration",
        "kind": "category"
@@ -514203,6 +517472,11 @@
       {
        "id": "C-pikesville-armory-foundation",
        "label": "Pikesville Armory Foundation",
+       "kind": "category"
+      },
+      {
+       "id": "C-pima-council-on-aging",
+       "label": "Pima Council on Aging",
        "kind": "category"
       },
       {
@@ -515435,6 +518709,11 @@
        "letters": 4
       },
       {
+       "id": "C-save-the-michaels-of-the-world",
+       "label": "Save the Michaels of the World",
+       "kind": "category"
+      },
+      {
        "id": "O-save-the-redwoods-league",
        "label": "Save the Redwoods League",
        "kind": "organization",
@@ -515955,6 +519234,11 @@
        "tag": "St. Joseph Center",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "C-st-jude-children-s-research-hospital",
+       "label": "St. Jude Children's Research Hospital",
+       "kind": "category"
       },
       {
        "id": "C-st-thomas-east-end-medical-center-corporation",
@@ -517193,6 +520477,11 @@
        "letters": 1
       },
       {
+       "id": "C-veterans-support-organization",
+       "label": "Veterans Support Organization",
+       "kind": "category"
+      },
+      {
        "id": "O-village-exchange-center",
        "label": "Village Exchange Center",
        "kind": "organization",
@@ -517886,6 +521175,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ymca",
+       "label": "YMCA",
+       "kind": "category"
+      },
+      {
        "id": "O-ymca-of-flint",
        "label": "YMCA of Flint",
        "kind": "organization",
@@ -518288,6 +521582,11 @@
      "label": "Foreign governments",
      "kind": "category",
      "children": [
+      {
+       "id": "C-afghanistan-national-environmental-protection-agency",
+       "label": "Afghanistan National Environmental Protection Agency",
+       "kind": "category"
+      },
       {
        "id": "C-african-union",
        "label": "African Union",
@@ -519041,6 +522340,11 @@
        "kind": "category"
       },
       {
+       "id": "C-government-of-bahrain",
+       "label": "Government of Bahrain",
+       "kind": "category"
+      },
+      {
        "id": "O-government-of-british-columbia",
        "label": "Government of British Columbia",
        "kind": "organization",
@@ -519173,6 +522477,11 @@
       {
        "id": "C-government-of-nigeria",
        "label": "Government of Nigeria",
+       "kind": "category"
+      },
+      {
+       "id": "C-government-of-nova-scotia",
+       "label": "Government of Nova Scotia",
        "kind": "category"
       },
       {
@@ -519587,6 +522896,11 @@
        "kind": "category"
       },
       {
+       "id": "C-ministry-of-trade-of-iraq",
+       "label": "Ministry of Trade of Iraq",
+       "kind": "category"
+      },
+      {
        "id": "C-national-human-rights-commission-of-mexico",
        "label": "National Human Rights Commission of Mexico",
        "kind": "category"
@@ -519636,6 +522950,11 @@
         "Ontario Ministry of the Environment"
        ],
        "letters": 3
+      },
+      {
+       "id": "C-pakistan-citizens-damages-compensation-fund",
+       "label": "Pakistan Citizens' Damages Compensation Fund",
+       "kind": "category"
       },
       {
        "id": "C-palestine-liberation-organization",
@@ -520086,6 +523405,11 @@
        "kind": "category"
       },
       {
+       "id": "C-prime-minister-of-ethiopia",
+       "label": "Prime Minister of Ethiopia",
+       "kind": "category"
+      },
+      {
        "id": "O-prime-minister-of-georgia-country",
        "label": "Prime Minister of Georgia (country)",
        "kind": "organization",
@@ -520473,6 +523797,11 @@
        "kind": "category"
       },
       {
+       "id": "C-national-league-for-democracy",
+       "label": "National League for Democracy",
+       "kind": "category"
+      },
+      {
        "id": "C-uk-conservative-party",
        "label": "UK Conservative Party",
        "kind": "category"
@@ -520784,6 +524113,11 @@
        "letters": 37
       },
       {
+       "id": "C-inter-american-court-of-human-rights",
+       "label": "Inter-American Court of Human Rights",
+       "kind": "category"
+      },
+      {
        "id": "C-intergovernmental-panel-on-climate-change",
        "label": "Intergovernmental Panel on Climate Change",
        "kind": "category"
@@ -520966,6 +524300,11 @@
        "tag": "International Swimming Federation",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "C-international-telecommunication-union",
+       "label": "International Telecommunication Union",
+       "kind": "category"
       },
       {
        "id": "C-international-whaling-commission",
