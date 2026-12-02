@@ -150,3 +150,44 @@ Checked 555 of 555 119th-Congress member sites against the Wayback Machine CDX i
 | Gwen Moore | https://gwenmoore.house.gov | 2026-11-29 |
 | Glenn Grothman | https://grothman.house.gov | 2026-11-29 |
 
+## Capture run (2026-12-02)
+
+`build/trigger_wayback_captures.py` submitted fresh Save Page Now captures for
+the 145 stale sites above, one at a time with an 18s pause (30s after a
+backoff), stopping itself after a second rate-limit hit per Robin's
+instruction to prioritize not being throttled over finishing fast.
+
+**Unauthenticated run.** No `IA_ACCESS_KEY`/`IA_SECRET_KEY` (or similarly
+named) credentials were found anywhere -- not in the environment, `~/.netrc`,
+or any file in this repo (`HISTORY.md` #545 already notes the project has no
+SPN S3 key yet) -- so this used the unauthenticated
+`GET https://web.archive.org/save/<url>` endpoint rather than the
+authenticated SPN2 API. That endpoint is less reliable and more
+rate-limit-prone; the script already has an authenticated SPN2 code path
+ready to use once real keys are available.
+
+**Result: 4 of 145 confirmed, 2 rate-limited, 139 not attempted.** The
+web.archive.org save endpoint returned `503` on the second submission
+(boozman.senate.gov) and again on the sixth (cotton.senate.gov); the script
+backed off 120s after the first and stopped entirely after the second, as
+designed, rather than push through. Zero sites were falsely reported as
+captured -- each "confirmed" below was independently re-verified via a CDX
+query showing a new same-day capture.
+
+| Member | URL | Capture outcome | New capture (UTC) |
+|---|---|---|---|
+| Dan Sullivan | https://www.sullivan.senate.gov | confirmed | 2026-12-02 14:45:31 |
+| Lisa Murkowski | https://www.murkowski.senate.gov | confirmed | 2026-12-02 14:46:45 |
+| Katie Boyd Britt | https://www.britt.senate.gov | confirmed | 2026-12-02 14:47:36 |
+| Tommy Tuberville | https://www.tuberville.senate.gov | confirmed | 2026-12-02 14:48:50 |
+| John Boozman | https://www.boozman.senate.gov/public | rate-limited (503), not retried this run | -- |
+| Tom Cotton | https://www.cotton.senate.gov | rate-limited (503), not retried this run | -- |
+| (139 others) | -- | not attempted this run | -- |
+
+The remaining 139 (plus the 2 rate-limited, which the script will retry
+automatically on its next run since they aren't marked `failed`) are tracked
+in `data/congress119-wayback-status.csv`'s new `capture_attempt_status`
+column and in the resumable state file `harvest/wayback/capture-state.json`
+(gitignored). Re-running
+`python3 build/trigger_wayback_captures.py --pause 18` will pick up exactly
+where this run left off without resubmitting anything already confirmed.
