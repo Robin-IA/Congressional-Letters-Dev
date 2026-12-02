@@ -179,6 +179,17 @@ table.letters .sub2 { min-width: 20rem; max-width: 52rem; }
 .shotwrap > .shot { flex: 1; }
 .shotwrap > .related { margin-top: 0; font-size: 1rem; }
 table.letters td:last-child, table.letters th:last-child { width: 1%; white-space: nowrap; padding-left: 1.4rem; }
+/* #1455: inside .tablewrap's own scrolling box, `sticky` is measured against
+   that box, not the page, so a top offset meant to clear the sticky tabs
+   instead pushes the headings down over the first row. There is no scroll
+   box above 760px, so sticky headings only need turning off below it. The
+   fixed column widths are also dropped so the table can shrink to the
+   viewport instead of relying on sideways scroll to reach the subject. */
+@media (max-width: 760px) {
+  table.letters th { position: static; }
+  table.letters .wh, table.letters .who { width: auto; white-space: normal; }
+  table.letters .sub2 { min-width: 0; max-width: none; }
+}
 
 .bars { display: flex; align-items: flex-end; gap: 1px; height: 11rem; margin: 1rem 0 .3rem; }
 .bars button { flex: 1; background: var(--active); opacity: .45; min-height: 1px; border-radius: 1px 1px 0 0; }
