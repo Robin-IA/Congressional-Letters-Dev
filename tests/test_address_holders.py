@@ -181,12 +181,27 @@ class Attribute(unittest.TestCase):
     def test_a_caucus_subdomain_goes_to_its_parents_holder_flagged(self):
         self.assertEqual(who("https://cpc.grijalva.house.gov/x.pdf", "2014-12-09"),
                          ("G000551", "caucus"))
-        self.assertEqual(who("https://rsc.jordan.house.gov/x.pdf", "2012-02-03"),
-                         ("J000289", "caucus"))
         self.assertIn("caucus", UNPUBLISHED)
         # a member's own address is never treated as a caucus subdomain
         self.assertEqual(caucus_parent(IDX, "murphy.house.gov"), "")
         self.assertEqual(caucus_parent(IDX, "nobody.house.gov"), "")
+
+    def test_rsc_subdomain_goes_to_the_confirmed_chair_not_the_host(self):
+        # #76: the RSC's subdomain is not its chair's own address -- the
+        # chairmanship moved host as it changed hands, and each new host
+        # carried the earlier chairs' files forward with it. A date inside a
+        # confirmed chair range (data/rsc-chairs.csv) is credited to that
+        # chair and published ("rsc_chair"), regardless of whose host it was
+        # captured at.
+        self.assertEqual(who("https://rsc.jordan.house.gov/x.pdf", "2012-02-03"),
+                         ("J000289", "rsc_chair"))
+        self.assertEqual(who("https://rsc.woodall.house.gov/x.pdf", "2013-06-05"),
+                         ("S001176", "rsc_chair"))  # Scalise's date, on Woodall's host
+        # Outside every confirmed range -- here, before Hensarling's earliest
+        # confirmed capture -- it falls back to the ordinary, unpublished
+        # caucus case (held for an individual read, not attributed to anyone).
+        self.assertEqual(who("https://rsc.jordan.house.gov/x.pdf", "2007-06-14"),
+                         ("J000289", "caucus"))
 
     def test_a_letter_left_on_an_old_path_after_a_move_is_theirs(self):
         # Schumer held senate.gov/~schumer to 2003, then schumer.senate.gov;
@@ -204,13 +219,23 @@ class Attribute(unittest.TestCase):
 
 
 class CaucusNames(unittest.TestCase):
-    def test_named_caucuses_are_published_and_rsc_is_not(self):
+    def test_named_caucuses_are_published(self):
         self.assertEqual(ah.caucus_name("https://cpc.grijalva.house.gov/uploads/x.pdf"),
                          "Congressional Progressive Caucus")
         self.assertEqual(ah.caucus_name("http://www.bluedog.schrader.house.gov/a.pdf"),
                          "Blue Dog Coalition")
-        self.assertEqual(ah.caucus_name("https://rsc.jordan.house.gov/a.pdf"), "")
+        # rsc (#76) is named here too, but only a confirmed-chair-range
+        # posting ("rsc_chair") actually reaches publication -- see
+        # test_rsc_subdomain_goes_to_the_confirmed_chair_not_the_host.
+        self.assertEqual(ah.caucus_name("https://rsc.jordan.house.gov/a.pdf"),
+                         "Republican Study Committee")
         self.assertEqual(ah.caucus_name("https://hireavet.denham.house.gov/a.pdf"), "")
+
+    def test_rsc_chair_on(self):
+        self.assertEqual(ah.rsc_chair_on("2012-02-03"), "J000289")  # Jordan
+        self.assertEqual(ah.rsc_chair_on("2013-06-05"), "S001176")  # Scalise
+        self.assertEqual(ah.rsc_chair_on("2009-06-01"), "")  # Hensarling-Price gap
+        self.assertEqual(ah.rsc_chair_on(""), "")
 
 
 @unittest.skipUnless((ah.LEGISLATORS / "legislators-historical.json").exists(),

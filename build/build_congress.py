@@ -17,7 +17,11 @@ then its first capture, the same order build_site.py uses.
 Who gets each letter: address_holders.attribute(), at build time. Attributions
 in address_holders.UNPUBLISHED (caucus) and "none" are left out, and so is a
 letter credited to someone not on N's roster (EXPLORERS.md, open question:
-former holders). Both are counted in index.json under "left_out".
+former holders). Both are counted in index.json under "left_out". A
+Republican Study Committee letter ("rsc_chair", #76) is published, credited
+to the chair confirmed to hold the post on the letter's date, when that date
+falls in one of data/rsc-chairs.csv's confirmed ranges; outside every
+confirmed range it falls back to the ordinary, unpublished "caucus" case.
 
 Every member of N's roster is listed, with zero letters where none were found,
 so an explorer exists and is correct before its harvest is: rebuilding it after
@@ -465,11 +469,14 @@ def sort_letters(congresses: set[int]):
         if n not in congresses:
             continue
         flags[n][a.attribution] += 1
-        if a.attribution == "caucus" and ah.caucus_name(rec["url"]):
+        if a.attribution in ("caucus", "rsc_chair") and ah.caucus_name(rec["url"]):
             # Published under the chair whose site hosts it, tagged with the
-            # caucus (decided 2026-11-12).
+            # caucus (decided 2026-11-12). ``rsc_chair`` (#76) is the RSC's
+            # own version of this: published under the chair confirmed to
+            # hold the post on the letter's date, not whoever the subdomain
+            # belongs to.
             rec = {**rec, "caucus": ah.caucus_name(rec["url"])}
-        elif a.attribution == "none" or a.attribution in ah.UNPUBLISHED:
+        if a.attribution == "none" or a.attribution in ah.UNPUBLISHED:
             continue
         later = ah.later_holder(idx, rec["url"], best or "", rec.get("first_seen") or "", a)
         if later:

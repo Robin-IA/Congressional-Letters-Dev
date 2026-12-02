@@ -469,6 +469,26 @@ rule below, for step 4 to call.
      `rsc.jordan` and `rsc.scalise`, because the RSC site moves to each new
      chair's subdomain with its back files. `UNPUBLISHED` in
      `build/address_holders.py` is the set the explorer build leaves out.
+   - **The `rsc` subdomain is a special case of this, resolved 1 December
+     2026 (#76).** The parent address's holder is the wrong answer for the
+     RSC specifically, because the chairmanship (and so the subdomain) moved
+     to a new member's own site every one to two Congresses, carrying the
+     earlier chairs' files forward with it: a letter's own date can be years
+     before its host's owner ever chaired the committee. `data/rsc-chairs.csv`
+     holds six confirmed-observed chair ranges, read from the RSC's own
+     chair-biography captures, and `address_holders.rsc_chair_on()` resolves
+     an `rsc.*` posting by the **letter's date** against that table instead of
+     the subdomain's owner. Inside a confirmed range: published, flagged
+     `rsc_chair`, credited to that chair regardless of which chair's host
+     captured it. Outside every confirmed range (before Hensarling, the
+     year-long Hensarling-to-Price gap, a handover window, or after Flores's
+     last confirmed capture): unresolved, and it falls back to the ordinary
+     `caucus` case above -- still held, in `letters-vocabulary-needs/letters.csv`.
+     A posting resolved this way still needs its direction read (step 6 of
+     QA-analysis-authorship.md): about 95% of the RSC's confirmed-range
+     letters turned out to be addressed *to* the chair by an outside
+     organization, not the committee's own output, and are recorded `to` in
+     `vocabulary/letter-direction.csv` rather than credited as written.
    - Dated by capture rather than by the letter, on an address with more than
      one holder: flagged `by_capture`, for review.
 4. **A letter belongs to the address it was captured at**, not to wherever that
