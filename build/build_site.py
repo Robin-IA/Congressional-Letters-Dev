@@ -822,7 +822,13 @@ def main() -> None:
     hand_recipients = letter_text.recipients_by_hand()
     directions = letter_text.directions()
     to_members = letter_text.member_recipients()
-    authors = letter_text.cosigners_by_digest()
+    # Held back (Robin, 1-2 December 2026): the resolver has a confirmed
+    # given-name-check bypass -- a lone surviving candidate after chamber/date
+    # filtering is returned without ever checking the signature's given name,
+    # the same bug class #124 refused to publish over (Kamala Harris ->
+    # Andy Harris). A fix is in progress (#124, #41); until it's validated
+    # against a hand-checked sample, no cosigned cross-listing is built.
+    authors = {}
     promoted = from_letterhead = needs_review = 0
     review_digests: set[str] = set()
 
