@@ -308,6 +308,37 @@ def all_letters():
                 yield rec
 
 
+def letterhead_within_bound(head: str | None, bound: str | None) -> bool:
+    """True when a letterhead date (source 1 of the dating order) is usable here.
+
+    A letterhead reading later than the file's earliest capture anywhere has
+    been misread or belongs to a different letter entirely -- the file
+    existed by its capture, so it cannot be dated after it (the same #171/#652
+    guard build_site._after applies to a single posting's own capture, bound
+    here across every posting of the same file). Extracted from sort_letters()
+    so the rule that makes the letterhead win -- "automate step 1" (#172) --
+    has a test of its own, separate from the holder check that follows it.
+    """
+    return bool(head) and not (bound and head > bound)
+
+
+def date_after_earliest_capture(own: str | None, own_capture: str | None, bound: str | None) -> bool:
+    """True when a stored date (file name, PDF metadata, or this posting's own
+    capture) falls after the file's earliest capture anywhere (#652, #171).
+
+    This is the check that excludes the "52 late file-name dates" (#172): a
+    file-name date recording when a letter was posted or re-uploaded, not
+    when it was written, logically cannot postdate the file's own first
+    appearance in the Wayback Machine. When it does, sort_letters() falls
+    back to the capture bound instead of trusting the file name.
+    """
+    if not bound:
+        return False
+    if own:
+        return own[:10] > bound
+    return bool(own_capture) and own_capture > bound
+
+
 def sort_letters(congresses: set[int]):
     """Each letter's Congress and holder, for the Congresses asked for."""
     idx = ah.index(ah.load())
@@ -384,7 +415,7 @@ def sort_letters(congresses: set[int]):
         bound = earliest.get(rec.get("digest") or "") or (rec.get("first_seen") or "")[:10]
         rec = {**rec, "earliest_capture": bound}
         head = None if read else letterheads.get(rec.get("digest") or "")
-        if head and not (bound and head > bound):
+        if letterhead_within_bound(head, bound):
             # Only if someone held this address on that date. A letterhead
             # naming a date no holder could have written on -- a misread
             # year, a reposted old letter -- is not used, here or by
@@ -412,7 +443,7 @@ def sort_letters(congresses: set[int]):
                        "date_best": sib[0], "date_source": "sibling"}
         own = rec.get("date") or dates.get(rec.get("digest") or "")
         own_capture = (rec.get("first_seen") or "")[:10]
-        if not read and bound and (own[:10] > bound if own else own_capture > bound):
+        if not read and date_after_earliest_capture(own, own_capture, bound):
             # Later than the file's earliest capture anywhere (#652): a date
             # from this posting's own capture, a re-upload folder, a file name
             # or the PDF. The earliest capture bounds it instead -- unless no
