@@ -202,10 +202,31 @@ def searched_addresses() -> set[str]:
     return found
 
 
+_MEMBER_NOTES: dict[str, str] | None = None
+
+
+def member_notes() -> dict[str, str]:
+    """bioguide -> a short caveat shown under the member's name (#13: Jesse
+    Jackson Jr.'s two websites and the campaign material deliberately left
+    out). A small, consistent mechanism rather than a one-off -- read from
+    data/member-notes.csv, which holds no other per-member data."""
+    global _MEMBER_NOTES
+    if _MEMBER_NOTES is None:
+        _MEMBER_NOTES = {}
+        path = ROOT / "data" / "member-notes.csv"
+        if path.exists():
+            with path.open(encoding="utf-8") as handle:
+                for row in csv.DictReader(handle):
+                    if row.get("bioguide_id") and row.get("note"):
+                        _MEMBER_NOTES[row["bioguide_id"]] = row["note"]
+    return _MEMBER_NOTES
+
+
 def roster_members(n: int) -> list[dict]:
     """N's roster in the shape build_site.py reads members.json in."""
     path = ROSTERS / f"congress{n}-roster.csv"
     wayback = wayback_record(n)
+    notes = member_notes()
     start, end = bounds(n)
     out = []
     with path.open(encoding="utf-8") as handle:
@@ -243,6 +264,8 @@ def roster_members(n: int) -> list[dict]:
                     "searched": any(a in searched_addresses()
                                     for a in site_addresses(url))}}
                    if row["bioguide_id"] in wayback else {}),
+                **({"note": notes[row["bioguide_id"]]}
+                   if row["bioguide_id"] in notes else {}),
             })
     # A member who served twice in one Congress appears twice; keep the first.
     seen, unique = set(), []

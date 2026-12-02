@@ -16,6 +16,13 @@ pypdf==7.0.1
 # thumbnails are both served from this repository at the moment.
 internetarchive==5.12.1
 
+# Only for build/jackson_org_pdf.py (#13, #243): renders a plain one-page-or-
+# more PDF from a letter's own text when no PDF or Word original exists (a
+# database-driven HTML site, jessejacksonjr.org). Pure Python, no system
+# libraries to install, unlike weasyprint, which was tried first and needs
+# Cairo/Pango; reportlab is enough for these simple, visually plain pages.
+reportlab==5.1.3
+
 # Nothing here is needed for the backfill. build/harvest.py,
 # chamber_rosters.py, backfill_roster.py and harvest_paths.py are stdlib only,
 # so that work runs on a bare python3 -- checked with an AST scan, not by

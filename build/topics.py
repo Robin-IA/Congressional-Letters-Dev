@@ -855,6 +855,11 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Government Performance and Results Act": (),
     "School-to-Work Opportunities Act": (),
     "Legal Timber Protection Act": (),
+    # Hand-filed only (#13, 1 December 2026): the 1999 bill Jesse Jackson Jr.
+    # and two Chicago colleagues opposed in a Dear Colleague letter, by the
+    # name it was enacted under (S.900/H.R.10, the Financial Services
+    # Modernization Act of 1999). No match words, so no other letter changes.
+    "Gramm-Leach-Bliley Act": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
