@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """Which letters were written as a caucus, read from the letter (#97).
 
+For who held a caucus's officer seats, by Congress -- a question this
+module doesn't answer, since it classifies letters, not rosters -- see
+build/cmo/README.md and data/caucus-officers.csv (#1513): the House
+Committee on House Administration's own registry of Congressional Member
+Organizations, officers only, since full membership isn't published
+anywhere for most of this period.
+
 Until now a caucus letter was found only by its address: a letter on
 cpc.grijalva.house.gov is the Congressional Progressive Caucus's
 (address_holders.CAUCUSES). Most caucuses have no website of their own, so

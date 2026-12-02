@@ -198,8 +198,14 @@ check where each half came from.
 
 ## Conventions
 
-- **Branch and open a PR; never commit to `main`.** Pushing a branch needs no
-  permission. Merging is Robin's call.
+- **`harvest-member-letters` is the trunk; branch and open a PR against it, never commit to it directly.**
+  Pushing a branch needs no permission. Merging is Robin's call. (Decided
+  2026-12-02, #1571: `main` and `harvest-member-letters` had diverged, most
+  actual work landed on `harvest-member-letters`, and the repository's own
+  default branch was already set to it. `main` is left as a frozen,
+  historical branch — not deleted, not force-pushed, just no longer the PR
+  target. `main` was a strict ancestor of `harvest-member-letters` at the
+  time of this decision, so nothing was lost in making the switch.)
 - **Push branches to this repository only.** The sites are published by
   `publish_explorers.sh` and `publish_iac.sh`, never by pushing to them.
 - **Fetch before branching.** The Mac pipeline and the PC both push here.
@@ -211,6 +217,9 @@ check where each half came from.
 - Tests: `python3 -m unittest discover -s tests`. 114 at the time of writing, and
   several of them assert that something which *looks* like debris survives —
   that is the half of the subject cleaning which is easy to get wrong.
+- **Closing an issue always gets a comment saying what was done**, not a bare
+  close. GitHub's own "closed via #N" line names the PR, not the work; say
+  what was actually resolved, same as a PR description would.
 
 ## Open
 
