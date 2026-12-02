@@ -173,6 +173,16 @@ rewrites now carries `index.json`'s `stamp`; thumbnails need no stamp, being
 named by content digest. **Bump `app.js?v=` in `index.html` whenever `app.js`
 changes.**
 
+**`build/wayback_lookup.py`'s own cache never expires** (#1570, 2 December
+2026). After triggering fresh Save Page Now captures for a batch of sites,
+re-running the lookup to check for the new captures replayed the same cached
+CDX answers from before the captures happened, twice, and reported no
+change — the cache is keyed by host/window/query with no expiry, so it
+cannot tell a stale answer from a current one on its own. Pass `--refresh`
+(scoped with `--only` to just the hosts in question) to force a live
+re-query; `rm -rf harvest/wayback/cache` works too but throws away every
+host's cache, not just the ones that need a fresh look.
+
 **`http://` CDX answers 503.** `harvest.py` names the http endpoint and works,
 but in `thumbs.py` the same query over http returned *"Internet Archive:
 Temporarily Offline"* in about five seconds every time — so the capture-retry

@@ -4,6 +4,7 @@
     python3 build/wayback_lookup.py 118          # one Congress
     python3 build/wayback_lookup.py              # every roster in data/rosters/
     python3 build/wayback_lookup.py 118 --limit 20   # trial -> congress118-wayback.trial.csv
+    python3 build/wayback_lookup.py 118 --only S001217,O000174 --refresh   # force a live re-check
 
 Reads ``data/rosters/congressNNN-roster.csv`` and writes
 ``harvest/wayback/congressNNN-wayback.csv``: one row per member per URL, saying
@@ -39,6 +40,16 @@ day, and what counts is decided here: status 200 with HTML, or a 3xx.
 Resumable: each answer is cached under ``harvest/wayback/cache/`` (ignored by
 git), so a re-run asks Wayback only for what it does not already have. A query
 that errors is not cached and is retried next run. Stdlib only.
+
+**The cache never expires on its own** (#1570, 2 December 2026): a cached
+answer is reused forever once the same host/window/query is asked again, so
+re-running this script to check whether a site has a *newer* capture than
+last time -- after triggering a fresh Save Page Now capture, say -- silently
+replays the old cached result and reports no change, even though Wayback
+itself has moved on. Pass ``--refresh`` (optionally with ``--only`` to scope
+it to the handful of hosts actually in question) to force a live re-query;
+``rm -rf harvest/wayback/cache`` works too but discards every host's cache,
+not just the ones that need a fresh look.
 """
 
 from __future__ import annotations
@@ -96,10 +107,10 @@ def cdx(params: dict, pause: float) -> list[list[str]] | None:
     return None
 
 
-def cached(key: dict, pause: float) -> list | None:
+def cached(key: dict, pause: float, refresh: bool = False) -> list | None:
     CACHE.mkdir(parents=True, exist_ok=True)
     f = CACHE / (hashlib.sha1(json.dumps(key, sort_keys=True).encode(), usedforsecurity=False).hexdigest() + ".json")
-    if f.exists():
+    if f.exists() and not refresh:
         return json.loads(f.read_text())["rows"]
     rows = cdx(key, pause)
     if rows is not None:
@@ -119,18 +130,18 @@ def good(rows: list) -> tuple[list[str], list[str]]:
     return ok, redirect
 
 
-def lookup(url: str, start: str, end: str, pause: float) -> dict:
+def lookup(url: str, start: str, end: str, pause: float, refresh: bool = False) -> dict:
     tgt, path_keyed = target(url)
     frm, to = start.replace("-", ""), end.replace("-", "")
     base = {"fl": "timestamp,statuscode,mimetype", "from": frm, "to": to,
             "collapse": "timestamp:8"}
-    rows = cached({**base, "url": tgt}, pause)
+    rows = cached({**base, "url": tgt}, pause, refresh)
     if rows is None:
         return {"query": "home page", "lookup": "error"}
     (ok, redirect), how = good(rows), "home page"
     if not ok and not redirect:
         rows = cached({**base, "fl": "timestamp,statuscode,mimetype,original",
-                       "url": tgt, "matchType": "prefix", "limit": "5000"}, pause)
+                       "url": tgt, "matchType": "prefix", "limit": "5000"}, pause, refresh)
         if rows is None:
             return {"query": "prefix", "lookup": "error"}
         if path_keyed:
@@ -157,7 +168,7 @@ def lookup(url: str, start: str, end: str, pause: float) -> dict:
             "lookup": "found"}
 
 
-def run(n: int, limit: int | None, pause: float, only: set | None = None) -> None:
+def run(n: int, limit: int | None, pause: float, only: set | None = None, refresh: bool = False) -> None:
     src = ROSTERS / f"congress{n}-roster.csv"
     if not src.exists():
         print(f"{n}th: no roster at {src}; build it first (step 1)")
@@ -179,7 +190,7 @@ def run(n: int, limit: int | None, pause: float, only: set | None = None) -> Non
             if not url:
                 rec.update(lookup="no URL in roster")
             else:
-                rec.update(lookup(url, start, end, pause))
+                rec.update(lookup(url, start, end, pause, refresh))
             found += rec["lookup"] == "found"
             result.append(rec)
             print(f"[{n} {i}/{len(rows)}] {rec['lookup']:<15} {rec.get('days_captured', ''):>4} "
@@ -199,10 +210,13 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="first N roster rows only (trial)")
     ap.add_argument("--only", help="comma-separated bioguide IDs (trial)")
     ap.add_argument("--pause", type=float, default=3.0, help="seconds between CDX requests")
+    ap.add_argument("--refresh", action="store_true",
+                    help="ignore and overwrite any cached answer, re-querying CDX live "
+                         "(the cache never expires on its own -- see the module docstring)")
     a = ap.parse_args()
     ns = a.congress or sorted(int(re.search(r"\d+", p.name).group()) for p in ROSTERS.glob("congress*-roster.csv"))
     for n in ns:
-        run(n, a.limit, a.pause, set(a.only.split(",")) if a.only else None)
+        run(n, a.limit, a.pause, set(a.only.split(",")) if a.only else None, a.refresh)
 
 
 if __name__ == "__main__":
