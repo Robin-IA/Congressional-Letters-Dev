@@ -24,7 +24,12 @@ cannot be found.
      `letter-recipients.csv`, a member's own letters).
    - **The Wayback Machine next**, if it is not already held: CDX on the
      named member's site around the stated date, or a search for a
-     distinctive phrase the resource quotes.
+     distinctive phrase the resource quotes. **If a single CDX lookup isn't
+     conclusive**, see [QA-analysis-missing-letter-search](QA-analysis-missing-letter-search.md)
+     for the Wayback `.gov PDFs` collection-search, the broader web (with a
+     `Needs SPN` path for a live find not yet archived), and checking
+     several Wayback harvest dates across a year rather than only the
+     nearest one.
 3. **Found**: link it in `vocabulary/letter-related.csv` (`relation` such as
    `supports`, `enclosure`, `reply`; a `note` explaining the link, the way
    the Cantwell/USGS pair already does). The resource's own disposition

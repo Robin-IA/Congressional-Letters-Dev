@@ -29,7 +29,10 @@ and the procedure is corrected.
 
 Related: [QA-analysis-supplements](QA-analysis-supplements.md) (linking a
 resource to the letter it supplements, or filing an issue for the letter
-when it can't be found, #1402), [QA-issues-methodology](QA-issues-methodology.md) (what counts as an issue: one letter is enough, #81), [DEDUPLICATION.md](../DEDUPLICATION.md) (the same letter in several
+when it can't be found, #1402), [QA-analysis-missing-letter-search](QA-analysis-missing-letter-search.md)
+(deepening that search -- the Wayback `.gov PDFs` collection-search, the
+broader web, and checking several Wayback harvest dates across a year,
+#1547), [QA-issues-methodology](QA-issues-methodology.md) (what counts as an issue: one letter is enough, #81), [DEDUPLICATION.md](../DEDUPLICATION.md) (the same letter in several
 files), [letters-discarded/README.md](../letters-discarded/README.md) (the
 discard folder), [METHODOLOGY.md](../METHODOLOGY.md) (harvest, roster,
 holders).

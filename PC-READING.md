@@ -693,6 +693,12 @@ check against the text, never the whole test.
 | 5 | Are the members listed? | A letter, filed with the members listed | Open an issue |
 | 6 | Does the text give a date and a named recipient? | Fill both in | Still a letter: #506 or #498 |
 
+**A supplement whose originating letter isn't already held** (row 4a, and
+anything else that references a member's letter not yet in this corpus):
+see [QA-analysis-supplements](qa/QA-analysis-supplements.md) for the search
+and filing process, and [QA-analysis-missing-letter-search](qa/QA-analysis-missing-letter-search.md)
+for deeper search options when a single Wayback lookup isn't conclusive.
+
 **Campaign letters** (Robin, 17 November 2026, #411): a letter written as a
 candidate or by a campaign (campaign letterhead or site, "paid for by",
 fundraising) is **kept if it was written while its author served in
