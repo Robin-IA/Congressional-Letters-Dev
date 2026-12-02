@@ -508,6 +508,11 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     'CHIPPING IN Act': ('chipping in act',),   # 1 letters
     'CHP Support Act': ('chp support act',),   # 1 letters
     'Chemical and Biological Weapons Control and Warfare Elimination Act': ('chemical and biological weapons control and warfare elimination act', 'cbw act'),   # 1 letters
+    # Read from the class-noun pool, December 2026 (#164): a letter urging an
+    # end-of-year agreement to include the Act went unfiled for want of this
+    # term.
+    'College Transparency Act': ('college transparency act',),   # 1 letters
+    'Protect College Sports Act': ('protect college sports act',),   # 1 letters
     'Electronic Currency and Secure Hardware Act': ('electronic currency and secure hardware act', 'ecash act'),   # 1 letters
     'Endangered Salmon and Fisheries Protection Act': ('endangered salmon and fisheries protection act',),   # 1 letters
     'Ensuring Diplomats Safety Act': ('ensuring diplomats safety act',),   # 1 letters
@@ -1040,6 +1045,8 @@ LAW_PARENTS: dict[str, tuple[str, ...]] = {
     'CHIPPING IN Act': ('Scientific research',),
     'CHP Support Act': ('Energy',),
     'Chemical and Biological Weapons Control and Warfare Elimination Act': ('Chemical weapons',),
+    'College Transparency Act': ('Higher education',),
+    'Protect College Sports Act': ('College sports',),
     'Electronic Currency and Secure Hardware Act': ('Currency',),
     'Endangered Salmon and Fisheries Protection Act': ('Fisheries', 'Wildlife'),
     'Ensuring Diplomats Safety Act': ('Foreign aid',),

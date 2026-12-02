@@ -100,6 +100,21 @@ function when(row, long = false) {
   return long ? `in the archive by ${Number(d)} ${month} ${y}` : `by ${month} ${y}`;
 }
 
+// #128: a hover title naming where a letter's date came from, matching the
+// "How we know when a letter was sent" panel below. Not shown as its own
+// column — the date's own wording ("by March 2016" for a capture, "about
+// 2016" for a year) already hints at precision; this adds the source for
+// whoever hovers or reads with a screen reader, without a new UI element.
+function dateSource(row) {
+  const precision = get(row, 'precision');
+  if (!get(row, 'date')) return '';
+  if (precision === 'letterhead') return "Date from the letter's own text";
+  if (precision === 'scanned') return "Date from the PDF file itself, not the letter's text";
+  if (precision === 'captured-by') return 'No date stated anywhere — shown by when the Wayback Machine first archived this file';
+  if (precision === 'year') return "Date approximate, fixed by the letter's content rather than stated";
+  return 'Date from the file name';
+}
+
 // Members carry a two-letter state code, so a filter matching only that found
 // nothing for "california" — the obvious thing to type. Matching both.
 const STATE_NAMES = {
@@ -403,7 +418,7 @@ function shot(row) {
         : el('span', { class: 'none' }, 'Preview coming soon')),
     el('span', { class: 'cap' }, caption),
     (() => { const t = topicTags(row); return t && t.length ? el('span', { class: 'topics' }, t) : null; })(),
-    el('span', { class: 'when' }, when(row),
+    el('span', { class: 'when', title: dateSource(row) || null }, when(row),
       recipient && subject ? ` · ${recipient}` : ''),
   );
 }
@@ -433,7 +448,7 @@ function table(rows, opts = {}) {
   for (const row of rows.slice(0, limit)) {
     const member = opts.member || byId.get(opts.lookup?.(row));
     body.append(el('tr', {},
-      el('td', { class: 'wh' }, when(row)),
+      el('td', { class: 'wh', title: dateSource(row) || null }, when(row)),
       opts.showMember
         ? el('td', { class: 'who' },
           member ? link({ member: member.id }, null, member.name) : '—')
@@ -928,7 +943,9 @@ function viewTimeline() {
     }));
   }
 
-  const exact = ((INDEX.precisions || {}).day || 0) + ((INDEX.precisions || {}).letterhead || 0);
+  const fromLetter = (INDEX.precisions || {}).letterhead || 0;
+  const fromName = ((INDEX.precisions || {}).day || 0) + ((INDEX.precisions || {}).month || 0)
+    + ((INDEX.precisions || {}).year || 0);
   const fromPdf = (INDEX.precisions || {}).scanned || 0;
   const guessed = (INDEX.precisions || {})['captured-by'] || 0;
 
@@ -950,12 +967,17 @@ function viewTimeline() {
     el('div', { class: 'panel' },
       el('h3', {}, 'How we know when a letter was sent'),
       el('p', { class: 'small' },
-        'Three ways, and the site always tells you which one it used.'),
+        'In this order, and the site always tells you which one it used '
+        + '(hover a date to see which).'),
       el('ul', { class: 'rank' },
         el('li', {}, el('span', { class: 'nm' },
+          el('b', {}, 'The letter states its own date. '),
+          'Read from its text — a letterhead or dateline. Exact.'),
+          el('span', { class: 'n tab' }, num(fromLetter))),
+        el('li', {}, el('span', { class: 'nm' },
           el('b', {}, 'The date is in the file name. '),
-          'Exact. Shown as a normal date.'),
-          el('span', { class: 'n tab' }, num(exact))),
+          'Used when the letter itself does not say. Exact.'),
+          el('span', { class: 'n tab' }, num(fromName))),
         fromPdf
           ? el('li', {}, el('span', { class: 'nm' },
             el('b', {}, 'The PDF records when it was made. '),
@@ -964,7 +986,7 @@ function viewTimeline() {
             el('span', { class: 'n tab' }, num(fromPdf)))
           : null,
         el('li', {}, el('span', { class: 'nm' },
-          el('b', {}, 'Neither. '),
+          el('b', {}, 'None of those. '),
           'We show when the Wayback Machine first saw the file, written as '
           + '“by March 2016”. The letter existed by then, and may be older.'),
           el('span', { class: 'n tab' }, num(guessed))))));
