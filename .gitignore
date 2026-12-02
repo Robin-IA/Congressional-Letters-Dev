@@ -31,6 +31,12 @@ harvest/wayback/capture-state.json
 harvest/directories/cache/
 harvest/letters/cache/
 
+# Raw per-host CDX answers for the ltr-abbreviation supplemental harvest
+# (#1601, build/harvest_ltr_supplement.py) -- same as data/cdx-cache/ above,
+# derived and resumable, not the deliverable. The candidates file and the
+# per-host state file ARE committed; this directory is not.
+harvest/letters/ltr-cache/
+
 # congress-legislators JSON, fetched for build_vocabulary.py (14 MB; re-fetchable)
 data/legislators/
 data/vocabulary-wikidata-cache.json
