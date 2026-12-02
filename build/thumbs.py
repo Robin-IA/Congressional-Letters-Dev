@@ -493,6 +493,10 @@ def main() -> None:
     jobs: list[dict] = []
     per_member: Counter = Counter()
     seen_digests: set[str] = set()
+    if not args.parsed.exists():
+        sys.exit(f"{args.parsed} is missing; rebuild it with "
+                  "python3 build/parse_urls.py (it needs "
+                  "data/letters-raw.jsonl).")
     with args.parsed.open(encoding="utf-8") as handle:
         for line in handle:
             record = json.loads(line)
