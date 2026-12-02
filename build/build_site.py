@@ -326,11 +326,20 @@ COLUMNS = ["key", "timestamp", "kind", "date", "precision", "recipient",
            "subject", "topics", "cosigners", "digest", "url",
            # "" from Congress; "to" written to Congress; "neither" no member at
            # either end; "received" a copy on the page of a member the letter
-           # was addressed to (#175, #352)
+           # was addressed to (#175, #352); "cosigned" a copy on the page of a
+           # member whose resolved, service-date-verified signature is in the
+           # letter's signature block, who did not post it themselves (#41)
            "direction",
            # The opening of a letter that is not a PDF, so the page can show it
            # as a text card in place of a thumbnail (#1330); "" for the rest.
-           "excerpt"]
+           "excerpt",
+           # Set only on a "cosigned" copy: the bioguide of the member whose
+           # site actually posted the file (#41).
+           "poster",
+           # Every OTHER resolved signer's bioguide, comma-joined: on the
+           # poster's own row, their cosigners; on a "cosigned" copy, the
+           # other cosigners (not this page's own member, not the poster) (#41).
+           "signers"]
 
 EXCERPT_CHARS = 420
 
@@ -369,7 +378,10 @@ RELATION_LABELS = {"supports": ("Supports", "Supporting document"),
                    "part_of": ("Part of", "Other part"),
                    # a member's later letter following up their earlier one,
                    # which it names by date: "my letter of March 3" (#1289)
-                   "follows_up": ("Follows up", "Followed up by")}
+                   "follows_up": ("Follows up", "Followed up by"),
+                   # the same letter, different files, posted by different members
+                   # (build/dedup_shared.py, #41, DEDUPLICATION.md level 2)
+                   "shared": ("Also posted by", "Also posted by")}
 
 
 def related_notes(by_member: dict, links: list) -> dict[str, list[list[str]]]:
@@ -810,6 +822,7 @@ def main() -> None:
     hand_recipients = letter_text.recipients_by_hand()
     directions = letter_text.directions()
     to_members = letter_text.member_recipients()
+    authors = letter_text.cosigners_by_digest()
     promoted = from_letterhead = needs_review = 0
     review_digests: set[str] = set()
 
@@ -946,6 +959,8 @@ def main() -> None:
             link_url(record),
             directions.get(digest or "", ""),
             excerpts.get(digest, "") if record.get("format") else "",
+            "",
+            ",".join(sorted(authors.get(digest or "", {}).get("cosigner", set()))),
         ])
 
         recipient = shown
@@ -1022,6 +1037,33 @@ def main() -> None:
                 received += 1
     print(f"  {received:,} letters also listed under a member they were addressed to (#352)")
 
+    # A letter whose signature block names a member who did not post it is
+    # also listed on their page, "cosigned" (#41): a copy of the posting
+    # member's row, marked apart from a letter they posted themselves and
+    # carrying who did post it. Not counted as theirs, and not added to the
+    # search index twice (the loop below skips every "cosigned" row, same as
+    # "received").
+    P, S = COLUMNS.index("poster"), COLUMNS.index("signers")
+    cosigned = 0
+    for poster, rows_ in list(by_member.items()):
+        for row in list(rows_):
+            if row[D] != "" or not row[G]:
+                continue
+            co = authors.get(row[G], {}).get("cosigner", set())
+            if not co:
+                continue
+            for mid in co:
+                if mid == poster or mid not in members or row[G] in held.setdefault(mid, set()):
+                    continue
+                copy = list(row)
+                copy[D] = "cosigned"
+                copy[P] = poster
+                copy[S] = ",".join(sorted(co - {mid}))
+                by_member[mid].append(copy)
+                held[mid].add(row[G])
+                cosigned += 1
+    print(f"  {cosigned:,} letters also listed under a resolved cosigner who did not post them (#41)")
+
     index_members = []
     for bioguide, member in members.items():
         letters = by_member.get(bioguide, [])
@@ -1033,7 +1075,7 @@ def main() -> None:
             if m_idx == len(search_members):
                 search_members.append(bioguide)
             for row_idx, row in enumerate(letters):
-                if row[D] == "received":
+                if row[D] in ("received", "cosigned"):
                     continue
                 subject = row[COLUMNS.index("subject")]
                 recipient = row[COLUMNS.index("recipient")]
@@ -1086,6 +1128,9 @@ def main() -> None:
             "letters": sum(1 for r in letters if not r[D]),
             **({"received": n} if (n := sum(1 for r in letters if r[D] in ("to", "received"))) else {}),
             **({"posted": n} if (n := sum(1 for r in letters if r[D] == "neither")) else {}),
+            # Letters this member's resolved, service-date-verified signature
+            # is in, posted by someone else (#41).
+            **({"cosigned": n} if (n := sum(1 for r in letters if r[D] == "cosigned")) else {}),
             "span": ([min(member_years), max(member_years)]
                      if member_years else None),
             "top": [name for name, _ in
@@ -1149,7 +1194,7 @@ def main() -> None:
         "members": index_members,
         # Letters joined by hand (vocabulary/letter-related.csv): digest ->
         # [label, title, url] notes the page shows under the letter.
-        "related": related_notes(by_member, letter_text.related()),
+        "related": related_notes(by_member, letter_text.related() + letter_text.shared_pairs()),
         # Letters dated before the posting member held the address: digest ->
         # the first capture that placed the posting (#239, #1284).
         "posted_later": posted_later,

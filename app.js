@@ -329,14 +329,34 @@ const relatedNotes = row => (INDEX.related || {})[get(row, 'digest')] || [];
 // own date and is placed by the file's first capture.
 const postedLater = row => (INDEX.posted_later || {})[get(row, 'digest')] || '';
 
+// A signer's name if their page exists in this Congress's explorer, else
+// their bioguide ID (#41): a cosigner who did not themselves serve this
+// Congress, or whose own page has no letters, still gets named.
+const signerName = id => byId.get(id)?.name || id;
+
+// "Posted by" on a cosigned copy (this isn't this member's own letter), and
+// "Also signed by" on the poster's own row when the signature names others
+// (#41). Plain text, not links: a cosigner may have no page of their own in
+// this Congress to link to.
+function cosignNote(row) {
+  const poster = get(row, 'poster');
+  const signers = (get(row, 'signers') || '').split(',').filter(Boolean);
+  if (poster) return `Posted by ${signerName(poster)}`;
+  if (get(row, 'direction') === '' && signers.length)
+    return `Also signed by ${signers.map(signerName).join(', ')}`;
+  return null;
+}
+
 function relatedLine(row) {
   const notes = relatedNotes(row);
   const later = postedLater(row);
-  if (!notes.length && !later) return null;
+  const cosign = cosignNote(row);
+  if (!notes.length && !later && !cosign) return null;
   return el('span', { class: 'related' },
-    ...(later ? [`Posted later: first captured on this site ${later}, after the letter's date`] : []),
+    ...(cosign ? [cosign] : []),
+    ...(later ? [`${cosign ? ' · ' : ''}Posted later: first captured on this site ${later}, after the letter's date`] : []),
     ...notes.flatMap(([label, title, url], i) => [
-      (i || later) ? ' · ' : '', `${label}: `,
+      (i || later || cosign) ? ' · ' : '', `${label}: `,
       el('a', { href: url, target: '_blank', rel: 'noopener' }, title),
     ]));
 }
@@ -598,26 +618,32 @@ async function viewMember(id) {
   const m = byId.get(id);
   if (!m) return el('div', { class: 'empty' }, 'No such member.');
   // No member file is written for a member with no letters; don't ask for it.
-  const all = (m.letters || m.received || m.posted) ? await lettersOf(id) : [];
+  const all = (m.letters || m.received || m.posted || m.cosigned) ? await lettersOf(id) : [];
   // A short caveat under the member's name (#13), from data/member-notes.csv
   // via build_congress.py's member_notes(): so far only Jesse Jackson Jr.,
   // whose two websites overlapped and one of which also carried campaign
   // material that is deliberately left out of this corpus.
   const noteBox = m.note ? el('p', { class: 'note' }, m.note) : null;
-  // Three lists (Robin, 17 November 2026, #175, #352): letters this member's
-  // office wrote; letters written to them (posted on their site, or found on
-  // another site and addressed to them, "As recipient"); and documents with no
-  // member at either end that the office posted.
+  // Four lists (Robin, 17 November 2026, #175, #352; cosigned added #41):
+  // letters this member's office wrote; letters written to them (posted on
+  // their site, or found on another site and addressed to them, "As
+  // recipient"); documents with no member at either end that the office
+  // posted; and letters whose resolved signature block names this member,
+  // posted by someone else ("cosigned").
   const dirOf = r => get(r, 'direction') || '';
   const groups = {
     written: all.filter(r => !dirOf(r)),
     received: all.filter(r => ['to', 'received'].includes(dirOf(r))),
     posted: all.filter(r => dirOf(r) === 'neither'),
+    cosigned: all.filter(r => dirOf(r) === 'cosigned'),
   };
-  const LABELS = { written: 'Letters written', received: 'Letters received', posted: 'Other documents posted' };
+  const LABELS = {
+    written: 'Letters written', received: 'Letters received',
+    posted: 'Other documents posted', cosigned: 'Cosigned, posted by someone else',
+  };
   const pdir = params().get('dir');
   const dir = groups[pdir]?.length ? pdir
-    : ['written', 'received', 'posted'].find(k => groups[k].length) || 'written';
+    : ['written', 'received', 'posted', 'cosigned'].find(k => groups[k].length) || 'written';
   const rows = groups[dir];
   if (!all.length) {
     return el('div', {},
@@ -682,9 +708,9 @@ async function viewMember(id) {
       )),
     el('div', { class: 'cols' },
       el('div', {},
-        (groups.received.length || groups.posted.length)
+        (groups.received.length || groups.posted.length || groups.cosigned.length)
           ? el('div', { class: 'toggle dirs', role: 'group', 'aria-label': 'Which letters' },
-            ...['written', 'received', 'posted'].filter(k => groups[k].length).map(k =>
+            ...['written', 'received', 'posted', 'cosigned'].filter(k => groups[k].length).map(k =>
               el('button', {
                 'aria-pressed': String(k === dir),
                 onclick: () => { const q = params(); if (k === 'written') q.delete('dir'); else q.set('dir', k); shown = 0; go(q); },
@@ -706,12 +732,15 @@ async function viewMember(id) {
           dir === 'received'
             ? `Letters written to ${m.name}: those posted on ${siteName(m)}, and those `
               + 'addressed to them that other members posted ("As recipient").'
+            : dir === 'cosigned'
+            ? `Letters another member's office posted whose signature block names ${m.name} `
+              + 'as a signer too (resolved by surname and checked against the dates they served).'
             : 'These are the letters the Wayback Machine has archived from '
               + `${siteName(m)} — not necessarily everything this office published.`),
-        // A received copy may have been posted by another member, whom the row
-        // does not name; the list leaves its member column empty rather than
-        // naming this one.
-        asList ? table(rows, { member: dir === 'received' ? null : m }) : wall(rows)),
+        // A received or cosigned copy may have been posted by another member,
+        // whom the row does not name as "member"; the list leaves its member
+        // column empty rather than naming this one (relatedLine says who did).
+        asList ? table(rows, { member: ['received', 'cosigned'].includes(dir) ? null : m }) : wall(rows)),
       el('div', {},
         el('div', { class: 'panel' },
           el('h3', {}, 'Who they wrote to'),
@@ -849,7 +878,7 @@ async function viewRecipient(name) {
     : MEMBERS.filter(m => m.top.includes(name));
 
   const loaded = await Promise.all(candidates.map(async m =>
-    [m, (await lettersOf(m.id)).filter(r => get(r, 'direction') !== 'received' && get(r, 'recipient') === name)]));
+    [m, (await lettersOf(m.id)).filter(r => !['received', 'cosigned'].includes(get(r, 'direction') || '') && get(r, 'recipient') === name)]));
   const pairs = loaded.filter(([, rows]) => rows.length)
     .sort((a, b) => b[1].length - a[1].length);
   const total = pairs.reduce((sum, [, rows]) => sum + rows.length, 0);
@@ -971,7 +1000,7 @@ async function viewYear(yearText) {
     : MEMBERS.filter(m => m.span && m.span[0] <= year && year <= m.span[1]);
 
   const loaded = await Promise.all(candidates.map(async m =>
-    [m, (await lettersOf(m.id)).filter(r => get(r, 'direction') !== 'received' &&
+    [m, (await lettersOf(m.id)).filter(r => !['received', 'cosigned'].includes(get(r, 'direction') || '') &&
       (get(r, 'date') || '').startsWith(String(year)))]));
   const pairs = loaded.filter(([, rows]) => rows.length)
     .sort((a, b) => b[1].length - a[1].length);
