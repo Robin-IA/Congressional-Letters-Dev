@@ -269,6 +269,38 @@ def members_to_file_under() -> set[str]:
                 if r.get("kind") == "member" and r.get("status") == "preferred"}
 
 
+MENTIONS = ROOT / "vocabulary" / "letter-mentions.csv"
+
+
+def mentions_by_digest() -> dict[str, list[tuple[str, str]]]:
+    """A member the letter is genuinely *about*, read by hand: digest ->
+    [(member, note), ...].
+
+    vocabulary/letter-mentions.csv (digest, member, relation, note), the
+    third of the three reasons a member's name can sit beside a letter
+    (georgiawebgurl and Robin, PR #1427): a co-signer is an author
+    (letter-authors.csv); an addressee is a recipient (letter-recipients.csv,
+    with a capacity column for "Recipient, as Chair of X"); this file is for
+    everyone else -- a member the letter investigates, praises, names as a
+    bill's sponsor, or marks the death or retirement of -- without being
+    either. ``relation`` is always ``"mentioned"`` today, parallel to
+    related()'s relation column, in case a narrower reason is worth keeping
+    apart later.
+
+    A digest can hold more than one mentioned member (H.Res. 988's four
+    cosponsors on one VoteVets letter), so this is a list per digest, not a
+    single row the way members_to_file_under() checks a flat set.
+    """
+    if not MENTIONS.exists():
+        return {}
+    out: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    with MENTIONS.open(encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r.get("digest") and r.get("member"):
+                out[r["digest"]].append((r["member"], r.get("note") or ""))
+    return dict(out)
+
+
 SMALL_WORDS = {"a", "an", "the", "and", "but", "or", "nor", "for", "so", "yet",
                "at", "by", "in", "of", "on", "to", "up", "as", "via", "vs", "per",
                "from", "with", "into", "onto", "over"}

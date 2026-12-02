@@ -44,6 +44,36 @@ and counts toward the 4 subjects (step 4). One `letter-recipients.csv` row
 still records the first one (or a `joint` row of several offices), because
 the explorer shows a government office as the letter's "to" line.
 
+## Capacity (2 December 2026)
+
+When a congressional recipient is addressed **in a named capacity** -- a
+caucus, a committee, a chairmanship or ranking membership -- that capacity
+is recorded in `letter-recipients.csv`'s `capacity` column (georgiawebgurl's
+example: "Elizabeth Warren (Recipient, As Member of the Eastern States
+Caucus)"), not re-derived from a second bare name in `letter-topics.csv`
+([QA-analysis-subject-analysis](QA-analysis-subject-analysis.md) has the
+three-way distinction this is part of). It is blank when no capacity was
+read, which is most rows: the column is filled in as letters are read,
+including mechanically for a role title ("Chairman", "Ranking Member",
+"Speaker", "Majority/Minority Leader" or "Whip") the letter's own address
+block states next to the recipient's name, checked against the committee or
+caucus the same block names. A mechanically-filled capacity is a best
+effort, not a verified reading -- a multi-addressee letter's OCR can
+misattribute one addressee's committee to another nearby in the text
+(#1427 found "Speaker, Committee on Ways and Means" for Paul Ryan, Ways and
+Means being Kevin Brady's, the next addressee down the page) -- so treat a
+mechanically-filled capacity the way any unread field is treated, and
+correct it by hand when a letter is read properly rather than trusting it
+as finished.
+
+A **secondary addressee** -- one of several members a letter is written to,
+where only the first became this digest's single `letter-recipients.csv`
+row -- keeps its bare name in `letter-topics.csv` exactly as today; there is
+no second `letter-recipients.csv` row to attach a capacity to until that
+one-row-per-letter design changes. Reading one by hand and finding a
+capacity worth recording for them is still worthwhile groundwork for that
+future change, even with nowhere to put it today.
+
 ## Terms
 
 - The term must exist. The Mac adds a missing one (kind `organization` or

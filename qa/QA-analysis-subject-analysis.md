@@ -23,6 +23,43 @@ organization, company, nonprofit, agency or office, listed with the others.
 A member, committee or caucus as recipient is "As recipient" and is not
 counted (a committee the letter names is still a name). Authors do not count.
 
+## A member's name beside a letter is one of three things (2 December 2026)
+
+A member can sit next to a letter for three different reasons, not one
+bucket (PR #1427, georgiawebgurl and Robin). Each has its own place --
+**never a bare member name left loose in `letter-topics.csv`'s topics
+column for one of these reasons when another file already carries it**:
+
+1. **Co-signer or co-author.** Filed in `letter-authors.csv`
+   ([QA-analysis-authorship](QA-analysis-authorship.md)). Not a subject;
+   never repeated as a bare name in topics.
+2. **Recipient, in a capacity.** The member is the letter's addressee, as
+   above ("As recipient") -- but when the letter also names the capacity
+   they were addressed in (a caucus, a committee, a chairmanship:
+   "Elizabeth Warren, Recipient, As Member of the Eastern States Caucus"),
+   that capacity is recorded in `letter-recipients.csv`'s `capacity` column
+   ([QA-analysis-recipients](QA-analysis-recipients.md)), not invented as a
+   second topics-column entry.
+3. **Mentioned.** The letter is genuinely *about* this member -- an
+   investigation, praise, a bill they sponsored, a retrospective or an
+   obituary -- without their being an author or a recipient
+   ("Elizabeth Warren, Mentioned in On Banking and Finance issues"). This
+   is the one case a sitting member legitimately names a subject
+   (`build/letter_text.py`'s `members_to_file_under()`, allowed since
+   20 November 2026) -- but it is recorded in `vocabulary/letter-mentions.csv`
+   (digest, member, relation, note), not as an unlabelled name sitting next
+   to "Veterans" or "Agriculture" in the topics column. A mentioned member
+   does not count toward the 4-subject minimum above (the same rule as a
+   recipient member, "A recipient... is not counted"): the subject count is
+   organizations, companies, agencies, offices, laws and bills, and real
+   topics -- not people, whichever of the three reasons put their name
+   beside the letter.
+
+A bare member name may still appear in the topics column **only** when none
+of the three files above already carries it for that digest -- i.e. it has
+not yet been read and classified into one of the three. That is a sign the
+letter is due a read, not a feature.
+
 ## Steps
 
 1. List the letter's main matters; choose a topic for each from the subject
