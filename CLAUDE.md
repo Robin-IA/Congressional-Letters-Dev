@@ -220,6 +220,16 @@ check where each half came from.
 - **Closing an issue always gets a comment saying what was done**, not a bare
   close. GitHub's own "closed via #N" line names the PR, not the work; say
   what was actually resolved, same as a PR description would.
+- **Never edit this checkout directly; always work in a fresh worktree whose
+  parent directory is `~/ia`** (e.g. `~/ia/congressional-member-letters-<name>`,
+  never `/tmp`, since several build scripts hardcode `ROOT.parent /
+  "explorers"`). This checkout is dirty, sits on a feature branch, and runs
+  long-lived background processes (`auto_publish.sh`, `ocr_letters.py
+  --watch`) — an edit made here directly either lands beside the branch's
+  own uncommitted work or has to be caught and reverted (`git checkout --
+  <file>`) before being redone properly. This has happened more than once
+  in a single session; the fix is to default to a worktree before the first
+  edit, not to catch the mistake after.
 
 ## Open
 
