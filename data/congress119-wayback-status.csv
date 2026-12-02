@@ -1,0 +1,556 @@
+bioguide_id,name,chamber,state,district,url,lookup,most_recent_capture,needs_reharvest
+S001198,Dan Sullivan,Senate,AK,,https://www.sullivan.senate.gov,found,2026-11-25,True
+M001153,Lisa Murkowski,Senate,AK,,https://www.murkowski.senate.gov,found,2026-11-25,True
+B001319,Katie Boyd Britt,Senate,AL,,https://www.britt.senate.gov,found,2026-11-29,True
+T000278,Tommy Tuberville,Senate,AL,,https://www.tuberville.senate.gov,found,2026-11-29,True
+B001236,John Boozman,Senate,AR,,https://www.boozman.senate.gov/public,found,2026-11-27,True
+C001095,Tom Cotton,Senate,AR,,https://www.cotton.senate.gov,found,2026-11-25,True
+K000377,Mark Kelly,Senate,AZ,,https://www.kelly.senate.gov,found,2026-11-24,True
+G000574,Ruben Gallego,Senate,AZ,,https://www.gallego.senate.gov,found,2026-11-24,True
+S001150,Adam B. Schiff,Senate,CA,,https://www.schiff.senate.gov,found,2026-11-24,True
+P000145,Alex Padilla,Senate,CA,,https://www.padilla.senate.gov,found,2026-11-24,True
+H000273,John W. Hickenlooper,Senate,CO,,https://www.hickenlooper.senate.gov,found,2026-11-24,True
+B001267,Michael F. Bennet,Senate,CO,,https://www.bennet.senate.gov,found,2026-11-18,True
+M001169,Christopher Murphy,Senate,CT,,https://www.murphy.senate.gov,found,2026-11-30,False
+B001277,Richard Blumenthal,Senate,CT,,https://www.blumenthal.senate.gov,found,2026-11-30,False
+C001088,Christopher A. Coons,Senate,DE,,https://www.coons.senate.gov,found,2026-11-24,True
+B001303,Lisa Blunt Rochester,Senate,DE,,https://www.bluntrochester.senate.gov,found,2026-11-24,True
+M001244,Ashley Moody,Senate,FL,,https://www.moody.senate.gov,found,2026-10-21,True
+R000595,Marco Rubio,Senate,FL,,https://www.rubio.senate.gov,found,2025-01-20,True
+S001217,Rick Scott,Senate,FL,,https://www.rickscott.senate.gov,found,2026-11-24,True
+O000174,Jon Ossoff,Senate,GA,,https://www.ossoff.senate.gov,found,2026-11-24,True
+W000790,Raphael G. Warnock,Senate,GA,,https://www.warnock.senate.gov,found,2026-11-24,True
+S001194,Brian Schatz,Senate,HI,,https://www.schatz.senate.gov,found,2026-11-24,True
+H001042,Mazie K. Hirono,Senate,HI,,https://www.hirono.senate.gov,found,2026-11-18,True
+G000386,Chuck Grassley,Senate,IA,,https://www.grassley.senate.gov,found,2026-11-25,True
+E000295,Joni Ernst,Senate,IA,,https://www.ernst.senate.gov,found,2026-11-25,True
+R000584,James E. Risch,Senate,ID,,https://www.risch.senate.gov,found,2026-11-30,False
+C000880,Mike Crapo,Senate,ID,,https://www.crapo.senate.gov,found,2026-11-30,False
+D000563,Richard J. Durbin,Senate,IL,,https://www.durbin.senate.gov,found,2026-11-24,True
+D000622,Tammy Duckworth,Senate,IL,,https://www.duckworth.senate.gov,found,2026-11-30,False
+B001299,Jim Banks,Senate,IN,,https://www.banks.senate.gov,found,2026-11-24,True
+Y000064,Todd Young,Senate,IN,,https://www.young.senate.gov,found,2026-11-24,True
+M000934,Jerry Moran,Senate,KS,,https://www.moran.senate.gov,found,2026-11-25,True
+M001198,Roger Marshall,Senate,KS,,https://www.marshall.senate.gov,found,2026-11-24,True
+M000355,Mitch McConnell,Senate,KY,,https://www.mcconnell.senate.gov,found,2026-11-24,True
+P000603,Rand Paul,Senate,KY,,https://www.paul.senate.gov,found,2026-11-25,True
+C001075,Bill Cassidy,Senate,LA,,https://www.cassidy.senate.gov,found,2026-11-18,True
+K000393,John Kennedy,Senate,LA,,https://www.kennedy.senate.gov/public,found,2026-11-27,True
+M000133,Edward J. Markey,Senate,MA,,https://www.markey.senate.gov,found,2026-11-29,True
+W000817,Elizabeth Warren,Senate,MA,,https://www.warren.senate.gov,found,2026-11-28,True
+A000382,Angela D. Alsobrooks,Senate,MD,,https://www.alsobrooks.senate.gov,found,2026-11-30,False
+V000128,Chris Van Hollen,Senate,MD,,https://www.vanhollen.senate.gov,found,2026-11-30,False
+K000383,"Angus S. King, Jr.",Senate,ME,,https://www.king.senate.gov,found,2026-11-18,True
+C001035,Susan M. Collins,Senate,ME,,https://www.collins.senate.gov,found,2026-11-18,True
+S001208,Elissa Slotkin,Senate,MI,,https://www.slotkin.senate.gov,found,2026-11-24,True
+P000595,Gary C. Peters,Senate,MI,,https://www.peters.senate.gov,found,2026-11-24,True
+K000367,Amy Klobuchar,Senate,MN,,https://www.klobuchar.senate.gov,found,2026-11-24,True
+S001203,Tina Smith,Senate,MN,,https://www.smith.senate.gov,found,2026-11-24,True
+S001227,Eric Schmitt,Senate,MO,,https://www.schmitt.senate.gov,found,2026-11-24,True
+H001089,Josh Hawley,Senate,MO,,https://www.hawley.senate.gov,found,2026-11-25,True
+H001079,Cindy Hyde-Smith,Senate,MS,,https://www.hydesmith.senate.gov,found,2026-11-30,False
+W000437,Roger F. Wicker,Senate,MS,,https://www.wicker.senate.gov,found,2026-11-30,False
+D000618,Steve Daines,Senate,MT,,https://www.daines.senate.gov,found,2026-11-24,True
+S001232,Tim Sheehy,Senate,MT,,https://www.sheehy.senate.gov,found,2026-11-24,True
+B001305,Ted Budd,Senate,NC,,https://www.budd.senate.gov,found,2026-11-25,True
+T000476,Thom Tillis,Senate,NC,,https://www.tillis.senate.gov,found,2026-11-30,False
+H001061,John Hoeven,Senate,ND,,https://www.hoeven.senate.gov,found,2026-11-24,True
+C001096,Kevin Cramer,Senate,ND,,https://www.cramer.senate.gov,found,2026-11-24,True
+F000463,Deb Fischer,Senate,NE,,https://www.fischer.senate.gov,found,2026-11-24,True
+R000618,Pete Ricketts,Senate,NE,,https://www.ricketts.senate.gov,found,2026-11-24,True
+S001181,Jeanne Shaheen,Senate,NH,,https://www.shaheen.senate.gov,found,2026-11-29,True
+H001076,Margaret Wood Hassan,Senate,NH,,https://www.hassan.senate.gov,found,2026-11-24,True
+K000394,Andy Kim,Senate,NJ,,https://www.kim.senate.gov,found,2026-11-24,True
+B001288,Cory A. Booker,Senate,NJ,,https://www.booker.senate.gov,found,2026-11-26,True
+L000570,Ben Ray Luján,Senate,NM,,https://www.lujan.senate.gov,found,2026-11-24,True
+H001046,Martin Heinrich,Senate,NM,,https://www.heinrich.senate.gov,found,2026-11-24,True
+C001113,Catherine Cortez Masto,Senate,NV,,https://www.cortezmasto.senate.gov,found,2026-11-24,True
+R000608,Jacky Rosen,Senate,NV,,https://www.rosen.senate.gov,found,2026-11-24,True
+S000148,Charles E. Schumer,Senate,NY,,https://www.schumer.senate.gov,found,2026-11-29,True
+G000555,Kirsten E. Gillibrand,Senate,NY,,https://www.gillibrand.senate.gov,found,2026-11-24,True
+M001242,Bernie Moreno,Senate,OH,,https://www.moreno.senate.gov,found,2026-11-25,True
+V000137,J.D. Vance,Senate,OH,,https://www.vance.senate.gov,found,2025-01-09,True
+H001104,Jon Husted,Senate,OH,,https://www.husted.senate.gov,found,2026-10-21,True
+A000383,Alan Armstrong,Senate,OK,,https://www.armstrong.senate.gov,found,2026-11-24,True
+L000575,James Lankford,Senate,OK,,https://www.lankford.senate.gov,found,2026-11-25,True
+M001190,Markwayne Mullin,Senate,OK,,https://www.mullin.senate.gov,found,2026-03-23,True
+M001176,Jeff Merkley,Senate,OR,,https://www.merkley.senate.gov,found,2026-11-24,True
+W000779,Ron Wyden,Senate,OR,,https://www.wyden.senate.gov,found,2026-11-24,True
+M001243,David McCormick,Senate,PA,,https://www.mccormick.senate.gov,found,2026-11-24,True
+F000479,John Fetterman,Senate,PA,,https://www.fetterman.senate.gov,found,2026-11-24,True
+R000122,Jack Reed,Senate,RI,,https://www.reed.senate.gov,found,2026-11-24,True
+W000802,Sheldon Whitehouse,Senate,RI,,https://www.whitehouse.senate.gov,found,2026-11-18,True
+G000608,Darline Graham,Senate,SC,,https://www.dgraham.senate.gov,found,2026-11-24,True
+G000359,Lindsey Graham,Senate,SC,,https://www.lgraham.senate.gov/public,found,2026-07-11,True
+S001184,Tim Scott,Senate,SC,,https://www.scott.senate.gov,found,2026-11-25,True
+T000250,John Thune,Senate,SD,,https://www.thune.senate.gov,found,2026-11-24,True
+R000605,Mike Rounds,Senate,SD,,https://www.rounds.senate.gov,found,2026-11-24,True
+H000601,Bill Hagerty,Senate,TN,,https://www.hagerty.senate.gov,found,2026-11-24,True
+B001243,Marsha Blackburn,Senate,TN,,https://www.blackburn.senate.gov,found,2026-11-24,True
+C001056,John Cornyn,Senate,TX,,https://www.cornyn.senate.gov,found,2026-11-24,True
+C001098,Ted Cruz,Senate,TX,,https://www.cruz.senate.gov,found,2026-11-25,True
+C001114,John R. Curtis,Senate,UT,,https://www.curtis.senate.gov,found,2026-11-25,True
+L000577,Mike Lee,Senate,UT,,https://www.lee.senate.gov,found,2026-11-25,True
+W000805,Mark R. Warner,Senate,VA,,https://www.warner.senate.gov,found,2026-11-30,False
+K000384,Tim Kaine,Senate,VA,,https://www.kaine.senate.gov,found,2026-11-24,True
+S000033,Bernard Sanders,Senate,VT,,https://www.sanders.senate.gov,found,2026-11-18,True
+W000800,Peter Welch,Senate,VT,,https://www.welch.senate.gov,found,2026-11-24,True
+C000127,Maria Cantwell,Senate,WA,,https://www.cantwell.senate.gov,found,2026-11-24,True
+M001111,Patty Murray,Senate,WA,,https://www.murray.senate.gov,found,2026-11-19,True
+J000293,Ron Johnson,Senate,WI,,https://www.ronjohnson.senate.gov,found,2026-11-24,True
+B001230,Tammy Baldwin,Senate,WI,,https://www.baldwin.senate.gov,found,2026-11-07,True
+J000312,James C. Justice,Senate,WV,,https://www.justice.senate.gov,found,2026-11-24,True
+C001047,Shelley Moore Capito,Senate,WV,,https://www.capito.senate.gov,found,2026-11-25,True
+L000571,Cynthia M. Lummis,Senate,WY,,https://www.lummis.senate.gov,found,2026-11-24,True
+B001261,John Barrasso,Senate,WY,,https://www.barrasso.senate.gov,found,2026-11-24,True
+B001323,Nicholas J. Begich III,House,AK,0,https://begich.house.gov,found,2026-11-30,False
+M001212,Barry Moore,House,AL,1,https://barrymoore.house.gov,found,2026-11-30,False
+F000481,Shomari Figures,House,AL,2,https://figures.house.gov,found,2026-11-30,False
+R000575,Mike Rogers,House,AL,3,https://mikerogers.house.gov,found,2026-11-30,False
+A000055,Robert B. Aderholt,House,AL,4,https://aderholt.house.gov,found,2026-12-02,False
+S001220,Dale W. Strong,House,AL,5,https://strong.house.gov,found,2026-11-30,False
+P000609,Gary J. Palmer,House,AL,6,https://palmer.house.gov,found,2026-11-30,False
+S001185,Terri A. Sewell,House,AL,7,https://sewell.house.gov,found,2026-11-29,True
+C001087,"Eric A. ""Rick"" Crawford",House,AR,1,https://crawford.house.gov,found,2026-11-30,False
+H001072,J. French Hill,House,AR,2,https://hill.house.gov,found,2026-11-30,False
+W000809,Steve Womack,House,AR,3,https://womack.house.gov,found,2026-11-30,False
+W000821,Bruce Westerman,House,AR,4,https://westerman.house.gov,found,2026-11-30,False
+R000600,Aumua Amata Coleman Radewagen,House,AS,0,https://radewagen.house.gov,found,2026-11-30,False
+S001183,David Schweikert,House,AZ,1,https://schweikert.house.gov,found,2026-11-30,False
+C001132,Elijah Crane,House,AZ,2,https://crane.house.gov,found,2026-11-30,False
+A000381,Yassamin Ansari,House,AZ,3,https://ansari.house.gov,found,2026-11-30,False
+S001211,Greg Stanton,House,AZ,4,https://stanton.house.gov,found,2026-11-30,False
+B001302,Andy Biggs,House,AZ,5,https://biggs.house.gov,found,2026-11-30,False
+C001133,Juan Ciscomani,House,AZ,6,https://ciscomani.house.gov,found,2026-11-30,False
+G000606,Adelita S. Grijalva,House,AZ,7,https://grijalva.house.gov,found,2026-11-30,False
+G000551,Raúl M. Grijalva,House,AZ,7,https://grijalva.house.gov,found,2025-03-13,True
+H001098,Abraham J. Hamadeh,House,AZ,8,https://hamadeh.house.gov,found,2026-11-29,True
+G000565,Paul A. Gosar,House,AZ,9,https://gosar.house.gov,found,2026-11-30,False
+L000578,Doug LaMalfa,House,CA,1,https://lamalfa.house.gov,found,2026-01-03,True
+G000607,James Gallagher,House,CA,1,https://gallagher.house.gov,found,2026-11-30,False
+H001068,Jared Huffman,House,CA,2,https://huffman.house.gov,found,2026-11-29,True
+K000401,Kevin Kiley,House,CA,3,https://kiley.house.gov,found,2026-11-30,False
+T000460,Mike Thompson,House,CA,4,https://mikethompson.house.gov,found,2026-11-30,False
+M001177,Tom McClintock,House,CA,5,https://mcclintock.house.gov,found,2026-12-02,False
+B001287,Ami Bera,House,CA,6,https://bera.house.gov,found,2026-11-30,False
+M001163,Doris O. Matsui,House,CA,7,https://matsui.house.gov,found,2026-11-30,False
+G000559,John Garamendi,House,CA,8,https://garamendi.house.gov,found,2026-11-30,False
+H001090,Josh Harder,House,CA,9,https://harder.house.gov,found,2026-11-30,False
+D000623,Mark DeSaulnier,House,CA,10,https://desaulnier.house.gov,found,2026-11-30,False
+P000197,Nancy Pelosi,House,CA,11,https://pelosi.house.gov,found,2026-11-30,False
+S001231,Lateefah Simon,House,CA,12,https://simon.house.gov,found,2026-11-30,False
+G000605,Adam Gray,House,CA,13,https://gray.house.gov,found,2026-11-30,False
+W000832,Aisha Wahab,House,CA,14,https://wahab.house.gov,found,2026-11-30,False
+S001193,Eric Swalwell,House,CA,14,https://swalwell.house.gov,found,2026-04-14,True
+M001225,Kevin Mullin,House,CA,15,https://kevinmullin.house.gov,found,2026-11-30,False
+L000607,Sam T. Liccardo,House,CA,16,https://liccardo.house.gov,found,2026-11-30,False
+K000389,Ro Khanna,House,CA,17,https://khanna.house.gov,found,2026-11-30,False
+L000397,Zoe Lofgren,House,CA,18,https://lofgren.house.gov,found,2026-12-01,False
+P000613,Jimmy Panetta,House,CA,19,https://panetta.house.gov,found,2026-11-30,False
+F000480,Vince Fong,House,CA,20,https://fong.house.gov,found,2026-11-30,False
+C001059,Jim Costa,House,CA,21,https://costa.house.gov,found,2026-11-30,False
+V000129,David G. Valadao,House,CA,22,https://valadao.house.gov,found,2026-11-30,False
+O000019,Jay Obernolte,House,CA,23,https://obernolte.house.gov,found,2026-11-30,False
+C001112,Salud O. Carbajal,House,CA,24,https://carbajal.house.gov,found,2026-11-30,False
+R000599,Raul Ruiz,House,CA,25,https://ruiz.house.gov,found,2026-11-30,False
+B001285,Julia Brownley,House,CA,26,https://juliabrownley.house.gov,found,2026-11-30,False
+W000830,George Whitesides,House,CA,27,https://whitesides.house.gov,found,2026-11-30,False
+C001080,Judy Chu,House,CA,28,https://chu.house.gov,found,2026-11-30,False
+R000620,Luz M. Rivas,House,CA,29,https://rivas.house.gov,found,2026-11-30,False
+F000483,Laura Friedman,House,CA,30,https://friedman.house.gov,found,2026-11-30,False
+C001123,"Gilbert Ray Cisneros, Jr.",House,CA,31,https://cisneros.house.gov,found,2026-11-30,False
+S000344,Brad Sherman,House,CA,32,https://sherman.house.gov,found,2026-11-30,False
+A000371,Pete Aguilar,House,CA,33,https://aguilar.house.gov,found,2026-11-30,False
+G000585,Jimmy Gomez,House,CA,34,https://gomez.house.gov,found,2026-11-30,False
+T000474,Norma J. Torres,House,CA,35,https://torres.house.gov,found,2026-11-29,True
+L000582,Ted Lieu,House,CA,36,https://lieu.house.gov,found,2026-11-30,False
+K000400,Sydney Kamlager-Dove,House,CA,37,https://kamlager-dove.house.gov,found,2026-11-30,False
+S001156,Linda T. Sánchez,House,CA,38,https://lindasanchez.house.gov,found,2026-11-30,False
+T000472,Mark Takano,House,CA,39,https://takano.house.gov,found,2026-11-29,True
+K000397,Young Kim,House,CA,40,https://youngkim.house.gov,found,2026-11-30,False
+C000059,Ken Calvert,House,CA,41,https://calvert.house.gov,found,2026-11-30,False
+G000598,Robert Garcia,House,CA,42,https://robertgarcia.house.gov,found,2026-11-30,False
+W000187,Maxine Waters,House,CA,43,https://waters.house.gov,found,2026-11-30,False
+B001300,Nanette Diaz Barragán,House,CA,44,https://barragan.house.gov,found,2026-11-30,False
+T000491,Derek Tran,House,CA,45,https://tran.house.gov,found,2026-11-30,False
+C001110,J. Luis Correa,House,CA,46,https://correa.house.gov,found,2026-11-30,False
+M001241,Dave Min,House,CA,47,https://min.house.gov,found,2026-11-30,False
+I000056,Darrell Issa,House,CA,48,https://issa.house.gov,found,2026-11-30,False
+L000593,Mike Levin,House,CA,49,https://levin.house.gov,found,2026-11-30,False
+P000608,Scott H. Peters,House,CA,50,https://scottpeters.house.gov,found,2026-11-30,False
+J000305,Sara Jacobs,House,CA,51,https://sarajacobs.house.gov,found,2026-11-30,False
+V000130,Juan Vargas,House,CA,52,https://vargas.house.gov,found,2026-12-01,False
+D000197,Diana DeGette,House,CO,1,https://degette.house.gov,found,2026-11-30,False
+N000191,Joe Neguse,House,CO,2,https://neguse.house.gov,found,2026-11-30,False
+H001100,Jeff Hurd,House,CO,3,https://hurd.house.gov,found,2026-11-30,False
+B000825,Lauren Boebert,House,CO,4,https://boebert.house.gov,found,2026-11-30,False
+C001137,Jeff Crank,House,CO,5,https://crank.house.gov,found,2026-11-30,False
+C001121,Jason Crow,House,CO,6,https://crow.house.gov,found,2026-11-30,False
+P000620,Brittany Pettersen,House,CO,7,https://pettersen.house.gov,found,2026-11-30,False
+E000300,Gabe Evans,House,CO,8,https://gabeevans.house.gov,found,2026-11-30,False
+L000557,John B. Larson,House,CT,1,https://larson.house.gov,found,2026-11-30,False
+C001069,Joe Courtney,House,CT,2,https://courtney.house.gov,found,2026-11-30,False
+D000216,Rosa L. DeLauro,House,CT,3,https://delauro.house.gov,found,2026-11-30,False
+H001047,James A. Himes,House,CT,4,https://himes.house.gov,found,2026-11-30,False
+H001081,Jahana Hayes,House,CT,5,https://hayes.house.gov,found,2026-11-30,False
+N000147,Eleanor Holmes Norton,House,DC,0,https://norton.house.gov,found,2026-11-30,False
+M001238,Sarah McBride,House,DE,0,https://mcbride.house.gov,found,2026-11-30,False
+P000622,Jimmy Patronis,House,FL,1,https://patronis.house.gov,found,2026-11-30,False
+D000628,Neal P. Dunn,House,FL,2,https://dunn.house.gov,found,2026-11-29,True
+C001039,Kat Cammack,House,FL,3,https://cammack.house.gov,found,2026-11-30,False
+B001314,Aaron Bean,House,FL,4,https://bean.house.gov,found,2026-11-30,False
+R000609,John H. Rutherford,House,FL,5,https://rutherford.house.gov,found,2026-11-30,False
+W000823,Michael Waltz,House,FL,6,https://waltz.house.gov,found,2025-01-20,True
+F000484,Randy Fine,House,FL,6,https://fine.house.gov,found,2026-11-30,False
+M001216,Cory Mills,House,FL,7,https://mills.house.gov,found,2026-11-30,False
+H001099,Mike Haridopolos,House,FL,8,https://haridopolos.house.gov,found,2026-11-30,False
+S001200,Darren Soto,House,FL,9,https://soto.house.gov,found,2026-11-30,False
+F000476,Maxwell Frost,House,FL,10,https://frost.house.gov,found,2026-11-30,False
+W000806,Daniel Webster,House,FL,11,https://webster.house.gov,found,2026-11-30,False
+B001257,Gus M. Bilirakis,House,FL,12,https://bilirakis.house.gov,found,2026-11-30,False
+L000596,Anna Paulina Luna,House,FL,13,https://luna.house.gov,found,2026-11-30,False
+C001066,Kathy Castor,House,FL,14,https://castor.house.gov,found,2026-11-29,True
+L000597,Laurel M. Lee,House,FL,15,https://laurellee.house.gov,found,2026-11-30,False
+B001260,Vern Buchanan,House,FL,16,https://buchanan.house.gov,found,2026-11-30,False
+S001214,W. Gregory Steube,House,FL,17,https://steube.house.gov,found,2026-11-30,False
+F000472,Scott Franklin,House,FL,18,https://franklin.house.gov,found,2026-11-29,True
+D000032,Byron Donalds,House,FL,19,https://donalds.house.gov,found,2026-11-30,False
+C001127,Sheila Cherfilus-McCormick,House,FL,20,https://cherfilus-mccormick.house.gov,found,2026-04-21,True
+M001199,Brian J. Mast,House,FL,21,https://mast.house.gov,found,2026-11-30,False
+F000462,Lois Frankel,House,FL,22,https://frankel.house.gov,found,2026-11-29,True
+M001217,Jared Moskowitz,House,FL,23,https://moskowitz.house.gov,found,2026-11-30,False
+W000808,Frederica S. Wilson,House,FL,24,https://wilson.house.gov,found,2026-11-30,False
+W000797,Debbie Wasserman Schultz,House,FL,25,https://wassermanschultz.house.gov,found,2026-12-01,False
+D000600,Mario Diaz-Balart,House,FL,26,https://mariodiazbalart.house.gov,found,2026-11-30,False
+S000168,Maria Elvira Salazar,House,FL,27,https://salazar.house.gov,found,2026-11-30,False
+G000593,Carlos A. Gimenez,House,FL,28,https://gimenez.house.gov,found,2026-11-30,False
+C001103,"Earl L. ""Buddy"" Carter",House,GA,1,https://buddycarter.house.gov,found,2026-11-30,False
+B000490,"Sanford D. Bishop, Jr.",House,GA,2,https://bishop.house.gov,found,2026-11-30,False
+J000311,Brian Jack,House,GA,3,https://jack.house.gov,found,2026-11-30,False
+J000288,"Henry C. ""Hank"" Johnson, Jr.",House,GA,4,https://hankjohnson.house.gov,found,2026-11-30,False
+W000788,Nikema Williams,House,GA,5,https://nikemawilliams.house.gov,found,2026-11-30,False
+M001208,Lucy McBath,House,GA,6,https://mcbath.house.gov,found,2026-11-30,False
+M001218,Richard McCormick,House,GA,7,https://mccormick.house.gov,found,2026-11-30,False
+S001189,Austin Scott,House,GA,8,https://austinscott.house.gov,found,2026-11-30,False
+C001116,Andrew S. Clyde,House,GA,9,https://clyde.house.gov,found,2026-11-30,False
+C001129,Mike Collins,House,GA,10,https://collins.house.gov,found,2026-11-30,False
+L000583,Barry Loudermilk,House,GA,11,https://loudermilk.house.gov,found,2026-11-30,False
+A000372,Rick W. Allen,House,GA,12,https://allen.house.gov,found,2026-11-30,False
+S001157,David Scott,House,GA,13,https://davidscott.house.gov,found,2026-04-21,True
+B001328,Everton Blair Jr.,House,GA,13,https://blair.house.gov,found,2026-11-30,False
+F000485,Clay Fuller,House,GA,14,https://fuller.house.gov,found,2026-11-30,False
+G000596,Marjorie Taylor Greene,House,GA,14,https://greene.house.gov,found,2026-01-05,True
+M001219,James C. Moylan,House,GU,0,https://moylan.house.gov,found,2026-11-30,False
+C001055,Ed Case,House,HI,1,https://case.house.gov,found,2026-11-29,True
+T000487,Jill N. Tokuda,House,HI,2,https://tokuda.house.gov,found,2026-11-29,True
+M001215,Mariannette Miller-Meeks,House,IA,1,https://millermeeks.house.gov,found,2026-11-30,False
+H001091,Ashley Hinson,House,IA,2,https://hinson.house.gov,found,2026-11-30,False
+N000193,Zachary Nunn,House,IA,3,https://nunn.house.gov,found,2026-11-30,False
+F000446,Randy Feenstra,House,IA,4,https://feenstra.house.gov,found,2026-11-30,False
+F000469,Russ Fulcher,House,ID,1,https://fulcher.house.gov,found,2026-11-30,False
+S001148,Michael K. Simpson,House,ID,2,https://simpson.house.gov,found,2026-11-30,False
+J000309,Jonathan L. Jackson,House,IL,1,https://jonathanjackson.house.gov,found,2026-11-30,False
+K000385,Robin L. Kelly,House,IL,2,https://robinkelly.house.gov,found,2026-11-30,False
+R000617,Delia C. Ramirez,House,IL,3,https://ramirez.house.gov,found,2026-11-30,False
+G000586,"Jesús G. ""Chuy"" García",House,IL,4,https://chuygarcia.house.gov,found,2026-11-30,False
+Q000023,Mike Quigley,House,IL,5,https://quigley.house.gov,found,2026-12-01,False
+C001117,Sean Casten,House,IL,6,https://casten.house.gov,found,2026-11-29,True
+D000096,Danny K. Davis,House,IL,7,https://davis.house.gov,found,2026-11-30,False
+K000391,Raja Krishnamoorthi,House,IL,8,https://krishnamoorthi.house.gov,found,2026-11-30,False
+S001145,Janice D. Schakowsky,House,IL,9,https://schakowsky.house.gov,found,2026-11-30,False
+S001190,Bradley Scott Schneider,House,IL,10,https://schneider.house.gov,found,2026-11-30,False
+F000454,Bill Foster,House,IL,11,https://foster.house.gov,found,2026-11-30,False
+B001295,Mike Bost,House,IL,12,https://bost.house.gov,found,2026-11-30,False
+B001315,Nikki Budzinski,House,IL,13,https://budzinski.house.gov,found,2026-11-30,False
+U000040,Lauren Underwood,House,IL,14,https://underwood.house.gov,found,2026-11-30,False
+M001211,Mary E. Miller,House,IL,15,https://marymiller.house.gov,found,2026-11-30,False
+L000585,Darin LaHood,House,IL,16,https://lahood.house.gov,found,2026-11-30,False
+S001225,Eric Sorensen,House,IL,17,https://sorensen.house.gov,found,2026-11-30,False
+M001214,Frank J. Mrvan,House,IN,1,https://mrvan.house.gov,found,2026-11-30,False
+Y000067,Rudy Yakym III,House,IN,2,https://yakym.house.gov,found,2026-11-30,False
+S001188,Marlin A. Stutzman,House,IN,3,https://stutzman.house.gov,found,2026-11-30,False
+B001307,James R. Baird,House,IN,4,https://baird.house.gov,found,2026-11-30,False
+S000929,Victoria Spartz,House,IN,5,https://spartz.house.gov,found,2026-11-30,False
+S001229,Jefferson Shreve,House,IN,6,https://shreve.house.gov,found,2026-11-30,False
+C001072,André Carson,House,IN,7,https://carson.house.gov,found,2026-11-30,False
+M001233,Mark B. Messmer,House,IN,8,https://messmer.house.gov,found,2026-11-29,True
+H001093,Erin Houchin,House,IN,9,https://houchin.house.gov,found,2026-11-30,False
+M000871,Tracey Mann,House,KS,1,https://mann.house.gov,found,2026-11-30,False
+S001228,Derek Schmidt,House,KS,2,https://schmidt.house.gov,found,2026-11-30,False
+D000629,Sharice Davids,House,KS,3,https://davids.house.gov,found,2026-11-30,False
+E000298,Ron Estes,House,KS,4,https://estes.house.gov,found,2026-11-30,False
+C001108,James Comer,House,KY,1,https://comer.house.gov,found,2026-11-30,False
+G000558,Brett Guthrie,House,KY,2,https://guthrie.house.gov,found,2026-11-30,False
+M001220,Morgan McGarvey,House,KY,3,https://mcgarvey.house.gov,found,2026-11-29,True
+M001184,Thomas Massie,House,KY,4,https://massie.house.gov,found,2026-11-30,False
+R000395,Harold Rogers,House,KY,5,https://halrogers.house.gov,found,2026-11-30,False
+B001282,Andy Barr,House,KY,6,https://barr.house.gov,found,2026-11-30,False
+S001176,Steve Scalise,House,LA,1,https://scalise.house.gov,found,2026-11-30,False
+C001125,Troy A. Carter,House,LA,2,https://troycarter.house.gov,found,2026-11-30,False
+H001077,Clay Higgins,House,LA,3,https://clayhiggins.house.gov,found,2026-11-30,False
+J000299,Mike Johnson,House,LA,4,https://mikejohnson.house.gov,found,2026-11-29,True
+L000595,Julia Letlow,House,LA,5,https://letlow.house.gov,found,2026-11-30,False
+F000110,Cleo Fields,House,LA,6,https://fields.house.gov,found,2026-11-30,False
+N000015,Richard E. Neal,House,MA,1,https://neal.house.gov,found,2026-11-30,False
+M000312,James P. McGovern,House,MA,2,https://mcgovern.house.gov,found,2026-11-30,False
+T000482,Lori Trahan,House,MA,3,https://trahan.house.gov,found,2026-11-30,False
+A000148,Jake Auchincloss,House,MA,4,https://auchincloss.house.gov,found,2026-11-29,True
+C001101,Katherine M. Clark,House,MA,5,https://katherineclark.house.gov,found,2026-11-30,False
+M001196,Seth Moulton,House,MA,6,https://moulton.house.gov,found,2026-11-30,False
+P000617,Ayanna Pressley,House,MA,7,https://pressley.house.gov,found,2026-11-30,False
+L000562,Stephen F. Lynch,House,MA,8,https://lynch.house.gov,found,2026-11-30,False
+K000375,William R. Keating,House,MA,9,https://keating.house.gov,found,2026-11-30,False
+H001052,Andy Harris,House,MD,1,https://harris.house.gov,found,2026-11-30,False
+O000176,"Johnny Olszewski, Jr.",House,MD,2,https://olszewski.house.gov,found,2026-11-30,False
+E000301,Sarah Elfreth,House,MD,3,https://elfreth.house.gov,found,2026-11-30,False
+I000058,Glenn Ivey,House,MD,4,https://ivey.house.gov,found,2026-11-30,False
+H000874,Steny H. Hoyer,House,MD,5,https://hoyer.house.gov,found,2026-11-30,False
+M001232,April McClain Delaney,House,MD,6,https://mcclaindelaney.house.gov,found,2026-11-30,False
+M000687,Kweisi Mfume,House,MD,7,https://mfume.house.gov,found,2026-11-30,False
+R000606,Jamie Raskin,House,MD,8,https://raskin.house.gov,found,2026-11-30,False
+P000597,Chellie Pingree,House,ME,1,https://pingree.house.gov,found,2026-11-29,True
+G000592,Jared F. Golden,House,ME,2,https://golden.house.gov,found,2026-11-30,False
+B001301,Jack Bergman,House,MI,1,https://bergman.house.gov,found,2026-11-29,True
+M001194,John R. Moolenaar,House,MI,2,https://moolenaar.house.gov,found,2026-11-30,False
+S001221,Hillary J. Scholten,House,MI,3,https://scholten.house.gov,found,2026-11-30,False
+H001058,Bill Huizenga,House,MI,4,https://huizenga.house.gov,found,2026-11-30,False
+W000798,Tim Walberg,House,MI,5,https://walberg.house.gov,found,2026-11-30,False
+D000624,Debbie Dingell,House,MI,6,https://debbiedingell.house.gov,found,2026-11-30,False
+B001321,Tom Barrett,House,MI,7,https://barrett.house.gov,found,2026-11-30,False
+M001237,Kristen McDonald Rivet,House,MI,8,https://mcdonaldrivet.house.gov,found,2026-11-30,False
+M001136,Lisa C. McClain,House,MI,9,https://mcclain.house.gov,found,2026-11-30,False
+J000307,John James,House,MI,10,https://james.house.gov,found,2026-11-30,False
+S001215,Haley M. Stevens,House,MI,11,https://stevens.house.gov,found,2026-11-30,False
+T000481,Rashida Tlaib,House,MI,12,https://tlaib.house.gov,found,2026-11-30,False
+T000488,Shri Thanedar,House,MI,13,https://thanedar.house.gov,found,2026-11-30,False
+F000475,Brad Finstad,House,MN,1,https://finstad.house.gov,found,2026-11-30,False
+C001119,Angie Craig,House,MN,2,https://craig.house.gov,found,2026-11-30,False
+M001234,Kelly Morrison,House,MN,3,https://morrison.house.gov,found,2026-11-30,False
+M001143,Betty McCollum,House,MN,4,https://mccollum.house.gov,found,2026-11-30,False
+O000173,Ilhan Omar,House,MN,5,https://omar.house.gov,found,2026-11-30,False
+E000294,Tom Emmer,House,MN,6,https://emmer.house.gov,found,2026-11-30,False
+F000470,Michelle Fischbach,House,MN,7,https://fischbach.house.gov,found,2026-11-30,False
+S001212,Pete Stauber,House,MN,8,https://stauber.house.gov,found,2026-11-30,False
+B001324,Wesley Bell,House,MO,1,https://bell.house.gov,found,2026-11-30,False
+W000812,Ann Wagner,House,MO,2,https://wagner.house.gov,found,2026-11-30,False
+O000177,"Robert F. Onder, Jr.",House,MO,3,https://onder.house.gov,found,2026-11-30,False
+A000379,Mark Alford,House,MO,4,https://alford.house.gov,found,2026-11-29,True
+C001061,Emanuel Cleaver,House,MO,5,https://cleaver.house.gov,found,2026-11-30,False
+G000546,Sam Graves,House,MO,6,https://graves.house.gov,found,2026-11-30,False
+B001316,Eric Burlison,House,MO,7,https://burlison.house.gov,found,2026-11-30,False
+S001195,Jason Smith,House,MO,8,https://jasonsmith.house.gov,found,2026-11-30,False
+K000404,Kimberlyn King-Hinds,House,MP,0,https://king-hinds.house.gov,found,2026-11-30,False
+K000388,Trent Kelly,House,MS,1,https://trentkelly.house.gov,found,2026-11-27,True
+T000193,Bennie G. Thompson,House,MS,2,https://benniethompson.house.gov,found,2026-11-30,False
+G000591,Michael Guest,House,MS,3,https://guest.house.gov,found,2026-11-30,False
+E000235,Mike Ezell,House,MS,4,https://ezell.house.gov,found,2026-11-29,True
+Z000018,Ryan K. Zinke,House,MT,1,https://zinke.house.gov,found,2026-11-30,False
+D000634,Troy Downing,House,MT,2,https://downing.house.gov,found,2026-11-30,False
+D000230,Donald G. Davis,House,NC,1,https://dondavis.house.gov,found,2026-11-30,False
+R000305,Deborah K. Ross,House,NC,2,https://ross.house.gov,found,2026-11-30,False
+M001210,Gregory F. Murphy,House,NC,3,https://murphy.house.gov,found,2026-11-30,False
+F000477,Valerie P. Foushee,House,NC,4,https://foushee.house.gov,found,2026-11-29,True
+F000450,Virginia Foxx,House,NC,5,https://foxx.house.gov,found,2026-11-29,True
+M001240,Addison P. McDowell,House,NC,6,https://mcdowell.house.gov,found,2026-11-30,False
+R000603,David Rouzer,House,NC,7,https://rouzer.house.gov,found,2026-11-30,False
+H001102,Mark Harris,House,NC,8,https://markharris.house.gov,found,2026-11-30,False
+H001067,Richard Hudson,House,NC,9,https://hudson.house.gov,found,2026-11-30,False
+H001101,Pat Harrigan,House,NC,10,https://harrigan.house.gov,found,2026-11-30,False
+E000246,Chuck Edwards,House,NC,11,https://edwards.house.gov,found,2026-11-30,False
+A000370,Alma S. Adams,House,NC,12,https://adams.house.gov,found,2026-12-02,False
+K000405,Brad Knott,House,NC,13,https://knott.house.gov,found,2026-11-30,False
+M001236,Tim Moore,House,NC,14,https://timmoore.house.gov,found,2026-11-30,False
+F000482,Julie Fedorchak,House,ND,0,https://fedorchak.house.gov,found,2026-11-30,False
+F000474,Mike Flood,House,NE,1,https://flood.house.gov,found,2026-11-30,False
+B001298,Don Bacon,House,NE,2,https://bacon.house.gov,found,2026-11-30,False
+S001172,Adrian Smith,House,NE,3,https://adriansmith.house.gov,found,2026-11-30,False
+P000614,Chris Pappas,House,NH,1,https://pappas.house.gov,found,2026-11-30,False
+G000604,Maggie Goodlander,House,NH,2,https://goodlander.house.gov,found,2026-11-30,False
+N000188,Donald Norcross,House,NJ,1,https://norcross.house.gov,found,2026-11-30,False
+V000133,Jefferson Van Drew,House,NJ,2,https://vandrew.house.gov,found,2026-11-30,False
+C001136,"Herbert C. Conaway, Jr.",House,NJ,3,https://conaway.house.gov,found,2026-11-30,False
+S000522,Christopher H. Smith,House,NJ,4,https://chrissmith.house.gov,found,2026-11-30,False
+G000583,Josh Gottheimer,House,NJ,5,https://gottheimer.house.gov,found,2026-11-30,False
+P000034,"Frank Pallone, Jr.",House,NJ,6,https://pallone.house.gov,found,2026-11-30,False
+K000398,"Thomas H. Kean, Jr.",House,NJ,7,https://kean.house.gov,found,2026-11-30,False
+M001226,Robert Menendez,House,NJ,8,https://menendez.house.gov,found,2026-11-29,True
+P000621,Nellie Pou,House,NJ,9,https://pou.house.gov,found,2026-11-30,False
+M001229,LaMonica McIver,House,NJ,10,https://mciver.house.gov,found,2026-11-29,True
+M001246,Analilia Mejia,House,NJ,11,https://mejia.house.gov,found,2026-11-30,False
+S001207,Mikie Sherrill,House,NJ,11,https://sherrill.house.gov,found,2025-11-20,True
+W000822,Bonnie Watson Coleman,House,NJ,12,https://watsoncoleman.house.gov,found,2026-11-29,True
+S001218,Melanie A. Stansbury,House,NM,1,https://stansbury.house.gov,found,2026-11-30,False
+V000136,Gabe Vasquez,House,NM,2,https://vasquez.house.gov,found,2026-11-30,False
+L000273,Teresa Leger Fernandez,House,NM,3,https://fernandez.house.gov,found,2026-11-28,True
+T000468,Dina Titus,House,NV,1,https://titus.house.gov,found,2026-11-29,True
+A000369,Mark E. Amodei,House,NV,2,https://amodei.house.gov,found,2026-11-30,False
+L000590,Susie Lee,House,NV,3,https://susielee.house.gov,found,2026-11-30,False
+H001066,Steven Horsford,House,NV,4,https://horsford.house.gov,found,2026-11-30,False
+L000598,Nick LaLota,House,NY,1,https://lalota.house.gov,found,2026-11-30,False
+G000597,Andrew R. Garbarino,House,NY,2,https://garbarino.house.gov,found,2026-11-30,False
+S001201,Thomas R. Suozzi,House,NY,3,https://suozzi.house.gov,found,2026-11-30,False
+G000602,Laura Gillen,House,NY,4,https://gillen.house.gov,found,2026-11-30,False
+M001137,Gregory W. Meeks,House,NY,5,https://meeks.house.gov,found,2026-11-30,False
+M001188,Grace Meng,House,NY,6,https://meng.house.gov,found,2026-11-30,False
+V000081,Nydia M. Velázquez,House,NY,7,https://velazquez.house.gov,found,2026-11-30,False
+J000294,Hakeem S. Jeffries,House,NY,8,https://jeffries.house.gov,found,2026-11-30,False
+C001067,Yvette D. Clarke,House,NY,9,https://clarke.house.gov,found,2026-11-30,False
+G000599,Daniel S. Goldman,House,NY,10,https://goldman.house.gov,found,2026-11-30,False
+M000317,Nicole Malliotakis,House,NY,11,https://malliotakis.house.gov,found,2026-11-30,False
+N000002,Jerrold Nadler,House,NY,12,https://nadler.house.gov,found,2026-11-30,False
+E000297,Adriano Espaillat,House,NY,13,https://espaillat.house.gov,found,2026-11-30,False
+O000172,Alexandria Ocasio-Cortez,House,NY,14,https://ocasio-cortez.house.gov,found,2026-11-30,False
+T000486,Ritchie Torres,House,NY,15,https://ritchietorres.house.gov,found,2026-11-30,False
+L000606,George Latimer,House,NY,16,https://latimer.house.gov,found,2026-11-30,False
+L000599,Michael Lawler,House,NY,17,https://lawler.house.gov,found,2026-11-30,False
+R000579,Patrick Ryan,House,NY,18,https://patryan.house.gov,found,2026-11-30,False
+R000622,Josh Riley,House,NY,19,https://riley.house.gov,found,2026-11-30,False
+T000469,Paul Tonko,House,NY,20,https://tonko.house.gov,found,2026-11-30,False
+S001196,Elise M. Stefanik,House,NY,21,https://stefanik.house.gov,found,2026-11-30,False
+M001231,John W. Mannion,House,NY,22,https://mannion.house.gov,found,2026-11-30,False
+L000600,Nicholas A. Langworthy,House,NY,23,https://langworthy.house.gov,found,2026-11-30,False
+T000478,Claudia Tenney,House,NY,24,https://tenney.house.gov,found,2026-11-30,False
+M001206,Joseph D. Morelle,House,NY,25,https://morelle.house.gov,found,2026-11-30,False
+K000402,Timothy M. Kennedy,House,NY,26,https://kennedy.house.gov,found,2026-11-30,False
+L000601,Greg Landsman,House,OH,1,https://landsman.house.gov,found,2026-12-01,False
+T000490,David J. Taylor,House,OH,2,https://taylor.house.gov,found,2026-11-30,False
+B001281,Joyce Beatty,House,OH,3,https://beatty.house.gov,found,2026-11-30,False
+J000289,Jim Jordan,House,OH,4,https://jordan.house.gov,found,2026-11-30,False
+L000566,Robert E. Latta,House,OH,5,https://latta.house.gov,found,2026-11-30,False
+R000619,Michael A. Rulli,House,OH,6,https://rulli.house.gov,found,2026-11-30,False
+M001222,Max L. Miller,House,OH,7,https://maxmiller.house.gov,found,2026-11-30,False
+D000626,Warren Davidson,House,OH,8,https://davidson.house.gov,found,2026-11-30,False
+K000009,Marcy Kaptur,House,OH,9,https://kaptur.house.gov,found,2026-11-30,False
+T000463,Michael R. Turner,House,OH,10,https://turner.house.gov,found,2026-11-30,False
+B001313,Shontel M. Brown,House,OH,11,https://shontelbrown.house.gov,found,2026-11-30,False
+B001306,Troy Balderson,House,OH,12,https://balderson.house.gov,found,2026-11-30,False
+S001223,Emilia Strong Sykes,House,OH,13,https://sykes.house.gov,found,2026-11-29,True
+J000295,David P. Joyce,House,OH,14,https://joyce.house.gov,found,2026-11-30,False
+C001126,Mike Carey,House,OH,15,https://carey.house.gov,found,2026-11-30,False
+H001082,Kevin Hern,House,OK,1,https://hern.house.gov,found,2026-11-30,False
+B001317,Josh Brecheen,House,OK,2,https://brecheen.house.gov,found,2026-11-29,True
+L000491,Frank D. Lucas,House,OK,3,https://lucas.house.gov,found,2026-11-30,False
+C001053,Tom Cole,House,OK,4,https://cole.house.gov,found,2026-11-30,False
+B000740,Stephanie I. Bice,House,OK,5,https://bice.house.gov,found,2026-11-30,False
+B001278,Suzanne Bonamici,House,OR,1,https://bonamici.house.gov,found,2026-11-30,False
+B000668,Cliff Bentz,House,OR,2,https://bentz.house.gov,found,2026-11-30,False
+D000635,Maxine Dexter,House,OR,3,https://dexter.house.gov,found,2026-11-30,False
+H001094,Val T. Hoyle,House,OR,4,https://hoyle.house.gov,found,2026-11-30,False
+B001326,Janelle S. Bynum,House,OR,5,https://bynum.house.gov,found,2026-11-30,False
+S001226,Andrea Salinas,House,OR,6,https://salinas.house.gov,found,2026-11-30,False
+F000466,Brian K. Fitzpatrick,House,PA,1,https://fitzpatrick.house.gov,found,2026-11-30,False
+B001296,Brendan F. Boyle,House,PA,2,https://boyle.house.gov,found,2026-11-30,False
+E000296,Dwight Evans,House,PA,3,https://evans.house.gov,found,2026-11-30,False
+D000631,Madeleine Dean,House,PA,4,https://dean.house.gov,found,2026-11-30,False
+S001205,Mary Gay Scanlon,House,PA,5,https://scanlon.house.gov,found,2026-11-30,False
+H001085,Chrissy Houlahan,House,PA,6,https://houlahan.house.gov,found,2026-11-29,True
+M001230,Ryan Mackenzie,House,PA,7,https://mackenzie.house.gov,found,2026-11-30,False
+B001327,"Robert P. Bresnahan, Jr.",House,PA,8,https://bresnahan.house.gov,found,2026-11-30,False
+M001204,Daniel Meuser,House,PA,9,https://meuser.house.gov,found,2026-11-30,False
+P000605,Scott Perry,House,PA,10,https://perry.house.gov,found,2026-11-30,False
+S001199,Lloyd Smucker,House,PA,11,https://smucker.house.gov,found,2026-11-30,False
+L000602,Summer L. Lee,House,PA,12,https://summerlee.house.gov,found,2026-11-30,False
+J000302,John Joyce,House,PA,13,https://johnjoyce.house.gov,found,2026-11-30,False
+R000610,Guy Reschenthaler,House,PA,14,https://reschenthaler.house.gov,found,2026-11-30,False
+T000467,Glenn Thompson,House,PA,15,https://thompson.house.gov,found,2026-11-30,False
+K000376,Mike Kelly,House,PA,16,https://kelly.house.gov,found,2026-11-30,False
+D000530,Christopher R. Deluzio,House,PA,17,https://deluzio.house.gov,found,2026-11-30,False
+H001103,Pablo José Hernández,House,PR,0,https://hernandez.house.gov,found,2026-11-30,False
+A000380,Gabe Amo,House,RI,1,https://amo.house.gov,found,2026-12-01,False
+M001223,Seth Magaziner,House,RI,2,https://magaziner.house.gov,found,2026-11-30,False
+M000194,Nancy Mace,House,SC,1,https://mace.house.gov,found,2026-11-30,False
+W000795,Joe Wilson,House,SC,2,https://joewilson.house.gov,found,2026-11-30,False
+B001325,Sheri Biggs,House,SC,3,https://sheribiggs.house.gov,found,2026-11-30,False
+T000480,William R. Timmons IV,House,SC,4,https://timmons.house.gov,found,2026-11-30,False
+N000190,Ralph Norman,House,SC,5,https://norman.house.gov,found,2026-11-30,False
+C000537,James E. Clyburn,House,SC,6,https://clyburn.house.gov,found,2026-11-30,False
+F000478,Russell Fry,House,SC,7,https://fry.house.gov,found,2026-11-30,False
+J000301,Dusty Johnson,House,SD,0,https://dustyjohnson.house.gov,found,2026-11-30,False
+H001086,Diana Harshbarger,House,TN,1,https://harshbarger.house.gov,found,2026-11-30,False
+B001309,Tim Burchett,House,TN,2,https://burchett.house.gov,found,2026-11-30,False
+F000459,"Charles J. ""Chuck"" Fleischmann",House,TN,3,https://fleischmann.house.gov,found,2026-11-30,False
+D000616,Scott DesJarlais,House,TN,4,https://desjarlais.house.gov,found,2026-11-30,False
+O000175,Andrew Ogles,House,TN,5,https://ogles.house.gov,found,2026-11-30,False
+R000612,John W. Rose,House,TN,6,https://johnrose.house.gov,found,2026-11-30,False
+G000590,Mark E. Green,House,TN,7,https://markgreen.house.gov,found,2025-07-13,True
+V000139,Matt Van Epps,House,TN,7,https://vanepps.house.gov,found,2026-11-30,False
+K000392,David Kustoff,House,TN,8,https://kustoff.house.gov,found,2026-11-30,False
+C001068,Steve Cohen,House,TN,9,https://cohen.house.gov,found,2026-11-30,False
+M001224,Nathaniel Moran,House,TX,1,https://moran.house.gov,found,2026-11-29,True
+C001120,Dan Crenshaw,House,TX,2,https://crenshaw.house.gov,found,2026-11-30,False
+S001224,Keith Self,House,TX,3,https://keithself.house.gov,found,2026-11-30,False
+F000246,Pat Fallon,House,TX,4,https://fallon.house.gov,found,2026-11-30,False
+G000589,Lance Gooden,House,TX,5,https://gooden.house.gov,found,2026-11-30,False
+E000071,Jake Ellzey,House,TX,6,https://ellzey.house.gov,found,2026-11-30,False
+F000468,Lizzie Fletcher,House,TX,7,https://fletcher.house.gov,found,2026-11-30,False
+L000603,Morgan Luttrell,House,TX,8,https://luttrell.house.gov,found,2026-11-30,False
+G000553,Al Green,House,TX,9,https://algreen.house.gov,found,2026-11-30,False
+M001157,Michael T. McCaul,House,TX,10,https://mccaul.house.gov,found,2026-11-30,False
+P000048,August Pfluger,House,TX,11,https://pfluger.house.gov,found,2026-11-30,False
+G000601,Craig A. Goldman,House,TX,12,https://craiggoldman.house.gov,found,2026-11-30,False
+J000304,Ronny Jackson,House,TX,13,https://jackson.house.gov,found,2026-11-29,True
+W000814,"Randy K. Weber, Sr.",House,TX,14,https://weber.house.gov,found,2026-11-30,False
+D000594,Monica De La Cruz,House,TX,15,https://delacruz.house.gov,found,2026-11-30,False
+E000299,Veronica Escobar,House,TX,16,https://escobar.house.gov,found,2026-11-30,False
+S000250,Pete Sessions,House,TX,17,https://sessions.house.gov,found,2026-11-30,False
+M001245,Christian D. Menefee,House,TX,18,https://menefee.house.gov,found,2026-11-30,False
+T000489,Sylvester Turner,House,TX,18,https://sylvesterturner.house.gov,found,2025-02-22,True
+A000375,Jodey C. Arrington,House,TX,19,https://arrington.house.gov,found,2026-11-30,False
+C001091,Joaquin Castro,House,TX,20,https://castro.house.gov,found,2026-11-30,False
+R000614,Chip Roy,House,TX,21,https://roy.house.gov,found,2026-11-30,False
+N000026,Troy E. Nehls,House,TX,22,https://nehls.house.gov,found,2026-11-30,False
+G000594,Tony Gonzales,House,TX,23,https://gonzales.house.gov,found,2026-04-14,True
+V000134,Beth Van Duyne,House,TX,24,https://vanduyne.house.gov,found,2026-11-30,False
+W000816,Roger Williams,House,TX,25,https://williams.house.gov,found,2026-11-30,False
+G000603,Brandon Gill,House,TX,26,https://gill.house.gov,found,2026-11-30,False
+C001115,Michael Cloud,House,TX,27,https://cloud.house.gov,found,2026-11-30,False
+C001063,Henry Cuellar,House,TX,28,https://cuellar.house.gov,found,2026-11-30,False
+G000587,Sylvia R. Garcia,House,TX,29,https://sylviagarcia.house.gov,found,2026-11-30,False
+C001130,Jasmine Crockett,House,TX,30,https://crockett.house.gov,found,2026-11-30,False
+C001051,John R. Carter,House,TX,31,https://carter.house.gov,found,2026-11-30,False
+J000310,Julie Johnson,House,TX,32,https://juliejohnson.house.gov,found,2026-11-30,False
+V000131,Marc A. Veasey,House,TX,33,https://veasey.house.gov,found,2026-11-30,False
+G000581,Vicente Gonzalez,House,TX,34,https://gonzalez.house.gov,found,2026-11-30,False
+C001131,Greg Casar,House,TX,35,https://casar.house.gov,found,2026-11-30,False
+B001291,Brian Babin,House,TX,36,https://babin.house.gov,found,2026-11-30,False
+D000399,Lloyd Doggett,House,TX,37,https://doggett.house.gov,found,2026-11-30,False
+H001095,Wesley Hunt,House,TX,38,https://hunt.house.gov,found,2026-11-30,False
+M001213,Blake D. Moore,House,UT,1,https://blakemoore.house.gov,found,2026-11-29,True
+M001228,Celeste Maloy,House,UT,2,https://maloy.house.gov,found,2026-11-29,True
+K000403,Mike Kennedy,House,UT,3,https://mikekennedy.house.gov,found,2026-11-30,False
+O000086,Burgess Owens,House,UT,4,https://owens.house.gov,found,2026-11-30,False
+W000804,Robert J. Wittman,House,VA,1,https://wittman.house.gov,found,2026-11-30,False
+K000399,Jennifer A. Kiggans,House,VA,2,https://kiggans.house.gov,found,2026-11-30,False
+S000185,"Robert C. ""Bobby"" Scott",House,VA,3,https://bobbyscott.house.gov,found,2026-11-30,False
+M001227,Jennifer L. McClellan,House,VA,4,https://mcclellan.house.gov,found,2026-11-30,False
+M001239,John J. McGuire III,House,VA,5,https://mcguire.house.gov,found,2026-11-30,False
+C001118,Ben Cline,House,VA,6,https://cline.house.gov,found,2026-11-29,True
+V000138,Eugene Simon Vindman,House,VA,7,https://vindman.house.gov,found,2026-11-30,False
+B001292,"Donald S. Beyer, Jr.",House,VA,8,https://beyer.house.gov,found,2026-11-30,False
+G000568,H. Morgan Griffith,House,VA,9,https://morgangriffith.house.gov,found,2026-11-29,True
+S001230,Suhas Subramanyam,House,VA,10,https://subramanyam.house.gov,found,2026-12-01,False
+C001078,Gerald E. Connolly,House,VA,11,https://connolly.house.gov,found,2025-05-21,True
+W000831,James R. Walkinshaw,House,VA,11,https://walkinshaw.house.gov,found,2026-11-30,False
+P000610,Stacey E. Plaskett,House,VI,0,https://plaskett.house.gov,found,2026-11-30,False
+B001318,Becca Balint,House,VT,0,https://balint.house.gov,found,2026-11-30,False
+D000617,Suzan K. DelBene,House,WA,1,https://delbene.house.gov,found,2026-11-29,True
+L000560,Rick Larsen,House,WA,2,https://larsen.house.gov,found,2026-11-30,False
+G000600,Marie Gluesenkamp Perez,House,WA,3,https://gluesenkampperez.house.gov,found,2026-11-30,False
+N000189,Dan Newhouse,House,WA,4,https://newhouse.house.gov,found,2026-11-30,False
+B001322,Michael Baumgartner,House,WA,5,https://baumgartner.house.gov,found,2026-11-30,False
+R000621,Emily Randall,House,WA,6,https://randall.house.gov,found,2026-11-30,False
+J000298,Pramila Jayapal,House,WA,7,https://jayapal.house.gov,found,2026-11-30,False
+S001216,Kim Schrier,House,WA,8,https://schrier.house.gov,found,2026-11-30,False
+S000510,Adam Smith,House,WA,9,https://adamsmith.house.gov,found,2026-11-30,False
+S001159,Marilyn Strickland,House,WA,10,https://strickland.house.gov,found,2026-11-30,False
+S001213,Bryan Steil,House,WI,1,https://steil.house.gov,found,2026-11-30,False
+P000607,Mark Pocan,House,WI,2,https://pocan.house.gov,found,2026-11-30,False
+V000135,Derrick Van Orden,House,WI,3,https://vanorden.house.gov,found,2026-11-30,False
+M001160,Gwen Moore,House,WI,4,https://gwenmoore.house.gov,found,2026-11-29,True
+F000471,Scott Fitzgerald,House,WI,5,https://fitzgerald.house.gov,found,2026-11-30,False
+G000576,Glenn Grothman,House,WI,6,https://grothman.house.gov,found,2026-11-29,True
+T000165,Thomas P. Tiffany,House,WI,7,https://tiffany.house.gov,found,2026-11-30,False
+W000829,Tony Wied,House,WI,8,https://wied.house.gov,found,2026-11-30,False
+M001205,Carol D. Miller,House,WV,1,https://miller.house.gov,found,2026-11-30,False
+M001235,Riley M. Moore,House,WV,2,https://rileymoore.house.gov,found,2026-11-30,False
+H001096,Harriet M. Hageman,House,WY,0,https://hageman.house.gov,found,2026-11-30,False
