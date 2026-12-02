@@ -498,8 +498,13 @@ UNPUBLISHED = {"caucus"}
 # member whose site hosts them (the chair) and tagged with the caucus. Each
 # name as the caucus's own site or letters give it (checked 2026-11-12).
 # Not here, so still unpublished: rsc (its host is not the letter's chair,
-# and many are letters to it from outside groups), and hireavet, rwpc,
-# health, vrc and oversight-archive, not yet named from their own pages.
+# and many are letters to it from outside groups) and oversight-archive (a
+# committee archive, not a caucus: #23).
+#
+# rwpc, health and vrc were named from their own archived pages 14 November
+# 2026 (#76): rwpc.ellmers "Republican Women's Policy Committee" (its title
+# and meta description), health.burgess "Congressional Health Care Caucus"
+# (its title exactly), vrc.poe "Victims' Rights Caucus" (its title exactly).
 CAUCUSES = {
     "cpc": "Congressional Progressive Caucus",        # its letters
     "cbc": "Congressional Black Caucus",              # its site's title
@@ -511,6 +516,9 @@ CAUCUSES = {
     "ndc": "New Democrat Coalition",                  # its letters
     "esaworkinggroup": "Endangered Species Act Congressional Working Group",  # its site's title
     "irc": "Immigration Reform Caucus",               # its site's title
+    "rwpc": "Republican Women's Policy Committee",    # its own page's title/meta
+    "health": "Congressional Health Care Caucus",     # its site's title
+    "vrc": "Victims' Rights Caucus",                  # its site's title
 }
 
 
