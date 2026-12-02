@@ -30,6 +30,12 @@ OUT = ROOT / "data" / "address-holders.csv"
 # www.house.gov/<name>, and the letters sit on <name>.house.gov. Hand-kept,
 # each row with the capture that shows it, and only for the Congresses it covers.
 ALIASES = ROOT / "data" / "website-aliases.csv"
+# Who chaired the Republican Study Committee, by date, from the RSC's own
+# archived chair-biography pages (#76). A caucus subdomain (rsc.jordan.house.gov)
+# is not its chair's whole career -- the site keeps carrying old chairs' files
+# forward -- so this is read separately from the ordinary address holdings and
+# consulted only for the "rsc" subdomain label (``attribute()``).
+RSC_CHAIRS = ROOT / "data" / "rsc-chairs.csv"
 CONGRESSES = range(105, 120)
 # congress-legislators, for service before the rosters begin (#533). Gitignored
 # (fetched for build_vocabulary.py); without it, service starts at the 105th.
@@ -248,7 +254,8 @@ def overlaps(holdings: list[Holding]) -> list[tuple[Holding, Holding]]:
 @dataclass
 class Attribution:
     bioguide_id: str          # "" when attribution is none
-    attribution: str          # "holder", "after_service", "after_move", "earlier_office", "posted_later" or "none"
+    attribution: str          # "holder", "after_service", "after_move", "earlier_office",
+                              # "posted_later", "caucus", "rsc_chair" (#76) or "none"
     by_capture: bool = False  # dated by capture on an address with more than one holder
 
 
@@ -410,6 +417,24 @@ def attribute(idx: Index, url: str, date: str = "",
     by_capture = not date
     d = _iso(date or first_capture)
     if not hs and d:
+        if key.split(".", 1)[0] == "rsc":
+            # The Republican Study Committee's subdomain is not its chair's
+            # own address: the chairmanship moved host every one to two
+            # Congresses (rsc.hensarling -> rsc.price -> rsc.jordan ->
+            # rsc.scalise -> rsc.woodall -> rsc.flores), and each new host
+            # carried the earlier chairs' files forward with it, so "whoever
+            # the host belongs to" is often years off (#76). Within a
+            # confirmed chair range (``data/rsc-chairs.csv``, read from the
+            # RSC's own chair-biography captures), credit that chair,
+            # published (``rsc_chair``). Outside every confirmed range --
+            # before Hensarling, the year-long Hensarling-to-Price gap, a
+            # handover window, or after Flores's last confirmed capture --
+            # who chaired it is not established, so it falls through to the
+            # ordinary caucus-subdomain handling below: kept in the data,
+            # not published.
+            bid = rsc_chair_on(d)
+            if bid:
+                return Attribution(bid, "rsc_chair", by_capture)
         parent = caucus_parent(idx, key)
         if parent:
             # A caucus site on a member's subdomain (cpc.grijalva.house.gov,
@@ -492,19 +517,26 @@ def place(idx: Index, url: str, date: str, first_capture: str) -> Attribution:
 
 
 # Attributions kept in the data but left out of every published explorer.
+# ``rsc_chair`` is not here: within a confirmed chair range it is published,
+# credited to that chair (#76).
 UNPUBLISHED = {"caucus"}
 
 # Caucus sites published, by the subdomain's first label: credited to the
 # member whose site hosts them (the chair) and tagged with the caucus. Each
 # name as the caucus's own site or letters give it (checked 2026-11-12).
-# Not here, so still unpublished: rsc (its host is not the letter's chair,
-# and many are letters to it from outside groups) and oversight-archive (a
-# committee archive, not a caucus: #23).
+# Not here, so still unpublished: oversight-archive (a committee archive, not
+# a caucus: #23).
 #
 # rwpc, health and vrc were named from their own archived pages 14 November
 # 2026 (#76): rwpc.ellmers "Republican Women's Policy Committee" (its title
 # and meta description), health.burgess "Congressional Health Care Caucus"
 # (its title exactly), vrc.poe "Victims' Rights Caucus" (its title exactly).
+#
+# rsc is also here, but its letters are *not* simply credited to whoever
+# hosts the subdomain -- see ``RSC_CHAIRS``/``rsc_chair_on()`` and the "rsc"
+# branch in ``attribute()``. Only a posting whose date falls in a confirmed
+# chair range reaches ``caucus_name()`` as a publishable ("rsc_chair")
+# attribution; the rest stay the ordinary, unpublished ``caucus`` case.
 CAUCUSES = {
     "cpc": "Congressional Progressive Caucus",        # its letters
     "cbc": "Congressional Black Caucus",              # its site's title
@@ -519,12 +551,42 @@ CAUCUSES = {
     "rwpc": "Republican Women's Policy Committee",    # its own page's title/meta
     "health": "Congressional Health Care Caucus",     # its site's title
     "vrc": "Victims' Rights Caucus",                  # its site's title
+    "rsc": "Republican Study Committee",               # its own pages' title (#76)
 }
 
 
 def caucus_name(url: str) -> str:
     """The caucus a letter's caucus subdomain belongs to, if it is published."""
     return CAUCUSES.get(address_key(url).split(".", 1)[0], "")
+
+
+_rsc_chairs_cache: list[tuple[str, str, str]] | None = None
+
+
+def rsc_chairs(path: Path = RSC_CHAIRS) -> list[tuple[str, str, str]]:
+    """(bioguide, start, end) for each confirmed Republican Study Committee
+    chair, from ``data/rsc-chairs.csv`` (#76): confirmed-observed ranges, read
+    from the RSC's own chair-biography captures, not terms of office -- a
+    chair held the post before the first capture found and after the last."""
+    if not path.exists():
+        return []
+    with open(path, newline="", encoding="utf-8") as h:
+        return [(r["bioguide"], r["start"], r["end"]) for r in csv.DictReader(h)]
+
+
+def rsc_chair_on(date: str) -> str:
+    """The bioguide of the RSC chair confirmed to hold the post on ``date``
+    (YYYY-MM-DD), or "" when no confirmed range covers it."""
+    global _rsc_chairs_cache
+    if _rsc_chairs_cache is None:
+        _rsc_chairs_cache = rsc_chairs()
+    d = _iso(date)
+    if not d:
+        return ""
+    for bioguide, start, end in _rsc_chairs_cache:
+        if start <= d <= end:
+            return bioguide
+    return ""
 
 
 def caucus_parent(idx: Index, key: str) -> str:
