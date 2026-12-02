@@ -105,10 +105,15 @@ def main() -> int:
         # Whether this explorer has a full-text index (build_search.py), so the
         # page merges only the indexes that exist rather than probing for them.
         entry["search"] = (d / "pagefind" / "pagefind-entry.json").exists()
+        entry["last_harvest"] = k.get("last_harvest")
         congresses.append(entry)
     if not congresses:
         sys.exit(f"no explorers under {args.explorers}")
     congresses.sort(key=lambda c: c["number"])
+    # The newest harvest date across every Congress (#1519), for this page's
+    # own footer -- each explorer's own figure is its index.json's.
+    last_harvest = max((c["last_harvest"] for c in congresses if c["last_harvest"]),
+                       default=None)
 
     stamp = datetime.now().strftime("%Y%m%d%H%M%S")
     out.mkdir(parents=True, exist_ok=True)
@@ -117,7 +122,7 @@ def main() -> int:
     if html.count("hub.js?v=STAMP") != 1:
         sys.exit("build/hub/index.html: expected one hub.js?v=STAMP")
     html = last_updated.stamp(html.replace("hub.js?v=STAMP", f"hub.js?v={stamp}"),
-                              label="build/hub/index.html")
+                              label="build/hub/index.html", last_harvest=last_harvest)
     (out / "index.html").write_text(html, encoding="utf-8")
     shutil.copy2(src / "hub.js", out / "hub.js")
     # The vocabulary's tree, for the "By topic" view (build_vocabulary.py).
