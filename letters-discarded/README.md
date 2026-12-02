@@ -30,21 +30,34 @@ By the test in PC-READING.md §5a: an addressee, and a signer. **Discard** a
 posting that is not a letter, whoever posted it:
 
 - a **press or news release**, even one that quotes a member's letter in
-  full (the letter is filed where it is posted as a letter; #515);
+  full (the letter is filed where it is posted as a letter; #515) — **but if
+  it mentions or quotes a letter that is not filed anywhere, it is searched
+  for and either linked or given a missing-letter issue, the same as a
+  supplement** ([QA-analysis-supplements](../qa/QA-analysis-supplements.md),
+  Robin, 1 December 2026);
 - a **resolution** (a town board, a legislative conference; #496);
 - a **newsletter** or report to constituents;
 - **bill text**, a Federal Register page, a floor statement or remarks;
-- an **issue brief**, a report, a research memorandum or an instruction sheet;
+- an **issue brief**, a report, a research memorandum or an **office
+  instruction sheet** (one not written by a member of Congress to a
+  recipient; Robin, 1 December 2026);
 - **testimony or a statement** submitted for a hearing or roundtable, even when
   headed "To:" a member, and a sworn **declaration** (PC batch 60, #1238);
 - a **ceremonial greeting** with no addressee ("I send my warmest greetings
   to all those celebrating …") and a **web page** such as a welcome message;
 - a **template** or sample letter with blank fields;
-- **vendor quotes**, schedules and forms sent with a funding request;
+- **vendor quotes**, schedules and forms sent with a funding request, **and
+  any other form** — these rarely reference a specific letter, but on the
+  rare occasion one does, it gets the same search-and-issue treatment too
+  (Robin, 1 December 2026);
 - an **exhibit**: a bank statement, a check, a wire record, e-mail printouts,
   interview notes, a deposition, interrogatory answers, database printouts
   (the Government Reform files on #515);
 - a "**Dear Employer**" reference (#498).
+
+**A true duplicate is the one exception**: it names the primary copy it
+repeats (that copy is, by definition, already held), so it is simply
+recorded here and never needs a search or a missing-letter issue.
 
 ### 2. Does it belong to Congress?
 
@@ -58,12 +71,19 @@ A letter is **kept** if any one of these holds:
 3. **It is a supplement to a member's letter**: an enclosure, a reply, or a
    document the member's letter cites. It is linked to that letter in
    `vocabulary/letter-related.csv` (the USGS letter Cantwell cited; #1207).
+   **Any resource of any type that references or supplements a congressional
+   letter is linked to it this way — not just a letter** (Robin,
+   1 December 2026, #1402); see
+   [QA-analysis-supplements](../qa/QA-analysis-supplements.md) for the full
+   procedure, including what to do **when the letter it supplements cannot
+   be found**: an issue for the missing letter, not a bare discard.
 
 **Both tests are decided by reading the letter's OCR**, not its file name or
 title (Robin, 17 November 2026). Test 2's third point needs more than the
 letter itself: before a letter is discarded under test 2, the posting
 members' own letters are searched (their OCR) for any that cite it, as the
-Cantwell letter cited the USGS request. `mac_read.py write` does this search
+Cantwell letter cited the USGS request, **and the Wayback Machine, if the
+corpus doesn't have it** (#1402). `mac_read.py write` does this search
 and leaves the letter out, for a closer reading, if anything turns up.
 
 A letter for which **none** holds is **discarded**: correspondence between
@@ -114,7 +134,14 @@ nothing is removed or hidden from the explorers by a row here.
 | `decided` | who decided, and when |
 | `posted_by` | the member whose site posted it (the first posting found) |
 | `wayback_url` | where to find it: the posting's capture on the Wayback Machine |
+| `author` | who wrote it, if not a member (Robin, 1 December 2026); blank for earlier rows |
+| `recipient` | who it was to, if not Congress (Robin, 1 December 2026); blank for earlier rows |
 
 A digest here is not read again: the reading pick skips it, as it skips the
 holds in `letters-vocabulary-needs/letters.csv`. Rows are added, never
 reordered.
+
+**A `reason` beginning "duplicate:"** names the primary copy it repeats, decided
+only after reading the record in full against that copy (Robin, 1 December
+2026): not a 100% match is not a duplicate, and goes back to the two tests
+above instead.
