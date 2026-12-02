@@ -74,6 +74,33 @@ one-row-per-letter design changes. Reading one by hand and finding a
 capacity worth recording for them is still worthwhile groundwork for that
 future change, even with nowhere to put it today.
 
+## CC'd (2 December 2026)
+
+A member named only on a letter's **cc line** -- not the addressee, not an
+author -- is still recorded as a recipient (`letter-recipients.csv`), with
+the `capacity` column noting it: "Recipient, cc only" (or, with a role,
+"Recipient, cc only, As Member of the Eastern States Caucus", following the
+existing capacity format). A cc'd member does **not** count toward the
+4-subject minimum, same as any other "As recipient" case
+([QA-analysis-subject-analysis](QA-analysis-subject-analysis.md)) -- being
+cc'd doesn't make the letter more about them.
+
+Found while chasing #1541 (Sen. Crapo's site held a Western Governors'
+Association letter to Senate EPW leadership that cc'd him, among others, and
+had been filed only as "kept as presumed supplement" with no confirmed
+relation -- cc status was never checked). **Whenever a letter or
+supplemented resource's only connection to the member whose site posted it
+is a cc, and that resource was filed as a presumed supplement or otherwise
+kept without the relation being confirmed, file an issue** rather than
+leaving it as an unconfirmed guess or silently treating the cc the same as
+a true addressee -- being cc'd explains *why* the posting member's office
+kept a copy, but does not by itself confirm the letter belongs to them
+the way being the addressee or an author would. The issue follows
+[QA-analysis-supplements](QA-analysis-supplements.md)'s own missing-letter
+issue format (the cc'd member, the true author/addressee if known, the
+topic and date, and which resource(s) are kept pending a confirmed
+relation).
+
 ## Terms
 
 - The term must exist. The Mac adds a missing one (kind `organization` or
