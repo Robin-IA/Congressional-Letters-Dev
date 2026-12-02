@@ -23,9 +23,15 @@ def main() -> None:
     failures = read_failures(root / "data" / "thumb-failures.jsonl")
     hopeless = {d for d, n in failures.items() if n >= GIVE_UP_AFTER}
 
+    parsed = root / "data" / "letters-parsed.jsonl"
+    if not parsed.exists():
+        sys.exit(f"{parsed} is missing; rebuild it with "
+                  "python3 build/parse_urls.py (it needs "
+                  "data/letters-raw.jsonl).")
+
     seen: set[str] = set()
     pending = 0
-    with (root / "data" / "letters-parsed.jsonl").open(encoding="utf-8") as handle:
+    with parsed.open(encoding="utf-8") as handle:
         for line in handle:
             record = json.loads(line)
             if not record["mimetype"].startswith("application/pdf"):
