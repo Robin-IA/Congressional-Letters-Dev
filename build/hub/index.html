@@ -142,7 +142,11 @@ body.searching .searchbox { margin: 1rem 0 0; }
 .congress .bar i { display: block; height: 100%; background: var(--blue); }
 .congress .acts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.2rem; margin-top: 1.3rem; font-size: 1.35rem; font-weight: 500; }
 .congress .soon { color: var(--faint); font-weight: 400; }
-.congress.missing { opacity: .6; border-left-color: var(--hair); }
+/* Not opacity: it drags otherwise-AA-compliant text below threshold
+   (--muted 5.9:1 -> 2.6:1, --red-deep 13.1:1 -> 4.1:1 at .6; explorer-checks
+   #1448, axe color-contrast). The border-left already signals "missing". */
+.congress.missing { border-left-color: var(--hair); }
+.congress.missing .nm, .congress.missing .dt { color: var(--muted); }
 .totals { margin: 2rem 0 0; color: var(--muted); font-size: 1.3rem; }
 
 /* By topic: the vocabulary as a tree, alphabetical at every level. */
