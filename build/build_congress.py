@@ -486,7 +486,7 @@ def sort_letters(congresses: set[int]):
     return by_congress, flags, total
 
 
-def page_files(n: int, dest: Path) -> None:
+def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
     """index.html and app.js from the template, made to say which Congress."""
     def show(path):
         return (ROOT / path).read_text(encoding="utf-8")
@@ -520,7 +520,7 @@ def page_files(n: int, dest: Path) -> None:
                 "<title>Letters from Congress ·", "head title")
     html = swap(html, "<span>Letters from Congress (2007-present)</span>",
                 "<span>Letters from Congress</span>", "masthead")
-    html = last_updated.stamp(html, label="119th/index.html")
+    html = last_updated.stamp(html, label="119th/index.html", last_harvest=last_harvest)
     (dest / "index.html").write_text(html, encoding="utf-8")
 
     js = show("app.js")
@@ -598,9 +598,16 @@ def build(n: int, letters: list, flags: Counter, args) -> dict:
     index["left_out"] = {"former_holders": sum(former.values()),
                          **{k: v for k, v in flags.items()
                             if k == "none" or k in ah.UNPUBLISHED}}
+    # The newest harvest date among this Congress's letters (#1519): when
+    # build_site.py's "first_seen" -- the crawler's own capture, not the
+    # letter's date -- was most recent. Kept in index.json so build_hub.py
+    # can take the newest across every Congress for the home page's footer.
+    harvested = [r["first_seen"] for r in kept if r.get("first_seen")]
+    last_harvest = max(harvested) if harvested else None
+    index["last_harvest"] = last_harvest
     index_path.write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")),
                           encoding="utf-8")
-    page_files(n, dest)
+    page_files(n, dest, last_harvest)
 
     if args.copy_thumbs:
         (dest / "thumbs").mkdir(exist_ok=True)
