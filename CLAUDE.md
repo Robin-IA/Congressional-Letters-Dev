@@ -206,6 +206,22 @@ and the search shortcuts. `search.json` carries a recipient for every letter and
 is the thing that actually knows. If a view reports a number it did not compute,
 check where each half came from.
 
+**A `git stash` taken before a publish build silently shrinks the corpus, with
+no error.** `build/build_congress.py` reads `data/letters-parsed.jsonl` *and*
+globs `harvest/letters/letters-parsed-*.jsonl` (`PARSED_GLOB`) — in-progress
+harvest batches sitting there as untracked files count toward the published
+total exactly like the main file. Stashing the working tree (e.g. to merge
+trunk cleanly), building and publishing, and popping the stash back only
+*after* publishing skips every one of those batches with no warning — the
+build just reports a smaller "N letters read from every harvest so far" and
+publishes it. This dropped the live count from 115,256 to 72,894 on 2 December
+2026, caught only because Robin noticed the number on the page. **Before any
+publish build, `git status` for a stash-worthy dirty tree and pop anything
+stashed back *before* building, never after. Then check the build's own "N
+letters read" line against `harvest/letters/auto-publish.log`'s last
+"description says N letters" — a drop means something that was in the
+working tree before is no longer being read.**
+
 ## Conventions
 
 - **`harvest-member-letters` is the trunk; branch and open a PR against it, never commit to it directly.**
@@ -219,6 +235,9 @@ check where each half came from.
 - **Push branches to this repository only.** The sites are published by
   `publish_explorers.sh` and `publish_iac.sh`, never by pushing to them.
 - **Fetch before branching.** The Mac pipeline and the PC both push here.
+- **Never run a publish build (`build_congress.py` + `publish_explorers.sh`/`publish_iac.sh`)
+  while anything is `git stash`ed in this checkout.** Pop it back first — see
+  "Traps that have cost real time" below for what it cost once.
 - Two-digit-year filename dates (`090501`) are ambiguous; `parse_urls.py`
   reads them the way that fits the capture and the member's first year, taken
   from `data/rosters/`, not the harvest rosters' `since` (#58, #60).
