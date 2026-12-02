@@ -67,11 +67,75 @@ because of the format above); the rest keep the name as printed with
 `bioguide`/`party` blank rather than guessing, same as `house_build.py`
 already does for chairs.
 
-**Limits, beyond the ones above:** 118th/119th aren't covered (no HTML
-section; would need the same full-text approach `house_parse_txt.py` already
-uses for chairs, applied to full rosters). `CDIR-2018-10-01` has no
-`STANDING COMMITTEES OF THE HOUSE` section and is skipped, same as the two
-118th/119th editions.
+**Limits, beyond the ones above:** `CDIR-2018-10-01` has no
+`STANDING COMMITTEES OF THE HOUSE` section and is skipped. 118th/119th full
+rosters are covered separately, from the full text -- see below. Senate full
+rosters are covered separately too -- see "Senate full committee and
+subcommittee rosters" below.
+
+## 118th and 119th full committee and subcommittee rosters (#1513)
+
+`data/committee-rosters.csv` (rows with `congress` 118 or 119, both
+chambers): same shape as the rows above, built from the full text of the two
+editions `house_parse_txt.py` already reads for chairs, since neither
+publishes the HTML `STANDING COMMITTEES OF THE HOUSE`/`SENATECOMMITTEES`
+sections the rest of this file's rosters come from.
+
+1. Download each edition's whole package
+   (`https://www.govinfo.gov/content/pkg/<package>.zip`) and extract its
+   `text/<package>.txt` into `txt/`.
+2. `committee_txt_parse.py txt/CDIR-2024-04-25.txt:118:CDIR-2024-04-25
+   txt/CDIR-2026-02-20.txt:119:CDIR-2026-02-20` writes
+   `committee-roster-txt-raw.csv`.
+3. `committee_roster_txt_build.py` joins each row against
+   `data/rosters/congress<N>-roster.csv` by surname and state, same as the
+   other roster builders, and writes the 118th/119th rows into
+   `data/committee-rosters.csv`.
+
+**The 118th and 119th use two entirely different full-text layouts** (found
+by inspecting each, not assumed from one to the other), so `committee_txt_parse.py`
+reads both, switching per edition on whether `COMMITTEE STAFF` appears
+anywhere in its text (checked: the 118th's does, the 119th's never does):
+
+- **The 118th** prints a committee's whole membership as one or two long
+  run-on lines (majority, then minority, or interleaved) rather than one
+  member per line, each written `Name (ST-NN)`/`Name (ST)` with the chair
+  and vice chair tagged `CHAIR`/`CHAIRMAN`/`CHAIRWOMAN`/
+  `VICE CHAIR(MAN|WOMAN)` next to their own parenthesised state. Read by
+  finding every such occurrence directly in the committee's own text rather
+  than line by line. **Known limit:** a text-extraction artifact (confirmed
+  by eye, not inferred) misplaces at least one subcommittee's own heading
+  relative to its membership in each chamber -- e.g. the 118th House
+  Agriculture committee's real "Forestry" subcommittee chair and most of its
+  members end up attributed to the *previous* subcommittee
+  ("Conservation, Research, and Biotechnology"), which is left with two
+  `chair` rows while "Forestry" is left with four minority-side names and
+  no real chair. 11 of 206 subcommittees across both chambers (5.3%) show
+  this symptom (more than one row tagged `chair`); rows are kept as parsed
+  rather than guessed into place.
+- **The 119th** turns out to use the HTML sections' own two-column,
+  (mostly) one-member-per-line shape as plain text instead, with no staff
+  section at all between a committee's membership and its `SUBCOMMITTEES`
+  marker (or the next committee). State codes and role tags print in
+  lowercase; since a Room/phone line's own stray two-letter words
+  (`(ph)` for "phone") are otherwise indistinguishable from a real
+  two-letter state code here, a parenthesised pair only counts as a member
+  when it's an actual USPS state/territory abbreviation. This layout
+  resolved far more cleanly: 1 of 124 House subcommittees and 0 of 86
+  Senate subcommittees show the multiple-chair symptom.
+
+Neither layout makes a committee's own URL or a printed "as of" date easy to
+place against the right committee the way the HTML sections' markup does, so
+`url` is left blank and `asof` falls back to the edition's own issue date for
+every 118th/119th row (2024-04-25 or 2026-02-20).
+
+**Bioguide/party match rate: 98.8% overall** (7,064 of 7,148 rows) -- House
+118th 98.2%, House 119th 99.3%, Senate 118th 99.2%, Senate 119th 98.6%.
+Committee-name spelling is normalised the same way (and to the same final
+names) `house_roster_build.py`/`senate_roster_build.py` already do for the
+117th and earlier, plus one difference the full text needs that the HTML
+sections didn't: the 118th prints a curly apostrophe in "Veterans' Affairs",
+written straight here to match `vocabulary/terms.csv`.
 
 ## Senate full committee and subcommittee rosters (#1513)
 
@@ -148,9 +212,9 @@ consistent with the Senate's much smaller chamber giving fewer ambiguous
 surname collisions. Lowest on the 105th (87.0%), same cause as the House
 side: the terser subcommittee format's unresolved rows.
 
-**Limits:** 118th/119th aren't covered yet (no HTML section for either; see
-#1513 for the planned full-text approach, same as the House side still
-needs). `CDIR-2018-10-01` has no `STANDING COMMITTEES OF THE SENATE` section
+**Limits:** 118th/119th are covered separately, from the full text, in both
+chambers -- see "118th and 119th full committee and subcommittee rosters"
+above. `CDIR-2018-10-01` has no `STANDING COMMITTEES OF THE SENATE` section
 and is skipped.
 
 ## Subcommittee chairs
