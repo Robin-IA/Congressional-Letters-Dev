@@ -13560,7 +13560,7 @@ T-older-adults,matchWord,older people,preferred,topics.py
 T-older-adults,matchWord,senior citizen,preferred,topics.py
 O-the-president,altLabel,President Obama,candidate,letters (87)
 O-the-speaker-of-the-house,altLabel,Speaker Pelosi,candidate,letters (24)
-O-the-president,altLabel,The White House,candidate,letters (733)
+O-the-president,altLabel,The White House,candidate,letters (729)
 O-the-speaker-of-the-house,altLabel,Speaker Boehner,candidate,letters (38)
 O-department-of-education,altLabel,Dept Of Ed,candidate,letters (8)
 O-the-speaker-of-the-house,altLabel,Speaker Ryan,candidate,letters (38)
@@ -24824,6 +24824,10 @@ M-J000177,recipientName,"Daniel K. Inouye, Thad Cochran, Tim Johnson and Kay Bai
 M-H001016,recipientName,"Daniel K. Inouye, Thad Cochran, Tim Johnson and Kay Bailey Hutchison",preferred,reviewed
 M-P000197,recipientName,Nancy Pelosi and John Spratt,preferred,reviewed
 M-S000749,recipientName,Nancy Pelosi and John Spratt,preferred,reviewed
+M-F000463,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
+M-D000622,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
+M-D000563,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
+M-B001286,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-senate-committee-on-appropriations,altLabel,Senate Appropriations Committee,preferred,local
@@ -26983,6 +26987,8 @@ C-denver-department-of-public-health-environment,broader,C-colorado-local-govern
 C-utah-division-of-substance-abuse-and-mental-health,broader,C-utah-state-officials,preferred,local
 O-change-healthcare,broader,C-companies,preferred,local
 C-problem-solvers-caucus,broader,C-caucuses,preferred,local
+T-congressional-western-caucus,broader,C-caucuses,preferred,local
+T-senate-western-caucus,broader,C-caucuses,preferred,local
 O-national-league-of-families,broader,T-nonprofits,preferred,local
 O-pension-benefit-guaranty-corporation,broader,C-independent-agencies-and-commissions,preferred,local
 O-mountain-valley-pipeline,broader,C-companies,preferred,local
@@ -37405,6 +37411,76 @@ O-globe-metallurgical-inc,broader,C-companies,preferred,local
 O-a-power-energy-generation-systems,broader,C-companies,preferred,local
 O-cielo-wind-power-lp,broader,C-companies,preferred,local
 C-house-committee-on-government-reform-and-oversight,broader,C-house-committees,preferred,local
+C-senate-appropriations-subcommittee-on-interior-environment-a,broader,C-committees,preferred,local
+C-senate-appropriations-subcommittee-on-homeland-security,broader,C-committees,preferred,local
+C-senate-appropriations-subcommittee-on-agriculture-rural-deve,broader,C-committees,preferred,local
+C-ohio-county-public-service-district,broader,C-west-virginia-local-government-and-agencies,preferred,local
+C-the-loft-the-lesbian-and-gay-community-services-center-inc,broader,C-new-york-organizations,preferred,local
+C-circle-care-health,broader,C-new-york-organizations,preferred,local
+C-city-of-franklin-virginia,broader,C-virginia-local-government-and-agencies,preferred,local
+C-house-armed-services-subcommittee-on-military-personnel,broader,C-committees,preferred,local
+C-iowa-department-of-transportation,broader,C-iowa-state-government-agencies,preferred,local
+C-senate-appropriations-subcommittee-on-energy-and-water-devel,broader,C-senate-committees,preferred,local
+C-senate-appropriations-subcommittee-on-transportation-housing,broader,C-senate-committees,preferred,local
+C-colorado-water-conservation-board,broader,C-colorado-local-government-and-agencies,preferred,local
+O-boys-girls-club-of-mcallen,broader,T-nonprofits,preferred,local
+O-field-museum-of-natural-history,broader,T-nonprofits,preferred,local
+C-city-of-rockford,broader,C-illinois-local-government-and-agencies,preferred,local
+O-clinton-lumberkings,broader,C-associations-and-other-organizations,preferred,local
+O-small-business-roundtable,broader,C-associations-and-other-organizations,preferred,local
+O-hatteras-island-genealogical-and-preservation-society,broader,C-associations-and-other-organizations,preferred,local
+C-city-of-columbus,broader,C-ohio-local-government-and-agencies,preferred,local
+C-columbus-city-schools,broader,C-ohio-local-government-and-agencies,preferred,local
+C-office-of-attorney-recruitment-and-management,broader,O-department-of-justice,preferred,local
+O-next-generation-manufacturing-council,broader,C-associations-and-other-organizations,preferred,local
+T-americans-abroad-caucus,broader,C-caucuses,preferred,local
+T-bipartisan-heroin-task-force,broader,C-caucuses,preferred,local
+T-blue-dog-coalition,broader,C-caucuses,preferred,local
+T-climate-solutions-caucus,broader,C-caucuses,preferred,local
+T-congressional-asian-pacific-american-caucus,broader,C-caucuses,preferred,local
+T-congressional-biofuels-caucus,broader,C-caucuses,preferred,local
+T-congressional-black-caucus,broader,C-caucuses,preferred,local
+T-congressional-border-security-caucus,broader,C-caucuses,preferred,local
+T-congressional-cambodia-caucus,broader,C-caucuses,preferred,local
+T-congressional-caucus-for-women-s-issues,broader,C-caucuses,preferred,local
+T-congressional-caucus-on-black-women-and-girls,broader,C-caucuses,preferred,local
+T-congressional-caucus-on-foster-youth,broader,C-caucuses,preferred,local
+T-congressional-caucus-on-hellenic-issues,broader,C-caucuses,preferred,local
+T-congressional-dads-caucus,broader,C-caucuses,preferred,local
+T-congressional-equality-caucus,broader,C-caucuses,preferred,local
+T-congressional-freethought-caucus,broader,C-caucuses,preferred,local
+T-congressional-gaming-caucus,broader,C-caucuses,preferred,local
+T-congressional-high-tech-caucus,broader,C-caucuses,preferred,local
+T-congressional-hispanic-caucus,broader,C-caucuses,preferred,local
+T-congressional-historic-preservation-caucus,broader,C-caucuses,preferred,local
+T-congressional-labor-caucus,broader,C-caucuses,preferred,local
+T-congressional-native-american-caucus,broader,C-caucuses,preferred,local
+T-congressional-progressive-caucus,broader,C-caucuses,preferred,local
+T-congressional-shipbuilding-caucus,broader,C-caucuses,preferred,local
+T-congressional-sportsmen-s-caucus,broader,C-caucuses,preferred,local
+T-congressional-steel-caucus,broader,C-caucuses,preferred,local
+T-congressional-ukraine-caucus,broader,C-caucuses,preferred,local
+T-democratic-women-s-caucus,broader,C-caucuses,preferred,local
+T-diabetes-caucus,broader,C-caucuses,preferred,local
+T-endangered-species-act-congressional-working-group,broader,C-caucuses,preferred,local
+T-gop-doctors-caucus,broader,C-caucuses,preferred,local
+T-great-lakes-task-force,broader,C-caucuses,preferred,local
+T-house-democratic-caucus,broader,C-caucuses,preferred,local
+T-immigration-reform-caucus,broader,C-caucuses,preferred,local
+T-lyme-disease-caucus,broader,C-caucuses,preferred,local
+T-monopoly-busters-caucus,broader,C-caucuses,preferred,local
+T-new-democrat-coalition,broader,C-caucuses,preferred,local
+T-northern-border-caucus,broader,C-caucuses,preferred,local
+T-pro-choice-caucus,broader,C-caucuses,preferred,local
+T-protection-of-civilians-in-conflict-caucus,broader,C-caucuses,preferred,local
+T-quiet-skies-caucus,broader,C-caucuses,preferred,local
+T-safe-climate-caucus,broader,C-caucuses,preferred,local
+T-senate-caucus-on-international-narcotics-control,broader,C-caucuses,preferred,local
+T-senate-democratic-hispanic-task-force,broader,C-caucuses,preferred,local
+T-senate-diabetes-caucus,broader,C-caucuses,preferred,local
+T-sustainable-energy-environment-coalition,broader,C-caucuses,preferred,local
+T-taiwan-caucus,broader,C-caucuses,preferred,local
+T-task-force-for-combating-antisemitism,broader,C-caucuses,preferred,local
 O-the-administration,broader,O-executive-office-of-the-president,preferred,local
 O-united-states-senate,broader,C-legislative-branch,preferred,local
 O-conference-committees,broader,C-committees,preferred,local
@@ -37769,57 +37845,7 @@ O-winterthur-insurance-co,broader,C-financial-industry,preferred,local
 O-youtube,broader,C-media-platforms,preferred,local
 O-zions-bank,broader,C-companies,preferred,local
 O-zoom,broader,C-tech-industry,preferred,local
-T-americans-abroad-caucus,broader,C-caucuses,preferred,local
-T-bipartisan-heroin-task-force,broader,C-caucuses,preferred,local
-T-blue-dog-coalition,broader,C-caucuses,preferred,local
-T-climate-solutions-caucus,broader,C-caucuses,preferred,local
-T-congressional-asian-pacific-american-caucus,broader,C-caucuses,preferred,local
-T-congressional-biofuels-caucus,broader,C-caucuses,preferred,local
-T-congressional-black-caucus,broader,C-caucuses,preferred,local
-T-congressional-border-security-caucus,broader,C-caucuses,preferred,local
-T-congressional-cambodia-caucus,broader,C-caucuses,preferred,local
-T-congressional-caucus-for-women-s-issues,broader,C-caucuses,preferred,local
-T-congressional-caucus-on-black-women-and-girls,broader,C-caucuses,preferred,local
-T-congressional-caucus-on-foster-youth,broader,C-caucuses,preferred,local
-T-congressional-caucus-on-hellenic-issues,broader,C-caucuses,preferred,local
-T-congressional-dads-caucus,broader,C-caucuses,preferred,local
-T-congressional-equality-caucus,broader,C-caucuses,preferred,local
-T-congressional-freethought-caucus,broader,C-caucuses,preferred,local
-T-congressional-gaming-caucus,broader,C-caucuses,preferred,local
-T-congressional-high-tech-caucus,broader,C-caucuses,preferred,local
-T-congressional-hispanic-caucus,broader,C-caucuses,preferred,local
-T-congressional-historic-preservation-caucus,broader,C-caucuses,preferred,local
-T-congressional-labor-caucus,broader,C-caucuses,preferred,local
-T-congressional-native-american-caucus,broader,C-caucuses,preferred,local
-T-congressional-progressive-caucus,broader,C-caucuses,preferred,local
-T-congressional-shipbuilding-caucus,broader,C-caucuses,preferred,local
-T-congressional-sportsmen-s-caucus,broader,C-caucuses,preferred,local
-T-congressional-steel-caucus,broader,C-caucuses,preferred,local
-T-congressional-ukraine-caucus,broader,C-caucuses,preferred,local
-T-congressional-western-caucus,broader,C-caucuses,preferred,local
-T-democratic-women-s-caucus,broader,C-caucuses,preferred,local
-T-diabetes-caucus,broader,C-caucuses,preferred,local
-T-endangered-species-act-congressional-working-group,broader,C-caucuses,preferred,local
-T-gop-doctors-caucus,broader,C-caucuses,preferred,local
-T-great-lakes-task-force,broader,C-caucuses,preferred,local
-T-house-democratic-caucus,broader,C-caucuses,preferred,local
-T-immigration-reform-caucus,broader,C-caucuses,preferred,local
-T-lyme-disease-caucus,broader,C-caucuses,preferred,local
-T-monopoly-busters-caucus,broader,C-caucuses,preferred,local
-T-new-democrat-coalition,broader,C-caucuses,preferred,local
-T-northern-border-caucus,broader,C-caucuses,preferred,local
-T-pro-choice-caucus,broader,C-caucuses,preferred,local
-T-protection-of-civilians-in-conflict-caucus,broader,C-caucuses,preferred,local
-T-quiet-skies-caucus,broader,C-caucuses,preferred,local
-T-safe-climate-caucus,broader,C-caucuses,preferred,local
-T-senate-caucus-on-international-narcotics-control,broader,C-caucuses,preferred,local
-T-senate-democratic-hispanic-task-force,broader,C-caucuses,preferred,local
-T-senate-diabetes-caucus,broader,C-caucuses,preferred,local
 T-senate-republican-high-tech-task-force,broader,C-caucuses,preferred,local
-T-senate-western-caucus,broader,C-caucuses,preferred,local
-T-sustainable-energy-environment-coalition,broader,C-caucuses,preferred,local
-T-taiwan-caucus,broader,C-caucuses,preferred,local
-T-task-force-for-combating-antisemitism,broader,C-caucuses,preferred,local
 O-citibank,related,O-citigroup,preferred,reviewed
 O-citigroup,related,O-citibank,preferred,reviewed
 O-chrysler,related,O-stellantis,preferred,reviewed

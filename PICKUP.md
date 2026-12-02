@@ -73,7 +73,7 @@ whole, from the machine that has them:
 | Path | What it is |
 | --- | --- |
 | `harvest/letters/letters-raw-*.jsonl`, `letters-parsed-*.jsonl` | Each harvest's letters, raw from CDX and parsed. The parsed files are rebuilt from the raw ones with `parse_urls.py`, which needs no network. |
-| `data/letters-parsed.jsonl` | The original 2000–2026 corpus, parsed. **Its raw file, `data/letters-raw.jsonl`, is not on the Mac** (issue #2), so it cannot be re-parsed there. |
+| `data/letters-raw.jsonl` | The original 2000–2026 corpus, 28.75 MB, straight from CDX, **committed** (issue #2, 2 December 2026 — the PC's copy, verified 69,650 rows matching `data/letters-parsed.jsonl`'s own count). Rebuild the parsed file with `python3 build/parse_urls.py` (`--raw`/`--members`/`--out` all default to `data/letters-raw.jsonl`, `data/members.json`, `data/letters-parsed.jsonl`); it reads no network. **A fresh rebuild does not byte-match the currently-committed `letters-parsed.jsonl`**: 201 of 69,650 rows differ, all in their date fields only (nothing else), because `parse_urls.py`'s date rules improved after the committed file was last generated (its `quill-month` rule, among others). The rebuild is the more correct of the two; `letters-parsed.jsonl` itself has not been regenerated yet — do that before relying on its dates for anything the 201 rows might affect. |
 | `data/letters-119-departed-parsed.jsonl` | The 119th's departed members, parsed. |
 | `data/letter-text.jsonl`, `data/letter-ocr.jsonl` | Text and OCR read from the PDFs. Expensive to recreate: each meant a Wayback download. (The text also travels in the letters-from-congress-OCR repository.) |
 | `thumbs/` | Every rendered preview. Many are untracked. |
