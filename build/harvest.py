@@ -390,6 +390,7 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     # ``partial_path`` and is not asked for again.
     done, started = load_partial(partial_path, host, pages, page_size)
     failed: list[int] = []
+    first_failure: Exception | None = None
     in_a_row = 0
     for page in range(pages):
         if page in done:
@@ -416,6 +417,8 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                 time.sleep(min(45, 5 * (2 ** attempt)))
         else:
             failed.append(page)
+            if first_failure is None:
+                first_failure = last
             in_a_row += 1
             # One bad page carries on to the rest, since they are worth
             # keeping. Two in a row is the server pushing back, and asking for
@@ -431,7 +434,8 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     if failed:
         raise RuntimeError(
             f"page {failed[0]} of {pages} failed after 3 attempts "
-            f"({len(done)} of {pages} pages kept): {type(last).__name__}")
+            f"({len(done)} of {pages} pages kept): "
+            f"{type(first_failure).__name__}")
 
     # Unioned in page order, so the result is the one a single uninterrupted
     # walk would have produced.

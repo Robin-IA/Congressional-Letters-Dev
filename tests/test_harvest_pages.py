@@ -101,6 +101,14 @@ class PagedWalkTest(unittest.TestCase):
             self.walk(cdx)
         self.assertEqual(sorted(set(cdx.asked)), [0, 1, 2, 3, 4])
 
+    def test_the_failed_pages_own_error_is_reported(self):
+        # #1396: a page that fails but isn't the last one processed must not
+        # have its exception overwritten by the later pages' success.
+        cdx = FakeCDX(bad={1})
+        with self.assertRaises(RuntimeError) as caught:
+            self.walk(cdx)
+        self.assertIn("ConnectionResetError", str(caught.exception))
+
     def test_a_changed_page_count_starts_over(self):
         with self.assertRaises(RuntimeError):
             self.walk(FakeCDX(bad={4}))
