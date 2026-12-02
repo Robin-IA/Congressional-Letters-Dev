@@ -31,12 +31,14 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
 import address_holders as ah  # noqa: E402
+import letter_text  # noqa: E402
 
 OUT = ROOT / "vocabulary" / "letter-authors.csv"
 PARSED = [ROOT / "data" / "letters-parsed.jsonl",
@@ -83,11 +85,18 @@ SIGNER = re.compile(rf"({NAME})\s+({ROLE_PATTERN.pattern})", re.I)
 # ("John Smith, M.D.") rather than naming anyone.
 ROLE_WORDS = {"united", "states", "senator", "senators", "representative",
               "representatives", "congress", "congressman", "congresswoman",
-              "member", "house", "u", "s", "re"}
+              "member", "house", "u", "s", "re", "of"}
 CREDENTIALS = {"m.d", "md", "ph.d", "phd", "d.d.s", "dds", "ed.d", "edd",
                "j.d", "jd", "d.o", "do", "esq", "d.p.m", "dpm", "d.v.m", "dvm",
                "pharm.d", "pharmd", "r.n", "rn", "c.p.a", "cpa"}
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
+# A leading honorific read where a given name belongs (#41 hand-check: "Senator
+# Bernard Sanders United States Senator" named its signer "Senator", not
+# "Bernard"). Stripped from the front of a captured name before anything else
+# is read from it.
+HONORIFICS = {"senator", "sen", "representative", "rep", "congressman",
+              "congresswoman", "dr", "mr", "mrs", "ms", "miss",
+              "hon", "honorable", "the"}
 
 
 def role_chamber(role_text: str) -> str | None:
@@ -97,11 +106,40 @@ def role_chamber(role_text: str) -> str | None:
     return None
 
 
-def surname_of(name: str) -> tuple[str, str] | None:
-    """(first name, surname) a matched signature name resolves to, or None
-    when the "name" is credentials, a role phrase caught twice, or too short
-    to trust."""
+def fold(s: str) -> str:
+    """An unaccented ASCII fold ("Sánchez" -> "Sanchez"), so a signature that
+    lost its accents (OCR, or a hand-typed "sanchez") still meets a roster
+    name that kept them (#124, #122)."""
+    return "".join(c for c in unicodedata.normalize("NFKD", s)
+                   if not unicodedata.combining(c))
+
+
+def _compound_forms(rest: list[str]) -> list[str]:
+    """Candidate surname strings from the words after a name's given name,
+    longest (most specific) first: the full compound surname down to its
+    last word alone -- so "Bonnie Watson Coleman" is matchable as "Watson
+    Coleman" and as "Coleman" (#124: taking only the last word turned her
+    into plain "Coleman" and Michelle Lujan Grisham into plain "Grisham").
+    A candidate made only of role words ("United States Senator" with no
+    name left) is dropped."""
+    out = []
+    for i in range(len(rest)):
+        words = rest[i:]
+        if all(w.lower() in ROLE_WORDS for w in words):
+            continue
+        out.append(" ".join(words))
+    return out
+
+
+def surname_forms(name: str) -> tuple[str, list[str]] | None:
+    """(first name, candidate surnames longest-first) a matched signature
+    name resolves to, or None when the "name" is credentials, a role phrase
+    caught twice, or too short to trust. A leading honorific ("Senator
+    Bernard Sanders") is stripped before the first remaining word is read as
+    the given name."""
     words = [w for w in re.split(r"\s+", name.strip()) if w]
+    while words and re.sub(r"[.,]", "", words[0]).lower() in HONORIFICS:
+        words.pop(0)
     # Strip a trailing credential ("John Smith, M.D." -> "John Smith").
     while words and words[-1].strip(".,").lower() in CREDENTIALS:
         words.pop()
@@ -109,18 +147,32 @@ def surname_of(name: str) -> tuple[str, str] | None:
         words.pop()
     if len(words) < 2:
         return None
-    surname = re.sub(r"[^A-Za-zÀ-ſ'-]", "", words[-1])
     first = re.sub(r"[^A-Za-zÀ-ſ'-]", "", words[0])
-    if not surname or surname.lower() in ROLE_WORDS:
+    rest = [re.sub(r"[^A-Za-zÀ-ſ'-]", "", w) for w in words[1:]]
+    rest = [w for w in rest if w]
+    if not first or not rest:
         return None
-    return first, surname
+    forms = _compound_forms(rest)
+    if not forms:
+        return None
+    return first, forms
 
 
-def signers_in(text: str) -> list[tuple[str, str | None, str]]:
-    """[(surname, chamber-or-None, first name)] read from the text's
-    signature block, in the order they are signed. Only the block after the
-    first closing is read, generously (4000 characters covers letters with a
-    dozen signers)."""
+def surname_of(name: str) -> tuple[str, str] | None:
+    """(first name, surname) -- the single, last-word form of surname_forms(),
+    kept for callers (and tests) that only want the plain surname."""
+    got = surname_forms(name)
+    if not got:
+        return None
+    first, forms = got
+    return first, forms[-1]
+
+
+def signers_in(text: str) -> list[tuple[list[str], str | None, str]]:
+    """[(candidate surnames longest-first, chamber-or-None, first name)] read
+    from the text's signature block, in the order they are signed. Only the
+    block after the first closing is read, generously (4000 characters
+    covers letters with a dozen signers)."""
     m = CLOSING.search(text or "")
     if not m:
         return []
@@ -128,10 +180,10 @@ def signers_in(text: str) -> list[tuple[str, str | None, str]]:
     out = []
     for sm in SIGNER.finditer(block):
         name, role = sm.group(1), sm.group(2)
-        got = surname_of(name)
+        got = surname_forms(name)
         if got:
-            first, surname = got
-            out.append((surname, role_chamber(role), first))
+            first, forms = got
+            out.append((forms, role_chamber(role), first))
     return out
 
 
@@ -142,20 +194,29 @@ def roster_index():
     (served_from, served_to, chamber). Built straight from the rosters, the
     same files and the same ``served_this_congress`` span address_holders.py
     reads -- so a resolved cosigner is checked against actual service, not
-    just "someone with that surname was once in Congress"."""
+    just "someone with that surname was once in Congress".
+
+    Indexed by every surname form a signature might use (#124): the full
+    compound surname, each shorter suffix of it down to the last word alone,
+    and an unaccented ASCII fold of each form -- so "Bonnie Watson Coleman"
+    is found as "Watson Coleman" or "Coleman", and "Sánchez" is found as
+    "sanchez" too."""
     surnames: dict[tuple[int, str, str], set[str]] = defaultdict(set)
     spans: dict[tuple[int, str], tuple[str, str, str]] = {}
     names: dict[str, str] = {}
     for n, r in ah.roster_rows():
         words = [w for w in re.sub(r"[^A-Za-zÀ-ſ'-]", " ", r["name"]).split()
                  if w.strip(".").lower() not in SUFFIXES]
-        if not words:
+        if len(words) < 2:
             continue
-        surname = words[-1]
-        surnames[(n, r["chamber"], surname)].add(r["bioguide_id"])
         a, b = ah.span(r["served_this_congress"])
         spans[(n, r["bioguide_id"])] = (a, b, r["chamber"])
         names[r["bioguide_id"]] = r["name"]
+        for form in _compound_forms(words[1:]):
+            surnames[(n, r["chamber"], form)].add(r["bioguide_id"])
+            folded = fold(form)
+            if folded != form:
+                surnames[(n, r["chamber"], folded)].add(r["bioguide_id"])
     return surnames, spans, names
 
 
@@ -173,44 +234,86 @@ def first_name_of(name: str) -> str:
     return words[0].lower() if words else ""
 
 
-def resolve(surname: str, chamber: str | None, date: str, idx, signer_first: str = "") -> tuple[str, str] | None:
+def given_name_matches(signer_first: str, full_name: str) -> bool:
+    """Whether a signature's given name is consistent with a candidate's
+    actual given name -- allowing for a dropped OCR leading character or two
+    (#124: "amala" -> "Kamala"). True when no given name was read at all,
+    since then there is nothing to check it against."""
+    if not signer_first:
+        return True
+    actual = first_name_of(full_name)
+    if not actual:
+        return True
+    if actual == signer_first:
+        return True
+    if len(signer_first) >= 3 and actual.endswith(signer_first) and len(actual) - len(signer_first) <= 2:
+        return True
+    return False
+
+
+def resolve(surname, chamber: str | None, date: str, idx, signer_first: str = "") -> tuple[str, str] | None:
     """(bioguide, evidence) for one signer, or None when it cannot be
-    resolved without ambiguity. Tries the chamber the role phrase implies
-    (both, for "Member of Congress"), then the letter's Congress and the
-    span each candidate actually served."""
+    resolved without ambiguity. ``surname`` is either a single surname string
+    or a list of candidate forms, longest (most specific) first -- see
+    ``surname_forms()``. Tries the chamber the role phrase implies (both,
+    for "Member of Congress"), then the letter's Congress and the span each
+    candidate actually served.
+
+    The given-name check (when a given name was read at all) is applied
+    unconditionally, however many candidates service and chamber narrowed
+    things to -- including exactly one. Skipping it for a lone survivor was
+    the #124/#41 bug: a lone "down to one candidate" is not evidence the
+    given name matches, and must not be treated as if it were."""
     surnames, spans, names = idx
     n = congress_of(date)
     if n is None:
         return None
     chambers = [chamber] if chamber else ["Senate", "House"]
-    candidates: set[str] = set()
-    for ch in chambers:
-        candidates |= surnames.get((n, ch, surname), set())
-    if not candidates:
-        return None
-    served = []
-    for bid in candidates:
-        span = spans.get((n, bid))
-        if span and span[0] <= date <= span[1]:
-            served.append(bid)
-    if not served:
-        return None
-    if len(served) > 1 and signer_first:
-        narrowed = [bid for bid in served if first_name_of(names.get(bid, "")) == signer_first]
-        if len(narrowed) == 1:
-            served = narrowed
-    if len(served) != 1:
-        return None
-    bid = served[0]
-    return bid, f"surname {surname!r}, {chamber or 'either chamber'}, served Congress {n} on {date}"
+    forms = surname if isinstance(surname, list) else [surname]
+    for form in forms:
+        candidates: set[str] = set()
+        for ch in chambers:
+            candidates |= surnames.get((n, ch, form), set())
+        if not candidates:
+            continue  # this surname form isn't in the index at all; try a shorter one
+        served = [bid for bid in candidates
+                  if (span := spans.get((n, bid))) and span[0] <= date <= span[1]]
+        if not served:
+            continue
+        if signer_first:
+            matching = [bid for bid in served if given_name_matches(signer_first, names.get(bid, ""))]
+            if not matching:
+                # The given name rules out every candidate for this surname
+                # form. Do not fall back to a shorter, less specific form
+                # and guess from its surname pool instead (#124).
+                return None
+            served = matching
+        if len(served) != 1:
+            return None
+        bid = served[0]
+        return bid, f"surname {form!r}, {chamber or 'either chamber'}, served Congress {n} on {date}"
+    return None
 
 
 # --------------------------------------------------------------- the letters
 
 def digest_info():
-    """digest -> {"posters": {bioguide,...}, "date": the letter's best date}."""
+    """digest -> {"posters": {bioguide,...}, "date": the letter's best date}.
+
+    The date used to bound chamber/service-span matching is the same,
+    letterhead-promoted date build_site.py prefers (#126), not the raw
+    ``date_best``/``date`` the parsed record carries. ``date_best`` was six
+    years wrong on the letter that produced #124's Kamala Harris -> Andy
+    Harris misattribution -- a date read straight from the file, pushing the
+    true signer outside her term and a same-surname House member inside his.
+    Order: a date written by hand (vocabulary/letter-dates.csv, the most
+    certain), else the letterhead's own date (unless it postdates the file's
+    first capture, which build_site.py also guards against), else the
+    record's own date_best/date as before."""
     out: dict[str, dict] = {}
     seen_keys = set()
+    hand_dates = letter_text.dates_by_hand()
+    letterheads = letter_text.letterhead_by_digest()
     paths = [*PARSED, *sorted(ROOT.glob(PARSED_GLOB))]
     for path in paths:
         if not path.exists():
@@ -229,7 +332,16 @@ def digest_info():
                     continue
                 info = out.setdefault(d, {"posters": set(), "date": None})
                 info["posters"].add(rec["bioguide"])
-                date = rec.get("date_best") or rec.get("date")
+                raw_date = rec.get("date_best") or rec.get("date")
+                hand = hand_dates.get(d)
+                head = letterheads.get(d)
+                captured = rec.get("first_seen") or ""
+                if hand:
+                    date = hand[0]
+                elif head and (not captured or head <= captured):
+                    date = head
+                else:
+                    date = raw_date
                 if date and (info["date"] is None or date < info["date"]):
                     info["date"] = date
     return out
