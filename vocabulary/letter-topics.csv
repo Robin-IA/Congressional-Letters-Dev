@@ -45839,7 +45839,7 @@ BZPNTZDMXNST5AFHUYWSWJ46I6WILS5C,Guns;Terrorism;Department of State;United Natio
 CEY3AL54I2P7Z3UKP23NIYOZDOVNHQRL,Defense;Air Force;The President;West Virginia National Guard;Governor of West Virginia,read from the text of the letter (the Mac)
 CFYW2PGHQ474GHNF74MJMDCW43UTLUFZ,Hurricanes;Appropriations;Disasters;House Committee on Appropriations;Government Accountability Office,read from the text of the letter (the Mac)
 CN2QH73VBO5U2XQEZ3EFWGPM6PHWCR72,Scientific research;Public health;Ethics;Environmental Protection Agency;American Federation of Government Employees,read from the text of the letter (the Mac)
-D4AHVOJYTDSBLMRCVBKH4WS3CDTVYMKR,Russia;Human rights;President of Russia;Embassy of Russia,"read from the text of the letter (the Mac); batch 68 vocabulary pass (#1401) added the embassy as a name to reach 4 subjects (the letter is addressed c/o the Embassy of the Russian Federation)"
+D4AHVOJYTDSBLMRCVBKH4WS3CDTVYMKR,Russia;Human rights;President of Russia;Embassy of Russia,read from the text of the letter (the Mac); batch 68 vocabulary pass (#1401) added the embassy as a name to reach 4 subjects (the letter is addressed c/o the Embassy of the Russian Federation)
 DIGCNHW6NOPZGB4BXYGJ52XZ2G4MSDZI,Public health;Budgets;Terrorism;The President;Coalition of 9/11 Responders,read from the text of the letter (the Mac)
 DOSB6XNYGKCKKR2J5HSXGXXLUGADMZ6R,Tobacco;Public health;Occupational Safety and Health Act;Office of Congressional Workplace Rights;Occupational Safety and Health Administration,read from the text of the letter (the Mac)
 DPSFIF3BD3VVXSNUAES2EI27CEJYT52E,Veterans;Navy;Air Force;Defense;Department of the Navy;Veterans of Foreign Wars,read from the text of the letter (the Mac)
@@ -76257,15 +76257,19 @@ ZZHVGXFUG2APA5GZYCSGAOKP4BCYNJ4M,Iraq;Museums;Smithsonian Institution;National C
 DU2T2DL4TPGWKAOUNYAJWFNPT4EGRCOL,Jobs,read from the text of the letter (the Mac)
 HCRUJLGAMTQY352T6LGPIEPZ4STQRPMN,"Freedom of Information Act;Iraq;Army Corps of Engineers;Kellogg Brown & Root Services, Inc.;United Nations;Defense Contract Audit Agency",read from the text of the letter (the Mac)
 IRW72ICDFKPGKFSUEYNW6MUW3PIOFO75,Ethics;Oversight;House Committee on Government Reform and Oversight,read from the text of the letter (the Mac)
-XXQJKDPDS7YRPD357MYBABN3PYHPNZ3B,Trade;Foreign aid,"read from the letter, #13 (partial -- see note)"
-WIYXGWJKCUQLBMHULN7X5TIWTJ3QQGMS,Iraq,"read from the letter, #13 (partial -- see note)"
-SX6AWD2BTKMC2Y3JYUNCGCBVRILU47BQ,Housing,"read from the letter, #13 (partial -- see note)"
-ISKMGOBTX2WTO6XG64OTJ7OGPIZJR5UU,Housing,"read from the letter, #13 (partial -- see note)"
-4JAZWCAURN4ZNNQXQ5A2KE2UNQPWWMR6,Banking,"read from the letter, #13 (partial -- see note)"
-ZBL4O5QZITNIR4IOSZ5MYKFDIMZ3S6B6,Trade;Foreign aid,"read from the letter, #13 (partial -- see note)"
-MSZLU46I7KQX5DAUTR5IOVAEDOXOU42D,Aviation,"read from the letter, #13 (partial -- see note)"
-GUNL7WKYTQOWXYXL6CYOCYUJSOEVS25R,Trade;Foreign aid,"read from the letter, #13 (partial -- see note)"
-CSVCBI2NMXFCUNBAIWSYP4HOZS2X5ZPC,Education,"read from the letter, #13 (partial -- see note)"
-K42KVITIHFIRGUDSZM3VLNX7BVUEIYYC,Aviation,"read from the letter, #13 (partial -- see note)"
-FPMN32AXN55LHENESPXL6M37QQZKQYKD,Health care,"read from the letter, #13 (partial -- see note)"
-RCY3JKIXWBCP3PGUWY6R6BZN4D6KDUTF,Aviation,"read from the letter, #13 (partial -- see note)"
+XXQJKDPDS7YRPD357MYBABN3PYHPNZ3B,Trade;Foreign aid;NAFTA;Civil rights,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+WIYXGWJKCUQLBMHULN7X5TIWTJ3QQGMS,Iraq;Chemical weapons;Biological Weapons Convention;Sanctions;Agent Orange;Stimson Center,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+SX6AWD2BTKMC2Y3JYUNCGCBVRILU47BQ,Housing;Welfare;Civil rights;Chicago Tribune,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+ISKMGOBTX2WTO6XG64OTJ7OGPIZJR5UU,Housing;Welfare;Civil rights;Chicago Sun-Times,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+4JAZWCAURN4ZNNQXQ5A2KE2UNQPWWMR6,Banking;Home Mortgage Disclosure Act;Fair Housing Act;Civil rights;Department of Housing and Urban Development,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+ZBL4O5QZITNIR4IOSZ5MYKFDIMZ3S6B6,Trade;Foreign aid;NAFTA;Civil Rights Act;Voting Rights Act;Congressional Research Service,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+MSZLU46I7KQX5DAUTR5IOVAEDOXOU42D,Aviation;Transportation;Federal Aviation Administration;O'Hare International Airport;United Airlines;Chicago Sun-Times,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+GUNL7WKYTQOWXYXL6CYOCYUJSOEVS25R,Trade;Foreign aid;International Monetary Fund;New York Times,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+CSVCBI2NMXFCUNBAIWSYP4HOZS2X5ZPC,Education;Chicago Sun-Times,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+K42KVITIHFIRGUDSZM3VLNX7BVUEIYYC,Aviation;Transportation;Chicago Sun-Times;Gerald Weller,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+FPMN32AXN55LHENESPXL6M37QQZKQYKD,Health care;Congressional Black Caucus Foundation,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+RCY3JKIXWBCP3PGUWY6R6BZN4D6KDUTF,Aviation;Transportation;Jobs;Barack Obama,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+J6RC42C5K5XJW55XK2CVW4NYRKYAK7YJ,Aviation;Transportation;Federal Aviation Administration;Glenn Poshard,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+ND4OL25VT3T25J5YSIW7UVTNWAXQRMTG,Civil Rights Act;Equal Credit Opportunity Act;Civil rights;Banking;Federal Reserve;Equal Employment Opportunity Commission,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+VR4XOB24QNZEHOTQS2RHRM2QQV4PSW3L,Banking;Community Reinvestment Act;Privacy;Gramm-Leach-Bliley Act,"read from the letter, #13 follow-up QA pass, 1 December 2026"
+VXW6SWECU3BM2O72YFZTQMUSJFZHZF6J,Aviation;Transportation;Federal Aviation Administration;O'Hare International Airport;New York Times,"read from the letter, #13 follow-up QA pass, 1 December 2026"

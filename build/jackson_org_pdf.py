@@ -13,16 +13,21 @@ each one:
     mechanism already used for the 105th Congress and Blumenauer's Word
     letter), so build_congress.py picks it up automatically,
   - appends a record to data/letter-ocr-jackson-org-pending.jsonl, in the same
-    per-line shape as the OCR store (data/letter-ocr.jsonl) expects for a
-    hand-read, non-PDF letter (engine "html"), for a maintainer to fold into
-    the live store -- not touched directly here since it is a large,
-    untracked file the Mac's own pipeline is writing to concurrently,
+    per-line shape build/jackson_org_qa_finish.py expects, as a staging area
+    for whoever next runs this script -- a maintainer (or the next run of
+    this script) folds it into the live OCR store (data/letter-ocr.jsonl)
+    once that large, untracked file is confirmed stable (not being rewritten
+    by a concurrent rebuild); the 1-2 December 2026 run of this script's
+    12+4 letters was folded in and the pending file cleared again,
   - appends rows to vocabulary/letter-titles.csv, letter-recipients.csv (where
     a recipient is confidently known and already a controlled vocabulary
-    term), letter-topics.csv (partial -- see note), letter-dates.csv, and
-    vocabulary/letters-reviewed.csv (filing="needs_review": subjects were not
-    tagged to the >=4-subjects/>=2-topics standard for every letter, which
-    would need a slower, fuller read than this pass did).
+    term), letter-topics.csv (a quick 1-2 topic placeholder), letter-dates.csv,
+    and vocabulary/letters-reviewed.csv (filing="needs_review" as a
+    placeholder: subjects are not yet tagged to the >=4-subjects/>=2-topics
+    standard). build/jackson_org_qa_finish.py replaces the topics and
+    letters-reviewed rows with the full, hand-read subject set once that
+    slower read is done, setting filing to "yes" (or leaving a letter at
+    "needs_review" with a note, if it genuinely falls short).
   - writes data/pdfs/generated-pdfs.csv per #243's own request: digest,
     source URL, capture timestamp, original format, generator/version.
 """
@@ -48,13 +53,24 @@ TODAY = date.today().isoformat()
 GENERATOR = "build/jackson_org_pdf.py (reportlab 5.1.3), #13, 2026-12-01"
 
 # id -> (title, recipient_free, recipient_canonical, date_iso, topics[])
-# Decided by reading each item's full text (see issue comment). Press-release
-# -framed items that merely quote a letter in full (000314, 000579, 000751)
-# are EXCLUDED here per qa/QA-analysis-letter-determination.md test 1, even
-# though 751 was in Robin's own 15 November sample -- flagged for Robin's
-# call in the issue comment. Items signed by someone other than Jackson
-# (007047: Michael L. Nylen; 007113: Rick Bryant) and floor remarks (007717)
-# are excluded as wrong author / not a letter.
+# Decided by reading each item's full text (see issue comment). Items signed
+# by someone other than Jackson (007047: Michael L. Nylen; 007113: Rick
+# Bryant) and floor remarks (007717) are excluded as wrong author / not a
+# letter. A follow-up read-through, per Robin's decisions of 1-2 December
+# 2026 (#13), adds four more:
+#   - 000314, 000579, 000751: press-release-framed pages that fully quote a
+#     letter, kept rather than discarded -- this site's only posting format
+#     for anything is this "press release" category tag, so it is site
+#     metadata, not a genre distinction (Robin, #13).
+#   - 001673: an NYT "Letters to the Editor" compilation; only Jackson's own
+#     letter (the first of three) is extracted and filed -- see
+#     TEXT_OVERRIDE below. The other two authors are not members of Congress.
+# The topics lists here are the FINAL, full subject sets (>=4 subjects,
+# >=2 topics, qa/QA-analysis-subject-analysis.md) for every letter that
+# reaches that standard; build/jackson_org_qa_finish.py applies the same
+# standard to the 12 already filed and writes every letter's
+# letters-reviewed.csv row (filing: "yes", or "needs_review" with a note,
+# for the two that genuinely fall short: 006938, 007748).
 CONFIRMED = {
     "000168": ("On the Africa Growth and Opportunity Act — to the President, 19 March 1998",
                "The Honorable William Clinton, President", "The President",
@@ -91,17 +107,64 @@ CONFIRMED = {
                "2008-09-25", ["Health care"]),
     "007043": ("On the Abraham Lincoln National Airport, Responding to The Star — to the Editor of the Star Newspapers, 3 May 2006",
                "Star Newspapers", None,
-               "2006-05-03", ["Aviation"]),
+               "2006-05-03", ["Aviation", "Transportation", "Jobs"]),
+    "000314": ("On the South Suburban Airport, to Rep. Glenn Poshard — including Jackson's letter of 26 March 1998, 18 June 1998",
+               "The Honorable Glenn Poshard, U.S. House of Representatives", None,
+               "1998-03-26", ["Aviation", "Transportation", "Federal Aviation Administration", "Glenn Poshard"]),
+    "000579": ("On the Federal Reserve Board Civil Rights Compliance Act of 1999 — to Chairman Alan Greenspan, 1 July 1999",
+               "The Honorable Alan Greenspan, Chairman, Board of Governors of the Federal Reserve System", None,
+               "1999-07-01", ["Civil Rights Act", "Equal Credit Opportunity Act", "Civil rights", "Banking",
+                               "Federal Reserve", "Equal Employment Opportunity Commission"]),
+    "000751": ("On S.900/H.R.10, the Financial Services Modernization Act — a Dear Colleague letter with Reps. Gutiérrez and Schakowsky, 1 November 1999",
+               None, "United States House of Representatives",
+               "1999-11-01", ["Banking", "Community Reinvestment Act", "Privacy", "Gramm-Leach-Bliley Act"]),
+    "001673": ('On Air Traffic Gridlock — to the Editor of the New York Times, 11 September 2000',
+               "New York Times", "New York Times",
+               "2000-09-11", ["Aviation", "Transportation", "Federal Aviation Administration",
+                               "O'Hare International Airport", "New York Times"]),
+}
+
+# 000751 is a joint Dear Colleague letter; the co-signers are also members of
+# Congress and authors, not subjects (qa/QA-analysis-subject-analysis.md:
+# "Authors do not count").
+COSIGNERS = {
+    "000751": ["Luis V. Gutiérrez", "Janice D. Schakowsky"],
+}
+
+# 001673's page carries three different authors' letters run together (an NYT
+# "Letters to the Editor" compilation); only Jackson's own letter -- the
+# first of three -- is filed. The other two (Anna McNider, J. C. Jordan) are
+# not members of Congress and are out of scope.
+TEXT_OVERRIDE = {
+    "001673": (
+        " Text  Letters To The Editor: Unfriendly Skies: What To Do? (The New York Times)  "
+        "09/11/00 Article/Interview/Speech     EMAIL THIS ISSUE TO YOURSELF OR OTHERS "
+        "LETTERS TO THE EDITOR: UNFRIENDLY SKIES: WHAT TO DO? The New York Times Monday, "
+        "September 11, 2000 To the Editor: Re \"Crisis for Air Traffic System: More Passengers, "
+        "More Delays\" (front page, Sept. 5): Our aviation industry is a cornerstone of the "
+        "global economy. Yet for years the Federal Aviation Administration ignored its own "
+        "warnings about the system's reaching gridlock by 2000. The public and business world "
+        "are now paying the price with record delays and cancellations, poor service, outdated "
+        "technology and overburdened airports. One of the worst chokepoints is O'Hare "
+        "International Airport. Sixteen years ago, the F.A.A. directed the State of Illinois to "
+        "begin planning a third regional airport. Those plans are complete but have been "
+        "stymied by the Clinton administration, bowing to pleas from Mayor Richard M. Daley and "
+        "the airlines that control O'Hare. Now Transportation Secretary Rodney Slater and the "
+        "F.A.A. say that it's time to study aviation problems. But given the agency's knowledge "
+        "of the problems and inaction, the call rings hollow. JESSE L. JACKSON JR. Member of "
+        "Congress, 2nd Dist., Ill. Washington, Sept. 6, 2000   EMAIL THIS ISSUE TO YOURSELF OR "
+        "OTHERS Paid for and maintained by Jesse Jackson, Jr. for Congress "
+    ),
 }
 
 HELD_FOR_REVIEW = {
-    "000314": "press-release framing (\"Statement By Congressman...\", \"-30-\") around a full quoted letter to Rep. Poshard -- discard under letter-determination test 1, or keep because this site never posted the letter on its own? Robin's call.",
-    "000579": "same pattern: a \"For Immediate Release\" news item around a full letter to Fed Chairman Greenspan -- same question as 000314.",
-    "000751": "same pattern: a news item (\"WASHINGTON, D.C. --\", \"-30-\") around a full Dear Colleague letter from Jackson, Gutierrez and Schakowsky -- Robin's own 15 Nov sample listed this id as a kept letter, so flagged for Robin's decision rather than silently discarded or silently kept.",
-    "001673": "an NYT \"Letters to the Editor\" compilation: Jackson's own short letter is the first of three, by three different people, run together on one page. Not exclusively his own letter as posted; held rather than filed as his alone.",
-    "000625": "a genuine official letter (to an IDOT project manager, on the Peotone airport) that the automated classifier scored 'low' only because it lacks the literal phrase 'Member of Congress' near a 'Sincerely' -- recall gap, not a precision problem; worth a human look.",
-    "006937": "near-duplicate of 006938 (same 'Jackson Responds to Neil Steinberg' letter, different id/heading) -- scored low for the same reason as 000625; check whether it is truly a duplicate before filing separately.",
-    "007611": "a mayoral-run exploratory-committee letter asking for contributions and volunteers (www.runjesserun.org) -- campaign material for an office other than Congress, correctly NOT an official congressional letter; kept in the hold list rather than silently dropped so the call is visible.",
+    "000625": "signed by Paul L. Galis, Acting Deputy Associate Administrator for Airports, FAA -- replying to IDOT, not a letter Jackson wrote or signed (fails authorship step 2); no citation to it was found in any filed or held Jackson letter, so it is a plain discard, not a supplement (#13, 1-2 December 2026).",
+    "006937": "a true duplicate of 006938: the same 9 January 2006 letter to the Chicago Sun-Times Op-Ed page editor, word for word in its 'as written' text. 006938 additionally carries the edited, published Sun-Times version, is already filed (PDF, vocabulary rows), and is kept as the primary copy; 006937 is recorded as a duplicate (#13, 1-2 December 2026).",
+    "007611": "a mayoral-run exploratory-committee letter asking for contributions and volunteers (www.runjesserun.org) -- campaign material for an office other than Congress, correctly NOT an official congressional letter.",
+    "007047": "letter to the editor signed by Michael L. Nylen, not Jackson -- wrong author (Jackson's site carried a constituent's supporting letter).",
+    "007113": "letter to the editor signed by Rick Bryant, Jackson's aide, not Jackson -- wrong author.",
+    "007717": "House floor remarks (a eulogy for Rep. Millender-McDonald), not a letter -- excluded under test 1.",
+    "000212": "an article containing a quoted 'Dear Mr.' deep in its text -- false positive, not correspondence.",
 }
 
 
@@ -189,7 +252,7 @@ def main():
 
     for item_id, (title, recip_free, recip_canon, date_iso, topics) in CONFIRMED.items():
         rec = pages[item_id]
-        text = rec["text"]
+        text = TEXT_OVERRIDE.get(item_id, rec["text"])
         digest = b32sha1(text.encode("utf-8"))
         if digest in already:
             print(f"{item_id} -> {digest}  already filed, skipping")
@@ -213,13 +276,16 @@ def main():
             "date": None, "date_source": None, "first_seen": first_seen,
             "date_best": date_iso, "date_precision": "day",
             "recipient": recip_free, "recipient_canonical": recip_canon,
-            "subject": None, "role": None, "cosigners": [], "qualifiers": [],
+            "subject": None, "role": None, "cosigners": COSIGNERS.get(item_id, []), "qualifiers": [],
             "format": "html", "source": "#13",
         })
 
+        fmt = "html (database page, query/creadpr.cgi)"
+        if item_id in TEXT_OVERRIDE:
+            fmt += " -- excerpt: Jackson's own letter only, of three different authors' letters run together on the page"
         gen_rows.append({
             "digest": digest, "source_url": rec["url"], "capture_timestamp": rec["timestamp"],
-            "original_format": "html (database page, query/creadpr.cgi)",
+            "original_format": fmt,
             "generator": GENERATOR,
         })
 
