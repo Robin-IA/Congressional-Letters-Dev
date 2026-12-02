@@ -33,7 +33,7 @@ import functools
 import json
 import re
 import sys
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -144,6 +144,50 @@ def member_recipients() -> dict[str, list[str]]:
             if (r.get("decision") == "joint" and r.get("status") == "accepted" and ids
                     and all(re.fullmatch(r"[A-Z]\d{6}", t) for t in ids)):
                 out[r["candidate"]] = ids
+    return out
+
+
+SHARED = ROOT / "vocabulary" / "letter-shared.csv"
+
+
+def shared_pairs() -> list[tuple[str, str, str]]:
+    """(digest, other digest, "shared") for every pair in one of
+    build/dedup_shared.py's groups (#41): different files, the same
+    normalised text, posted by different members. Fed into build_site.py's
+    related_notes() beside letter_text.related(), so each posting says
+    "Also posted by" the others -- DEDUPLICATION.md's level 2, "shared"."""
+    if not SHARED.exists():
+        return []
+    groups: dict[str, list[str]] = defaultdict(list)
+    with SHARED.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r.get("group") and r.get("digest"):
+                groups[r["group"]].append(r["digest"])
+    pairs = []
+    for digests in groups.values():
+        for i, a in enumerate(digests):
+            for b in digests[i + 1:]:
+                pairs.append((a, b, "shared"))
+    return pairs
+
+
+AUTHORS = ROOT / "vocabulary" / "letter-authors.csv"
+
+
+def cosigners_by_digest() -> dict[str, dict[str, set[str]]]:
+    """digest -> {"posted": {bioguide,...}, "cosigner": {bioguide,...}},
+    from vocabulary/letter-authors.csv (build/resolve_cosigners.py, #41): who
+    actually posted the file, and who else's resolved, service-date-verified
+    signature is in it but didn't post it themselves. A cosigner is listed
+    on their own member page too, marked apart from the posting member
+    (build_site.py)."""
+    out: dict[str, dict[str, set[str]]] = defaultdict(lambda: {"posted": set(), "cosigner": set()})
+    if not AUTHORS.exists():
+        return out
+    with AUTHORS.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r.get("digest") and r.get("bioguide") and r.get("role") in ("posted", "cosigner"):
+                out[r["digest"]][r["role"]].add(r["bioguide"])
     return out
 
 
