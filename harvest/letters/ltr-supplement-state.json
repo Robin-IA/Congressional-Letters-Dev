@@ -1,0 +1,9 @@
+{
+  "hosts": {
+    "costa.house.gov": {
+      "error": "page 1 of 3 failed after 3 attempts (2 of 3 pages kept): RuntimeError",
+      "status": "failed",
+      "when": "2026-12-02T21:14:56.590120+00:00"
+    }
+  }
+}
