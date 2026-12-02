@@ -15482,6 +15482,12 @@
      "source": "rosters"
     },
     {
+     "relation": "recipientName",
+     "value": "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -36547,6 +36553,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -37238,6 +37250,12 @@
     {
      "relation": "recipientName",
      "value": "Barbara Boxer, Max Baucus, John D. Rockefeller, IV, Richard J. Durbin, Tim Johnson, Charles E. Schumer, Bill Nelson, Robert Menendez, James M. Inhofe, David Vitter, Richard C. Shelby, Orrin G. Hatch, Kay Bailey Hutchison and John Hoeven",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -41705,6 +41723,12 @@
     {
      "relation": "recipientName",
      "value": "Angus S. King, Jr., Mark R. Warner, Deb Fischer and Jon Tester",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -144551,7 +144575,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 8106,
+   "letters": 8107,
    "note": "",
    "relations": [
     {
@@ -145860,7 +145884,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 4755,
+   "letters": 4757,
    "note": "",
    "relations": [
     {
@@ -149772,7 +149796,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 7665,
+   "letters": 7662,
    "note": "",
    "relations": [
     {
@@ -151099,7 +151123,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 6088,
+   "letters": 6089,
    "note": "",
    "relations": [
     {
@@ -154976,7 +155000,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 5578,
+   "letters": 5579,
    "note": "",
    "relations": [
     {
@@ -158582,7 +158606,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 2225,
+   "letters": 2226,
    "note": "",
    "relations": [
     {
@@ -163506,7 +163530,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 2052,
+   "letters": 2053,
    "note": "",
    "relations": [
     {
@@ -165817,7 +165841,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 17295,
+   "letters": 17305,
    "note": "",
    "relations": [
     {
@@ -165944,7 +165968,7 @@
      "relation": "altLabel",
      "value": "The White House",
      "status": "candidate",
-     "source": "letters (733)"
+     "source": "letters (729)"
     },
     {
      "relation": "altLabel",
@@ -166857,7 +166881,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1934,
+   "letters": 1936,
    "note": "",
    "relations": [
     {
@@ -167703,7 +167727,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 3677,
+   "letters": 3678,
    "note": "",
    "relations": [
     {
@@ -167912,7 +167936,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 392,
+   "letters": 393,
    "note": "",
    "relations": [
     {
@@ -168053,7 +168077,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 7658,
+   "letters": 7661,
    "note": "",
    "relations": [
     {
@@ -168176,7 +168200,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 5580,
+   "letters": 5587,
    "note": "",
    "relations": [
     {
@@ -168317,7 +168341,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 3065,
+   "letters": 3066,
    "note": "",
    "relations": [
     {
@@ -168500,7 +168524,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 2904,
+   "letters": 2905,
    "note": "",
    "relations": [
     {
@@ -168659,7 +168683,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 3938,
+   "letters": 3940,
    "note": "",
    "relations": [
     {
@@ -168837,7 +168861,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 3332,
+   "letters": 3333,
    "note": "",
    "relations": [
     {
@@ -168947,7 +168971,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1192,
+   "letters": 1193,
    "note": "",
    "relations": [
     {
@@ -169027,7 +169051,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 8203,
+   "letters": 8207,
    "note": "",
    "relations": [
     {
@@ -169345,7 +169369,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 2922,
+   "letters": 2923,
    "note": "",
    "relations": [
     {
@@ -170036,7 +170060,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 12531,
+   "letters": 12544,
    "note": "",
    "relations": [
     {
@@ -170134,7 +170158,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 7465,
+   "letters": 7469,
    "note": "",
    "relations": [
     {
@@ -170436,7 +170460,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1616,
+   "letters": 1618,
    "note": "",
    "relations": [
     {
@@ -170516,7 +170540,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 6189,
+   "letters": 6190,
    "note": "",
    "relations": [
     {
@@ -170650,7 +170674,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1176,
+   "letters": 1177,
    "note": "",
    "relations": [
     {
@@ -170846,7 +170870,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 6040,
+   "letters": 6042,
    "note": "",
    "relations": [
     {
@@ -170907,7 +170931,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 6602,
+   "letters": 6603,
    "note": "",
    "relations": [
     {
@@ -171048,7 +171072,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1121,
+   "letters": 1127,
    "note": "",
    "relations": [
     {
@@ -171201,7 +171225,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 16752,
+   "letters": 16753,
    "note": "",
    "relations": [
     {
@@ -171342,7 +171366,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 8838,
+   "letters": 8842,
    "note": "",
    "relations": [
     {
@@ -171385,7 +171409,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 5787,
+   "letters": 5789,
    "note": "",
    "relations": [
     {
@@ -172449,7 +172473,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 2356,
+   "letters": 2358,
    "note": "",
    "relations": [
     {
@@ -172922,7 +172946,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 272,
+   "letters": 275,
    "note": "",
    "relations": [
     {
@@ -173271,7 +173295,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 121,
+   "letters": 127,
    "note": "",
    "relations": [
     {
@@ -178318,7 +178342,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 664,
+   "letters": 663,
    "note": "",
    "relations": [
     {
@@ -179076,7 +179100,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 390,
+   "letters": 391,
    "note": "",
    "relations": [
     {
@@ -179426,7 +179450,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 838,
+   "letters": 839,
    "note": "",
    "relations": [
     {
@@ -179753,7 +179777,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 424,
+   "letters": 426,
    "note": "",
    "relations": [
     {
@@ -180461,7 +180485,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1101,
+   "letters": 1102,
    "note": "",
    "relations": [
     {
@@ -180682,7 +180706,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 3451,
+   "letters": 3452,
    "note": "",
    "relations": [
     {
@@ -181045,7 +181069,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1020,
+   "letters": 1022,
    "note": "",
    "relations": [
     {
@@ -181188,7 +181212,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 922,
+   "letters": 923,
    "note": "",
    "relations": [
     {
@@ -181435,7 +181459,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 4150,
+   "letters": 4153,
    "note": "",
    "relations": [
     {
@@ -181530,7 +181554,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 326,
+   "letters": 327,
    "note": "",
    "relations": [
     {
@@ -181606,7 +181630,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 921,
+   "letters": 924,
    "note": "",
    "relations": [
     {
@@ -181834,7 +181858,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 575,
+   "letters": 576,
    "note": "",
    "relations": [
     {
@@ -181872,7 +181896,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 509,
+   "letters": 511,
    "note": "",
    "relations": [
     {
@@ -181891,7 +181915,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 1787,
+   "letters": 1789,
    "note": "",
    "relations": [
     {
@@ -182271,7 +182295,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 234,
+   "letters": 235,
    "note": "",
    "relations": [
     {
@@ -190451,7 +190475,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 656,
+   "letters": 657,
    "note": "",
    "relations": [
     {
@@ -192275,7 +192299,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 2286,
+   "letters": 2299,
    "note": "",
    "relations": [
     {
@@ -192565,7 +192589,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 9355,
+   "letters": 9358,
    "note": "",
    "relations": [
     {
@@ -193062,7 +193086,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 645,
+   "letters": 646,
    "note": "",
    "relations": [
     {
@@ -201719,7 +201743,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 2,
+   "letters": 4,
    "note": "",
    "relations": [
     {
@@ -208708,7 +208732,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 249,
+   "letters": 250,
    "note": "",
    "relations": [
     {
@@ -212848,7 +212872,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 8,
+   "letters": 17,
    "note": "",
    "relations": [
     {
@@ -216703,7 +216727,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 12,
+   "letters": 14,
    "note": "",
    "relations": [
     {
@@ -226475,7 +226499,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 143,
+   "letters": 145,
    "note": "",
    "relations": [
     {
@@ -226751,7 +226775,7 @@
    "status": "preferred",
    "source": "local",
    "uri": "",
-   "letters": 103,
+   "letters": 104,
    "note": "",
    "relations": [
     {
@@ -228258,7 +228282,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 52,
+   "letters": 56,
    "note": "",
    "relations": [
     {
@@ -231101,7 +231125,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 1,
+   "letters": 2,
    "note": "",
    "relations": [
     {
@@ -233064,7 +233088,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 20,
+   "letters": 21,
    "note": "",
    "relations": [
     {
@@ -233298,7 +233322,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 4,
+   "letters": 5,
    "note": "",
    "relations": [
     {
@@ -234292,7 +234316,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 28,
+   "letters": 29,
    "note": "",
    "relations": [
     {
@@ -234824,7 +234848,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 12,
+   "letters": 13,
    "note": "",
    "relations": [
     {
@@ -234900,7 +234924,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 71,
+   "letters": 72,
    "note": "",
    "relations": [
     {
@@ -244969,6 +244993,25 @@
    ]
   },
   {
+   "term_id": "O-boys-girls-club-of-mcallen",
+   "label": "Boys & Girls Club of McAllen",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 2,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-boys-girls-club-of-stamford",
    "label": "Boys & Girls Club of Stamford",
    "kind": "organization",
@@ -248174,7 +248217,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 6,
+   "letters": 7,
    "note": "",
    "relations": [
     {
@@ -248383,7 +248426,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 3,
+   "letters": 2,
    "note": "",
    "relations": [
     {
@@ -252258,7 +252301,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 1,
+   "letters": 3,
    "note": "",
    "relations": [
     {
@@ -253320,6 +253363,25 @@
     {
      "relation": "broader",
      "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-clinton-lumberkings",
+   "label": "Clinton LumberKings",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 2,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
      "status": "preferred",
      "source": "local"
     }
@@ -260153,7 +260215,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 26,
+   "letters": 27,
    "note": "",
    "relations": [
     {
@@ -266384,6 +266446,25 @@
    ]
   },
   {
+   "term_id": "O-field-museum-of-natural-history",
+   "label": "Field Museum of Natural History",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 2,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-fifth-avenue-committee",
    "label": "Fifth Avenue Committee",
    "kind": "organization",
@@ -269880,7 +269961,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 1,
+   "letters": 2,
    "note": "",
    "relations": [
     {
@@ -274674,6 +274755,25 @@
     {
      "relation": "broader",
      "value": "C-colleges-and-universities",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-hatteras-island-genealogical-and-preservation-society",
+   "label": "Hatteras Island Genealogical and Preservation Society",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
      "status": "preferred",
      "source": "local"
     }
@@ -296592,7 +296692,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 17,
+   "letters": 18,
    "note": "",
    "relations": [
     {
@@ -299333,7 +299433,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 2,
+   "letters": 3,
    "note": "",
    "relations": [
     {
@@ -301131,7 +301231,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 47,
+   "letters": 48,
    "note": "",
    "relations": [
     {
@@ -303056,6 +303156,25 @@
     {
      "relation": "broader",
      "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-next-generation-manufacturing-council",
+   "label": "Next Generation Manufacturing Council",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
      "status": "preferred",
      "source": "local"
     }
@@ -309609,7 +309728,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 3,
+   "letters": 4,
    "note": "",
    "relations": [
     {
@@ -309628,7 +309747,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 10,
+   "letters": 9,
    "note": "",
    "relations": [
     {
@@ -321389,6 +321508,25 @@
    "source": "reviewed",
    "uri": "",
    "letters": 1,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-small-business-roundtable",
+   "label": "Small Business Roundtable",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 2,
    "note": "",
    "relations": [
     {
@@ -337679,7 +337817,7 @@
    "status": "preferred",
    "source": "reviewed",
    "uri": "",
-   "letters": 1,
+   "letters": 2,
    "note": "",
    "relations": [
     {
@@ -428892,6 +429030,310 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-interior-environment-a",
+   "label": "Senate Appropriations Subcommittee on Interior, Environment, and Related Agencies",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-homeland-security",
+   "label": "Senate Appropriations Subcommittee on Homeland Security",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-agriculture-rural-deve",
+   "label": "Senate Appropriations Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-ohio-county-public-service-district",
+   "label": "Ohio County Public Service District",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-west-virginia-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-the-loft-the-lesbian-and-gay-community-services-center-inc",
+   "label": "The LOFT -- The Lesbian and Gay Community Services Center, Inc.",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-circle-care-health",
+   "label": "Circle Care Health",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-franklin-virginia",
+   "label": "City of Franklin, Virginia",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-virginia-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-house-armed-services-subcommittee-on-military-personnel",
+   "label": "House Armed Services Subcommittee on Military Personnel",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-iowa-department-of-transportation",
+   "label": "Iowa Department of Transportation",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-iowa-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-energy-and-water-devel",
+   "label": "Senate Appropriations Subcommittee on Energy and Water Development",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-senate-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-senate-appropriations-subcommittee-on-transportation-housing",
+   "label": "Senate Appropriations Subcommittee on Transportation, Housing and Urban Development, and Related Agencies",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-senate-committees",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-colorado-water-conservation-board",
+   "label": "Colorado Water Conservation Board",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-colorado-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-rockford",
+   "label": "City of Rockford",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-illinois-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-city-of-columbus",
+   "label": "City of Columbus",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-columbus-city-schools",
+   "label": "Columbus City Schools",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-ohio-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "C-office-of-attorney-recruitment-and-management",
+   "label": "Office of Attorney Recruitment and Management",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-justice",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
   }
  ],
  "tree": [
@@ -430489,6 +430931,10 @@
        "id": "M-B001286",
        "label": "Cheri Bustos",
        "kind": "member",
+       "names": [
+        "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos"
+       ],
+       "to": 1,
        "letters": 115
       },
       {
@@ -432667,6 +433113,7 @@
        "label": "Tammy Duckworth",
        "kind": "member",
        "names": [
+        "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
         "James M. Inhofe and Tammy Duckworth",
         "James M. Inhofe, Tammy Duckworth, Jack Reed and Mike Rounds",
         "Maria Cantwell, Ted Cruz, Sam Graves, Rick Larsen, Tammy Duckworth, Jerry Moran, Garret Graves and Steve Cohen",
@@ -432678,7 +433125,7 @@
         "Thomas R. Carper and Tammy Duckworth",
         "Tina Smith, Ben Ray Luján, Ron Wyden, Tammy Duckworth, Cory A. Booker, Elizabeth Warren, Jeff Merkley, Chris Van Hollen, Edward J. Markey and Richard Blumenthal"
        ],
-       "to": 18,
+       "to": 19,
        "letters": 341
       },
       {
@@ -435101,20 +435548,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
-        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More",
-        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
-       ],
-       "to": 9,
-       "letters": 44
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -435127,6 +435560,20 @@
        ],
        "to": 12,
        "letters": 5
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
+        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More",
+        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
+       ],
+       "to": 9,
+       "letters": 44
       },
       {
        "id": "M-H001100",
@@ -437750,6 +438197,16 @@
        "letters": 4
       },
       {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
+      },
+      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -437770,16 +438227,6 @@
        ],
        "to": 26,
        "letters": 855
-      },
-      {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -444936,6 +445383,7 @@
        "label": "Tammy Duckworth",
        "kind": "member",
        "names": [
+        "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
         "James M. Inhofe and Tammy Duckworth",
         "James M. Inhofe, Tammy Duckworth, Jack Reed and Mike Rounds",
         "Maria Cantwell, Ted Cruz, Sam Graves, Rick Larsen, Tammy Duckworth, Jerry Moran, Garret Graves and Steve Cohen",
@@ -444947,7 +445395,7 @@
         "Thomas R. Carper and Tammy Duckworth",
         "Tina Smith, Ben Ray Luján, Ron Wyden, Tammy Duckworth, Cory A. Booker, Elizabeth Warren, Jeff Merkley, Chris Van Hollen, Edward J. Markey and Richard Blumenthal"
        ],
-       "to": 18,
+       "to": 19,
        "letters": 341
       },
       {
@@ -444967,6 +445415,7 @@
         "Daniel K. Inouye And Thad Cochran And Richard J. Durbin And Susan M. Collins",
         "Daniel K. Inouye, Thad Cochran, Richard J. Durbin and Jerry Moran",
         "David Obey And Robert Byrd And José E. Serrano And Richard J. Durbin",
+        "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
         "Edward J. Markey, John D. Rockefeller, IV, Richard J. Durbin and Richard Blumenthal",
         "Edward J. Markey, Richard J. Durbin, John D. Rockefeller, IV and Richard Blumenthal",
         "Elizabeth Warren and Richard J. Durbin and Mazie K. Hirono and Jeff Merkley and Richard Blumenthal and Ron Wyden and Bernard Sanders and Peter Welch and Cory A. Booker",
@@ -445004,7 +445453,7 @@
         "Thad Cochran and Richard J. Durbin",
         "Thad Cochran, Richard J. Durbin, Rodney P. Frelinghuysen and Peter J. Visclosky"
        ],
-       "to": 98,
+       "to": 99,
        "letters": 833
       },
       {
@@ -445146,12 +445595,13 @@
         "Angus S. King, Jr., Mark R. Warner, Deb Fischer and Jon Tester",
         "Deb Fischer and Angus S. King, Jr.",
         "Deb Fischer and Pete Ricketts and Tina Smith",
+        "Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos",
         "Deb Fischer, Benjamin L. Cardin and Sherrod Brown",
         "Deb Fischer, Virginia Foxx, James Lankford and Loretta Sanchez",
         "James Lankford, Deb Fischer, Virginia Foxx and Loretta Sanchez",
         "James M. Inhofe, John Thune, Orrin G. Hatch, John Cornyn, John Barrasso, Lisa Murkowski, Deb Fischer, Barbara Boxer, Bill Nelson, Sherrod Brown, Ron Wyden, Richard J. Durbin and Charles E. Schumer"
        ],
-       "to": 12,
+       "to": 13,
        "letters": 151
       },
       {
@@ -449557,6 +450007,11 @@
        "letters": 58
       },
       {
+       "id": "C-house-armed-services-subcommittee-on-military-personnel",
+       "label": "House Armed Services Subcommittee on Military Personnel",
+       "kind": "category"
+      },
+      {
        "id": "O-house-committee-on-the-budget",
        "label": "House Committee on the Budget",
        "kind": "organization",
@@ -449585,7 +450040,7 @@
           "Committee on House Administration"
          ],
          "tag": "Committee on House Administration",
-         "letters": 103
+         "letters": 104
         },
         {
          "id": "C-house-appropriations-subcommittee-on-commerce-justice-state-",
@@ -449688,7 +450143,7 @@
           "Senate Committee on Appropriations and House Committee on Appropriations"
          ],
          "tag": "House Committee on Appropriations",
-         "letters": 9355
+         "letters": 9358
         },
         {
          "id": "O-house-committee-on-armed-services",
@@ -449936,7 +450391,7 @@
           "Senate Committee on Environment and Public Works and House Committee on Transportation and Infrastructure"
          ],
          "tag": "House Committee on Transportation and Infrastructure",
-         "letters": 645
+         "letters": 646
         },
         {
          "id": "O-house-committee-on-veterans-affairs",
@@ -450150,8 +450605,23 @@
        "letters": 23
       },
       {
+       "id": "C-senate-appropriations-subcommittee-on-agriculture-rural-deve",
+       "label": "Senate Appropriations Subcommittee on Agriculture, Rural Development, Food and Drug Administration, and Related Agencies",
+       "kind": "category"
+      },
+      {
        "id": "C-senate-appropriations-subcommittee-on-financial-services-and",
        "label": "Senate Appropriations Subcommittee on Financial Services and General Government",
+       "kind": "category"
+      },
+      {
+       "id": "C-senate-appropriations-subcommittee-on-homeland-security",
+       "label": "Senate Appropriations Subcommittee on Homeland Security",
+       "kind": "category"
+      },
+      {
+       "id": "C-senate-appropriations-subcommittee-on-interior-environment-a",
+       "label": "Senate Appropriations Subcommittee on Interior, Environment, and Related Agencies",
        "kind": "category"
       },
       {
@@ -450187,6 +450657,11 @@
          "kind": "category"
         },
         {
+         "id": "C-senate-appropriations-subcommittee-on-energy-and-water-devel",
+         "label": "Senate Appropriations Subcommittee on Energy and Water Development",
+         "kind": "category"
+        },
+        {
          "id": "C-senate-appropriations-subcommittee-on-labor-health-and-human",
          "label": "Senate Appropriations Subcommittee on Labor, Health and Human Services, Education, and Related Agencies",
          "kind": "category"
@@ -450194,6 +450669,11 @@
         {
          "id": "C-senate-appropriations-subcommittee-on-state-foreign-operatio",
          "label": "Senate Appropriations Subcommittee on State, Foreign Operations, and Related Programs",
+         "kind": "category"
+        },
+        {
+         "id": "C-senate-appropriations-subcommittee-on-transportation-housing",
+         "label": "Senate Appropriations Subcommittee on Transportation, Housing and Urban Development, and Related Agencies",
          "kind": "category"
         },
         {
@@ -450262,7 +450742,7 @@
           "Senate Thud Final"
          ],
          "tag": "Senate Committee on Appropriations",
-         "letters": 2286
+         "letters": 2299
         },
         {
          "id": "O-senate-committee-on-armed-services",
@@ -451061,7 +451541,7 @@
        ],
        "tag": "The President",
        "filed": true,
-       "letters": 17295
+       "letters": 17305
       },
       {
        "id": "C-president-s-commission-on-care-for-america-s-returning-wound",
@@ -451802,7 +452282,7 @@
        ],
        "tag": "Department of Agriculture",
        "filed": true,
-       "letters": 6088,
+       "letters": 6089,
        "children": [
         {
          "id": "O-agricultural-marketing-service",
@@ -452619,7 +453099,7 @@
          ],
          "tag": "Army Corps of Engineers",
          "filed": true,
-         "letters": 2052,
+         "letters": 2053,
          "children": [
           {
            "id": "C-south-atlantic-division-of-the-army-corps-of-engineers",
@@ -453261,7 +453741,7 @@
          ],
          "tag": "Department of the Navy",
          "filed": true,
-         "letters": 656,
+         "letters": 657,
          "children": [
           {
            "id": "O-chief-of-naval-operations",
@@ -454599,7 +455079,7 @@
          ],
          "tag": "Centers for Disease Control",
          "filed": true,
-         "letters": 2225,
+         "letters": 2226,
          "children": [
           {
            "id": "C-advisory-committee-on-immunization-practices",
@@ -455252,7 +455732,7 @@
        ],
        "tag": "Department of Homeland Security",
        "filed": true,
-       "letters": 7665,
+       "letters": 7662,
        "children": [
         {
          "id": "O-citizenship-and-immigration-services",
@@ -455938,7 +456418,7 @@
        ],
        "tag": "Department of Justice",
        "filed": true,
-       "letters": 8106,
+       "letters": 8107,
        "children": [
         {
          "id": "O-antitrust-division",
@@ -456236,6 +456716,11 @@
          "label": "Office for Victims of Crime",
          "kind": "office",
          "letters": 5
+        },
+        {
+         "id": "C-office-of-attorney-recruitment-and-management",
+         "label": "Office of Attorney Recruitment and Management",
+         "kind": "category"
         },
         {
          "id": "O-office-of-community-oriented-policing-services",
@@ -457717,7 +458202,7 @@
        ],
        "tag": "Department of the Treasury",
        "filed": true,
-       "letters": 5578,
+       "letters": 5579,
        "children": [
         {
          "id": "O-air-transportation-stabilization-board",
@@ -459253,7 +459738,7 @@
        ],
        "tag": "Environmental Protection Agency",
        "filed": true,
-       "letters": 4755,
+       "letters": 4757,
        "children": [
         {
          "id": "C-board-of-scientific-counselors",
@@ -459792,7 +460277,7 @@
          ],
          "tag": "The President",
          "filed": true,
-         "letters": 17295
+         "letters": 17305
         },
         {
          "id": "C-president-s-commission-on-care-for-america-s-returning-wound",
@@ -463180,7 +463665,9 @@
        "names": [
         "Women's Suffrage Centennial Commission"
        ],
-       "letters": 2
+       "tag": "Women's Suffrage Centennial Commission",
+       "filed": true,
+       "letters": 4
       }
      ]
     },
@@ -463701,7 +464188,7 @@
      ],
      "tag": "Congressional leadership",
      "filed": true,
-     "letters": 1934
+     "letters": 1936
     },
     {
      "id": "O-congressional-research-service",
@@ -464361,7 +464848,7 @@
        ],
        "tag": "Advisory Committee on Appellate Rules",
        "filed": true,
-       "letters": 12
+       "letters": 14
       },
       {
        "id": "O-advisory-committee-on-civil-rules",
@@ -468822,6 +469309,11 @@
            "letters": 3
           },
           {
+           "id": "C-colorado-water-conservation-board",
+           "label": "Colorado Water Conservation Board",
+           "kind": "category"
+          },
+          {
            "id": "C-denver-department-of-public-health-environment",
            "label": "Denver Department of Public Health & Environment",
            "kind": "category"
@@ -472297,6 +472789,11 @@
            "kind": "category"
           },
           {
+           "id": "C-city-of-rockford",
+           "label": "City of Rockford",
+           "kind": "category"
+          },
+          {
            "id": "C-city-of-wheaton-illinois",
            "label": "City of Wheaton, Illinois",
            "kind": "category"
@@ -473223,6 +473720,11 @@
            "label": "Iowa Department of Human Services",
            "kind": "office",
            "letters": 2
+          },
+          {
+           "id": "C-iowa-department-of-transportation",
+           "label": "Iowa Department of Transportation",
+           "kind": "category"
           },
           {
            "id": "O-iowa-division-of-labor",
@@ -480142,6 +480644,11 @@
            "kind": "category"
           },
           {
+           "id": "C-circle-care-health",
+           "label": "Circle Care Health",
+           "kind": "category"
+          },
+          {
            "id": "O-diocese-of-brooklyn",
            "label": "Diocese of Brooklyn",
            "kind": "organization",
@@ -480160,6 +480667,11 @@
           {
            "id": "C-liveonny",
            "label": "LiveOnNY",
+           "kind": "category"
+          },
+          {
+           "id": "C-the-loft-the-lesbian-and-gay-community-services-center-inc",
+           "label": "The LOFT -- The Lesbian and Gay Community Services Center, Inc.",
            "kind": "category"
           },
           {
@@ -480547,7 +481059,7 @@
          "id": "O-governor-of-new-york",
          "label": "Governor of New York",
          "kind": "office",
-         "letters": 143
+         "letters": 145
         },
         {
          "id": "C-majority-leader-of-the-new-york-state-senate",
@@ -481547,6 +482059,11 @@
            "kind": "category"
           },
           {
+           "id": "C-city-of-columbus",
+           "label": "City of Columbus",
+           "kind": "category"
+          },
+          {
            "id": "O-city-of-dayton-ohio",
            "label": "City of Dayton (Ohio)",
            "kind": "organization",
@@ -481645,6 +482162,11 @@
           {
            "id": "C-clinton-county-regional-planning-commission",
            "label": "Clinton County Regional Planning Commission",
+           "kind": "category"
+          },
+          {
+           "id": "C-columbus-city-schools",
+           "label": "Columbus City Schools",
            "kind": "category"
           },
           {
@@ -485967,6 +486489,11 @@
            "kind": "category"
           },
           {
+           "id": "C-city-of-franklin-virginia",
+           "label": "City of Franklin, Virginia",
+           "kind": "category"
+          },
+          {
            "id": "C-city-of-hampton-virginia",
            "label": "City of Hampton, Virginia",
            "kind": "category"
@@ -487192,6 +487719,11 @@
            "id": "C-ohio-county-commission",
            "label": "Ohio County Commission",
            "kind": "category"
+          },
+          {
+           "id": "C-ohio-county-public-service-district",
+           "label": "Ohio County Public Service District",
+           "kind": "category"
           }
          ]
         },
@@ -487821,7 +488353,7 @@
        "id": "T-agriculture",
        "label": "Agriculture",
        "kind": "topic",
-       "letters": 6040,
+       "letters": 6042,
        "children": [
         {
          "id": "T-agriculture-improvement-act",
@@ -487865,7 +488397,7 @@
        "id": "T-animal-welfare",
        "label": "Animal welfare",
        "kind": "topic",
-       "letters": 326,
+       "letters": 327,
        "children": [
         {
          "id": "T-animal-welfare-act",
@@ -487911,7 +488443,7 @@
        "id": "T-food-safety",
        "label": "Food safety",
        "kind": "topic",
-       "letters": 838,
+       "letters": 839,
        "children": [
         {
          "id": "T-federal-meat-inspection-act",
@@ -488046,7 +488578,7 @@
        "id": "T-banking",
        "label": "Banking",
        "kind": "topic",
-       "letters": 3332,
+       "letters": 3333,
        "children": [
         {
          "id": "T-bank-secrecy-act",
@@ -488284,7 +488816,7 @@
        "id": "T-budgets",
        "label": "Budgets",
        "kind": "topic",
-       "letters": 5787,
+       "letters": 5789,
        "children": [
         {
          "id": "T-american-recovery-and-reinvestment-act",
@@ -488314,7 +488846,7 @@
          "id": "T-cares-act",
          "label": "CARES Act",
          "kind": "topic",
-         "letters": 2356
+         "letters": 2358
         },
         {
          "id": "T-impoundment-control-act",
@@ -488477,7 +489009,7 @@
        "id": "T-jobs",
        "label": "Jobs",
        "kind": "topic",
-       "letters": 8203,
+       "letters": 8207,
        "children": [
         {
          "id": "T-child-labor",
@@ -488526,7 +489058,7 @@
        "id": "T-labor-rights",
        "label": "Labor rights",
        "kind": "topic",
-       "letters": 1787,
+       "letters": 1789,
        "children": [
         {
          "id": "T-fair-labor-standards-act",
@@ -488656,7 +489188,7 @@
        "id": "T-taxes",
        "label": "Taxes",
        "kind": "topic",
-       "letters": 3938,
+       "letters": 3940,
        "children": [
         {
          "id": "T-american-jobs-creation-act",
@@ -488787,7 +489319,7 @@
        "id": "T-arts-and-culture",
        "label": "Arts and culture",
        "kind": "topic",
-       "letters": 575
+       "letters": 576
       },
       {
        "id": "T-caregivers",
@@ -488813,7 +489345,7 @@
        "id": "T-education",
        "label": "Education",
        "kind": "topic",
-       "letters": 6602,
+       "letters": 6603,
        "children": [
         {
          "id": "T-a-plus-act",
@@ -494158,7 +494690,7 @@
          "id": "T-student-loans",
          "label": "Student loans",
          "kind": "topic",
-         "letters": 1192
+         "letters": 1193
         },
         {
          "id": "T-title-ix",
@@ -494247,7 +494779,7 @@
        "id": "T-school-safety",
        "label": "School safety",
        "kind": "topic",
-       "letters": 234,
+       "letters": 235,
        "children": [
         {
          "id": "T-stop-school-violence-act",
@@ -494360,7 +494892,7 @@
          "id": "T-energy-efficiency",
          "label": "Energy efficiency",
          "kind": "topic",
-         "letters": 424
+         "letters": 426
         },
         {
          "id": "T-energy-independence-and-security-act",
@@ -494404,7 +494936,7 @@
        "id": "T-national-parks",
        "label": "National parks",
        "kind": "topic",
-       "letters": 664
+       "letters": 663
       },
       {
        "id": "T-oceans",
@@ -494424,7 +494956,7 @@
        "id": "T-oil-and-gas",
        "label": "Oil and gas",
        "kind": "topic",
-       "letters": 3065,
+       "letters": 3066,
        "children": [
         {
          "id": "T-keystone-xl-pipeline-act",
@@ -494462,7 +494994,7 @@
        "id": "T-parks-and-recreation",
        "label": "Parks and recreation",
        "kind": "topic",
-       "letters": 921
+       "letters": 924
       },
       {
        "id": "T-pollution",
@@ -494498,7 +495030,7 @@
        "id": "T-public-lands",
        "label": "Public lands",
        "kind": "topic",
-       "letters": 2904,
+       "letters": 2905,
        "children": [
         {
          "id": "T-21st-century-conservation-corps-act",
@@ -494510,7 +495042,7 @@
          "id": "T-antiquities-act",
          "label": "Antiquities Act",
          "kind": "topic",
-         "letters": 121
+         "letters": 127
         },
         {
          "id": "T-boundary-waters-canoe-area-wilderness-act",
@@ -494554,7 +495086,7 @@
        "id": "T-water",
        "label": "Water",
        "kind": "topic",
-       "letters": 5580,
+       "letters": 5587,
        "children": [
         {
          "id": "T-america-s-water-infrastructure-act",
@@ -494667,7 +495199,7 @@
        "id": "T-appropriations",
        "label": "Appropriations",
        "kind": "topic",
-       "letters": 16752,
+       "letters": 16753,
        "children": [
         {
          "id": "T-american-relief-act",
@@ -494823,7 +495355,7 @@
        "id": "T-government-records",
        "label": "Government records",
        "kind": "topic",
-       "letters": 509,
+       "letters": 511,
        "children": [
         {
          "id": "T-presidential-records-act",
@@ -494883,7 +495415,7 @@
        "id": "T-oversight",
        "label": "Oversight",
        "kind": "topic",
-       "letters": 12531,
+       "letters": 12544,
        "children": [
         {
          "id": "T-digital-accountability-and-transparency-act",
@@ -494945,7 +495477,7 @@
        "id": "T-regulation",
        "label": "Regulation",
        "kind": "topic",
-       "letters": 8838,
+       "letters": 8842,
        "children": [
         {
          "id": "T-administrative-procedure-act",
@@ -495525,7 +496057,7 @@
          "id": "T-medicaid",
          "label": "Medicaid",
          "kind": "topic",
-         "letters": 3677
+         "letters": 3678
         },
         {
          "id": "T-medicare",
@@ -495656,7 +496188,7 @@
        "id": "T-public-health",
        "label": "Public health",
        "kind": "topic",
-       "letters": 7658,
+       "letters": 7661,
        "children": [
         {
          "id": "T-covid-19",
@@ -495764,7 +496296,7 @@
        "id": "T-tobacco",
        "label": "Tobacco",
        "kind": "topic",
-       "letters": 392,
+       "letters": 393,
        "children": [
         {
          "id": "T-family-smoking-prevention-and-tobacco-control-act",
@@ -495791,7 +496323,7 @@
        "id": "T-border",
        "label": "Border",
        "kind": "topic",
-       "letters": 2922
+       "letters": 2923
       },
       {
        "id": "T-immigration",
@@ -496150,7 +496682,7 @@
        "id": "T-crime",
        "label": "Crime",
        "kind": "topic",
-       "letters": 3451,
+       "letters": 3452,
        "children": [
         {
          "id": "T-break-the-cycle-of-violence-act",
@@ -496402,7 +496934,7 @@
        "id": "T-human-rights",
        "label": "Human rights",
        "kind": "topic",
-       "letters": 4150,
+       "letters": 4153,
        "children": [
         {
          "id": "T-child-soldiers-prevention-act",
@@ -496598,7 +497130,7 @@
        "id": "T-people-with-disabilities",
        "label": "People with disabilities",
        "kind": "topic",
-       "letters": 1020,
+       "letters": 1022,
        "children": [
         {
          "id": "T-rehabilitation-act",
@@ -496658,7 +497190,7 @@
        "id": "T-surveillance",
        "label": "Surveillance",
        "kind": "topic",
-       "letters": 1101,
+       "letters": 1102,
        "children": [
         {
          "id": "T-usa-patriot-act",
@@ -496789,7 +497321,7 @@
        "id": "T-defense",
        "label": "Defense",
        "kind": "topic",
-       "letters": 7465,
+       "letters": 7469,
        "children": [
         {
          "id": "T-air-force",
@@ -496836,7 +497368,7 @@
          "id": "T-defense-production-act",
          "label": "Defense Production Act",
          "kind": "topic",
-         "letters": 272
+         "letters": 275
         },
         {
          "id": "T-marine-corps",
@@ -496982,7 +497514,7 @@
        "id": "T-foreign-aid",
        "label": "Foreign aid",
        "kind": "topic",
-       "letters": 1616,
+       "letters": 1618,
        "children": [
         {
          "id": "T-build-act",
@@ -497020,7 +497552,7 @@
        "id": "T-intelligence",
        "label": "Intelligence",
        "kind": "topic",
-       "letters": 922,
+       "letters": 923,
        "children": [
         {
          "id": "T-intelligence-authorization-act",
@@ -497155,7 +497687,7 @@
        "id": "T-war-powers",
        "label": "War powers",
        "kind": "topic",
-       "letters": 390
+       "letters": 391
       },
       {
        "id": "T-west-bank",
@@ -497304,7 +497836,7 @@
        "id": "T-media",
        "label": "Media",
        "kind": "topic",
-       "letters": 1121
+       "letters": 1127
       },
       {
        "id": "T-news-media",
@@ -497344,7 +497876,7 @@
        "id": "T-public-transportation",
        "label": "Public transportation",
        "kind": "topic",
-       "letters": 1176
+       "letters": 1177
       },
       {
        "id": "T-railroads",
@@ -497460,7 +497992,7 @@
        "id": "T-transportation",
        "label": "Transportation",
        "kind": "topic",
-       "letters": 6189,
+       "letters": 6190,
        "children": [
         {
          "id": "T-bridge-investment-act",
@@ -499093,7 +499625,7 @@
        ],
        "tag": "American College of Emergency Physicians",
        "filed": true,
-       "letters": 4
+       "letters": 5
       },
       {
        "id": "O-american-college-of-obstetricians-and-gynecologists",
@@ -499736,7 +500268,7 @@
        ],
        "tag": "American Medical Association",
        "filed": true,
-       "letters": 71
+       "letters": 72
       },
       {
        "id": "O-american-mental-health-counselors-association",
@@ -502010,7 +502542,7 @@
        ],
        "tag": "Cape Hatteras Lighthouse and Genealogical Society",
        "filed": true,
-       "letters": 3
+       "letters": 2
       },
       {
        "id": "O-capital-trail-vehicle-association",
@@ -502566,6 +503098,17 @@
        "tag": "Climate Action 100+",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-clinton-lumberkings",
+       "label": "Clinton LumberKings",
+       "kind": "organization",
+       "names": [
+        "Clinton LumberKings"
+       ],
+       "tag": "Clinton LumberKings",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "C-club-20",
@@ -505507,6 +506050,17 @@
         "Harris-Walz campaign"
        ],
        "tag": "Harris-Walz campaign",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-hatteras-island-genealogical-and-preservation-society",
+       "label": "Hatteras Island Genealogical and Preservation Society",
+       "kind": "organization",
+       "names": [
+        "Hatteras Island Genealogical and Preservation Society"
+       ],
+       "tag": "Hatteras Island Genealogical and Preservation Society",
        "filed": true,
        "letters": 1
       },
@@ -510433,7 +510987,7 @@
        ],
        "tag": "National Organization of Black Law Enforcement Executives",
        "filed": true,
-       "letters": 2
+       "letters": 3
       },
       {
        "id": "O-national-organization-of-sisters-of-color-ending-sexual-assa",
@@ -511345,6 +511899,17 @@
         "Newspaper Association of America"
        ],
        "tag": "Newspaper Association of America",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-next-generation-manufacturing-council",
+       "label": "Next Generation Manufacturing Council",
+       "kind": "organization",
+       "names": [
+        "Next Generation Manufacturing Council"
+       ],
+       "tag": "Next Generation Manufacturing Council",
        "filed": true,
        "letters": 1
       },
@@ -513717,6 +514282,17 @@
        "tag": "Small Business Rising",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-small-business-roundtable",
+       "label": "Small Business Roundtable",
+       "kind": "organization",
+       "names": [
+        "Small Business Roundtable"
+       ],
+       "tag": "Small Business Roundtable",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "C-small-business-survival-committee",
@@ -521679,7 +522255,7 @@
        ],
        "tag": "Abbott Laboratories",
        "filed": true,
-       "letters": 52
+       "letters": 56
       },
       {
        "id": "O-abbvie",
@@ -528965,7 +529541,7 @@
        ],
        "tag": "Delphi",
        "filed": true,
-       "letters": 26
+       "letters": 27
       },
       {
        "id": "O-delta-air-lines",
@@ -529331,11 +529907,6 @@
        "letters": 3
       },
       {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -529345,6 +529916,11 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
       },
       {
        "id": "O-dow-corning",
@@ -530593,17 +531169,6 @@
        "letters": 2
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -530613,6 +531178,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-entergy",
@@ -533023,17 +533599,6 @@
        "letters": 110
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 6
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -533043,6 +533608,17 @@
        "tag": "Genesis HealthCare",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 6
       },
       {
        "id": "O-genesis-toys",
@@ -538948,7 +539524,7 @@
        ],
        "tag": "Navient",
        "filed": true,
-       "letters": 47
+       "letters": 48
       },
       {
        "id": "O-navigate360",
@@ -539286,17 +539862,6 @@
        "letters": 17
       },
       {
-       "id": "O-the-new-york-times",
-       "label": "The New York Times",
-       "kind": "organization",
-       "names": [
-        "The New York Times"
-       ],
-       "tag": "The New York Times",
-       "filed": true,
-       "letters": 29
-      },
-      {
        "id": "O-new-york-times",
        "label": "New York Times",
        "kind": "organization",
@@ -539306,6 +539871,17 @@
        "tag": "New York Times",
        "filed": true,
        "letters": 72
+      },
+      {
+       "id": "O-the-new-york-times",
+       "label": "The New York Times",
+       "kind": "organization",
+       "names": [
+        "The New York Times"
+       ],
+       "tag": "The New York Times",
+       "filed": true,
+       "letters": 29
       },
       {
        "id": "O-the-new-yorker",
@@ -540911,7 +541487,7 @@
        ],
        "tag": "Philip Morris Companies",
        "filed": true,
-       "letters": 3
+       "letters": 4
       },
       {
        "id": "O-philip-morris-international",
@@ -540922,7 +541498,7 @@
        ],
        "tag": "Philip Morris International",
        "filed": true,
-       "letters": 10
+       "letters": 9
       },
       {
        "id": "O-philips-lighting-north-america",
@@ -545649,7 +546225,7 @@
          ],
          "tag": "Gaggle",
          "filed": true,
-         "letters": 1
+         "letters": 2
         },
         {
          "id": "O-godaddy",
@@ -550082,7 +550658,7 @@
        ],
        "tag": "Alliance for Excellent Education",
        "filed": true,
-       "letters": 1
+       "letters": 2
       },
       {
        "id": "O-alliance-for-girls",
@@ -550291,7 +550867,7 @@
        ],
        "tag": "American Cancer Society",
        "filed": true,
-       "letters": 20
+       "letters": 21
       },
       {
        "id": "O-american-center-for-law-and-justice",
@@ -550467,7 +551043,7 @@
        ],
        "tag": "American Heart Association",
        "filed": true,
-       "letters": 28
+       "letters": 29
       },
       {
        "id": "O-american-institute-in-taiwan",
@@ -550522,7 +551098,7 @@
        ],
        "tag": "American Lung Association",
        "filed": true,
-       "letters": 12
+       "letters": 13
       },
       {
        "id": "O-american-medical-student-association",
@@ -551696,6 +552272,17 @@
        "letters": 2
       },
       {
+       "id": "O-boys-girls-club-of-mcallen",
+       "label": "Boys & Girls Club of McAllen",
+       "kind": "organization",
+       "names": [
+        "Boys & Girls Club of McAllen"
+       ],
+       "tag": "Boys & Girls Club of McAllen",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-boys-girls-club-of-stamford",
        "label": "Boys & Girls Club of Stamford",
        "kind": "organization",
@@ -552110,7 +552697,7 @@
        ],
        "tag": "Campaign for Tobacco-Free Kids",
        "filed": true,
-       "letters": 6
+       "letters": 7
       },
       {
        "id": "O-campaign-legal-center",
@@ -553204,7 +553791,7 @@
        ],
        "tag": "Church World Service",
        "filed": true,
-       "letters": 1
+       "letters": 3
       },
       {
        "id": "O-citizens-against-government-waste",
@@ -555536,6 +556123,17 @@
        "letters": 7
       },
       {
+       "id": "O-field-museum-of-natural-history",
+       "label": "Field Museum of Natural History",
+       "kind": "organization",
+       "names": [
+        "Field Museum of Natural History"
+       ],
+       "tag": "Field Museum of Natural History",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-fifth-avenue-committee",
        "label": "Fifth Avenue Committee",
        "kind": "organization",
@@ -555866,17 +556464,6 @@
        "letters": 5
       },
       {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom from Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom from Religion Foundation"
-       ],
-       "tag": "Freedom from Religion Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom From Religion Foundation",
        "kind": "organization",
@@ -555886,6 +556473,17 @@
        "tag": "Freedom From Religion Foundation",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom from Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom from Religion Foundation"
+       ],
+       "tag": "Freedom from Religion Foundation",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -559890,7 +560488,7 @@
        ],
        "tag": "National Center for Missing and Exploited Children",
        "filed": true,
-       "letters": 17
+       "letters": 18
       },
       {
        "id": "O-national-center-for-policy-analysis",
@@ -560926,17 +561524,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -560946,6 +561533,17 @@
        "tag": "Nemours Foundation",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-nevada-humanities",
@@ -565554,7 +566152,7 @@
        ],
        "tag": "Urban Strategies Inc.",
        "filed": true,
-       "letters": 1
+       "letters": 2
       },
       {
        "id": "O-usa-archery",
@@ -570388,7 +570986,7 @@
        ],
        "tag": "World Intellectual Property Organization",
        "filed": true,
-       "letters": 8
+       "letters": 17
       },
       {
        "id": "C-world-organisation-for-animal-health",
@@ -572397,7 +572995,7 @@
        ],
        "tag": "National Guard Bureau",
        "filed": true,
-       "letters": 249
+       "letters": 250
       },
       {
        "id": "O-national-telecommunications-and-information-administration",
