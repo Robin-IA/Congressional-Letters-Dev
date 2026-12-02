@@ -48,13 +48,46 @@ def rows_of(path: Path) -> list[dict]:
     return list(csv.DictReader(path.open(encoding="utf-8", newline=""))) if path.exists() else []
 
 
+CONGRESSIONAL_BODY_ROOTS = {"Committees", "Caucuses", "Congressional committees and caucuses"}
+
+
+def congressional_bodies(hierarchy_rows: list[dict]) -> set[str]:
+    """Every term that is, or rolls up to, a congressional committee or
+    caucus (qa/QA-analysis-subject-analysis.md, 2 December 2026: "a member,
+    committee or caucus as recipient is 'As recipient' and is not counted").
+
+    A recipient outside Congress still counts -- only a recipient that is
+    itself part of Congress's own committee/caucus structure is excluded."""
+    broader: dict[str, list[str]] = {}
+    for r in hierarchy_rows:
+        broader.setdefault(r["term"], []).append(r["broader"])
+
+    cache: dict[str, bool] = {}
+
+    def rolls_up(label: str, seen: frozenset[str] = frozenset()) -> bool:
+        if label in cache:
+            return cache[label]
+        if label in CONGRESSIONAL_BODY_ROOTS:
+            cache[label] = True
+            return True
+        if label in seen:
+            return False
+        result = any(rolls_up(b, seen | {label}) for b in broader.get(label, ()))
+        cache[label] = result
+        return result
+
+    return {label for label in broader if rolls_up(label)}
+
+
 def vocab(base: Path):
     terms = rows_of(base / "vocabulary/terms.csv")
-    org = {r["label"] for r in terms if r["kind"] in ("organization", "office") and r["status"] == "preferred"}
+    hierarchy_rows = rows_of(base / "vocabulary/hierarchy.csv")
+    bodies = congressional_bodies(hierarchy_rows)
+    org = {r["label"] for r in terms if r["kind"] in ("organization", "office") and r["status"] == "preferred"
+           and r["label"] not in bodies}
     pref = {r["label"] for r in terms if r["status"] == "preferred"}
     acc = {r["candidate"] for r in rows_of(base / "vocabulary/reviews.csv") if r["status"] == "accepted"}
-    nodes = {r["term"] for r in rows_of(base / "vocabulary/hierarchy.csv")} | {
-        r["broader"] for r in rows_of(base / "vocabulary/hierarchy.csv")}
+    nodes = {r["term"] for r in hierarchy_rows} | {r["broader"] for r in hierarchy_rows}
     return org, pref | acc, nodes
 
 
