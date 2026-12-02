@@ -16,7 +16,7 @@ class Rosters(unittest.TestCase):
         for r in self.rows:
             self.assertIn(r["chamber"], ("Senate", "House"))
             self.assertIn(r["role"], ("chair", "vice chair", "member"))
-            self.assertTrue(105 <= int(r["congress"]) <= 117)
+            self.assertTrue(105 <= int(r["congress"]) <= 119)
             self.assertTrue(r["name"])
             if r["bioguide"]:
                 self.assertRegex(r["bioguide"], r"^[A-Z]\d{6}$", r)
