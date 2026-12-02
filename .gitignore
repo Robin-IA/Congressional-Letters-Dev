@@ -25,6 +25,9 @@ data/congress119-departed-queried.json
 harvest/wayback/cache/
 harvest/wayback/*.trial.csv
 harvest/wayback/*.log
+
+# Resumable state for build/trigger_wayback_captures.py; rebuilt as it runs (#1570).
+harvest/wayback/capture-state.json
 harvest/directories/cache/
 harvest/letters/cache/
 
