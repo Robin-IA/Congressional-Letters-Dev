@@ -13559,9 +13559,9 @@ T-older-adults,matchWord,older american,preferred,topics.py
 T-older-adults,matchWord,older people,preferred,topics.py
 T-older-adults,matchWord,senior citizen,preferred,topics.py
 O-the-president,altLabel,President Obama,candidate,letters (87)
-O-the-speaker-of-the-house,altLabel,Speaker Pelosi,candidate,letters (24)
+O-the-speaker-of-the-house,altLabel,Speaker Pelosi,candidate,letters (20)
 O-the-president,altLabel,The White House,candidate,letters (729)
-O-the-speaker-of-the-house,altLabel,Speaker Boehner,candidate,letters (38)
+O-the-speaker-of-the-house,altLabel,Speaker Boehner,candidate,letters (39)
 O-department-of-education,altLabel,Dept Of Ed,candidate,letters (8)
 O-the-speaker-of-the-house,altLabel,Speaker Ryan,candidate,letters (38)
 O-the-president,altLabel,President Trump,candidate,letters (71)
@@ -13592,6 +13592,7 @@ P-commissioner-simpson,possibleMember,M-S001148,candidate,rosters: the only memb
 U-mitch-mcconnell-and-john-a-boehner,altLabel,Mitch McConnell And John A. Boehner,candidate,letters
 U-mitch-mcconnell-and-john-a-boehner,possibleMember,M-B000589,candidate,rosters: the only member with this surname
 O-florida-department-of-education,altLabel,Florida Department of Education,candidate,letters
+U-congressman-jordan,possibleMember,M-J000289,candidate,rosters: the only member with this surname
 U-and-james-p-mcgovern,possibleMember,M-M000312,candidate,rosters: the only member with this surname
 U-charles-b-rangel-and-james-oberstar,possibleMember,M-O000006,candidate,rosters: the only member with this surname
 U-nancy-pelosi-and-charles-b-rangel,altLabel,Nancy Pelosi And Charles B. Rangel,candidate,letters
@@ -13854,7 +13855,6 @@ O-department-of-transportation,officeHolderName,Secretary Foxx,preferred,reviewe
 O-department-of-transportation,officeHolderName,Secretary LaHood,preferred,reviewed
 O-department-of-health-and-human-services,officeHolderName,Secretary Azar,preferred,reviewed
 O-department-of-health-and-human-services,officeHolderName,Secretary Leavitt,preferred,reviewed
-O-department-of-health-and-human-services,officeHolderName,Secretary Sebelius,preferred,reviewed
 O-department-of-health-and-human-services,officeHolderName,Secretary Burwell,preferred,reviewed
 O-department-of-homeland-security,officeHolderName,Secretary Mayorkas,preferred,reviewed
 O-department-of-homeland-security,officeHolderName,Secretary Napolitano,preferred,reviewed
@@ -14055,6 +14055,7 @@ O-house-committee-on-armed-services,altLabel,Chairman Thornberry and Ranking Mem
 O-senate-committee-on-banking-housing-and-urban-affairs,altLabel,Chairman Crapo and Ranking Member Brown,preferred,reviewed
 O-congressional-leadership,altLabel,Leaders McConnell and Schumer,preferred,reviewed
 O-congressional-leadership,altLabel,Leader McConnell and Leader Reid,preferred,reviewed
+O-congressional-leadership,altLabel,Speaker Boehner and Leader Cantor,preferred,reviewed
 O-congressional-leadership,altLabel,Speaker Ryan and Minority Leader Pelosi,preferred,reviewed
 O-congressional-leadership,altLabel,Leader McCarthy,preferred,reviewed
 O-congressional-leadership,altLabel,Speaker Bochner,preferred,reviewed
@@ -14084,6 +14085,7 @@ O-governor-of-washington,officeHolderName,Governor Inslee,preferred,reviewed
 O-governor-of-massachusetts,officeHolderName,Governor Baker,preferred,reviewed
 O-governor-of-louisiana,officeHolderName,Governor Edwards,preferred,reviewed
 O-governor-of-illinois,officeHolderName,Governor Quinn,preferred,reviewed
+M-W000806,recipientName,Congressman Webster,preferred,reviewed
 M-D000064,recipientName,Senator Daschle,preferred,reviewed
 O-census-bureau,officeHolderName,Dr. Dillingham,preferred,reviewed
 O-department-of-commerce,officeHolderName,Secretary Locke,preferred,reviewed
@@ -14403,6 +14405,7 @@ O-department-of-energy,recipientName,Secretary Perry and Secretary Mattis,prefer
 O-department-of-defense,recipientName,Secretary Perry and Secretary Mattis,preferred,reviewed
 M-C001098,recipientName,Senator Cruz and Senator Leahy,preferred,reviewed
 M-L000174,recipientName,Senator Cruz and Senator Leahy,preferred,reviewed
+M-R000592,recipientName,Congressman Rokita,preferred,reviewed
 O-centers-for-disease-control,recipientName,Director Redfield and Assistant Secretary Kadlec,preferred,reviewed
 O-department-of-health-and-human-services,recipientName,Director Redfield and Assistant Secretary Kadlec,preferred,reviewed
 O-department-of-the-treasury,recipientName,Secretary Mnuchin and Chair Powell,preferred,reviewed
@@ -14438,6 +14441,8 @@ O-governor-of-florida,officeHolderName,Gov Scott,preferred,reviewed
 O-office-of-management-and-budget,officeHolderName,Director Mulvaney,preferred,reviewed
 O-senate-committee-on-health-education-labor-and-pensions,officeHolderName,Chairman Alexander (2015-2019),preferred,reviewed
 O-senate-committee-on-appropriations,officeHolderName,Chairman Alexander (2020-2020),preferred,reviewed
+O-house-committee-on-appropriations,officeHolderName,Chairman Rogers (2011-2016),preferred,reviewed
+O-house-committee-on-armed-services,officeHolderName,Chairman Rogers (2024-2026),preferred,reviewed
 O-department-of-justice,officeHolderName,Mr. Jarrett,preferred,reviewed
 O-government-accountability-office,officeHolderName,Mr. Walker,preferred,reviewed
 O-santa-monica-airport,altLabel,Mr. Trimborn,preferred,reviewed
@@ -17334,8 +17339,6 @@ M-P000595,recipientName,Ted Poe And Gary C. Peters,preferred,reviewed
 M-K000148,recipientName,John F. Kerry And Lindsey Graham And Joseph I. Lieberman,preferred,reviewed
 M-G000359,recipientName,John F. Kerry And Lindsey Graham And Joseph I. Lieberman,preferred,reviewed
 M-L000304,recipientName,John F. Kerry And Lindsey Graham And Joseph I. Lieberman,preferred,reviewed
-M-P000197,recipientName,Nancy Pelosi And David Obey,preferred,reviewed
-M-O000007,recipientName,Nancy Pelosi And David Obey,preferred,reviewed
 M-F000339,recipientName,Barney Frank And Collin C. Peterson And Spencer Bachus And Frank D. Lucas,preferred,reviewed
 M-P000258,recipientName,Barney Frank And Collin C. Peterson And Spencer Bachus And Frank D. Lucas,preferred,reviewed
 M-B000013,recipientName,Barney Frank And Collin C. Peterson And Spencer Bachus And Frank D. Lucas,preferred,reviewed
@@ -22391,10 +22394,6 @@ M-B000589,recipientName,"John A. Boehner, Kevin McCarthy, Harold Rogers and Mari
 M-M001165,recipientName,"John A. Boehner, Kevin McCarthy, Harold Rogers and Mario Diaz-Balart",preferred,reviewed
 M-R000395,recipientName,"John A. Boehner, Kevin McCarthy, Harold Rogers and Mario Diaz-Balart",preferred,reviewed
 M-D000600,recipientName,"John A. Boehner, Kevin McCarthy, Harold Rogers and Mario Diaz-Balart",preferred,reviewed
-M-S000320,recipientName,"Richard C. Shelby, Edward R. Royce, Sherrod Brown and Eliot L. Engel",preferred,reviewed
-M-R000487,recipientName,"Richard C. Shelby, Edward R. Royce, Sherrod Brown and Eliot L. Engel",preferred,reviewed
-M-B000944,recipientName,"Richard C. Shelby, Edward R. Royce, Sherrod Brown and Eliot L. Engel",preferred,reviewed
-M-E000179,recipientName,"Richard C. Shelby, Edward R. Royce, Sherrod Brown and Eliot L. Engel",preferred,reviewed
 M-M000355,recipientName,Mitch McConnell and John Cornyn,preferred,reviewed
 M-C001056,recipientName,Mitch McConnell and John Cornyn,preferred,reviewed
 O-general-services-administration,recipientName,General Services Administration and Forest Service,preferred,reviewed
@@ -23899,8 +23898,6 @@ M-H000206,recipientName,Tom Harkin and Richard C. Shelby,preferred,reviewed
 M-S000320,recipientName,Tom Harkin and Richard C. Shelby,preferred,reviewed
 M-R000395,recipientName,Harold Rogers and Denny Rehberg,preferred,reviewed
 M-R000571,recipientName,Harold Rogers and Denny Rehberg,preferred,reviewed
-M-B000589,recipientName,John A. Boehner and Doc Hastings,preferred,reviewed
-M-H000329,recipientName,John A. Boehner and Doc Hastings,preferred,reviewed
 M-S000583,recipientName,"Lamar Smith, Elton Gallegly, John Conyers, Jr. and Zoe Lofgren",preferred,reviewed
 M-G000021,recipientName,"Lamar Smith, Elton Gallegly, John Conyers, Jr. and Zoe Lofgren",preferred,reviewed
 M-C000714,recipientName,"Lamar Smith, Elton Gallegly, John Conyers, Jr. and Zoe Lofgren",preferred,reviewed
@@ -24533,8 +24530,6 @@ M-B000589,recipientName,John A. Boehner and Mitch McConnell,preferred,reviewed
 M-M000355,recipientName,John A. Boehner and Mitch McConnell,preferred,reviewed
 M-C001075,recipientName,Bill Cassidy and Theodore E. Deutch,preferred,reviewed
 M-D000610,recipientName,Bill Cassidy and Theodore E. Deutch,preferred,reviewed
-M-D000607,recipientName,Joe Donnelly and Dan Boren,preferred,reviewed
-M-B001254,recipientName,Joe Donnelly and Dan Boren,preferred,reviewed
 M-P000603,recipientName,Rand Paul and Mike Pompeo,preferred,reviewed
 M-P000602,recipientName,Rand Paul and Mike Pompeo,preferred,reviewed
 M-I000056,recipientName,Darrell Issa and Ileana Ros-Lehtinen,preferred,reviewed
@@ -27326,7 +27321,7 @@ C-city-of-hillsboro,broader,C-oregon-local-government-and-agencies,preferred,loc
 C-imperial-irrigation-district,broader,C-california-local-government-and-agencies,preferred,local
 C-salton-sea-authority,broader,C-california-agencies-and-organizations,preferred,local
 O-torres-martinez-tribe,broader,C-associations-and-other-organizations,preferred,local
-C-republican-study-committee,broader,C-caucuses,preferred,local
+T-republican-study-committee,broader,C-caucuses,preferred,local
 C-empower-america,broader,C-associations-and-other-organizations,preferred,local
 C-christian-coalition,broader,C-associations-and-other-organizations,preferred,local
 O-hoover-institution,broader,T-nonprofits,preferred,local
@@ -29352,8 +29347,8 @@ O-350-org,broader,T-nonprofits,preferred,local
 O-center-for-biological-diversity,broader,T-nonprofits,preferred,local
 O-earthjustice,broader,T-nonprofits,preferred,local
 O-friends-of-the-earth,broader,T-nonprofits,preferred,local
-O-labor-network-for-sustainability,broader,T-nonprofits,preferred,local
-O-nc-warn,broader,T-nonprofits,preferred,local
+C-labor-network-for-sustainability,broader,T-nonprofits,preferred,local
+C-nc-warn,broader,T-nonprofits,preferred,local
 O-americans-united-for-life-action,broader,T-nonprofits,preferred,local
 O-expera-specialty-solutions,broader,C-companies,preferred,local
 O-united-states-mission-to-the-international-organi-28276917,broader,O-department-of-state,preferred,local
@@ -32130,7 +32125,7 @@ O-endocrine-society,broader,C-associations-and-other-organizations,preferred,loc
 O-aasa-the-school-superintendents-association,broader,C-associations-and-other-organizations,preferred,local
 O-national-association-of-elementary-school-principals,broader,C-associations-and-other-organizations,preferred,local
 O-deka-research-development-corporation,broader,C-companies,preferred,local
-O-mathematica-policy-research,broader,C-companies,preferred,local
+C-mathematica-policy-research,broader,C-companies,preferred,local
 O-family-and-youth-services-bureau,broader,C-federal-agencies,preferred,local
 O-new-beginnings,broader,T-nonprofits,preferred,local
 C-puget-sound-educational-service-district,broader,C-washington-local-government-and-agencies,preferred,local
@@ -36814,7 +36809,7 @@ C-missouri-clean-water-commission,broader,C-missouri-state-government-agencies,p
 C-nebraska-department-of-environmental-quality,broader,C-nebraska-agencies-and-organizations,preferred,local
 O-pequot-capital-management,broader,C-investment-companies,preferred,local
 O-global-network-initiative,broader,C-associations-and-other-organizations,preferred,local
-O-healthy-economy-now,broader,C-associations-and-other-organizations,preferred,local
+C-healthy-economy-now,broader,C-associations-and-other-organizations,preferred,local
 C-asaib-ahl-al-haq,broader,C-foreign-and-international,preferred,local
 C-senate-appropriations-subcommittee-on-state-foreign-operatio,broader,C-senate-committees,preferred,local
 O-mount-soledad-memorial-association,broader,T-nonprofits,preferred,local
@@ -37433,6 +37428,7 @@ C-city-of-columbus,broader,C-ohio-local-government-and-agencies,preferred,local
 C-columbus-city-schools,broader,C-ohio-local-government-and-agencies,preferred,local
 C-office-of-attorney-recruitment-and-management,broader,O-department-of-justice,preferred,local
 O-next-generation-manufacturing-council,broader,C-associations-and-other-organizations,preferred,local
+T-gramm-leach-bliley-act,broader,T-banking,preferred,local
 T-americans-abroad-caucus,broader,C-caucuses,preferred,local
 T-bipartisan-heroin-task-force,broader,C-caucuses,preferred,local
 T-blue-dog-coalition,broader,C-caucuses,preferred,local
@@ -37481,6 +37477,9 @@ T-senate-diabetes-caucus,broader,C-caucuses,preferred,local
 T-sustainable-energy-environment-coalition,broader,C-caucuses,preferred,local
 T-taiwan-caucus,broader,C-caucuses,preferred,local
 T-task-force-for-combating-antisemitism,broader,C-caucuses,preferred,local
+T-republican-women-s-policy-committee,broader,C-caucuses,preferred,local
+T-congressional-health-care-caucus,broader,C-caucuses,preferred,local
+T-victims-rights-caucus,broader,C-caucuses,preferred,local
 O-the-administration,broader,O-executive-office-of-the-president,preferred,local
 O-united-states-senate,broader,C-legislative-branch,preferred,local
 O-conference-committees,broader,C-committees,preferred,local
@@ -39691,10 +39690,14 @@ O-university-of-wisconsin-hospitals-and-clinics,broader,C-unfiled-organizations,
 U-mitch-mcconnell-and-john-a-boehner,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-national-reconnaissance-office,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-florida-department-of-education,broader,C-unfiled-organizations,candidate,rule: unreviewed
+U-congressman-jordan,broader,C-unfiled-recipients,candidate,rule: unreviewed
+U-freedomworks-member,broader,C-unfiled-recipients,candidate,rule: unreviewed
+U-exim-questions,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-john-j-pershing-va-medical-center,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-harry-s-truman-memorial-veterans-hospital,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-u-s-embassy-in-mexico-city,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-bremerton-school-district,broader,C-unfiled-organizations,candidate,rule: unreviewed
+P-mr-president-and-governor-brown,broader,C-unfiled-person,candidate,rule: unreviewed
 O-south-africa-department-of-trade-and-industry,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-embassy-of-cambodia,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-united-states-forces-afghanistan,broader,C-unfiled-organizations,candidate,rule: unreviewed
