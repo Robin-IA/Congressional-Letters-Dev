@@ -54,6 +54,11 @@ cannot be found.
    search, a later reading batch that turns it up): file it as usual, then
    link every resource the issue listed to it in `letter-related.csv`, and
    close the issue.
+6. **If the posting member turns out to be only cc'd** on the letter being
+   searched for (found while chasing it, or already known) — not its
+   addressee or an author — see
+   [QA-analysis-recipients](QA-analysis-recipients.md)'s "CC'd" section: file
+   an issue rather than leave the resource kept on an unconfirmed guess.
 
 This applies **regardless of the resource's own type, and regardless of
 which discard test fails it** — a letter, a data appendix, a bundle, a form,
