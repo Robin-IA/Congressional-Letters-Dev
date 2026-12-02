@@ -31,6 +31,36 @@ if [ "${BUILD_SEARCH:-1}" != 0 ]; then
   fi
 fi
 
+# Guard against publishing a smaller corpus than is already live (#1585-adjacent
+# incident, 2 December 2026): a `git stash` left popped too late meant
+# build_congress.py silently read fewer letters (in-progress harvest batches
+# under harvest/letters/ were stashed away), and nothing stopped the publish
+# from going out at 72,894 when the site was already at 115,256 -- caught only
+# because Robin noticed the number on the page. Checked here, before anything
+# is pushed, against the dev repository's own description (the last total it
+# actually published, so this survives a move to another machine). A real,
+# reviewed trim of the corpus still goes through: PUBLISH_FORCE=1 skips this
+# check; PUBLISH_MAX_DROP (default 200) is how many fewer letters are allowed
+# before refusing, since ordinary QA corrections remove a handful, not hundreds.
+new_total=$(python3 -c '
+import json, glob, os
+print(sum(json.load(open(f))["letters"]
+          for f in glob.glob(os.path.expanduser("~/ia/explorers/Explorer-Congressional-Letters-*/index.json"))))' 2>/dev/null)
+last_total=$(gh api "repos/$OWNER/Congressional-Letters-Dev" --jq .description 2>/dev/null \
+  | grep -oE '[0-9][0-9,]*' | head -1 | tr -d ',')
+if [ "${PUBLISH_FORCE:-0}" = 0 ] && [ -n "${new_total:-}" ] && [ "$new_total" != 0 ] \
+   && [ -n "${last_total:-}" ] && [ "$last_total" != 0 ]; then
+  drop=$(( last_total - new_total ))
+  if [ "$drop" -gt "${PUBLISH_MAX_DROP:-200}" ]; then
+    say "REFUSING TO PUBLISH: $new_total letters built vs $last_total already live" \
+        "(a drop of $drop, over PUBLISH_MAX_DROP=${PUBLISH_MAX_DROP:-200})."
+    say "Check for a stashed working tree, a harvest/letters/ batch gone missing," \
+        "or an incomplete merge before rebuilding. PUBLISH_FORCE=1 overrides this" \
+        "for a real, reviewed trim of the corpus."
+    exit 1
+  fi
+fi
+
 publish() {   # $1 = folder name, $2 = description
   local name="$1" desc="$2"
   cd ~/ia/explorers/"$name" || { say "$name: no folder"; return 1; }
