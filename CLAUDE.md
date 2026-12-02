@@ -217,6 +217,9 @@ check where each half came from.
 - Tests: `python3 -m unittest discover -s tests`. 114 at the time of writing, and
   several of them assert that something which *looks* like debris survives —
   that is the half of the subject cleaning which is easy to get wrong.
+- **Closing an issue always gets a comment saying what was done**, not a bare
+  close. GitHub's own "closed via #N" line names the PR, not the work; say
+  what was actually resolved, same as a PR description would.
 
 ## Open
 
