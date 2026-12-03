@@ -11,9 +11,17 @@ actually changed.
 
 This does the opposite order. For each member:
 
-1. Fetch the live site's home page (not Wayback), plus a shallow,
-   keyword-targeted follow of linked pages that look like a letters/press/
-   news listing. Collect same-host PDF links.
+1. Fetch the live site's home page (not Wayback), follow linked pages that
+   look like a letters/press/news listing, and then -- this is the hop a
+   first version of this script skipped, and it mattered -- open each of
+   that listing's recent individual article pages too. Confirmed directly
+   on a real site: Blumenthal's "Demands Trump U.S. Attorney Preserve
+   Records" links two real letter PDFs, but neither the listing page nor
+   that release's own URL slug says "letter" anywhere. A press release's
+   title tells you what the senator is doing, not what's attached, so
+   there is no cheaper way to find the PDF than opening the article. Capped
+   at ``MAX_ARTICLES_PER_LISTING`` per listing page, since a weekly check
+   only needs recent items, not a full backfill (that's #1607's job).
 2. Filter to letter-shaped URLs with the SAME call ``harvest.py``'s own CDX
    pass makes (``harvest.keep()``/``letter_depth``), so a document isn't
    "a letter" by one standard here and another standard there.
@@ -79,6 +87,7 @@ LISTING_HINT = re.compile(
     re.IGNORECASE)
 
 MAX_FOLLOWED_LINKS = 8
+MAX_ARTICLES_PER_LISTING = 10
 
 
 class LinkCollector(html.parser.HTMLParser):
@@ -119,19 +128,36 @@ def same_host(url: str, host: str) -> bool:
     return urllib.parse.urlparse(url).netloc.lower().lstrip("www.") == host.lower().lstrip("www.")
 
 
+def is_pdf(url: str) -> bool:
+    return url.lower().split("?", 1)[0].endswith(".pdf")
+
+
 def discover_live_pdfs(base_url: str, host: str) -> set[str]:
-    """Same-host PDF links from the home page and a shallow, hinted follow."""
+    """Same-host PDF links from the home page, its listing pages, and each
+    listing's own recent articles -- a letter's PDF usually lives on the
+    article page, not the listing or the home page."""
     home_links = links_on(base_url)
-    pdfs = {link for link in home_links
-            if same_host(link, host) and link.lower().split("?", 1)[0].endswith(".pdf")}
+    pdfs = {link for link in home_links if same_host(link, host) and is_pdf(link)}
+    seen_pages = {base_url}
 
     listing_pages = [link for link in home_links
-                     if same_host(link, host) and not link.lower().endswith(".pdf")
+                     if same_host(link, host) and not is_pdf(link)
                      and LISTING_HINT.search(link)]
     for listing in listing_pages[:MAX_FOLLOWED_LINKS]:
-        for link in links_on(listing):
-            if same_host(link, host) and link.lower().split("?", 1)[0].endswith(".pdf"):
-                pdfs.add(link)
+        if listing in seen_pages:
+            continue
+        seen_pages.add(listing)
+        listing_links = links_on(listing)
+        pdfs.update(link for link in listing_links
+                   if same_host(link, host) and is_pdf(link))
+
+        articles = [link for link in listing_links
+                   if same_host(link, host) and not is_pdf(link)
+                   and link not in seen_pages and link not in home_links]
+        for article in articles[:MAX_ARTICLES_PER_LISTING]:
+            seen_pages.add(article)
+            pdfs.update(link for link in links_on(article)
+                       if same_host(link, host) and is_pdf(link))
     return pdfs
 
 
@@ -205,7 +231,13 @@ def main() -> None:
     parser.add_argument("--pause", type=float, default=18.0,
                         help="seconds between SPN submissions, see trigger_wayback_captures.py")
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--max-articles", type=int, default=MAX_ARTICLES_PER_LISTING,
+                        help="recent articles opened per listing page (default "
+                             f"{MAX_ARTICLES_PER_LISTING}, enough for a steady "
+                             "weekly cadence; raise it for a one-off run covering "
+                             "several weeks of backlog on an active site)")
     args = parser.parse_args()
+    globals()["MAX_ARTICLES_PER_LISTING"] = args.max_articles
 
     args.candidates_out.parent.mkdir(parents=True, exist_ok=True)
 

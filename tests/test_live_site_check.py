@@ -45,6 +45,61 @@ class FilteringTest(unittest.TestCase):
             "https://other.house.gov/a.pdf", "example.house.gov"))
 
 
+class DiscoverLivePdfsTest(unittest.TestCase):
+    """A letter's PDF usually sits on the article page, not the listing --
+    confirmed directly on blumenthal.senate.gov: the listing page and the
+    article's own URL slug said nothing about "letter", but the article
+    linked two real letter PDFs. These mock links_on per page to exercise
+    the home -> listing -> article hop without any network."""
+
+    HOST = "example.house.gov"
+    HOME = "https://example.house.gov/"
+
+    def discover(self, pages: dict):
+        with mock.patch.object(live_site_check, "links_on",
+                               lambda url: pages.get(url, [])):
+            return live_site_check.discover_live_pdfs(self.HOME, self.HOST)
+
+    def test_a_pdf_only_on_an_article_page_is_still_found(self):
+        pages = {
+            self.HOME: ["https://example.house.gov/newsroom/press"],
+            "https://example.house.gov/newsroom/press": [
+                "https://example.house.gov/newsroom/press/release/demands-answers"],
+            "https://example.house.gov/newsroom/press/release/demands-answers": [
+                "https://example.house.gov/imo/media/doc/2026-letter-to-agency.pdf"],
+        }
+        pdfs = self.discover(pages)
+        self.assertIn(
+            "https://example.house.gov/imo/media/doc/2026-letter-to-agency.pdf", pdfs)
+
+    def test_articles_per_listing_are_capped(self):
+        many_articles = [f"https://example.house.gov/release/{i}" for i in range(30)]
+        pages = {self.HOME: ["https://example.house.gov/newsroom/press"],
+                "https://example.house.gov/newsroom/press": many_articles}
+        for article in many_articles:
+            pages[article] = [article + "/attachment.pdf"]
+        pdfs = self.discover(pages)
+        self.assertLessEqual(len(pdfs), live_site_check.MAX_ARTICLES_PER_LISTING)
+
+    def test_a_pdf_directly_on_the_home_page_is_found_with_no_extra_hop(self):
+        pages = {self.HOME: ["https://example.house.gov/files/a-letter.pdf"]}
+        self.assertEqual(self.discover(pages),
+                         {"https://example.house.gov/files/a-letter.pdf"})
+
+    def test_a_page_that_is_not_a_listing_is_never_opened_as_an_article(self):
+        opened = []
+
+        def spying_links_on(url):
+            opened.append(url)
+            if url == self.HOME:
+                return ["https://example.house.gov/about-the-member"]
+            return []
+
+        with mock.patch.object(live_site_check, "links_on", spying_links_on):
+            live_site_check.discover_live_pdfs(self.HOME, self.HOST)
+        self.assertNotIn("https://example.house.gov/about-the-member", opened)
+
+
 def cdx_row(url, digest="D1", timestamp="20261201000000"):
     return {"timestamp": timestamp, "original": url, "mimetype": "application/pdf",
             "statuscode": "200", "digest": digest, "length": "100"}
