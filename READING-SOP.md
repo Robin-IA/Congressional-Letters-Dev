@@ -403,6 +403,37 @@ N: vocabulary needed", label `vocabulary`, sections **Names** and
 ("Reading batch N: proposed discards", labels `quality control` and
 `reading`). Only maintainers merge; contributors never do.
 
+**How a new organization/office term actually gets added** (found the hard
+way, 2026-12-03, after two terms were added by editing `vocabulary/terms.csv`
+directly and had to be redone): `vocabulary/terms.csv` — along with
+`relations.csv`, `sources.csv`, `vocabulary.json` and `tree.json` — is
+**generated** by `build/build_vocabulary.py`, opened in overwrite mode; a
+row added there by hand is silently lost the next time anyone runs a real
+rebuild, orphaning any letter that cites it. The actual hand-maintained
+input for a new reviewed organization is `vocabulary/reviews.csv` — a row
+with `decision=merge`, `kind=organization` (or `office`), `status=accepted`,
+and `target` set to the exact label to file under. `letter_text.
+organizations_to_file_under()` reads `reviews.csv` directly (unioned with
+`terms.csv`), so a letter can be filed immediately on the strength of that
+row alone, without waiting for a rebuild — and the row also survives the
+next real rebuild, which is the whole point. Add a matching `hierarchy.csv`
+row (`term,broader`) so the term places correctly once it's generated. A
+**committee or caucus already in `hierarchy.csv` with `kind=category`**
+(a hierarchy grouping placeholder, not yet a reviewed organization — the
+Congressional Jewish Caucus and the Congressional-Executive Commission on
+China both started this way) needs the same `reviews.csv` treatment before
+it can be used as a cosigned letter's committee/caucus cross-file subject:
+`category` alone does not satisfy `organizations_to_file_under()`.
+
+A **missing member term** (someone in `data/rosters/` who isn't yet in
+`terms.csv`) is a different kind of gap — `terms.csv`'s member rows come
+straight from the rosters, so this means the file is stale relative to a
+roster update, not a reviewed-organization decision. Flag it (an issue) for
+a real rebuild rather than treat it the same as a new organization; a row
+added by hand in the roster's own format is harmless in the meantime (the
+next rebuild confirms it, rather than contradicting it), but isn't a
+substitute for actually re-running the generator.
+
 > A live interactive session asked to read a batch end-to-end (rather than
 > hand batches back and forth between separate PC/Mac sessions) holds both
 > roles at once: it may resolve a hold or a discard call itself rather than
