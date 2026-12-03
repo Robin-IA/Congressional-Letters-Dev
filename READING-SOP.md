@@ -173,9 +173,29 @@ named recipient (filed anyway, per sections 3 and 4 below).
 Read the signature block, then the letterhead
 ([QA-analysis-authorship.md](qa/QA-analysis-authorship.md)). The posting
 member is an author if they signed or are among the (legible) signers.
-Several members signed → every legible one is an author; signed on a
-committee's/caucus's behalf → files under the committee/caucus too, with
-members listed when the letter lists them. Not among the signers (an agency
+
+**Several members signed → resolve and file every one of them, no matter
+how many.** Robin, 2026-12-03, correcting a shortcut taken on a 48-signer
+letter: "file under all cosigners" is not negotiable past some count — a
+large signature block is still read name by name to a bioguide and given
+its own `letter-authors.csv` row (`role` = `cosigner`). Noting "co-signed
+by N others" in the review note instead of resolving them is not an
+acceptable substitute, however long the list.
+
+**Signed on behalf of a committee or caucus as a body → files under that
+committee/caucus too**, in addition to every individual signer, with
+members listed when the letter lists them (#1620 has the open work of
+sweeping the existing corpus for this and pinning down the exact
+detection signal; until that lands, treat any of these as the signal to
+check for case by case): a committee/caucus masthead or letterhead on the
+letter itself; closing language naming the body ("Co-Chairs, the [X]
+Caucus"); explicit "on behalf of the [X] Caucus/Committee" language in
+the body; or the letter being hosted on the committee's/caucus's own
+site rather than an individual member's. A group of members who simply
+co-signed individually, with no such marker, is not this case — they are
+filed as individual cosigners only, per the paragraph above.
+
+Not among the signers (an agency
 reply, a letter *to* the member) → title names the real sender, and record
 **direction** in `letter-direction.csv`: `to` (written to Congress) or
 `neither` (no member at either end); a letter *from* Congress, the default
