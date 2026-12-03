@@ -31,6 +31,56 @@ Get enough of the text to decide everything below: short letters whole,
 longer ones to a defined cap, opening the full record when a decision turns
 on the part left out (text.md step 1).
 
+## 0. Is there text to read at all?
+
+Before any QA step runs, the letter must be readable. This gate fires
+immediately after harvest/OCR and before step 1 — an unreadable letter never
+reaches letter-determination, dating, titling or filing; it is held, with a
+clear, stated reason, until it is readable or confirmed unrecoverable.
+
+1. **Text layer, then OCR** (`build/thumbs.py`'s `extract_text`, then
+   `build/ocr_letters.py`). A scan is "readable" once either gives at least
+   `MIN_CHARS` (100) usable characters (`progress.py`'s own threshold).
+2. **Still 0 usable characters after both?** Run this recovery sequence,
+   in order, before holding it — it is nearly always one specific, known
+   cause, not a mystery each time (traced from #1522/#1618, 2026-12-03):
+   1. **Check the file size against the crawl byte cap signature**
+      (exactly 5,242,880 bytes, #559/#398): if it matches, the crawl itself
+      truncated the document mid-stream — this is not an image-only scan,
+      and no amount of OCR will help the bytes that were never captured.
+   2. **Try the salvage decoders** (`build/salvage_scan.py`: G4, JBIG2,
+      JPEG2000) — built for exactly the truncated-raster case and worth
+      running on any 0-char PDF, not only ones matching the exact byte-cap
+      signature.
+   3. **Still 0 chars? Check CDX for another capture of the same URL**
+      (a plain `url=<exact url>&output=json` lookup — cheap, single-urlkey,
+      not a domain scan). If a later or earlier capture exists at a
+      different byte length, fetch it (`https://web.archive.org/web/<ts>id_/<url>`)
+      and re-run steps 1–2 against it. A capture that recovers the letter is
+      written under the **original record's digest** (the one already in
+      `letters-raw.jsonl`/`letters-parsed.jsonl`), the same convention
+      `thumbs.py`'s own "rescued-from-another-capture" outcome already uses
+      — never a new digest for the same logical letter.
+   4. **No alternate capture exists, or none of them render either:**
+      genuinely unrecoverable through Wayback. File an issue naming the
+      digest(s), the URL(s), and precisely *why* — "only one capture, all
+      truncated the same way" is a different, more useful finding than "OCR
+      failed," and tells the next reader there's nothing left to retry here
+      without searching outside Wayback entirely (the sender's current site,
+      a co-signer's copy, a committee record). Do not hold these
+      individually in `letters-vocabulary-needs/letters.csv`: they are not
+      a vocabulary problem, they are a text problem, and belong in the OCR
+      issue thread instead.
+3. **Report the sweep's scope, not just the one letter.** When this
+   recovery runs at all, check the corpus-wide byte-cap signature count at
+   the same time (a cheap, local, one-line scan of `data/letter-text.jsonl`)
+   so a newly-added truncated letter is never mistaken for a brand-new kind
+   of failure.
+
+No text at all, and no recovery path → **held**, not discarded and not
+filed. A letter recovered by any means above re-enters at step 1 of this
+document as normal.
+
 ## 1. Is it a letter?
 
 Two tests, in order
