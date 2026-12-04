@@ -122,14 +122,14 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
         <input type="text" id="search" placeholder="Search a member or a topic (e.g. “Pelosi”, “Opioids”)" autocomplete="off">
         <div id="search-results" role="listbox" hidden></div>
       </div>
-      <button type="button" class="reset-btn" id="reset-btn">Show overview</button>
+      <button type="button" class="reset-btn" id="reset-btn">Reset</button>
       <button type="button" class="view-toggle" id="toggle-table" aria-pressed="false">View as table</button>
     </div>
     <p class="legend" role="list">
       <span class="key"><span class="swatch member"></span> Member (circle)</span>
       <span class="key"><span class="swatch topic"></span> Topic (diamond)</span>
       <span style="color:var(--faint)">Bigger shapes mean more letters. Search for a name or topic to zoom in,
-        or click "Show overview" to see the most common topics.</span>
+        or click "Reset" to go back to the most common topics.</span>
     </p>
     <div class="graph-scroll">
       <svg id="graph" viewBox="0 0 960 640" role="img" aria-label="Loading the knowledge graph…"></svg>
@@ -229,67 +229,92 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
     return { nodes: Object.keys(nodes).map(function (k) { return nodes[k]; }), links: links, center: center.id };
   }
 
-  // A small force-directed layout: springs along edges, repulsion between
-  // all node pairs, a weak pull to center. Run a fixed number of steps and
-  // freeze -- this graph is read, not played with, so no need to keep
-  // simulating after it settles.
-  function layout(graph) {
-    var nodes = graph.nodes, links = graph.links;
-    var idx = {};
-    nodes.forEach(function (n, i) {
-      idx[n.id] = i;
-      var a = (i / nodes.length) * Math.PI * 2;
-      n.x = W / 2 + Math.cos(a) * 200 + (Math.random() - 0.5) * 20;
-      n.y = H / 2 + Math.sin(a) * 200 + (Math.random() - 0.5) * 20;
-      n.vx = 0; n.vy = 0;
+  // The overview is several topic hubs sharing some of the same members --
+  // a force simulation has no concept of "this member belongs near this
+  // topic" and just pulls everything toward one shared center, which is
+  // what kept overlapping no matter how hard repulsion pushed back. This
+  // places every topic on its own ring position, then each member in a
+  // small arc next to whichever of its topics it's most tied to -- a
+  // member shared with another topic still draws a line there, but only
+  // has to find room in one neighborhood, not fight the whole graph for
+  // space in the middle.
+  function clusterLayout(graph) {
+    var topicNodes = graph.nodes.filter(function (n) { return n.kind === "topic"; });
+    var memberNodes = graph.nodes.filter(function (n) { return n.kind === "member"; });
+    var byId = {}; graph.nodes.forEach(function (n) { byId[n.id] = n; });
+
+    var nT = topicNodes.length;
+    var topicGap = 150;
+    var topicRingRadius = Math.max(220, (nT * topicGap) / (2 * Math.PI));
+    topicNodes.forEach(function (n, i) {
+      var a = (i / nT) * Math.PI * 2 - Math.PI / 2;
+      n.x = Math.cos(a) * topicRingRadius;
+      n.y = Math.sin(a) * topicRingRadius;
+      n._anchorAngle = a;
     });
-    var L = links.map(function (l) { return { s: idx[l.source], t: idx[l.target], w: l.w }; }).filter(function (l) {
-      return l.s !== undefined && l.t !== undefined;
+
+    // Each member sits near its single strongest topic link in this graph.
+    var bestTopic = {};
+    graph.links.forEach(function (l) {
+      var cur = bestTopic[l.source];
+      if (!cur || l.w > cur.w) bestTopic[l.source] = { topic: l.target, w: l.w };
     });
-    var n = nodes.length;
-    var rad = nodes.map(sizeFor);
-    var steps = n > 80 ? 220 : 300;
-    for (var step = 0; step < steps; step++) {
-      // repulsion: a long-range push plus a hard floor at each pair's own
-      // combined radius, so two big nodes never settle touching or
-      // overlapping just because the springs pull them together.
-      for (var i = 0; i < n; i++) {
-        for (var j = i + 1; j < n; j++) {
-          var dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
-          var d2 = dx * dx + dy * dy || 0.01;
-          var d = Math.sqrt(d2);
-          var minDist = rad[i] + rad[j] + 18;
-          var force = Math.min(900 / d2, 6);
-          if (d < minDist) force += (minDist - d) * 0.3;
-          var fx = (dx / d) * force, fy = (dy / d) * force;
-          nodes[i].vx += fx; nodes[i].vy += fy;
-          nodes[j].vx -= fx; nodes[j].vy -= fy;
+    var groups = {};
+    memberNodes.forEach(function (n) {
+      var t = (bestTopic[n.id] || {}).topic;
+      (groups[t] = groups[t] || []).push(n);
+    });
+    Object.keys(groups).forEach(function (topicLabel) {
+      var anchor = byId[topicLabel];
+      if (!anchor) return;
+      var members = groups[topicLabel];
+      var satRadius = 95;
+      var spread = Math.min(Math.PI * 0.85, 0.5 * members.length);
+      members.forEach(function (n, i) {
+        var a = members.length > 1
+          ? anchor._anchorAngle - spread / 2 + spread * (i / (members.length - 1))
+          : anchor._anchorAngle;
+        n.x = anchor.x + Math.cos(a) * satRadius;
+        n.y = anchor.y + Math.sin(a) * satRadius;
+      });
+    });
+
+    // A short relaxation pass mops up anything still too close (a member
+    // shared by two adjacent topic clusters, mainly) without undoing the
+    // cluster structure above.
+    var all = graph.nodes;
+    for (var pass = 0; pass < 40; pass++) {
+      for (var i = 0; i < all.length; i++) {
+        for (var j = i + 1; j < all.length; j++) {
+          var a = all[i], b = all[j];
+          var dx = a.x - b.x, dy = a.y - b.y;
+          var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+          var minD = sizeFor(a) + sizeFor(b) + 20;
+          if (d < minD) {
+            var push = (minD - d) / 2;
+            var ux = dx / d, uy = dy / d;
+            a.x += ux * push; a.y += uy * push;
+            b.x -= ux * push; b.y -= uy * push;
+          }
         }
       }
-      // springs
-      L.forEach(function (l) {
-        var a = nodes[l.s], b = nodes[l.t];
-        var dx = b.x - a.x, dy = b.y - a.y;
-        var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-        var target = 110;
-        var k = 0.018;
-        var force = (d - target) * k;
-        var fx = (dx / d) * force, fy = (dy / d) * force;
-        a.vx += fx; a.vy += fy;
-        b.vx -= fx; b.vy -= fy;
-      });
-      // centering + integrate
-      for (var k2 = 0; k2 < n; k2++) {
-        var node = nodes[k2];
-        node.vx += (W / 2 - node.x) * 0.002;
-        node.vy += (H / 2 - node.y) * 0.002;
-        node.vx *= 0.85; node.vy *= 0.85;
-        node.x += node.vx; node.y += node.vy;
-        node.x = Math.max(24, Math.min(W - 24, node.x));
-        node.y = Math.max(24, Math.min(H - 24, node.y));
-      }
     }
-    return { nodes: nodes, links: L.map(function (l) { return { source: nodes[l.s], target: nodes[l.t], w: l.w }; }) };
+
+    var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    all.forEach(function (n) {
+      minX = Math.min(minX, n.x); maxX = Math.max(maxX, n.x);
+      minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y);
+    });
+    var pad = 90;
+    var w = (maxX - minX) + pad * 2, h = (maxY - minY) + pad * 2;
+    var size = Math.max(w, h);
+    var shiftX = pad - minX + (size - w) / 2, shiftY = pad - minY + (size - h) / 2;
+    all.forEach(function (n) { n.x += shiftX; n.y += shiftY; });
+
+    var links = graph.links.map(function (l) {
+      return { source: byId[l.source], target: byId[l.target], w: l.w };
+    });
+    return { nodes: all, links: links, viewSize: size };
   }
 
   // The focus (ego) graph is always a star: one center, direct neighbors,
@@ -347,7 +372,7 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
   }
 
   function render(graph, centerId) {
-    var placed = centerId ? radialLayout(graph) : layout(graph);
+    var placed = centerId ? radialLayout(graph) : clusterLayout(graph);
     svg.setAttribute("viewBox", "0 0 " + (placed.viewSize || W) + " " + (placed.viewSize || H));
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     setStatus("");
@@ -436,6 +461,10 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
 
   function renderOverview() {
     searchInput.value = "";
+    searchResults.hidden = true;
+    toggleBtn.setAttribute("aria-pressed", "false");
+    tableWrap.hidden = true;
+    svg.closest(".graph-scroll").hidden = false;
     renderTable(render(buildOverviewGraph(), null));
   }
 
