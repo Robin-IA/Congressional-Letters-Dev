@@ -193,7 +193,11 @@ Caucus"); explicit "on behalf of the [X] Caucus/Committee" language in
 the body; or the letter being hosted on the committee's/caucus's own
 site rather than an individual member's. A group of members who simply
 co-signed individually, with no such marker, is not this case — they are
-filed as individual cosigners only, per the paragraph above.
+filed as individual cosigners only, per the paragraph above. Two of these
+signals — a committee's own masthead/letterhead, and a caucus speaking in
+its opening sentence or stationery — can be checked mechanically against a
+measured, documented method rather than only by eye: see
+[QA-analysis-authorship's committee/caucus section](qa/QA-analysis-authorship.md#telling-a-letter-written-as-a-committee-or-caucus-from-one-that-only-names-one-91-99).
 
 Not among the signers (an agency
 reply, a letter *to* the member) → title names the real sender, and record
