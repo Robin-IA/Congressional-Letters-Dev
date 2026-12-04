@@ -15,16 +15,17 @@
   --hair: #e6dfd8;
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --serif: Georgia, "Times New Roman", serif;
-  /* Dataviz: a categorical palette built from this site's own brand colors
-     (blue, gold) and extended to 7 slots, re-validated with the dataviz
-     skill's validate_palette.js against this chart's own surface --
-     passes lightness band, chroma floor, CVD separation (worst adjacent
-     Delta E 11.1) and the normal-vision floor (worst adjacent 17.3); gold
-     warns under 3:1 contrast, mitigated by the table view (relief
-     channel). Slot 8, gray, is "Other", not a ramp color -- it never
-     competes with a real topic. */
-  --series-1: #2c5aa0; --series-2: #c9a227; --series-3: #0f8a78;
-  --series-4: #b2491f; --series-5: #8a3d85; --series-6: #6b8a1f;
+  /* Dataviz: a categorical palette in this site's brand family, brightened
+     per Robin (2026-12-03) while keeping slot 7 (the red/maroon) exactly
+     as first chosen. Re-validated with the dataviz skill's
+     validate_palette.js against this chart's own surface -- passes
+     lightness band, chroma floor, CVD separation (worst adjacent Delta E
+     12.1) and the normal-vision floor (worst adjacent 20.3); gold, teal
+     and olive warn under 3:1 contrast, mitigated by the table view
+     (relief channel). Slot 8, gray, is "Other", not a ramp color -- it
+     never competes with a real topic. */
+  --series-1: #1f6feb; --series-2: #d4a017; --series-3: #0fae92;
+  --series-4: #d9541f; --series-5: #a8459e; --series-6: #7fa31f;
   --series-7: #8f2a35; --series-other: #9a9490;
   --chart-surface: #fcfcfb; --gridline: #e6dfd8; --axis: #c3c2b7;
 }
