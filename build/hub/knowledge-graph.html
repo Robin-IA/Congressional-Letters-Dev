@@ -78,7 +78,7 @@ h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-dee
 .node-member { fill: var(--node-member); }
 .node-dim.node-topic { fill: var(--node-topic-dim); }
 .node-dim.node-member { fill: var(--node-member-dim); }
-.node-label { font-size: 1.1rem; fill: var(--ink); pointer-events: none; }
+.node-label { font-size: 1.5rem; fill: var(--ink); pointer-events: none; }
 .node-label.dim { fill: var(--faint); }
 .edge { stroke: var(--edge); fill: none; }
 .edge.hi { stroke: var(--ink); stroke-opacity: .55; }
@@ -281,7 +281,10 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
 
     // A short relaxation pass mops up anything still too close (a member
     // shared by two adjacent topic clusters, mainly) without undoing the
-    // cluster structure above.
+    // cluster structure above. The minimum distance accounts for label
+    // width, not just shape size -- a 15px label reads much further than
+    // the diamond or circle under it, and two labels can still collide
+    // even when their shapes don't touch.
     var all = graph.nodes;
     for (var pass = 0; pass < 40; pass++) {
       for (var i = 0; i < all.length; i++) {
@@ -289,7 +292,7 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
           var a = all[i], b = all[j];
           var dx = a.x - b.x, dy = a.y - b.y;
           var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-          var minD = sizeFor(a) + sizeFor(b) + 20;
+          var minD = sizeFor(a) + sizeFor(b) + labelHalfWidth(a) + labelHalfWidth(b) + 20;
           if (d < minD) {
             var push = (minD - d) / 2;
             var ux = dx / d, uy = dy / d;
@@ -328,11 +331,9 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
     var neighbors = graph.nodes.filter(function (n) { return n.id !== graph.center; });
     neighbors.sort(function (a, b) { return sizeFor(b) - sizeFor(a); });
 
-    var LABEL_CAP = 20;
     var gap = 14;
     var widths = neighbors.map(function (n) {
-      var labelChars = Math.min(n.label.length, LABEL_CAP);
-      return Math.max(sizeFor(n) * 2, labelChars * 7.2) + gap;
+      return Math.max(sizeFor(n) * 2, labelHalfWidth(n) * 2) + gap;
     });
     var totalWidth = widths.reduce(function (a, b) { return a + b; }, 0);
     // The circle has to be exactly as big as the labels need, never shrunk
@@ -363,6 +364,14 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
   function sizeFor(node) {
     var letters = node.letters || 1;
     return Math.max(4, Math.min(22, 4 + Math.sqrt(letters) * 2.2));
+  }
+
+  // .node-label is 1.5rem (15px); ~9.5px/char is a safe estimate for this
+  // font at that size. Capped the same way the label text itself is
+  // truncated, so the estimate matches what's actually drawn.
+  var LABEL_CAP = 20;
+  function labelHalfWidth(node) {
+    return Math.min(node.label.length, LABEL_CAP) * 9.5 / 2;
   }
 
   function escapeHtml(s) {
@@ -416,7 +425,7 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
       var showLabel = isCenter || r > 7 || node._labelAngle !== undefined;
       if (showLabel) {
         var label = document.createElementNS("http://www.w3.org/2000/svg", "text");
-        var text = node.label.length > 28 ? node.label.slice(0, 27) + "…" : node.label;
+        var text = node.label.length > LABEL_CAP ? node.label.slice(0, LABEL_CAP - 1) + "…" : node.label;
         if (node._labelAngle !== undefined) {
           var dx = Math.cos(node._labelAngle), dy = Math.sin(node._labelAngle);
           label.setAttribute("x", node.x + dx * (r + 6));
