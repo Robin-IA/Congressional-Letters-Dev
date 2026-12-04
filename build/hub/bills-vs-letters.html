@@ -151,9 +151,19 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
     var rows = row.members.map(function (m) {
       var chamber = m.chamber === "sen" ? "Senate" : "House";
       var bills = m.bills.map(function (b) {
+        // A bare title search drowns in noise for common words ("Act",
+        // "SPARKS" as a plain word); quoting it as an exact phrase plus
+        // "Congress" cuts that down a lot. For a long descriptive title
+        // (bills with no short name get a full sentence instead), quote
+        // only the first few words -- the whole sentence as an exact
+        // phrase almost never matches how anyone actually writes about it.
+        var words = b.title.split(/\s+/).slice(0, 8).join(" ");
+        var newsUrl = "https://news.google.com/search?q=" +
+          encodeURIComponent('"' + words + '" Congress') + "&hl=en-US&gl=US";
         return "<li><a href=\"" + b.url + "\" target=\"_blank\" rel=\"noopener\">" +
           escapeHtml(b.type) + " " + escapeHtml(b.number) + "</a>: " + escapeHtml(b.title) +
-          " <span class=\"role\">(" + b.role + ", " + escapeHtml(b.date || "") + ")</span></li>";
+          " <span class=\"role\">(" + b.role + ", " + escapeHtml(b.date || "") + ")</span>" +
+          " &middot; <a href=\"" + newsUrl + "\" target=\"_blank\" rel=\"noopener\">In the news</a></li>";
       }).join("");
       return "<tr><td>" + escapeHtml(m.name) + "<br><span class=\"sub\" style=\"font-size:1.2rem\">" +
         chamber + (m.party ? " · " + escapeHtml(m.party) : "") + (m.state ? " · " + escapeHtml(m.state) : "") +
