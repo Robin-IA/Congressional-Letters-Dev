@@ -44,6 +44,16 @@ and counts toward the 4 subjects (step 4). One `letter-recipients.csv` row
 still records the first one (or a `joint` row of several offices), because
 the explorer shows a government office as the letter's "to" line.
 
+## A class-noun fallback still needs real subjects (#164)
+
+When an address block names several people `recipient_canonical` can't
+resolve to individuals or one organization, it falls back to a group noun --
+"Congressional leadership", "Oil Executives", "Banks", "Governors". That
+noun is a legitimate recipient and belongs in `letter-topics.csv` like any
+other name, but it is not a substitute for the letter's own subjects: see
+[QA-analysis-subject-analysis.md](QA-analysis-subject-analysis.md#a-class-noun-recipient-is-not-a-subject-164)
+for why a letter can't stop there.
+
 ## Capacity (2 December 2026)
 
 When a congressional recipient is addressed **in a named capacity** -- a
