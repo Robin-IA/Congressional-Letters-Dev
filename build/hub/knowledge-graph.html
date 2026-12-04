@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Knowledge graph (prototype) · Letters from Congress</title>
-<meta name="description" content="Prototype for issue #43: which members' letters are filed under which topics, as a graph -- not a claim about anyone's position.">
+<meta name="description" content="A graph of which members have written about which topics. Prototype.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2030%2030'%3E%3Crect%20width='30'%20height='30'%20rx='5'%20fill='%232c2c2c'/%3E%3Cg%20fill='%23fff'%3E%3Crect%20x='4'%20y='24.5'%20width='22'%20height='2.2'/%3E%3Crect%20x='4'%20y='7.2'%20width='22'%20height='2.2'/%3E%3Cpath%20d='M15%203.2%205%207.2h20z'/%3E%3Crect%20x='6.6'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='11.5'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='16.1'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='21'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root {
@@ -107,12 +107,12 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
 </div>
 <main class="wrap">
   <h1 class="title">Knowledge graph<span class="proto-flag">Prototype</span></h1>
-  <p class="lede">Which members' letters are filed under which topics (<a href="topics.html">Topics over time</a>'s
-    same <code>vocabulary/terms.csv</code> topic labels) &mdash; a map of connections, not a verdict.</p>
-  <p class="caveat"><strong>This is not a member's position on an issue.</strong> An edge here means a letter
-    the member wrote or cosigned was filed under that topic label &mdash; nothing about whether they supported,
-    opposed, or merely raised it. Every edge traces back to real letters; read them before drawing a conclusion
-    from the shape of the graph. (Tracks <a href="https://github.com/Robin-IA/Congressional-Letters-Dev/issues/43">issue #43</a>.)</p>
+  <p class="lede">Which members have written or signed letters about which topics, using the same
+    topic list as <a href="topics.html">Topics over time</a>.</p>
+  <p class="caveat"><strong>This shows who wrote about a topic &mdash; not what they said.</strong> A line
+    means a member wrote or signed a letter about that topic. It doesn't say whether they were for it,
+    against it, or just raised it. Click a name to see the real letters behind it.
+    (See <a href="https://github.com/Robin-IA/Congressional-Letters-Dev/issues/43">issue #43</a>.)</p>
 
   <section class="card" aria-labelledby="graph-h">
     <h2 id="graph-h">Members and topics</h2>
@@ -128,8 +128,8 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
     <p class="legend" role="list">
       <span class="key"><span class="swatch member"></span> Member (circle)</span>
       <span class="key"><span class="swatch topic"></span> Topic (diamond)</span>
-      <span style="color:var(--faint)">Size = how many of their letters carry that filing. Overview shows the
-        busiest topics and their most-connected members; search focuses on one node's own letters.</span>
+      <span style="color:var(--faint)">Bigger shapes mean more letters. Search for a name or topic to zoom in,
+        or click "Show overview" to see the most common topics.</span>
     </p>
     <div class="graph-scroll">
       <svg id="graph" viewBox="0 0 960 640" role="img" aria-label="Loading the knowledge graph…"></svg>
@@ -139,10 +139,9 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
   </section>
 
   <footer class="site">
-    Data from this project's own controlled vocabulary and the built explorers, the same source
-    <a href="topics.html">Topics over time</a> reads. A received-copy posting (a letter addressed to a member,
-    also shown on their own page) is not double-counted. Members with fewer than two topic-filed letters, and
-    edges below one shared letter, are left out to keep the graph legible.
+    Built from the same letters and topic list as <a href="topics.html">Topics over time</a>. A letter
+    is only counted once, even if it's posted on more than one page. Members and topics with very few
+    letters are left out to keep the graph readable.
   </footer>
 </main>
 
@@ -167,8 +166,8 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
   var edgesByMember = {};   // id -> [[topic, weight]]
   var edgesByTopic = {};    // label -> [[id, weight]]
 
-  var OVERVIEW_TOPICS = 18;
-  var OVERVIEW_MEMBERS_PER_TOPIC = 6;
+  var OVERVIEW_TOPICS = 14;
+  var OVERVIEW_MEMBERS_PER_TOPIC = 4;
   var FOCUS_MAX_NEIGHBORS = 40;
 
   function setStatus(msg) {
@@ -248,15 +247,20 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
       return l.s !== undefined && l.t !== undefined;
     });
     var n = nodes.length;
-    var steps = n > 80 ? 180 : 260;
+    var rad = nodes.map(sizeFor);
+    var steps = n > 80 ? 220 : 300;
     for (var step = 0; step < steps; step++) {
-      // repulsion
+      // repulsion: a long-range push plus a hard floor at each pair's own
+      // combined radius, so two big nodes never settle touching or
+      // overlapping just because the springs pull them together.
       for (var i = 0; i < n; i++) {
         for (var j = i + 1; j < n; j++) {
           var dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
           var d2 = dx * dx + dy * dy || 0.01;
           var d = Math.sqrt(d2);
-          var force = Math.min(600 / d2, 4);
+          var minDist = rad[i] + rad[j] + 18;
+          var force = Math.min(900 / d2, 6);
+          if (d < minDist) force += (minDist - d) * 0.3;
           var fx = (dx / d) * force, fy = (dy / d) * force;
           nodes[i].vx += fx; nodes[i].vy += fy;
           nodes[j].vx -= fx; nodes[j].vy -= fy;
@@ -267,8 +271,8 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
         var a = nodes[l.s], b = nodes[l.t];
         var dx = b.x - a.x, dy = b.y - a.y;
         var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-        var target = 70;
-        var k = 0.02;
+        var target = 110;
+        var k = 0.018;
         var force = (d - target) * k;
         var fx = (dx / d) * force, fy = (dy / d) * force;
         a.vx += fx; a.vy += fy;
@@ -288,6 +292,49 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
     return { nodes: nodes, links: L.map(function (l) { return { source: nodes[l.s], target: nodes[l.t], w: l.w }; }) };
   }
 
+  // The focus (ego) graph is always a star: one center, direct neighbors,
+  // no neighbor-to-neighbor edges. A force simulation has no reason to
+  // space those neighbors apart -- with 20-40 same-size nodes it packs
+  // them into a tight ring and their labels overlap into noise. Placing
+  // them on a real ring instead, with each node's own angular width
+  // reserved up front, guarantees no two labels fight for the same spot.
+  function radialLayout(graph) {
+    var center = graph.nodes.filter(function (n) { return n.id === graph.center; })[0];
+    var neighbors = graph.nodes.filter(function (n) { return n.id !== graph.center; });
+    neighbors.sort(function (a, b) { return sizeFor(b) - sizeFor(a); });
+
+    var LABEL_CAP = 20;
+    var gap = 14;
+    var widths = neighbors.map(function (n) {
+      var labelChars = Math.min(n.label.length, LABEL_CAP);
+      return Math.max(sizeFor(n) * 2, labelChars * 7.2) + gap;
+    });
+    var totalWidth = widths.reduce(function (a, b) { return a + b; }, 0);
+    // The circle has to be exactly as big as the labels need, never shrunk
+    // to fit a fixed box -- that's what caused the overlap in the first
+    // place. The SVG's own viewBox grows to match instead (see render()).
+    var radius = Math.max(170, totalWidth / (2 * Math.PI));
+    var size = radius + 110;
+    center.x = size; center.y = size;
+
+    var angle = -Math.PI / 2;
+    neighbors.forEach(function (n, i) {
+      var widthAngle = (widths[i] / radius);
+      angle += widthAngle / 2;
+      n.x = center.x + Math.cos(angle) * radius;
+      n.y = center.y + Math.sin(angle) * radius;
+      n._labelSide = Math.cos(angle) >= 0 ? "start" : "end";
+      n._labelAngle = angle;
+      angle += widthAngle / 2;
+    });
+
+    var idx = {}; graph.nodes.forEach(function (n) { idx[n.id] = n; });
+    var links = graph.links.map(function (l) {
+      return { source: idx[l.source], target: idx[l.target], w: l.w };
+    });
+    return { nodes: graph.nodes, links: links, viewSize: size * 2 };
+  }
+
   function sizeFor(node) {
     var letters = node.letters || 1;
     return Math.max(4, Math.min(22, 4 + Math.sqrt(letters) * 2.2));
@@ -300,7 +347,8 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
   }
 
   function render(graph, centerId) {
-    var placed = layout(graph);
+    var placed = centerId ? radialLayout(graph) : layout(graph);
+    svg.setAttribute("viewBox", "0 0 " + (placed.viewSize || W) + " " + (placed.viewSize || H));
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     setStatus("");
 
@@ -336,12 +384,25 @@ footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1
       if (isCenter) { shape.setAttribute("stroke", "#2a2526"); shape.setAttribute("stroke-width", "2.5"); }
       g.appendChild(shape);
 
-      if (r > 7 || isCenter) {
+      // In the radial (focus) layout every node has a reserved arc of its
+      // own, so every label can be shown -- but it has to sit along the
+      // outward radial direction, not always "above," or it drifts back
+      // toward the center and crosses its neighbors' labels.
+      var showLabel = isCenter || r > 7 || node._labelAngle !== undefined;
+      if (showLabel) {
         var label = document.createElementNS("http://www.w3.org/2000/svg", "text");
-        label.setAttribute("x", node.x); label.setAttribute("y", node.y - r - 4);
-        label.setAttribute("text-anchor", "middle");
+        var text = node.label.length > 28 ? node.label.slice(0, 27) + "…" : node.label;
+        if (node._labelAngle !== undefined) {
+          var dx = Math.cos(node._labelAngle), dy = Math.sin(node._labelAngle);
+          label.setAttribute("x", node.x + dx * (r + 6));
+          label.setAttribute("y", node.y + dy * (r + 6) + 4);
+          label.setAttribute("text-anchor", Math.abs(dx) < 0.3 ? "middle" : node._labelSide);
+        } else {
+          label.setAttribute("x", node.x); label.setAttribute("y", node.y - r - 4);
+          label.setAttribute("text-anchor", "middle");
+        }
         label.setAttribute("class", "node-label");
-        label.textContent = node.label.length > 24 ? node.label.slice(0, 23) + "…" : node.label;
+        label.textContent = text;
         g.appendChild(label);
       }
 
