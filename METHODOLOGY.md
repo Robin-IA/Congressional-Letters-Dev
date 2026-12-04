@@ -627,6 +627,17 @@ at the crawl's 64,000-byte cap are bad captures. These filters live in
 
 ### Dating
 
+**The operative rule lives in [qa/QA-analysis-dates.md](qa/QA-analysis-dates.md)
+(step 5, required) — read that first; this section is the history and
+measurement behind it, not a second copy of the rule.** What follows
+describes how the rule came to be, through 14–17 November 2026; by
+2 December (#172, PR #1565) the letterhead-first order was fully automated
+(`build_congress.py` and `build_site.py` both read it ahead of file name,
+metadata or capture, with the holder check and the never-after-capture guard
+`qa/QA-analysis-dates.md` describes), every one of #172's 158 flagged review
+scans was read by hand, and the page shows each date's source
+(`date_source`). This is no longer a transition in progress.
+
 **This changed on 14 November 2026.** Until then every date came from a file
 name, a PDF's own metadata or a capture timestamp: the letters' text had not
 been read. With OCR finished for the 106th-115th scans (Job 2) and the
@@ -643,11 +654,14 @@ but the bottom two are now reportable rather than silent:
 | 3 | the PDF's own metadata | **requires an issue** if nothing better exists |
 | 4 | the Wayback harvest | **never to be considered alone; requires an issue** |
 
-`build_site.py` counts every posting that lands in tier 3 or 4 and prints the
-total on each build, pointing at #191: **27,846 postings, 40.0%, across
-20,661 documents**. Nothing is dropped — a rough date beats none, and the tier
-is recorded in the `precision` field — but the gap is stated rather than left
-to be inferred.
+`build_site.py` counted every posting that landed in tier 3 or 4 and printed
+the total on each build, pointing at #191: **27,846 postings, 40.0%, across
+20,661 documents** was the count on 15 November, before OCR was available on
+this machine at all. **That count is stale and should not be quoted** — #191
+tracks a current re-run with OCR included; read it for today's real number
+rather than this one. Nothing is dropped either way — a rough date beats
+none, and the tier is recorded in the `precision` field — but the gap is
+stated rather than left to be inferred.
 
 The date `attribute()` is given, in order:
 
