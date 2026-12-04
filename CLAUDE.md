@@ -197,6 +197,24 @@ treats a known cap size, and a PDF that will not render, as a bad capture and
 asks CDX for the others: 4 of 12 rescued in the first measured batch. Rare in
 the end — 6 in 9,178.
 
+**A fresh worktree cannot safely publish.** `build/build_congress.py` reads
+`data/letters-parsed.jsonl` and the `harvest/letters/letters-parsed-*.jsonl`
+shards — both real, necessary inputs, and neither one tracked in git (too
+large; they're local derived caches, regenerable from `data/letters-raw.jsonl`
+via `build/parse_urls.py` but not committed). A `git worktree add` of a clean
+branch has none of them, so `build_congress.py` reads zero parsed letters for
+any Congress it didn't just touch and **silently overwrites that Congress's
+whole `payload/member/*.json` with empty data** — no error, no warning, just
+517 files of accumulated letters gone from the local working tree (3 December
+2026, a publish attempt from `~/ia/congressional-member-letters-publish-1204`
+wiped 14 of 15 Congresses before it was caught by `git status` in
+`~/ia/explorers` showing thousands of unexpected deletions, reverted with
+`git checkout -- .` before anything was committed or pushed). **Never run
+`build_congress.py`, `export_csv.py` or the publish scripts from a fresh
+worktree** — only from `~/ia/congressional-member-letters` itself, where
+those caches have accumulated, and only after checking `git status` in
+`~/ia/explorers/<repo>` shows no surprise deletions before committing.
+
 **A count from one source, a body from a narrower one.** The recipient page
 chose which members to load with `MEMBERS.filter(m => m.top.includes(name))` —
 the member card's top *three*. Nobody has Amazon in their top three, so the page
