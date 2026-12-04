@@ -50,3 +50,8 @@ build/search/node_modules/
 
 # Compiled from build/render_pdf.swift on each Mac.
 build/render_pdf
+
+# Raw api.congress.gov responses, cached per member by fetch_congress_bills.py
+# (#43-adjacent "bills vs. letters" work) -- large, re-fetchable, and never
+# the deliverable; build_bills_viz.py reads it to build the published data.
+data/congress-bills-119.jsonl
