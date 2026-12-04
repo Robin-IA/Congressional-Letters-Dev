@@ -5,6 +5,7 @@
 #   python3 build/export_csv.py
 #   python3 build/build_hub.py
 #   python3 build/build_topics_viz.py       # after build_hub.py: needs Explorer-Letters/ to exist
+#   python3 build/build_topics_by_state_viz.py  # after build_hub.py: needs Explorer-Letters/ to exist
 #   python3 build/build_knowledge_graph.py  # after build_hub.py: needs Explorer-Letters/ to exist
 #   python3 build/fetch_congress_bills.py --members data/bills-119-members.json  # slow; rerun to resume
 #   python3 build/build_bills_viz.py        # after build_hub.py and fetch_congress_bills.py
