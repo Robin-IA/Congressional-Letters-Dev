@@ -13297,6 +13297,8 @@ T-chipping-in-act,matchWord,chipping in act,preferred,topics.py
 T-chp-support-act,matchWord,chp support act,preferred,topics.py
 T-chemical-and-biological-weapons-control-and-warfare-eliminat,matchWord,chemical and biological weapons control and warfare elimination act,preferred,topics.py
 T-chemical-and-biological-weapons-control-and-warfare-eliminat,matchWord,cbw act,preferred,topics.py
+T-college-transparency-act,matchWord,college transparency act,preferred,topics.py
+T-protect-college-sports-act,matchWord,protect college sports act,preferred,topics.py
 T-electronic-currency-and-secure-hardware-act,matchWord,electronic currency and secure hardware act,preferred,topics.py
 T-electronic-currency-and-secure-hardware-act,matchWord,ecash act,preferred,topics.py
 T-endangered-salmon-and-fisheries-protection-act,matchWord,endangered salmon and fisheries protection act,preferred,topics.py
@@ -13902,7 +13904,6 @@ O-centers-for-medicare-and-medicaid-services,officeHolderName,Acting Administrat
 O-small-business-administration,officeHolderName,Administrator Carranza,preferred,reviewed
 O-small-business-administration,officeHolderName,Administrator Guzman,preferred,reviewed
 O-federal-aviation-administration,officeHolderName,Administrator Huerta,preferred,reviewed
-O-federal-emergency-management-agency,officeHolderName,Administrator Criswell,preferred,reviewed
 O-federal-emergency-management-agency,officeHolderName,Administrator Fugate,preferred,reviewed
 O-department-of-justice,officeHolderName,Attorney General Garland,preferred,reviewed
 O-department-of-justice,officeHolderName,Attorney General Barr,preferred,reviewed
@@ -13982,7 +13983,6 @@ O-department-of-veterans-affairs,officeHolderName,Secretary Principi,preferred,r
 O-department-of-the-navy,officeHolderName,Secretary Mabus,preferred,reviewed
 O-united-states-postal-service,officeHolderName,Postmaster DeJoy,preferred,reviewed
 O-department-of-homeland-security,officeHolderName,Secretary Chertoff,preferred,reviewed
-O-united-states-postal-service,officeHolderName,Postmaster General Donahoe,preferred,reviewed
 O-white-house-counsel,officeHolderName,Mr. McGahn,preferred,reviewed
 O-department-of-labor,officeHolderName,Secretary Acosta,preferred,reviewed
 O-department-of-energy,officeHolderName,Secretary Perry,preferred,reviewed
@@ -14140,7 +14140,6 @@ M-U000031,recipientName,Chairman Upton and Chairman Goodlatte,preferred,reviewed
 M-G000289,recipientName,Chairman Upton and Chairman Goodlatte,preferred,reviewed
 O-department-of-the-treasury,recipientName,Secretary Lew and Commissioner Koskinen,preferred,reviewed
 O-internal-revenue-service,recipientName,Secretary Lew and Commissioner Koskinen,preferred,reviewed
-M-E000295,recipientName,Senator Ernst,preferred,reviewed
 O-environmental-protection-agency,recipientName,Acting Administrator Wheeler and Secretary Chao,preferred,reviewed
 O-department-of-transportation,recipientName,Acting Administrator Wheeler and Secretary Chao,preferred,reviewed
 O-department-of-justice,recipientName,Attorney General Sessions and Secretary Tillerson,preferred,reviewed
@@ -14421,7 +14420,6 @@ O-securities-and-exchange-commission,officeHolderName,ChairmanClayton,preferred,
 O-social-security-administration,officeHolderName,Acting Commissioner Berryhill,preferred,reviewed
 O-federal-bureau-of-investigation,officeHolderName,Directors Comey and Phalen,preferred,reviewed
 O-immigration-and-customs-enforcement,officeHolderName,Acting Director Homan,preferred,reviewed
-O-department-of-the-interior,officeHolderName,Assistant Secretary Newland,preferred,reviewed
 O-united-states-postal-service,altLabel,Citizens' Stamp Advisory Committee,preferred,reviewed
 O-united-states-capitol-police,altLabel,Capitol Police Board,preferred,reviewed
 O-congressional-leadership,altLabel,Speaker Pelosi and Leader Boehner,preferred,reviewed
@@ -14895,7 +14893,6 @@ O-the-president,recipientName,The President and The Vice President,preferred,rev
 O-the-vice-president,recipientName,The President and The Vice President,preferred,reviewed
 M-D000563,recipientName,Richard J. Durbin and Sheldon Whitehouse,preferred,reviewed
 M-W000802,recipientName,Richard J. Durbin and Sheldon Whitehouse,preferred,reviewed
-O-department-of-state,officeHolderName,Assistant Secretary Durakoglu,preferred,reviewed
 M-B000944,recipientName,Sherrod Brown and J.D. Vance,preferred,reviewed
 M-V000137,recipientName,Sherrod Brown and J.D. Vance,preferred,reviewed
 O-environmental-protection-agency,recipientName,Environmental Protection Agency and Department of the Interior,preferred,reviewed
@@ -24823,6 +24820,8 @@ M-F000463,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin an
 M-D000622,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
 M-D000563,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
 M-B001286,recipientName,Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,preferred,reviewed
+O-governor-of-mississippi,recipientName,Governor of Arkansas and Governor of Mississippi,preferred,reviewed
+O-national-oceanic-and-atmospheric-administration,recipientName,National Oceanic and Atmospheric Administration and Bureau of Ocean Energy Management,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-senate-committee-on-appropriations,altLabel,Senate Appropriations Committee,preferred,local
@@ -26662,7 +26661,7 @@ O-winston-strawn,broader,C-companies,preferred,local
 C-city-of-el-paso,broader,C-texas-local-government-and-agencies,preferred,local
 C-maricopa-county-attorney-s-office,broader,C-arizona-local-government-and-agencies,preferred,local
 O-american-institute-of-cpas,broader,C-associations-and-other-organizations,preferred,local
-C-adams-county-board-of-commissioners,broader,C-state-and-local-government,preferred,local
+C-adams-county-board-of-commissioners,broader,C-ohio-local-government-and-agencies,preferred,local
 O-office-for-civil-rights,broader,O-department-of-education,preferred,local
 O-citgo,broader,C-companies,preferred,local
 O-monsanto,broader,C-companies,preferred,local
@@ -27342,18 +27341,18 @@ C-national-biodiesel-board,broader,C-associations-and-other-organizations,prefer
 C-congressional-caucus-on-human-trafficking,broader,C-caucuses,preferred,local
 C-hhs-center-for-faith-based-and-community-initiatives,broader,O-department-of-health-and-human-services,preferred,local
 O-american-counseling-association,broader,C-associations-and-other-organizations,preferred,local
-C-american-music-therapy-association,broader,C-associations-and-other-organizations,preferred,local
+O-american-music-therapy-association,broader,C-associations-and-other-organizations,preferred,local
 O-american-occupational-therapy-association,broader,C-associations-and-other-organizations,preferred,local
 O-american-school-counselor-association,broader,C-associations-and-other-organizations,preferred,local
 O-the-arc-of-the-united-states,broader,C-associations-and-other-organizations,preferred,local
 O-bazelon-center-for-mental-health-law,broader,C-associations-and-other-organizations,preferred,local
-C-council-for-children-with-behavioral-disorders,broader,C-associations-and-other-organizations,preferred,local
-C-learning-disabilities-association-of-america,broader,C-associations-and-other-organizations,preferred,local
+O-council-for-children-with-behavioral-disorders,broader,C-associations-and-other-organizations,preferred,local
+O-learning-disabilities-association-of-america,broader,C-associations-and-other-organizations,preferred,local
 O-national-alliance-on-mental-illness,broader,C-associations-and-other-organizations,preferred,local
-C-national-association-for-children-s-behavioral-health,broader,C-associations-and-other-organizations,preferred,local
+O-national-association-for-children-s-behavioral-health,broader,C-associations-and-other-organizations,preferred,local
 O-national-association-of-state-directors-of-special-education,broader,C-associations-and-other-organizations,preferred,local
 O-national-down-syndrome-congress,broader,C-associations-and-other-organizations,preferred,local
-C-school-social-work-association-of-america,broader,C-associations-and-other-organizations,preferred,local
+O-school-social-work-association-of-america,broader,C-associations-and-other-organizations,preferred,local
 O-united-cerebral-palsy,broader,C-associations-and-other-organizations,preferred,local
 O-savannah-college-of-art-and-design,broader,C-colleges-and-universities,preferred,local
 C-rocky-mountain-college-of-art-and-design,broader,C-colleges-and-universities,preferred,local
@@ -28170,7 +28169,7 @@ O-university-of-south-florida-st-petersburg,broader,C-colleges-and-universities,
 O-covenant-house-alaska,broader,T-nonprofits,preferred,local
 C-okeechobee-county,broader,C-florida-local-government-and-agencies,preferred,local
 O-hampton-va-medical-center,broader,O-department-of-veterans-affairs,preferred,local
-C-city-of-portland,broader,C-state-and-local-government,preferred,local
+C-city-of-portland,broader,C-oregon-local-government-and-agencies,preferred,local
 C-u-s-army-medical-research-institute-of-infectious-diseases,broader,O-department-of-defense,preferred,local
 O-texas-a-m-engineering-experiment-station,broader,C-colleges-and-universities,preferred,local
 C-john-d-dingell-va-medical-center,broader,O-department-of-veterans-affairs,preferred,local
@@ -37480,6 +37479,55 @@ T-task-force-for-combating-antisemitism,broader,C-caucuses,preferred,local
 T-republican-women-s-policy-committee,broader,C-caucuses,preferred,local
 T-congressional-health-care-caucus,broader,C-caucuses,preferred,local
 T-victims-rights-caucus,broader,C-caucuses,preferred,local
+O-perplexity,broader,C-companies,preferred,local
+T-college-transparency-act,broader,T-higher-education,preferred,local
+T-protect-college-sports-act,broader,T-college-sports,preferred,local
+O-metropolitan-council-on-jewish-poverty,broader,T-nonprofits,preferred,local
+O-koch-industries,broader,C-companies,preferred,local
+O-republican-attorneys-general-association,broader,T-nonprofits,preferred,local
+O-rule-of-law-defense-fund,broader,T-nonprofits,preferred,local
+O-oklahoma-republican-party,broader,T-nonprofits,preferred,local
+O-skype,broader,C-companies,preferred,local
+C-texas-health-presbyterian-hospital,broader,T-hospitals,preferred,local
+C-american-samoa-government,broader,T-american-samoa,preferred,local
+O-bitdeer,broader,C-companies,preferred,local
+C-united-south-and-eastern-tribes-sovereignty-protection-fund,broader,T-native-americans,preferred,local
+C-works-progress-administration,broader,C-federal-agencies,preferred,local
+C-salem-county-board-of-chosen-freeholders,broader,C-new-jersey-local-government-and-agencies,preferred,local
+O-m2z-networks,broader,C-companies,preferred,local
+C-redstone-community-association,broader,C-colorado-local-government-and-agencies,preferred,local
+C-thompson-divide-coalition,broader,T-public-lands,preferred,local
+C-world-council-of-churches,broader,T-foreign-aid,preferred,local
+C-town-of-cross-plains,broader,C-wisconsin-local-government-and-agencies,preferred,local
+C-potomac-and-rappahannock-transportation-commission,broader,C-virginia-local-government-and-agencies,preferred,local
+C-lussier-community-education-center,broader,T-education,preferred,local
+C-clarke-county-sheriff-s-office,broader,C-clarke-county-board-of-supervisors,preferred,local
+C-northern-virginia-regional-gang-task-force,broader,C-northern-virginia-regional-commission,preferred,local
+C-keyspan-energy,broader,T-oil-and-gas,preferred,local
+C-independent-emissions-market-advisory-committee,broader,C-california-air-resources-board,preferred,local
+C-el-centro-de-la-raza,broader,C-city-of-seattle,preferred,local
+C-beacon-hill-council,broader,C-city-of-seattle,preferred,local
+C-brandeis-university,broader,T-higher-education,preferred,local
+C-santa-barbara-bowl-foundation,broader,C-city-of-santa-barbara,preferred,local
+C-city-of-upland,broader,C-california-local-government-and-agencies,preferred,local
+C-hazelden-betty-ford-foundation,broader,T-public-health,preferred,local
+C-united-nations-peacekeeping,broader,C-united-nations,preferred,local
+C-common-wealth-development-inc,broader,T-arts-and-culture,preferred,local
+O-cochise-college,broader,C-colleges-and-universities,preferred,local
+C-douglas-unified-school-district,broader,T-education,preferred,local
+O-ohio-state-building-and-construction-trades-council,broader,O-building-and-construction-trades-department-afl-cio,preferred,local
+C-new-jersey-statewide-human-trafficking-task-force,broader,C-new-jersey-state-government-agencies,preferred,local
+C-cape-may-county-board-of-chosen-freeholders,broader,C-new-jersey-local-government-and-agencies,preferred,local
+C-city-of-millville,broader,C-new-jersey-local-government-and-agencies,preferred,local
+O-university-of-wisconsin-baraboo-sauk-county,broader,O-university-of-wisconsin-system,preferred,local
+C-mansfield-family-practice,broader,T-health-care,preferred,local
+C-bureau-of-humanitarian-assistance,broader,T-foreign-aid,preferred,local
+O-new-mexico-state-university,broader,C-colleges-and-universities,preferred,local
+C-adams-county-washington,broader,C-washington-local-government-and-agencies,preferred,local
+C-city-of-portland-maine,broader,C-maine-local-government-and-agencies,preferred,local
+O-michael-best-strategies,broader,C-companies,preferred,local
+C-unpacu,broader,C-foreign-political-parties,preferred,local
+C-cicig,broader,C-international-organizations,preferred,local
 O-the-administration,broader,O-executive-office-of-the-president,preferred,local
 O-united-states-senate,broader,C-legislative-branch,preferred,local
 O-conference-committees,broader,C-committees,preferred,local
@@ -37583,6 +37631,7 @@ O-mine-safety-and-health-administration,broader,O-department-of-labor,preferred,
 O-federal-maritime-commission,broader,C-federal-agencies,preferred,local
 O-minerals-management-service,broader,O-department-of-the-interior,preferred,local
 O-committee-on-foreign-investment-in-the-united-states,broader,O-department-of-the-treasury,preferred,local
+O-tennessee-valley-authority,broader,C-government-corporations,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
@@ -39578,12 +39627,11 @@ O-federal-highway-administration,broader,C-unfiled-organizations,candidate,rule:
 U-mitch-mcconnell-and-harry-reid,broader,C-unfiled-recipients,candidate,rule: unreviewed
 O-health-resources-and-services-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
 U-embassy-of-the-people-s-republic-of-china,broader,C-unfiled-recipients,candidate,rule: unreviewed
-O-tennessee-valley-authority,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-treasury-inspector-general-for-tax-administration,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-world-health-organization,broader,C-unfiled-organizations,candidate,rule: unreviewed
-O-bureau-of-ocean-energy-management,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-national-economic-council,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-national-security-agency,broader,C-unfiled-organizations,candidate,rule: unreviewed
+O-bureau-of-ocean-energy-management,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-united-states-secret-service,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-european-union,broader,C-unfiled-organizations,candidate,rule: unreviewed
 O-financial-crimes-enforcement-network,broader,C-unfiled-organizations,candidate,rule: unreviewed
