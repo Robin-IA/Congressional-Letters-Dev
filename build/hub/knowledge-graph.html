@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knowledge graph (prototype) · Letters from Congress</title>
+<meta name="description" content="Prototype for issue #43: which members' letters are filed under which topics, as a graph -- not a claim about anyone's position.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2030%2030'%3E%3Crect%20width='30'%20height='30'%20rx='5'%20fill='%232c2c2c'/%3E%3Cg%20fill='%23fff'%3E%3Crect%20x='4'%20y='24.5'%20width='22'%20height='2.2'/%3E%3Crect%20x='4'%20y='7.2'%20width='22'%20height='2.2'/%3E%3Cpath%20d='M15%203.2%205%207.2h20z'/%3E%3Crect%20x='6.6'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='11.5'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='16.1'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3Crect%20x='21'%20y='10.6'%20width='2.4'%20height='12.8'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root {
+  --red: #7f1d2b; --red-deep: #5e1520; --red-tint: #f6e9ea;
+  --blue: #2c5aa0; --blue-deep: #1f4682; --blue-tint: #e7eef8;
+  --gold: #c9a227;
+  --page: #faf7f2; --panel: #fff; --ink: #2a2526; --muted: #6b6264; --faint: #6f676a;
+  --hair: #e6dfd8;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  /* Two node kinds only -- member and topic -- so color plus shape (circle
+     vs diamond) carries identity; no CVD validator run needed for a
+     two-way categorical split, but the pair is still a high-contrast
+     brand blue/red, consistent with topics.html's palette. */
+  --node-member: #2c5aa0; --node-member-dim: #9db3d6;
+  --node-topic: #b23a1f; --node-topic-dim: #dba79a;
+  --edge: #c7beb5;
+  --chart-surface: #fcfcfb; --gridline: #e6dfd8;
+}
+html { font-size: 10px; -webkit-text-size-adjust: 100%; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.5rem/1.55 var(--font); }
+a { color: var(--blue); text-decoration: none; }
+a:hover { color: var(--blue-deep); text-decoration: underline; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+input { font: inherit; color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: inherit; font-size: inherit; }
+ul { list-style: none; margin: 0; padding: 0; }
+p { margin: 0; }
+table { border-collapse: collapse; width: 100%; }
+[hidden] { display: none !important; }
+
+.wrap { max-width: 120rem; margin: 0 auto; padding: 0 2.4rem; }
+.masthead { background: var(--red); color: #fff; }
+.masthead .wrap { padding-top: 1.6rem; padding-bottom: 1.6rem; display: flex; align-items: baseline; gap: 1.6rem; flex-wrap: wrap; }
+.masthead a { color: #fff; }
+.masthead .home { font: 1.8rem/1 var(--serif); font-weight: 700; }
+.masthead nav { font-size: 1.4rem; opacity: .9; }
+.masthead nav a { text-decoration: underline; text-underline-offset: 2px; }
+
+main { padding: 3.2rem 0 6.4rem; }
+h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-deep); margin-bottom: .6rem; }
+.lede { max-width: 72ch; color: var(--muted); margin-bottom: 1.2rem; }
+.caveat { max-width: 72ch; background: var(--red-tint); border: 1px solid var(--hair); border-left: 4px solid var(--red); border-radius: 4px; padding: 1.2rem 1.6rem; font-size: 1.35rem; color: var(--ink); margin-bottom: 3.2rem; }
+.caveat strong { color: var(--red-deep); }
+
+.card { background: var(--panel); border: 1px solid var(--hair); border-radius: 6px; padding: 2.4rem; margin-bottom: 2.4rem; }
+.card h2 { font: 1.9rem/1.3 var(--serif); font-weight: 700; margin-bottom: 1.6rem; }
+
+.controls { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.search-wrap { position: relative; flex: 1 1 32rem; max-width: 42rem; }
+#search { width: 100%; padding: .9rem 1.2rem; border: 1px solid var(--hair); border-radius: 4px; background: var(--chart-surface); }
+#search-results { position: absolute; top: 100%; left: 0; right: 0; background: var(--panel); border: 1px solid var(--hair); border-top: none; border-radius: 0 0 4px 4px; max-height: 26rem; overflow: auto; z-index: 5; }
+#search-results button { display: flex; justify-content: space-between; gap: 1rem; width: 100%; text-align: left; padding: .8rem 1.2rem; border: 0; background: none; font-size: 1.4rem; }
+#search-results button:hover, #search-results button:focus-visible { background: var(--blue-tint); }
+#search-results .kind { color: var(--muted); font-size: 1.2rem; }
+.view-toggle, .reset-btn { font-size: 1.3rem; color: var(--blue); background: none; border: 1px solid var(--hair); border-radius: 4px; padding: .7rem 1.2rem; }
+.view-toggle[aria-pressed="true"] { background: var(--blue-tint); border-color: var(--blue); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 1.2rem 2rem; font-size: 1.3rem; color: var(--muted); margin-bottom: 1.6rem; }
+.legend .key { display: inline-flex; align-items: center; gap: .6rem; }
+.legend .swatch { width: 1.3rem; height: 1.3rem; flex: none; }
+.legend .swatch.member { border-radius: 50%; background: var(--node-member); }
+.legend .swatch.topic { background: var(--node-topic); transform: rotate(45deg); }
+
+.graph-scroll { overflow: hidden; border: 1px solid var(--hair); border-radius: 4px; background: var(--chart-surface); }
+#graph { display: block; width: 100%; height: auto; cursor: grab; }
+#graph:active { cursor: grabbing; }
+.node-topic { fill: var(--node-topic); }
+.node-member { fill: var(--node-member); }
+.node-dim.node-topic { fill: var(--node-topic-dim); }
+.node-dim.node-member { fill: var(--node-member-dim); }
+.node-label { font-size: 1.1rem; fill: var(--ink); pointer-events: none; }
+.node-label.dim { fill: var(--faint); }
+.edge { stroke: var(--edge); fill: none; }
+.edge.hi { stroke: var(--ink); stroke-opacity: .55; }
+.node-ring:hover, .node-ring:focus-visible { outline: none; }
+
+#tooltip { position: fixed; pointer-events: none; background: var(--ink); color: #fff; padding: .8rem 1rem; border-radius: 4px; font-size: 1.3rem; line-height: 1.4; max-width: 30rem; z-index: 20; }
+#tooltip .ttl { font-weight: 700; }
+#tooltip .sub { color: #d9d4d2; font-size: 1.2rem; }
+
+.table-wrap table { font-size: 1.3rem; }
+.table-wrap th, .table-wrap td { padding: .7rem 1rem; border-bottom: 1px solid var(--hair); text-align: left; }
+.table-wrap td.n, .table-wrap th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.table-wrap caption { text-align: left; font-size: 1.3rem; color: var(--muted); margin-bottom: .8rem; }
+
+.graph-empty { color: var(--faint); font-size: 1.4rem; padding: 2.4rem; text-align: center; }
+footer.site { border-top: 1px solid var(--hair); padding: 2.4rem 0; font-size: 1.2rem; color: var(--faint); }
+.proto-flag { display: inline-block; background: var(--gold); color: var(--ink); font-size: 1.1rem; font-weight: 700; padding: .2rem .7rem; border-radius: 3px; vertical-align: middle; margin-left: .8rem; }
+</style>
+</head>
+<body>
+<div class="masthead">
+  <div class="wrap">
+    <a class="home" href="./">Letters from Congress</a>
+    <nav><a href="./">All Congresses</a> &middot; Knowledge graph</nav>
+  </div>
+</div>
+<main class="wrap">
+  <h1 class="title">Knowledge graph<span class="proto-flag">Prototype</span></h1>
+  <p class="lede">Which members' letters are filed under which topics (<a href="topics.html">Topics over time</a>'s
+    same <code>vocabulary/terms.csv</code> topic labels) &mdash; a map of connections, not a verdict.</p>
+  <p class="caveat"><strong>This is not a member's position on an issue.</strong> An edge here means a letter
+    the member wrote or cosigned was filed under that topic label &mdash; nothing about whether they supported,
+    opposed, or merely raised it. Every edge traces back to real letters; read them before drawing a conclusion
+    from the shape of the graph. (Tracks <a href="https://github.com/Robin-IA/Congressional-Letters-Dev/issues/43">issue #43</a>.)</p>
+
+  <section class="card" aria-labelledby="graph-h">
+    <h2 id="graph-h">Members and topics</h2>
+    <div class="controls">
+      <div class="search-wrap">
+        <label for="search" class="sr-only" style="position:absolute;left:-9999px;">Search a member or topic</label>
+        <input type="text" id="search" placeholder="Search a member or a topic (e.g. “Pelosi”, “Opioids”)" autocomplete="off">
+        <div id="search-results" role="listbox" hidden></div>
+      </div>
+      <button type="button" class="reset-btn" id="reset-btn">Show overview</button>
+      <button type="button" class="view-toggle" id="toggle-table" aria-pressed="false">View as table</button>
+    </div>
+    <p class="legend" role="list">
+      <span class="key"><span class="swatch member"></span> Member (circle)</span>
+      <span class="key"><span class="swatch topic"></span> Topic (diamond)</span>
+      <span style="color:var(--faint)">Size = how many of their letters carry that filing. Overview shows the
+        busiest topics and their most-connected members; search focuses on one node's own letters.</span>
+    </p>
+    <div class="graph-scroll">
+      <svg id="graph" viewBox="0 0 960 640" role="img" aria-label="Loading the knowledge graph…"></svg>
+      <p id="graph-status" class="graph-empty" hidden>Loading&hellip;</p>
+    </div>
+    <div class="table-wrap" id="table-view" hidden></div>
+  </section>
+
+  <footer class="site">
+    Data from this project's own controlled vocabulary and the built explorers, the same source
+    <a href="topics.html">Topics over time</a> reads. A received-copy posting (a letter addressed to a member,
+    also shown on their own page) is not double-counted. Members with fewer than two topic-filed letters, and
+    edges below one shared letter, are left out to keep the graph legible.
+  </footer>
+</main>
+
+<div id="tooltip" role="status" hidden></div>
+
+<script>
+(function () {
+  "use strict";
+  var svg = document.getElementById("graph");
+  var statusEl = document.getElementById("graph-status");
+  var tooltip = document.getElementById("tooltip");
+  var searchInput = document.getElementById("search");
+  var searchResults = document.getElementById("search-results");
+  var resetBtn = document.getElementById("reset-btn");
+  var toggleBtn = document.getElementById("toggle-table");
+  var tableWrap = document.getElementById("table-view");
+  var W = 960, H = 640;
+
+  var DATA = null;          // {members, topics, edges}
+  var memberList = [];      // [[id, rec]]
+  var topicList = [];       // [[label, count]]
+  var edgesByMember = {};   // id -> [[topic, weight]]
+  var edgesByTopic = {};    // label -> [[id, weight]]
+
+  var OVERVIEW_TOPICS = 18;
+  var OVERVIEW_MEMBERS_PER_TOPIC = 6;
+  var FOCUS_MAX_NEIGHBORS = 40;
+
+  function setStatus(msg) {
+    if (msg) { statusEl.hidden = false; statusEl.textContent = msg; svg.setAttribute("aria-label", msg); }
+    else { statusEl.hidden = true; }
+  }
+
+  fetch("knowledge-graph.json").then(function (r) {
+    if (!r.ok) throw new Error("http " + r.status);
+    return r.json();
+  }).then(function (data) {
+    DATA = data;
+    memberList = Object.keys(data.members).map(function (id) { return [id, data.members[id]]; });
+    topicList = Object.keys(data.topics).map(function (t) { return [t, data.topics[t]]; });
+    data.edges.forEach(function (e) {
+      var id = e[0], topic = e[1], w = e[2];
+      (edgesByMember[id] = edgesByMember[id] || []).push([topic, w]);
+      (edgesByTopic[topic] = edgesByTopic[topic] || []).push([id, w]);
+    });
+    renderOverview();
+  }).catch(function (err) {
+    setStatus("Could not load the graph data (" + err.message + ").");
+  });
+
+  function topicRec(label) { return { kind: "topic", id: label, label: label, letters: DATA.topics[label] || 0 }; }
+  function memberRec(id) {
+    var m = DATA.members[id];
+    return { kind: "member", id: id, label: m.name, letters: m.letters, party: m.party, chamber: m.chamber, state: m.state };
+  }
+
+  function buildOverviewGraph() {
+    var topics = topicList.slice().sort(function (a, b) { return b[1] - a[1]; }).slice(0, OVERVIEW_TOPICS);
+    var nodes = {}, links = [];
+    topics.forEach(function (t) {
+      var label = t[0];
+      nodes[label] = topicRec(label);
+      var members = (edgesByTopic[label] || []).slice().sort(function (a, b) { return b[1] - a[1]; }).slice(0, OVERVIEW_MEMBERS_PER_TOPIC);
+      members.forEach(function (pair) {
+        var id = pair[0];
+        nodes[id] = nodes[id] || memberRec(id);
+        links.push({ source: id, target: label, w: pair[1] });
+      });
+    });
+    return { nodes: Object.keys(nodes).map(function (k) { return nodes[k]; }), links: links };
+  }
+
+  function buildFocusGraph(kind, key) {
+    var nodes = {}, links = [];
+    var center = kind === "topic" ? topicRec(key) : memberRec(key);
+    nodes[center.id] = center;
+    var neigh = (kind === "topic" ? edgesByTopic[key] : edgesByMember[key]) || [];
+    neigh = neigh.slice().sort(function (a, b) { return b[1] - a[1]; }).slice(0, FOCUS_MAX_NEIGHBORS);
+    neigh.forEach(function (pair) {
+      var otherKey = pair[0], w = pair[1];
+      var rec = kind === "topic" ? memberRec(otherKey) : topicRec(otherKey);
+      nodes[rec.id] = rec;
+      links.push({ source: kind === "topic" ? otherKey : key, target: kind === "topic" ? key : otherKey, w: w });
+    });
+    return { nodes: Object.keys(nodes).map(function (k) { return nodes[k]; }), links: links, center: center.id };
+  }
+
+  // A small force-directed layout: springs along edges, repulsion between
+  // all node pairs, a weak pull to center. Run a fixed number of steps and
+  // freeze -- this graph is read, not played with, so no need to keep
+  // simulating after it settles.
+  function layout(graph) {
+    var nodes = graph.nodes, links = graph.links;
+    var idx = {};
+    nodes.forEach(function (n, i) {
+      idx[n.id] = i;
+      var a = (i / nodes.length) * Math.PI * 2;
+      n.x = W / 2 + Math.cos(a) * 200 + (Math.random() - 0.5) * 20;
+      n.y = H / 2 + Math.sin(a) * 200 + (Math.random() - 0.5) * 20;
+      n.vx = 0; n.vy = 0;
+    });
+    var L = links.map(function (l) { return { s: idx[l.source], t: idx[l.target], w: l.w }; }).filter(function (l) {
+      return l.s !== undefined && l.t !== undefined;
+    });
+    var n = nodes.length;
+    var steps = n > 80 ? 180 : 260;
+    for (var step = 0; step < steps; step++) {
+      // repulsion
+      for (var i = 0; i < n; i++) {
+        for (var j = i + 1; j < n; j++) {
+          var dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
+          var d2 = dx * dx + dy * dy || 0.01;
+          var d = Math.sqrt(d2);
+          var force = Math.min(600 / d2, 4);
+          var fx = (dx / d) * force, fy = (dy / d) * force;
+          nodes[i].vx += fx; nodes[i].vy += fy;
+          nodes[j].vx -= fx; nodes[j].vy -= fy;
+        }
+      }
+      // springs
+      L.forEach(function (l) {
+        var a = nodes[l.s], b = nodes[l.t];
+        var dx = b.x - a.x, dy = b.y - a.y;
+        var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
+        var target = 70;
+        var k = 0.02;
+        var force = (d - target) * k;
+        var fx = (dx / d) * force, fy = (dy / d) * force;
+        a.vx += fx; a.vy += fy;
+        b.vx -= fx; b.vy -= fy;
+      });
+      // centering + integrate
+      for (var k2 = 0; k2 < n; k2++) {
+        var node = nodes[k2];
+        node.vx += (W / 2 - node.x) * 0.002;
+        node.vy += (H / 2 - node.y) * 0.002;
+        node.vx *= 0.85; node.vy *= 0.85;
+        node.x += node.vx; node.y += node.vy;
+        node.x = Math.max(24, Math.min(W - 24, node.x));
+        node.y = Math.max(24, Math.min(H - 24, node.y));
+      }
+    }
+    return { nodes: nodes, links: L.map(function (l) { return { source: nodes[l.s], target: nodes[l.t], w: l.w }; }) };
+  }
+
+  function sizeFor(node) {
+    var letters = node.letters || 1;
+    return Math.max(4, Math.min(22, 4 + Math.sqrt(letters) * 2.2));
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function render(graph, centerId) {
+    var placed = layout(graph);
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    setStatus("");
+
+    var edgeGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    placed.links.forEach(function (l) {
+      var line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      line.setAttribute("x1", l.source.x); line.setAttribute("y1", l.source.y);
+      line.setAttribute("x2", l.target.x); line.setAttribute("y2", l.target.y);
+      line.setAttribute("class", "edge");
+      line.setAttribute("stroke-width", Math.max(0.6, Math.min(4, Math.sqrt(l.w))));
+      edgeGroup.appendChild(line);
+    });
+    svg.appendChild(edgeGroup);
+
+    var nodeGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    placed.nodes.forEach(function (node) {
+      var g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("tabindex", "0");
+      g.setAttribute("role", "button");
+      var r = sizeFor(node);
+      var isCenter = node.id === centerId;
+      var shape;
+      if (node.kind === "member") {
+        shape = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        shape.setAttribute("cx", node.x); shape.setAttribute("cy", node.y); shape.setAttribute("r", r);
+      } else {
+        shape = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+        shape.setAttribute("x", node.x - r * 0.78); shape.setAttribute("y", node.y - r * 0.78);
+        shape.setAttribute("width", r * 1.56); shape.setAttribute("height", r * 1.56);
+        shape.setAttribute("transform", "rotate(45 " + node.x + " " + node.y + ")");
+      }
+      shape.setAttribute("class", "node-" + node.kind);
+      if (isCenter) { shape.setAttribute("stroke", "#2a2526"); shape.setAttribute("stroke-width", "2.5"); }
+      g.appendChild(shape);
+
+      if (r > 7 || isCenter) {
+        var label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        label.setAttribute("x", node.x); label.setAttribute("y", node.y - r - 4);
+        label.setAttribute("text-anchor", "middle");
+        label.setAttribute("class", "node-label");
+        label.textContent = node.label.length > 24 ? node.label.slice(0, 23) + "…" : node.label;
+        g.appendChild(label);
+      }
+
+      var sub = node.kind === "member"
+        ? [node.chamber === "sen" ? "Senate" : "House", node.party, node.state].filter(Boolean).join(" · ")
+        : "Topic";
+      var show = function () {
+        tooltip.innerHTML = '<div class="ttl">' + escapeHtml(node.label) + '</div><div class="sub">' +
+          escapeHtml(sub) + " &middot; " + node.letters + " letter" + (node.letters === 1 ? "" : "s") + "</div>";
+        tooltip.hidden = false;
+      };
+      var move = function (evt) {
+        tooltip.style.left = (evt.clientX + 14) + "px";
+        tooltip.style.top = (evt.clientY + 14) + "px";
+      };
+      var hide = function () { tooltip.hidden = true; };
+      g.addEventListener("mouseenter", show);
+      g.addEventListener("mousemove", move);
+      g.addEventListener("mouseleave", hide);
+      g.addEventListener("focus", function (evt) { show(); move({ clientX: node.x, clientY: node.y }); });
+      g.addEventListener("blur", hide);
+      g.addEventListener("click", function () { focusOn(node.kind, node.id); });
+      g.addEventListener("keydown", function (evt) {
+        if (evt.key === "Enter" || evt.key === " ") { evt.preventDefault(); focusOn(node.kind, node.id); }
+      });
+      nodeGroup.appendChild(g);
+    });
+    svg.appendChild(nodeGroup);
+    return placed;
+  }
+
+  function renderOverview() {
+    searchInput.value = "";
+    renderTable(render(buildOverviewGraph(), null));
+  }
+
+  function focusOn(kind, key) {
+    var graph = buildFocusGraph(kind, key);
+    renderTable(render(graph, graph.center));
+    searchInput.value = (kind === "topic" ? key : DATA.members[key].name);
+  }
+
+  function renderTable(graph) {
+    var rows = graph.links.slice().sort(function (a, b) { return b.w - a.w; });
+    var html = '<table><caption>Every edge drawn above, as a list.</caption><thead><tr>' +
+      '<th>Member</th><th>Topic</th><th class="n">Letters</th></tr></thead><tbody>';
+    rows.forEach(function (l) {
+      var member = l.source.kind === "member" ? l.source : l.target;
+      var topic = l.source.kind === "topic" ? l.source : l.target;
+      html += "<tr><td>" + escapeHtml(member.label) + "</td><td>" + escapeHtml(topic.label) +
+        '</td><td class="n">' + l.w + "</td></tr>";
+    });
+    html += "</tbody></table>";
+    tableWrap.innerHTML = html;
+  }
+
+  resetBtn.addEventListener("click", renderOverview);
+
+  toggleBtn.addEventListener("click", function () {
+    var on = toggleBtn.getAttribute("aria-pressed") !== "true";
+    toggleBtn.setAttribute("aria-pressed", String(on));
+    tableWrap.hidden = !on;
+    svg.closest(".graph-scroll").hidden = on;
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener("input", function () {
+    clearTimeout(searchTimer);
+    var q = searchInput.value.trim().toLowerCase();
+    if (!q) { searchResults.hidden = true; return; }
+    searchTimer = setTimeout(function () {
+      var hits = [];
+      topicList.forEach(function (t) {
+        if (t[0].toLowerCase().indexOf(q) !== -1) hits.push({ kind: "topic", key: t[0], label: t[0], n: t[1] });
+      });
+      memberList.forEach(function (pair) {
+        if (pair[1].name.toLowerCase().indexOf(q) !== -1) hits.push({ kind: "member", key: pair[0], label: pair[1].name, n: pair[1].letters });
+      });
+      hits.sort(function (a, b) { return b.n - a.n; });
+      hits = hits.slice(0, 20);
+      if (!hits.length) { searchResults.hidden = true; return; }
+      searchResults.innerHTML = "";
+      hits.forEach(function (h) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.innerHTML = '<span>' + escapeHtml(h.label) + '</span><span class="kind">' +
+          (h.kind === "topic" ? "topic" : "member") + " · " + h.n + "</span>";
+        btn.addEventListener("click", function () {
+          searchResults.hidden = true;
+          focusOn(h.kind, h.key);
+        });
+        searchResults.appendChild(btn);
+      });
+      searchResults.hidden = false;
+    }, 120);
+  });
+  document.addEventListener("click", function (evt) {
+    if (!searchResults.contains(evt.target) && evt.target !== searchInput) searchResults.hidden = true;
+  });
+})();
+</script>
+</body>
+</html>
