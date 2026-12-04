@@ -204,6 +204,21 @@ function partyClass(party) {
   return 'b-ind';
 }
 
+// #1615: a member's Wikidata item, when the corpus has one. Omitted
+// entirely when it doesn't (data/vocabulary's own default) -- no
+// placeholder is shown for a member without a confident match.
+function wikidataUrl(m) {
+  return m.wikidata ? `https://www.wikidata.org/wiki/${m.wikidata}` : null;
+}
+
+function wikidataLine(m) {
+  return m.wikidata
+    ? el('p', { class: 'wikidata' },
+      'Wikidata: ',
+      el('a', { href: wikidataUrl(m), target: '_blank', rel: 'noopener' }, m.wikidata))
+    : null;
+}
+
 function memberBadges(m) {
   return [
     el('span', { class: `badge ${m.chamber === 'sen' ? 'b-sen' : 'b-hou'}` },
@@ -666,6 +681,7 @@ async function viewMember(id) {
       el('div', { class: 'panel' },
         el('div', { class: 'dhead' }, el('h2', {}, m.name),
           el('span', { class: 'meta' }, memberBadges(m))),
+        wikidataLine(m),
         noteBox),
       el('div', { class: 'empty' },
         el('p', {}, 'No letters were found on this member’s website from this Congress.'),
@@ -699,6 +715,7 @@ async function viewMember(id) {
           title: m.wayback && m.wayback.last
             ? 'The website as the Wayback Machine archived it during this Congress' : null,
         }, siteName(m))),
+      wikidataLine(m),
       noteBox,
       el('div', { class: 'stats' },
         el('div', {},
