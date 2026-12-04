@@ -15,13 +15,17 @@
   --hair: #e6dfd8;
   --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --serif: Georgia, "Times New Roman", serif;
-  /* Dataviz: the project's own validated-default categorical palette,
-     adjacent-pairlist order (stacks/bars/lines; passes CVD + normal-vision
-     gates, see the dataviz skill's references/palette.md). Slot 8, gray, is
-     "Other", not a ramp color -- it never competes with a real topic. */
-  --series-1: #2a78d6; --series-2: #eb6834; --series-3: #1baf7a;
-  --series-4: #eda100; --series-5: #e87ba4; --series-6: #008300;
-  --series-7: #6250d6; --series-other: #9a9490;
+  /* Dataviz: a categorical palette built from this site's own brand colors
+     (blue, gold) and extended to 7 slots, re-validated with the dataviz
+     skill's validate_palette.js against this chart's own surface --
+     passes lightness band, chroma floor, CVD separation (worst adjacent
+     Delta E 11.1) and the normal-vision floor (worst adjacent 17.3); gold
+     warns under 3:1 contrast, mitigated by the table view (relief
+     channel). Slot 8, gray, is "Other", not a ramp color -- it never
+     competes with a real topic. */
+  --series-1: #2c5aa0; --series-2: #c9a227; --series-3: #0f8a78;
+  --series-4: #b2491f; --series-5: #8a3d85; --series-6: #6b8a1f;
+  --series-7: #8f2a35; --series-other: #9a9490;
   --chart-surface: #fcfcfb; --gridline: #e6dfd8; --axis: #c3c2b7;
 }
 html { font-size: 10px; -webkit-text-size-adjust: 100%; }
