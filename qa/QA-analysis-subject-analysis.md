@@ -23,6 +23,33 @@ organization, company, nonprofit, agency or office, listed with the others.
 A member, committee or caucus as recipient is "As recipient" and is not
 counted (a committee the letter names is still a name). Authors do not count.
 
+## A class-noun recipient is not a subject (#164)
+
+`recipient_canonical` sometimes falls back to a group noun when an address
+block names several people it can't resolve to individuals or one
+organization -- "Congressional leadership", "Oil Executives", "Banks",
+"Insurers", "Governors", "Retailers", "Airlines", "Social Media Ceos", "Ai
+Companies". That noun is a legitimate recipient, but it is **not itself a
+subject**, and a letter filed with only that noun and no topic is invisible
+to anyone scanning the explorer -- 145 such letters (#164) sat unread until a
+reader noticed rows that all said the same recipient and nothing else. Read
+any letter whose only subject-shaped text is its own class-noun recipient; it
+still needs real topics and names like every other letter, under the 4/2
+minimum above.
+
+## A law's name and its general topic both survive tagging
+
+When a letter names a specific act that also matches a broader topic by
+keyword (the Foreign Intelligence Surveillance Act names both "Surveillance"
+and itself; the Higher Education Act names both "Higher education" and
+itself), **both the specific law and the general topic are kept** in
+`topics.tag()`'s output, not one in place of the other (#164, confirmed by
+`topics.tag()` returning `['Surveillance', 'Foreign Intelligence Surveillance
+Act']` and `['Higher Education Act', 'Higher education']`). When adding a new
+law term whose name overlaps an existing topic's match words, check that the
+tagger keeps both rather than one crowding out the other under the subject
+cap.
+
 ## A member's name beside a letter is one of three things (2 December 2026)
 
 A member can sit next to a letter for three different reasons, not one
