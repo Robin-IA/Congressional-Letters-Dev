@@ -95,6 +95,9 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
                     "gasoline", "gas price", "refinery", "fracking", "offshore drilling"),
     "Energy": ("energy", "electricity", "grid", "pipeline", "oil", "gas",
                "renewable", "solar", "wind power"),
+    # Added for #1667 (a LIHEAP/propane-shortage letter): propane is a
+    # distinct heating fuel from "oil and gas" above, which means petroleum.
+    "Propane": ("propane", "propane shortage", "propane supply"),
     "Nuclear": ("nuclear", "radioactive", "uranium"),
     "Public lands": ("public land", "national park", "wilderness", "blm land",
                      "monument"),
@@ -117,6 +120,10 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Social Security": ("social security", "ssi", "ssdi"),
     "Investing": ("investing", "investor", "mutual fund", "brokerage",
                   "retirement savings", "retirement account", "index fund"),
+    # Added for #1667 (a tax-cut-funded buybacks/layoffs letter): distinct
+    # from "Investing" above, which is about individual savers, not
+    # corporate share repurchases.
+    "Stock buybacks": ("stock buyback", "share buyback", "share repurchase"),
     "Credit reporting": ("credit report", "credit reporting", "credit score",
                          "credit bureau", "consumer reporting agency"),
     "Crypto": ("crypto", "cryptocurrency", "bitcoin", "stablecoin", "ftx"),
@@ -191,6 +198,11 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Postal Service": ("postal", "usps delay", "mail delivery"),
     "Agriculture": ("agriculture", "farm", "farmer", "crop", "livestock",
                     "snap benefit", "farm bill"),
+    # Added for #1667 (a Farm Bill dairy-relief letter): dairy's own price
+    # supports (the Margin Protection Program) are a distinct subtopic from
+    # "Agriculture" generally, the same way "Oil and gas" sits under "Energy".
+    "Dairy": ("dairy", "dairy farmer", "dairy farming", "dairy industry",
+              "margin protection program", "dairy market"),
     "Education": ("education", "school", "teacher", "student", "university",
                   "title ix"),
     "Childcare": ("childcare", "child care", "head start"),
