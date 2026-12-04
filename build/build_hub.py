@@ -125,6 +125,13 @@ def main() -> int:
                               label="build/hub/index.html", last_harvest=last_harvest)
     (out / "index.html").write_text(html, encoding="utf-8")
     shutil.copy2(src / "hub.js", out / "hub.js")
+    # The Patterns page: pure static HTML, no data of its own to compute, so
+    # it's copied here rather than needing its own build step -- it's
+    # refreshed on every build_hub.py run, unlike topics.html and
+    # knowledge-graph.html, which need their own scripts run first because
+    # they each carry a data file the explorers alone don't have.
+    if (src / "patterns.html").exists():
+        shutil.copy2(src / "patterns.html", out / "patterns.html")
     # The vocabulary's tree, for the "By topic" view (build_vocabulary.py).
     tree = ROOT / "vocabulary" / "tree.json"
     if tree.exists():

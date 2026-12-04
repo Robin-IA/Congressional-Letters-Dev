@@ -4,7 +4,8 @@
 #   python3 build/build_congress.py 105-119 --copy-thumbs
 #   python3 build/export_csv.py
 #   python3 build/build_hub.py
-#   python3 build/build_topics_viz.py   # after build_hub.py: needs Explorer-Letters/ to exist
+#   python3 build/build_topics_viz.py      # after build_hub.py: needs Explorer-Letters/ to exist
+#   python3 build/build_knowledge_graph.py # after build_hub.py: needs Explorer-Letters/ to exist
 #   build/publish_explorers.sh
 #
 # Creates a repository only if it does not exist (creating one is Robin's call:
