@@ -198,9 +198,10 @@ class Attribute(unittest.TestCase):
         self.assertEqual(who("https://rsc.woodall.house.gov/x.pdf", "2013-06-05"),
                          ("S001176", "rsc_chair"))  # Scalise's date, on Woodall's host
         # Outside every confirmed range -- here, before Hensarling's earliest
-        # confirmed capture -- it falls back to the ordinary, unpublished
+        # confirmed start (2007-06-14, a dated RSC press release naming him
+        # chairman outright) -- it falls back to the ordinary, unpublished
         # caucus case (held for an individual read, not attributed to anyone).
-        self.assertEqual(who("https://rsc.jordan.house.gov/x.pdf", "2007-06-14"),
+        self.assertEqual(who("https://rsc.jordan.house.gov/x.pdf", "2007-03-01"),
                          ("J000289", "caucus"))
 
     def test_a_letter_left_on_an_old_path_after_a_move_is_theirs(self):
@@ -234,7 +235,7 @@ class CaucusNames(unittest.TestCase):
     def test_rsc_chair_on(self):
         self.assertEqual(ah.rsc_chair_on("2012-02-03"), "J000289")  # Jordan
         self.assertEqual(ah.rsc_chair_on("2013-06-05"), "S001176")  # Scalise
-        self.assertEqual(ah.rsc_chair_on("2009-06-01"), "")  # Hensarling-Price gap
+        self.assertEqual(ah.rsc_chair_on("2013-01-20"), "")  # Jordan-to-Scalise handover
         self.assertEqual(ah.rsc_chair_on(""), "")
 
 
