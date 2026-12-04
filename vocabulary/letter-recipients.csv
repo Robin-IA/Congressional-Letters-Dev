@@ -71471,10 +71471,10 @@ TM3ZYCZVPIBNTPNDVAX4LK72E3BCVIPP,King of Spain,"address block and salutation (Sp
 4QQBFGTEH4ODV6FJXYLIK7DTW66VLW6D,President of Guatemala,"address block and salutation: ""President Jimmy Morales, Republic of Guatemala... Dear Mr. President""",
 QKP4WTZZ2PAK3ARSN33SEQOZ6VU22ON5,Department of Housing and Urban Development Office of Inspector General,"file name (2020.02.07 Letter to HUD IG re inquiry for delayed Puerto Rico funds) confirmed by the body text, which discusses HUD's CDBG-DR disbursement delays to Puerto Rico in detail; the opening page (letterhead/salutation) was not recovered by the salvage OCR, which begins mid-document",
 3RYLFADMGXC7OMEDCXU7BSBN4BWL62OR,Upstart,"file name (2020-02-13 Senate letter to lenders) confirmed by the body text, which is addressed to ""your company"" throughout and discusses Upstart Network Inc.'s underwriting practices in detail",
-3A4GPLGQHZ4IPJVPP6MC5KOPMID3SDS5,"The President","salutation: Dear President Biden and Secretary Blinken (full text is quoted in the press release body, not a PDF); #401",
+3A4GPLGQHZ4IPJVPP6MC5KOPMID3SDS5,The President,"salutation: Dear President Biden and Secretary Blinken (full text is quoted in the press release body, not a PDF); #401",
 DIMDFDMSHEAUOZKMRFZOIRADUKDW6ZRY,Department of Health and Human Services,"address block and salutation: Secretary Azar (HHS) and Administrator Verma (CMS); joint, first-named HHS"
 D2NVUHIB5UNZU3VPEY4F6X4PUMOUDVR5,Department of Energy,"address block: Under Secretary Menezes, Department of Energy"
-US2IINIXDSYZUSNMW6NFVEQO2YSC2OOV,Department of Agriculture,"address block and salutation: Secretary Perdue"
+US2IINIXDSYZUSNMW6NFVEQO2YSC2OOV,Department of Agriculture,address block and salutation: Secretary Perdue
 U22FMEUP75S532PGZFBVBBMONWG2DXBN,Congressional leadership,"salutation: Majority Leader McConnell and Minority Leader Schumer; filed by Robin''s recipient policy (#352, #357)"
 LSAJH36JELP5N4GN2TPZLO645WDQY7DM,Sheldon Whitehouse,"As recipient; address block and salutation: ""The Honorable Sheldon Whitehouse... Co-chairs, Bicameral Task Force on Climate Change... Dear Senator Whitehouse and Congressman Waxman"" (Rep. Waxman also addressed jointly; one row per letter)","Co-chair, Bicameral Task Force on Climate Change"
 P36WIV5CKZ33KBKNMSZXJTEWFSAXMZ4Q,Department of Defense and National Guard Bureau,"address block and salutation: ""The Honorable Ash Carter, Secretary, U.S. Department of Defense... General Joseph L. Lengyel, Chief, National Guard Bureau... Dear Secretary Carter and General Lengyel""",
@@ -71627,13 +71627,6 @@ O6PYRPQ4VFNP5DMJ6LARTP7X76BN6ZRK,Rosa L. DeLauro and Kay Granger,read from the t
 ETIHASIH4KUEVYKK6D7C4PSLCU2X2PBV,Department of the Treasury,read from the text of the letter (the PC),
 52WR5E32653ANKVWQ35TNWFKOJDTDYDH,Department of Housing and Urban Development and Federal Housing Finance Agency,read from the text of the letter (the PC),
 XJNW4U3PKOKEPOWRLHL6LRIM7IB2DJED,"Pat Roberts, Debbie Stabenow, K. Michael Conaway and Collin C. Peterson",read from the text of the letter (the PC),"Chairman/Ranking Member, Senate and House Committees on Agriculture"
-NHTX7FQEFOMBU42URM5FNK4PEHGRBM5Z,Environmental Protection Agency and Army Corps of Engineers,read from the text of the letter (the PC),
-5XODALXH4QLGDJAPP7ZTX3ZCLJERD3VD,Food and Drug Administration,read from the text of the letter (the PC),
-5BITP4V7T52PLKCBAGYANJXGEJJVSPNQ,United States Bankruptcy Court for the Southern District of New York,read from the text of the letter (the PC),
-5DAGIPMOPDWHD3B7FVCPV36MZI5WXR6M,Economic Development Administration,read from the text of the letter (the PC),
-YPT6JC4GXKHVGZLRG5HXBVUGN2ESHYOF,Consumer Product Safety Commission,read from the text of the letter (the PC),
-LD4T6VIFH4OJWPT6WLWTXR6OO235N3PY,Federal Trade Commission,read from the text of the letter (the PC),
-JLOL4UQOPXDEADYK6TWGSVFGMSIYL7XU,"Mitch McConnell, Harry Reid, Paul D. Ryan and Nancy Pelosi",read from the text of the letter (the PC),
 2I3ISRONHRRIOG2YSCBFVBPAAI4NWISG,Social Security Administration,read from the text of the letter (the PC),
 WAHSL3QZ2LMF2G4PB7HBU6YUJCFARJLG,United States Postal Service,read from the text of the letter (the PC),
 T6TTOOZRL4H2G6LYSTZTIA6HAG3YQKOX,Social Security Administration,read from the text of the letter (the PC),
@@ -71784,3 +71777,12 @@ LWZPGHE42EITWQ3OMV656LLAJRANOR3R,Richard Shelby and Patrick Leahy,read from the 
 7O5JZTZSPKV5IGNS6PAWXWRSP5QADYKR,Department of Veterans Affairs,read from the text of the letter (the PC),
 D2JAY6YUSH6NYEBZD2KAYAZJYWS6IMQW,National Security Council,read from the text of the letter (the PC),
 SQBTYFKVLKS4HTIH4EJQ46YQH5FKQM37,Office of Science and Technology Policy,read from the text of the letter (the PC),
+BI3435TPFNNV7KEUGRYTRURJBESHPV5F,Department of Homeland Security,"addressee ""Acting Secretary McAleenan"" read from the salutation (Prison Legal News's transcription, the posted PDF being crawl-truncated, #1618); filed by Robin's recipient policy (#352, #357)",
+ISJUJZ4TUNQK2SNPBFDXWC4WISDQ7FV2,Department of Justice,"addressee ""Assistant Attorney General Delrahim"" read from the salutation (a complete alternate Wayback capture, the posted PDF being crawl-truncated, #1618); filed by Robin's recipient policy (#352, #357)",
+NHTX7FQEFOMBU42URM5FNK4PEHGRBM5Z,Environmental Protection Agency,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+5XODALXH4QLGDJAPP7ZTX3ZCLJERD3VD,Food and Drug Administration,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+5BITP4V7T52PLKCBAGYANJXGEJJVSPNQ,United States Bankruptcy Court for the Southern District of New York,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+5DAGIPMOPDWHD3B7FVCPV36MZI5WXR6M,Economic Development Administration,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+YPT6JC4GXKHVGZLRG5HXBVUGN2ESHYOF,Consumer Product Safety Commission,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+LD4T6VIFH4OJWPT6WLWTXR6OO235N3PY,Federal Trade Commission,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",
+JLOL4UQOPXDEADYK6TWGSVFGMSIYL7XU,McConnell Ryan Reid Pelosi,"read from the text of the letter (Claude, wrapper-resolution batch 1522)",

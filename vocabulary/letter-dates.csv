@@ -19030,7 +19030,7 @@ J6RC42C5K5XJW55XK2CVW4NYRKYAK7YJ,1998-03-26,day,"the letterhead/dateline, #13"
 ND4OL25VT3T25J5YSIW7UVTNWAXQRMTG,1999-07-01,day,"the letterhead/dateline, #13"
 VR4XOB24QNZEHOTQS2RHRM2QQV4PSW3L,1999-11-01,day,"the letterhead/dateline, #13"
 VXW6SWECU3BM2O72YFZTQMUSJFZHZF6J,2000-09-11,day,"the letterhead/dateline, #13"
-WDOCQBZDZNTXCV6QQFR2Z6AKS4KW5SLL,2005-07-05,day,"the dateline references the 5 July 2005 Washington Post article it replies to"
+WDOCQBZDZNTXCV6QQFR2Z6AKS4KW5SLL,2005-07-05,day,the dateline references the 5 July 2005 Washington Post article it replies to
 Q4SPBHPANWR4MKIDFGVUKSHPZE6RO4FC,2014-05-28,day,"read from the OCR (rsc.woodall.house.gov); the signature block is garbled by OCR ('Stin Sedal', 'Allans Fred R. Warme' are OCR noise) and the posting member, Rob Woodall, could not be confirmed as a legible signer -- counted as author per the posting-member rule with 'signers could not be checked'. Legible co-signers: Scalise, Meadows, Wenstrup."
 3AURNY2ZHOXZIDCBG6X5XR7D4NVD6QRL,2014-10-27,day,"read from the OCR (hoeven.senate.gov); the co-signer's surname was not captured by the OCR ('Amy ... U.S. Senator' only, no surname) -- not recorded as a cosigner term."
 CW4F53HTT46YEKDLS632N6YZR6SVKC3L,2012-10-05,day,"read from the text layer (rsc.jordan.house.gov); signed by the RSC chairman, no other signers shown."
@@ -19111,7 +19111,7 @@ V5P4267PFQG7J4EIEYDIMW2NUTFOCRCR,2006-06-19,day,"the letterhead dateline, 'June 
 MGVWRHECT6IDS7XOKZJYLGWXLBKBDIH3,2006-06-19,day,"same letter as V5P4267PFQG7J4EIEYDIMW2NUTFOCRCR, page 2 (#1539)"
 7TUBRR22PFCYTSAFU6SM72GSNAAP63W7,2005-05-31,day,the letterhead
 23PAFZ66W5N4WHF7HAS4WKK6DM2IHGNQ,2005-05-31,day,the letterhead
-3A4GPLGQHZ4IPJVPP6MC5KOPMID3SDS5,2021-10-25,day,"the press release dateline (letter carries no date of its own); #401"
+3A4GPLGQHZ4IPJVPP6MC5KOPMID3SDS5,2021-10-25,day,the press release dateline (letter carries no date of its own); #401
 FUB5JAOQQ6YVOHPH7I4FCTBWNJTAHN27,2009-02-25,day,"the RSC letterhead (""Rep. Tom Price, M.D., Chairman""); was 2009-03-25 in the CSV, which was a capture/posting date, not the letterhead's own date (#76)"
 US2IINIXDSYZUSNMW6NFVEQO2YSC2OOV,2020-04-06,day,"the letterhead (read from a complete co-signer copy, #559); the file name reads 4.07.20"
 LSAJH36JELP5N4GN2TPZLO645WDQY7DM,2013-02-20,day,the letterhead; was 2016-09-09 (captured-by)
@@ -19205,8 +19205,6 @@ O6PYRPQ4VFNP5DMJ6LARTP7X76BN6ZRK,2022-04-27,day,the letterhead/dateline
 ETIHASIH4KUEVYKK6D7C4PSLCU2X2PBV,2022-05-09,day,the letterhead/dateline
 52WR5E32653ANKVWQ35TNWFKOJDTDYDH,2014-03-06,day,the letterhead/dateline
 XJNW4U3PKOKEPOWRLHL6LRIM7IB2DJED,2018-09-05,day,the letterhead/dateline
-NHTX7FQEFOMBU42URM5FNK4PEHGRBM5Z,2017-08-18,day,the letterhead/dateline
-5XODALXH4QLGDJAPP7ZTX3ZCLJERD3VD,2019-08-09,day,the letterhead/dateline
 5BITP4V7T52PLKCBAGYANJXGEJJVSPNQ,2020-03-17,day,the letterhead/dateline
 5DAGIPMOPDWHD3B7FVCPV36MZI5WXR6M,2023-03-16,day,the letterhead/dateline
 YPT6JC4GXKHVGZLRG5HXBVUGN2ESHYOF,2022-09-28,day,the letterhead/dateline
@@ -19363,3 +19361,7 @@ LWZPGHE42EITWQ3OMV656LLAJRANOR3R,2018-11-30,day,the letterhead/dateline
 7O5JZTZSPKV5IGNS6PAWXWRSP5QADYKR,2015-04-23,day,the letterhead/dateline
 D2JAY6YUSH6NYEBZD2KAYAZJYWS6IMQW,2017-12-12,day,the letterhead/dateline
 SQBTYFKVLKS4HTIH4EJQ46YQH5FKQM37,2022-02-23,day,the letterhead/dateline
+BI3435TPFNNV7KEUGRYTRURJBESHPV5F,2019-05-31,day,"the letterhead (""May 31, 2019""), read from Prison Legal News's machine-OCR transcription of the full letter, since the Wayback capture of the posted PDF is crawl-truncated at the byte cap (#1618, #1522)"
+ISJUJZ4TUNQK2SNPBFDXWC4WISDQ7FV2,2019-06-26,day,"the letterhead (""June 26, 2019""); was 2019-06-25 in the file name. Read from a complete alternate Wayback capture of the same letter at a different path (/imo/media/doc/), the posted PDF itself being crawl-truncated at the byte cap (#1618, #1522)"
+NHTX7FQEFOMBU42URM5FNK4PEHGRBM5Z,2017-08-18,day,"read from the text of the letter (Claude, wrapper-resolution batch 1522)"
+5XODALXH4QLGDJAPP7ZTX3ZCLJERD3VD,2019-08-09,day,"read from the text of the letter (Claude, wrapper-resolution batch 1522)"

@@ -81,3 +81,60 @@ wrote the letter, and file it under its congressional authors.
 8. **Consult** [QA-analysis-subject-analysis](QA-analysis-subject-analysis.md)
    for organization names, and [DEDUPLICATION.md](../DEDUPLICATION.md) when the
    same letter is on several members' sites (a shared, multi-author letter).
+
+## Telling a letter written *as* a committee or caucus from one that only names one (#91, #99)
+
+Step 3's "signed on behalf of a committee or caucus" signal
+([READING-SOP.md](../READING-SOP.md) §2) can be checked mechanically, not
+only by eye, for the two cases the project has built detectors for: a
+*committee* (`build/committees.py`, #91) and a *caucus, coalition or task
+force* (`build/caucuses.py`, #97/#99). Neither detector is the final word --
+a reader can always override from a full read -- but both give a documented,
+measured starting point, and a hand-built rule for this signal should match
+their method rather than reinvent it.
+
+**A name in the text is not enough.** A letter names a committee or caucus,
+is sent *to* one, or cites one in passing ("such as the Congressional Black
+Caucus Foundation"); it only speaks *as* the body when the text itself says
+so. Both detectors look for the same two kinds of evidence, in order:
+
+1. **The opening sentence, read from the salutation on** -- "As members of
+   the Congressional Hispanic Caucus, we write...", "On behalf of the
+   Blue Dog Coalition", "We, the undersigned Members of the...". This
+   carries most of the weight: most caucus letterheads are images the OCR
+   text never captures, so about 530 of the measured openings speak as a
+   group against only a few dozen readable letterheads (`caucuses.py`,
+   13 November 2026).
+2. **The letterhead** -- the page opens with the body's name, a chair named,
+   and nothing personal above the date (no district, no member website, no
+   "Committee on" naming a different committee). **A member's own
+   letterhead listing a caucus they chair is not this** ("CO-CHAIR,
+   CONGRESSIONAL SHIPBUILDING CAUCUS" under a member's name and district
+   says nothing about the letter it sits on) -- 21 of 25 sampled letterhead
+   matches were exactly that before the rule was tightened to require the
+   opening-sentence evidence as well.
+
+**Measured precision** (checked by hand, 13 November 2026): opening-sentence
+matches were 24/25 and a second sample 25/25 (the one miss congratulated a
+newly named chair, since excluded by requiring "as/we/on behalf of" rather
+than "your ... as"); all 13 sampled letterhead matches were correct. Applied
+to the corpus, 242 letters across 54 caucuses were credited this way (#99,
+merged).
+
+**False positives to guard against**, found while building this: a body
+named only as the letter's *recipient* ("Dear ... Congressional Western
+Caucus"); a body cited as an example rather than speaking ("such as the
+Interagency Working Group on..."); and a member's own letterhead listing
+caucuses they chair among their committees, addressed above.
+
+**OCR normalization must match `committees.py`'s.** Both detectors run the
+same fix before anything else: `OCRFIX` folds OCR's misreadings of the word
+"committee" (`COMMllTEE`, `COMMITIEE`, `C0MMITTEE`) back to the correct
+spelling before any pattern is matched. A hand-built rule or a new automated
+one for this signal needs the same normalization, not a fresh one, or it
+will silently miss exactly the scans this one was built to catch.
+
+Run `python build/caucuses.py` or `python build/committees.py` directly for
+current counts; `by_digest()` in each caches its result in `data/` and
+invalidates itself when the rules or the input text change (`RULES`/`_stamp`
+in each module).
