@@ -226,11 +226,42 @@ def member_notes() -> dict[str, str]:
     return _MEMBER_NOTES
 
 
+_MEMBER_WIKIDATA: dict[str, str] | None = None
+
+
+def member_wikidata() -> dict[str, str]:
+    """bioguide -> Wikidata Q-id, from vocabulary/terms.csv's own
+    wikidata_qid column (#1615). Sourced by georgiawebgurl, 4 December 2026:
+    a single SPARQL query against Wikidata joining each member's Bioguide ID
+    to property P1157 (US Congress Bio ID); 1,623 of 1,623 Bioguide IDs in
+    terms.csv matched, each to exactly one item. Every match was checked
+    against the item's Wikidata label and all agree, except Alfonse D'Amato
+    -> Wikidata's "Al D'Amato" (confirmed correct, not an error); ten items
+    carry only Wikidata's language-neutral `mul` label rather than an `en`
+    one. Neither caveat affects this lookup, which only carries the Q-id."""
+    global _MEMBER_WIKIDATA
+    if _MEMBER_WIKIDATA is None:
+        _MEMBER_WIKIDATA = {}
+        path = ROOT / "vocabulary" / "terms.csv"
+        if path.exists():
+            with path.open(encoding="utf-8") as handle:
+                for row in csv.DictReader(handle):
+                    if row.get("kind") != "member":
+                        continue
+                    qid = (row.get("wikidata_qid") or "").strip()
+                    term_id = row.get("term_id") or ""
+                    bioguide = term_id.split("-", 1)[1] if "-" in term_id else ""
+                    if bioguide and qid:
+                        _MEMBER_WIKIDATA[bioguide] = qid
+    return _MEMBER_WIKIDATA
+
+
 def roster_members(n: int) -> list[dict]:
     """N's roster in the shape build_site.py reads members.json in."""
     path = ROSTERS / f"congress{n}-roster.csv"
     wayback = wayback_record(n)
     notes = member_notes()
+    wikidata = member_wikidata()
     start, end = bounds(n)
     out = []
     with path.open(encoding="utf-8") as handle:
@@ -270,6 +301,8 @@ def roster_members(n: int) -> list[dict]:
                    if row["bioguide_id"] in wayback else {}),
                 **({"note": notes[row["bioguide_id"]]}
                    if row["bioguide_id"] in notes else {}),
+                **({"wikidata": wikidata[row["bioguide_id"]]}
+                   if row["bioguide_id"] in wikidata else {}),
             })
     # A member who served twice in one Congress appears twice; keep the first.
     seen, unique = set(), []
