@@ -172,6 +172,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Defense": ("defense", "pentagon", "military", "armed force",
                 "national defense"),
     "Veterans": ("veteran", "va care", "gi bill"),
+    "Presumptive conditions": ("presumptive condition", "presumptive disability",
+                               "presumption of service connection"),
     "Ukraine": ("ukraine", "ukrainian"),
     "Russia": ("russia", "russian", "putin"),
     "China": ("china", "chinese", "ccp", "taiwan"),
