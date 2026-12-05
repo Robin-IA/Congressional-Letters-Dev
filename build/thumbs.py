@@ -76,8 +76,12 @@ MAX_BYTES = 40 * 1024 * 1024      # a letter is not 40 MB; something else is
 
 # Payload sizes that mean a crawler stopped early rather than a file ending.
 # 64,000 is the one this corpus actually hits; the others are the usual caps
-# and cost nothing to watch for.
-TRUNCATED_AT = {64000, 65536, 51200, 102400, 100000, 1000000}
+# and cost nothing to watch for. 1,048,341 (235 bytes short of the 1 MiB cap
+# already listed here) is a second, previously undocumented cap found on
+# #1685: 5 of 9 "still won't render after salvage_scan" captures -- all
+# house.gov crawls from December 2000 and January 2001 -- cut off at this
+# exact byte count, not the round 1,048,576.
+TRUNCATED_AT = {64000, 65536, 51200, 102400, 100000, 1000000, 1048341}
 # Rendered thumbnail width in pixels. 340 until 9 November 2026: twice the
 # explorer's card (about 165 px), and 925 MB for 49,279 thumbnails, which was
 # the whole 1 GB Pages ceiling with the backfill still to come. Measured on 300

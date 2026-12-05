@@ -95,6 +95,9 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
                     "gasoline", "gas price", "refinery", "fracking", "offshore drilling"),
     "Energy": ("energy", "electricity", "grid", "pipeline", "oil", "gas",
                "renewable", "solar", "wind power"),
+    # Added for #1667 (a LIHEAP/propane-shortage letter): propane is a
+    # distinct heating fuel from "oil and gas" above, which means petroleum.
+    "Propane": ("propane", "propane shortage", "propane supply"),
     "Nuclear": ("nuclear", "radioactive", "uranium"),
     "Public lands": ("public land", "national park", "wilderness", "blm land",
                      "monument"),
@@ -117,6 +120,10 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Social Security": ("social security", "ssi", "ssdi"),
     "Investing": ("investing", "investor", "mutual fund", "brokerage",
                   "retirement savings", "retirement account", "index fund"),
+    # Added for #1667 (a tax-cut-funded buybacks/layoffs letter): distinct
+    # from "Investing" above, which is about individual savers, not
+    # corporate share repurchases.
+    "Stock buybacks": ("stock buyback", "share buyback", "share repurchase"),
     "Credit reporting": ("credit report", "credit reporting", "credit score",
                          "credit bureau", "consumer reporting agency"),
     "Crypto": ("crypto", "cryptocurrency", "bitcoin", "stablecoin", "ftx"),
@@ -165,6 +172,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Defense": ("defense", "pentagon", "military", "armed force",
                 "national defense"),
     "Veterans": ("veteran", "va care", "gi bill"),
+    "Presumptive conditions": ("presumptive condition", "presumptive disability",
+                               "presumption of service connection"),
     "Ukraine": ("ukraine", "ukrainian"),
     "Russia": ("russia", "russian", "putin"),
     "China": ("china", "chinese", "ccp", "taiwan"),
@@ -188,9 +197,16 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Cars": ("car", "automobile", "automaker", "auto industry", "vehicle recall"),
     "Aviation": ("aviation", "airline", "airport", "faa certification",
                  "boeing"),
+    "Baggage fees": ("baggage fee", "checked-bag fee", "checked bag fee",
+                      "carry-on", "carry on bag"),
     "Postal Service": ("postal", "usps delay", "mail delivery"),
     "Agriculture": ("agriculture", "farm", "farmer", "crop", "livestock",
                     "snap benefit", "farm bill"),
+    # Added for #1667 (a Farm Bill dairy-relief letter): dairy's own price
+    # supports (the Margin Protection Program) are a distinct subtopic from
+    # "Agriculture" generally, the same way "Oil and gas" sits under "Energy".
+    "Dairy": ("dairy", "dairy farmer", "dairy farming", "dairy industry",
+              "margin protection program", "dairy market"),
     "Education": ("education", "school", "teacher", "student", "university",
                   "title ix"),
     "Childcare": ("childcare", "child care", "head start"),
@@ -826,6 +842,7 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Fair Debt Collection Practices Act": (),
     "USMCA": (),
     "Agriculture Improvement Act (2018 Farm Bill)": (),
+    "Agricultural Act of 2014 (2014 Farm Bill)": (),
     "Tornadoes": (),
     "Tunisia": (),
     "Eritrea": (),
@@ -865,6 +882,33 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     # name it was enacted under (S.900/H.R.10, the Financial Services
     # Modernization Act of 1999). No match words, so no other letter changes.
     "Gramm-Leach-Bliley Act": (),
+    # Hand-filed only (#1324, 4 December 2026): bills the readers found cited
+    # only by number, resolved by Congress, sponsor and subject matter against
+    # congress.gov and news coverage (never guessed -- see the issue for what
+    # was left unresolved). No match words, so no other letter changes.
+    "REINS Act": (),
+    "CORAL Act": (),
+    "EAGLE Act": (),
+    "GAIN Act": (),
+    "MOBILE Act": (),
+    "INTERDICT Act": (),
+    "Clergy Act": (),
+    "JASTA": (),
+    "FairTax Act": (),
+    "New Philadelphia National Historical Park Act": (),
+    "Reducing Medically Unnecessary Delays in Care Act": (),
+    "Puerto Rico Chapter 9 Uniformity Act": (),
+    # Second pass on the same bare-number question (#1324): same method, a
+    # different batch of bills resolved against congress.gov and news
+    # coverage. No match words, so no other letter changes.
+    "Border Protection, Antiterrorism, and Illegal Immigration Control Act": (),
+    "Blue Water Navy Vietnam Veterans Act": (),
+    "Border Security, Economic Opportunity, and Immigration Modernization Act": (),
+    "Stem Cell Research Enhancement Act": (),
+    "Southeast Arizona Land Exchange and Conservation Act": (),
+    "Restoring the Patient's Voice Act": (),
+    "For the People Act": (),
+    "Full-Year Continuing Appropriations Act, 2011": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
@@ -1057,6 +1101,26 @@ LAW_PARENTS: dict[str, tuple[str, ...]] = {
     'National MEP Supply Chain Database Act': ('Supply chains',),
     'PACE Act': ('Childcare',),
     'RACE for Children Act': ('Medical research',),
+    'REINS Act': ('Regulation',),
+    'CORAL Act': ('Oceans',),
+    'EAGLE Act': ('Immigration',),
+    'GAIN Act': ('Prescription drugs',),
+    'MOBILE Act': ('Banking',),
+    'INTERDICT Act': ('Opioids',),
+    'Clergy Act': ('Social Security',),
+    'JASTA': ('Terrorism',),
+    'FairTax Act': ('Taxes',),
+    'New Philadelphia National Historical Park Act': ('Public lands',),
+    'Reducing Medically Unnecessary Delays in Care Act': ('Health care',),
+    'Puerto Rico Chapter 9 Uniformity Act': ('Puerto Rico',),
+    'Border Protection, Antiterrorism, and Illegal Immigration Control Act': ('Immigration',),
+    'Blue Water Navy Vietnam Veterans Act': ('Veterans',),
+    'Border Security, Economic Opportunity, and Immigration Modernization Act': ('Immigration',),
+    'Stem Cell Research Enhancement Act': ('Health care',),
+    'Southeast Arizona Land Exchange and Conservation Act': ('Mining',),
+    "Restoring the Patient's Voice Act": ('Health care',),
+    'For the People Act': ('Elections',),
+    'Full-Year Continuing Appropriations Act, 2011': ('Appropriations',),
 }
 
 
