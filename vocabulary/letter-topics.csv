@@ -76536,7 +76536,7 @@ L45JSOTCBMYTEYVJIN774PRQFPDVMKYQ,Postal Service;Voting;COVID-19;United States Po
 O6PYRPQ4VFNP5DMJ6LARTP7X76BN6ZRK,Appropriations;Aviation;House Committee on Appropriations;San Antonio International Airport,read from the text of the letter (the PC)
 ETIHASIH4KUEVYKK6D7C4PSLCU2X2PBV,COVID-19;Border;Oversight;American Rescue Plan Act;Department of the Treasury,read from the text of the letter (the PC)
 52WR5E32653ANKVWQ35TNWFKOJDTDYDH,Housing;Banking;Oversight;Department of Housing and Urban Development;Federal Housing Finance Agency,read from the text of the letter (the PC)
-XJNW4U3PKOKEPOWRLHL6LRIM7IB2DJED,"Agriculture;Trade;Mental health;Senate Committee on Agriculture, Nutrition, and Forestry;House Committee on Agriculture",read from the text of the letter (the PC)
+XJNW4U3PKOKEPOWRLHL6LRIM7IB2DJED,"Agriculture;Trade;Mental health;Dairy;Senate Committee on Agriculture, Nutrition, and Forestry;House Committee on Agriculture",read from the text of the letter (the PC); Dairy added once build/topics.py gained the term (#1667)
 2I3ISRONHRRIOG2YSCBFVBPAAI4NWISG,Social Security;Older adults;People with disabilities;Social Security Administration,read from the text of the letter (the PC)
 WAHSL3QZ2LMF2G4PB7HBU6YUJCFARJLG,Postal Service;Oversight;Small business;United States Postal Service,read from the text of the letter (the PC)
 T6TTOOZRL4H2G6LYSTZTIA6HAG3YQKOX,Social Security;Hispanic Americans;Transportation;Social Security Administration,read from the text of the letter (the PC)
@@ -76698,4 +76698,6 @@ YPT6JC4GXKHVGZLRG5HXBVUGN2ESHYOF,Consumer Product Safety Commission;Man Wah Hold
 LD4T6VIFH4OJWPT6WLWTXR6OO235N3PY,Federal Trade Commission;Man Wah Holdings;Raffel Systems;China;Intellectual property;Small business;Trade;Courts,"read from the text of the letter (Claude, wrapper-resolution batch 1522)"
 JLOL4UQOPXDEADYK6TWGSVFGMSIYL7XU,Endangered Species Act;Wildlife;Fish and Wildlife Service;Agriculture,"read from the text of the letter (Claude, wrapper-resolution batch 1522)"
 RGWENGFVTNKKMCZXMLVM6XHHOHSOFXHZ,HEROES Act;Immigration;Health care;Social Security;Jobs;Congressional Budget Office,"reconstructed from CBO's reply quoting the original letter's questions (#1655, #559)"
+WFGJ32JRL2BFBPMAN6QF36CHEVTY6QRY,Department of Health and Human Services;Low Income Home Energy Assistance Program;Energy;Propane,"read from the text of the letter (Claude, resolving #1667)"
+XTG33PQXK4V5P6VZQVR6VECK5OAKYI2R,Kimberly-Clark;Taxes;Jobs;Stock buybacks;Governor of Wisconsin,"read from the text of the letter (Claude, resolving #1667)"
 E3A32DXQRPGNCUEHILGHT64QDN5M2QP2,Nutrition assistance;Agriculture;Farm Bill Conference Committee;Agricultural Act of 2014 (2014 Farm Bill),"read from the text of the letter (Claude, #1643/#1681 recipient resolution): urges conferees to reject SNAP eligibility changes in the 2014 Farm Bill"
