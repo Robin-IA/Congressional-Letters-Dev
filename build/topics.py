@@ -562,6 +562,12 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Retirement": ('pension', 'pensions', '401(k)', 'retirement savings', 'annuitant'),
     "Drones": ('drone', 'drones', 'unmanned aerial', 'unmanned aircraft'),
     "Firefighters": ('firefighter', 'fire brigade', 'volunteer fire'),
+    # Added filing the 34 reconnected discards (#1289): a Baltimore fire
+    # cadet's PSOB death-benefit claim letter.
+    "Public safety officers' benefits": ('public safety officer', 'psob'),
+    # Added filing the 34 reconnected discards (#1289): the Medicare
+    # physician-payment / sustainable growth rate (SGR) formula fight.
+    "Physician payment": ('physician payment', 'sustainable growth rate', 'sgr formula'),
     "Electric grid": ('electric grid', 'transmission line', 'grid reliability'),
     "Hydrogen": ('hydrogen',),
     "Cuba": ('cuba', 'cuban'),
