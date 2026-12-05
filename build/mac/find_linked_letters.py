@@ -71,9 +71,9 @@ OUT = HOME / "ia/linked-letters"
 SEARCHED = "No letter by the posting members cites it"
 RELATIONS = {"supports", "draft_of", "part_of", "follows_up"}
 
-MONTHS = {m: i + 1 for i, m in enumerate(
-    ["january", "february", "march", "april", "may", "june", "july",
-     "august", "september", "october", "november", "december"])}
+FULL_MONTHS = ["january", "february", "march", "april", "may", "june", "july",
+               "august", "september", "october", "november", "december"]
+MONTHS = {m: i + 1 for i, m in enumerate(FULL_MONTHS)}
 MONTHS.update({m[:3]: i for m, i in list(MONTHS.items())})
 MONTHS["sept"] = 9
 MON = r"(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?"
@@ -138,7 +138,7 @@ def references(text: str) -> list[tuple[str, date, str]]:
 
 def date_forms(d: date) -> list[str]:
     """The ways a letter might write a date, lower-cased, for a text search."""
-    month = [k for k, v in MONTHS.items() if v == d.month and len(k) > 3][0]
+    month = FULL_MONTHS[d.month - 1]
     return [f"{month} {d.day}, {d.year}", f"{month} {d.day} {d.year}", f"{d.day} {month} {d.year}",
             f"{d.month}/{d.day}/{d.year}", f"{d.month}/{d.day}/{d.year % 100:02d}"]
 

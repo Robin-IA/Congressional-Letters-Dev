@@ -28,6 +28,7 @@ held for want of a recipient.
 | A committee or caucus, no member named ("To the Committee on Finance") | the committee or caucus, "As recipient" (Robin, 17 November 2026) |
 | No addressee, plainly directed at the posting member by others (a support letter for their bill) | the posting member, "As recipient, from Sen. X's website" |
 | "Dear Colleague" to one chamber | United States Senate / United States House of Representatives |
+| Addressed to both chambers generically ("To the Members of the United States Congress"), not one, even when posted on a single member's site | United States Congress -- a group recipient, not held as an unprecedented cross-chamber case (Robin, #1678) |
 
 ## Everyone else: a name
 
@@ -38,6 +39,7 @@ held for want of a recipient.
 | Several of these | each one |
 | No addressee, written by the member (open letter, notice) | none: `(no recipient)` |
 | A private person (including a former official writing after leaving office) | none: `(no recipient)`; the name stays in the title |
+| A reused form letter addressed generically ("your airline," "your agency") and evidently sent to several different, unnamed recipients, with this posting's own copy not naming which one | none: `(no recipient)` (Robin, #1678) -- not a reason to hold or discard; file on the letter's other merits, with subjects covering what it's about (here: Aviation, Airlines) plus every co-signer |
 
 Each of these is **listed among the letter's names** in `letter-topics.csv`
 and counts toward the 4 subjects (step 4). One `letter-recipients.csv` row
