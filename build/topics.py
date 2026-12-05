@@ -197,6 +197,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Cars": ("car", "automobile", "automaker", "auto industry", "vehicle recall"),
     "Aviation": ("aviation", "airline", "airport", "faa certification",
                  "boeing"),
+    "Baggage fees": ("baggage fee", "checked-bag fee", "checked bag fee",
+                      "carry-on", "carry on bag"),
     "Postal Service": ("postal", "usps delay", "mail delivery"),
     "Agriculture": ("agriculture", "farm", "farmer", "crop", "livestock",
                     "snap benefit", "farm bill"),

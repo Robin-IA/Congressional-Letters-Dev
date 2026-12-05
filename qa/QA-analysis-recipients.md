@@ -39,6 +39,7 @@ held for want of a recipient.
 | Several of these | each one |
 | No addressee, written by the member (open letter, notice) | none: `(no recipient)` |
 | A private person (including a former official writing after leaving office) | none: `(no recipient)`; the name stays in the title |
+| A reused form letter addressed generically ("your airline," "your agency") and evidently sent to several different, unnamed recipients, with this posting's own copy not naming which one | none: `(no recipient)` (Robin, #1678) -- not a reason to hold or discard; file on the letter's other merits, with subjects covering what it's about (here: Aviation, Airlines) plus every co-signer |
 
 Each of these is **listed among the letter's names** in `letter-topics.csv`
 and counts toward the 4 subjects (step 4). One `letter-recipients.csv` row
