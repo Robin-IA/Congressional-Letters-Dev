@@ -838,6 +838,7 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Fair Debt Collection Practices Act": (),
     "USMCA": (),
     "Agriculture Improvement Act (2018 Farm Bill)": (),
+    "Agricultural Act of 2014 (2014 Farm Bill)": (),
     "Tornadoes": (),
     "Tunisia": (),
     "Eritrea": (),
