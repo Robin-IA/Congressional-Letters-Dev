@@ -28,6 +28,7 @@ held for want of a recipient.
 | A committee or caucus, no member named ("To the Committee on Finance") | the committee or caucus, "As recipient" (Robin, 17 November 2026) |
 | No addressee, plainly directed at the posting member by others (a support letter for their bill) | the posting member, "As recipient, from Sen. X's website" |
 | "Dear Colleague" to one chamber | United States Senate / United States House of Representatives |
+| Addressed to both chambers generically ("To the Members of the United States Congress"), not one, even when posted on a single member's site | United States Congress -- a group recipient, not held as an unprecedented cross-chamber case (Robin, #1678) |
 
 ## Everyone else: a name
 
