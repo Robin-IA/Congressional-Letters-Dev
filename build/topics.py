@@ -896,6 +896,17 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "New Philadelphia National Historical Park Act": (),
     "Reducing Medically Unnecessary Delays in Care Act": (),
     "Puerto Rico Chapter 9 Uniformity Act": (),
+    # Second pass on the same bare-number question (#1324): same method, a
+    # different batch of bills resolved against congress.gov and news
+    # coverage. No match words, so no other letter changes.
+    "Border Protection, Antiterrorism, and Illegal Immigration Control Act": (),
+    "Blue Water Navy Vietnam Veterans Act": (),
+    "Border Security, Economic Opportunity, and Immigration Modernization Act": (),
+    "Stem Cell Research Enhancement Act": (),
+    "Southeast Arizona Land Exchange and Conservation Act": (),
+    "Restoring the Patient's Voice Act": (),
+    "For the People Act": (),
+    "Full-Year Continuing Appropriations Act, 2011": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
@@ -1100,6 +1111,14 @@ LAW_PARENTS: dict[str, tuple[str, ...]] = {
     'New Philadelphia National Historical Park Act': ('Public lands',),
     'Reducing Medically Unnecessary Delays in Care Act': ('Health care',),
     'Puerto Rico Chapter 9 Uniformity Act': ('Puerto Rico',),
+    'Border Protection, Antiterrorism, and Illegal Immigration Control Act': ('Immigration',),
+    'Blue Water Navy Vietnam Veterans Act': ('Veterans',),
+    'Border Security, Economic Opportunity, and Immigration Modernization Act': ('Immigration',),
+    'Stem Cell Research Enhancement Act': ('Health care',),
+    'Southeast Arizona Land Exchange and Conservation Act': ('Mining',),
+    "Restoring the Patient's Voice Act": ('Health care',),
+    'For the People Act': ('Elections',),
+    'Full-Year Continuing Appropriations Act, 2011': ('Appropriations',),
 }
 
 

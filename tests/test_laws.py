@@ -35,6 +35,22 @@ class LawsTest(unittest.TestCase):
             self.assertEqual(topics.SUBJECTS[law], (), law)
             self.assertIn(law, topics.LAW_PARENTS, law)
 
+    def test_second_batch_of_bare_bill_numbers_resolved_are_hand_filed(self):
+        # #1324, second pass: the same per-letter Congress/sponsor/subject
+        # research, a different batch of bills.
+        for law in (
+            "Border Protection, Antiterrorism, and Illegal Immigration Control Act",
+            "Blue Water Navy Vietnam Veterans Act",
+            "Border Security, Economic Opportunity, and Immigration Modernization Act",
+            "Stem Cell Research Enhancement Act",
+            "Southeast Arizona Land Exchange and Conservation Act",
+            "Restoring the Patient's Voice Act",
+            "For the People Act",
+            "Full-Year Continuing Appropriations Act, 2011",
+        ):
+            self.assertEqual(topics.SUBJECTS[law], (), law)
+            self.assertIn(law, topics.LAW_PARENTS, law)
+
     def test_every_law_parent_is_a_term_and_placed(self):
         broader = {}
         with (ROOT / "vocabulary/hierarchy.csv").open(encoding="utf-8") as fh:
