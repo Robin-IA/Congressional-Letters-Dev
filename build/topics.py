@@ -880,6 +880,22 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     # name it was enacted under (S.900/H.R.10, the Financial Services
     # Modernization Act of 1999). No match words, so no other letter changes.
     "Gramm-Leach-Bliley Act": (),
+    # Hand-filed only (#1324, 4 December 2026): bills the readers found cited
+    # only by number, resolved by Congress, sponsor and subject matter against
+    # congress.gov and news coverage (never guessed -- see the issue for what
+    # was left unresolved). No match words, so no other letter changes.
+    "REINS Act": (),
+    "CORAL Act": (),
+    "EAGLE Act": (),
+    "GAIN Act": (),
+    "MOBILE Act": (),
+    "INTERDICT Act": (),
+    "Clergy Act": (),
+    "JASTA": (),
+    "FairTax Act": (),
+    "New Philadelphia National Historical Park Act": (),
+    "Reducing Medically Unnecessary Delays in Care Act": (),
+    "Puerto Rico Chapter 9 Uniformity Act": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
@@ -1072,6 +1088,18 @@ LAW_PARENTS: dict[str, tuple[str, ...]] = {
     'National MEP Supply Chain Database Act': ('Supply chains',),
     'PACE Act': ('Childcare',),
     'RACE for Children Act': ('Medical research',),
+    'REINS Act': ('Regulation',),
+    'CORAL Act': ('Oceans',),
+    'EAGLE Act': ('Immigration',),
+    'GAIN Act': ('Prescription drugs',),
+    'MOBILE Act': ('Banking',),
+    'INTERDICT Act': ('Opioids',),
+    'Clergy Act': ('Social Security',),
+    'JASTA': ('Terrorism',),
+    'FairTax Act': ('Taxes',),
+    'New Philadelphia National Historical Park Act': ('Public lands',),
+    'Reducing Medically Unnecessary Delays in Care Act': ('Health care',),
+    'Puerto Rico Chapter 9 Uniformity Act': ('Puerto Rico',),
 }
 
 

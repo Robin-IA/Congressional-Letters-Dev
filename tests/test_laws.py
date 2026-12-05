@@ -23,6 +23,18 @@ class LawsTest(unittest.TestCase):
         self.assertIn("Countering America's Adversaries Through Sanctions Act",
                       topics.tag("Countering America’s Adversaries Through Sanctions Act"))
 
+    def test_bare_bill_numbers_resolved_are_hand_filed(self):
+        # #1324, 4 December 2026: bills the readers could only cite by
+        # number, resolved by Congress/sponsor/subject and added with no
+        # match words (the letters themselves never spell out the name).
+        for law in ("REINS Act", "CORAL Act", "EAGLE Act", "GAIN Act",
+                    "MOBILE Act", "INTERDICT Act", "Clergy Act", "JASTA",
+                    "FairTax Act", "New Philadelphia National Historical Park Act",
+                    "Reducing Medically Unnecessary Delays in Care Act",
+                    "Puerto Rico Chapter 9 Uniformity Act"):
+            self.assertEqual(topics.SUBJECTS[law], (), law)
+            self.assertIn(law, topics.LAW_PARENTS, law)
+
     def test_every_law_parent_is_a_term_and_placed(self):
         broader = {}
         with (ROOT / "vocabulary/hierarchy.csv").open(encoding="utf-8") as fh:
