@@ -56,6 +56,8 @@ SOURCES = [
 ]
 
 A_RE = re.compile(r'<a\s[^>]*?href\s*=\s*["\']?([^"\'\s>]+)["\']?[^>]*>(.*?)</a>', re.I | re.S)
+REFRESH_RE = re.compile(r'<meta[^>]+http-equiv\s*=\s*["\']?refresh["\']?[^>]*content\s*=\s*'
+                         r'["\']?\s*\d+\s*;\s*url\s*=\s*([^"\'\s>]+)', re.I)
 TAG_RE = re.compile(r"<[^>]+>")
 WORD_RE = re.compile(r"committee|commission|caucus|subcommittee|select|joint", re.I)
 JOINT_HOSTS = ("jec.senate.gov", "www.jec.senate.gov", "csce.gov", "www.csce.gov", "jct.gov", "www.jct.gov")
@@ -102,10 +104,12 @@ def site(href: str, src: str) -> str | None:
             return None
         return f"https://{host}/{first}"
     if host.endswith(".house.gov") or host.endswith(".senate.gov"):
-        if host.split(".")[0] in ("clerk", "www", "majorityleader", "democraticleader", "republicanleader",
-                                  "speaker", "kids", "bioguide", "thomas", "democrats", "republicans",
-                                  "gop", "dems", "chaplain", "history", "oig", "cao", "uscode", "docs",
-                                  "legcounsel", "lrc", "pressgallery", "periodicalpress"):
+        labels = host.split(".")
+        label = labels[1] if labels[0] == "www" and len(labels) > 3 else labels[0]
+        if label in ("clerk", "www", "majorityleader", "democraticleader", "republicanleader",
+                     "speaker", "kids", "bioguide", "thomas", "democrats", "republicans",
+                     "gop", "dems", "chaplain", "history", "oig", "cao", "uscode", "docs",
+                     "legcounsel", "lrc", "pressgallery", "periodicalpress"):
             return None
         return f"https://{host}"
     return None
@@ -125,14 +129,34 @@ def parse(src: str, page: str, names: dict) -> list[tuple[str, str, str, str]]:
     return rows
 
 
+def fetch(ts: str, src: str, pause: float) -> tuple[str, str]:
+    """A directory capture, following one meta-refresh when the page is a bare
+    redirect stub (no anchors of its own) -- senate.gov did this to
+    ``committees_home.htm`` sometime before the 116th Congress, retargeting it
+    to ``committees/index.htm`` with nothing else on the page (#23)."""
+    page = du.replay(ts, src, pause)
+    if A_RE.search(page):
+        return src, page
+    m = REFRESH_RE.search(page)
+    if not m:
+        return src, page
+    target = urllib.parse.urlparse(html.unescape(m.group(1)))
+    if not target.netloc:
+        return src, page
+    new_src = f"{target.netloc}{target.path}".lower()
+    return new_src, du.replay(ts, new_src, pause)
+
+
 def run(n: int, pause: float) -> None:
     frm, to = f"{2 * n + 1787}0103", min(f"{2 * n + 1789}0103", date.today().strftime("%Y%m%d"))
     names = known_names(n)
     seen: dict[tuple, list[str]] = {}
     for chamber, src in SOURCES:
         for ts in du.captures(src, frm, to, pause):
-            rows = parse(src, du.replay(ts, src, pause), names)
-            print(f"{n}th {chamber} {ts[:8]} {src}: {len(rows)} committee links", flush=True)
+            real_src, page = fetch(ts, src, pause)
+            rows = parse(real_src, page, names)
+            print(f"{n}th {chamber} {ts[:8]} {src}"
+                  f"{' -> ' + real_src if real_src != src else ''}: {len(rows)} committee links", flush=True)
             for text, url, tid, cname in rows:
                 seen.setdefault((chamber, tid, cname, text, url), []).append(ts[:8])
     OUT.mkdir(parents=True, exist_ok=True)
