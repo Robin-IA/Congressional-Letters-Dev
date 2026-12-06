@@ -73,8 +73,16 @@ def norm(s: str) -> str:
     return " ".join(re.findall(r"[a-z]+", s))
 
 
-def known_names(n: int) -> dict[str, tuple[str, str, str]]:
-    """normalized name -> (chamber, name, thomas_id) for committees sitting in Congress n."""
+def known_names(n: int) -> dict[tuple[str, str], tuple[str, str, str]]:
+    """(chamber, normalized name) -> (chamber, name, thomas_id) for committees sitting in Congress n.
+
+    Keyed by chamber as well as name: a House and Senate committee can share a
+    normalized name (confirmed: Appropriations, Armed Services, Budget,
+    Judiciary, Veterans' Affairs, the Select Committees on Ethics and on
+    Intelligence), and a lookup keyed by name alone would let whichever
+    committee this loop reached first silently win the thomas_id/canonical
+    name for *both* chambers' committees, regardless of which chamber's
+    directory page is actually being resolved (#23)."""
     out = {}
     for fn in ("committees-historical.json", "committees-current.json"):
         p = LEG / fn
@@ -85,7 +93,7 @@ def known_names(n: int) -> dict[str, tuple[str, str, str]]:
             if fn.endswith("current.json") or n in cong:
                 chamber = {"house": "House", "senate": "Senate", "joint": "Joint"}.get(c["type"], c["type"])
                 for nm in [c["name"], *(c.get("names") or {}).values()]:
-                    out.setdefault(norm(nm), (chamber, c["name"], c.get("thomas_id", "")))
+                    out.setdefault((chamber, norm(nm)), (chamber, c["name"], c.get("thomas_id", "")))
     return out
 
 
@@ -115,14 +123,17 @@ def site(href: str, src: str) -> str | None:
     return None
 
 
-def parse(src: str, page: str, names: dict) -> list[tuple[str, str, str, str]]:
+def parse(src: str, page: str, names: dict, chamber: str) -> list[tuple[str, str, str, str]]:
     rows = []
     for href, inner in A_RE.findall(page):
         url = site(href, src)
         if not url:
             continue
         text = re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", inner))).strip()
-        hit = names.get(norm(text))
+        # look up by this directory's own chamber first; fall back to Joint
+        # since a joint committee (e.g. the Joint Economic Committee) can be
+        # listed on either chamber's page and is never keyed under House/Senate.
+        hit = names.get((chamber, norm(text))) or names.get(("Joint", norm(text)))
         if not (hit or WORD_RE.search(text)):
             continue
         rows.append((text, url, hit[2] if hit else "", hit[1] if hit else ""))
@@ -154,7 +165,7 @@ def run(n: int, pause: float) -> None:
     for chamber, src in SOURCES:
         for ts in du.captures(src, frm, to, pause):
             real_src, page = fetch(ts, src, pause)
-            rows = parse(real_src, page, names)
+            rows = parse(real_src, page, names, chamber)
             print(f"{n}th {chamber} {ts[:8]} {src}"
                   f"{' -> ' + real_src if real_src != src else ''}: {len(rows)} committee links", flush=True)
             for text, url, tid, cname in rows:

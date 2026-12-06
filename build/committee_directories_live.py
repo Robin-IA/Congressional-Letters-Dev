@@ -37,13 +37,17 @@ This reuses ``committee_directories.py``'s ``known_names()``, ``norm()``,
 don't care whether the HTML came from Wayback or a live fetch. Only the
 fetching layer is new here.
 
-**Inherits a known bug.** ``known_names()`` keys by normalized committee name
-with no chamber tag, so a House and Senate committee that share a short name
-(Appropriations, Armed Services, Budget, Judiciary, Veterans' Affairs, the
-Select Committee on/Permanent Select Committee on Intelligence) can get the
-wrong ``thomas_id``/canonical ``committee`` name -- confirmed live on this
-run (Senate's "Appropriations" row got House's HSAP, etc.; see the PR body
-for the complete list). Tracked separately (#23 piece A); not fixed here.
+**Inherited the chamber-collision bug, now fixed upstream (#23 piece A).**
+``known_names()`` used to key by normalized committee name with no chamber
+tag, so a House and Senate committee that share a short name (Appropriations,
+Armed Services, Budget, Judiciary, Veterans' Affairs, the Select Committee
+on/Permanent Select Committee on Intelligence) could get the wrong
+``thomas_id``/canonical ``committee`` name -- confirmed live on an earlier
+run of this script (Senate's "Appropriations" row got House's HSAP, etc.).
+``known_names()`` is now keyed by ``(chamber, normalized name)`` and
+``parse()`` takes the directory's own chamber to look itself up correctly
+(falling back to "Joint" for joint committees), so this script's import of
+both picks the fix up automatically.
 
 There is exactly one "capture" for a live fetch -- today -- so every row's
 ``first_seen``/``last_seen``/``captures`` are today's date and ``1``, not an
@@ -130,7 +134,7 @@ def run(pause: float) -> None:
     for chamber, url in SOURCES:
         real_url, page = fetch(url, pause)
         time.sleep(pause)
-        rows = cd.parse(src_of(real_url), page, names)
+        rows = cd.parse(src_of(real_url), page, names, chamber)
         print(f"{CONGRESS}th {chamber} {url}"
               f"{' -> ' + real_url if real_url != url else ''}: {len(rows)} committee links", flush=True)
         for text, link, tid, cname in rows:
