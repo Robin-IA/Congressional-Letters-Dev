@@ -624,7 +624,7 @@
   "status": "none",
   "url": null
  },
- "Congressional Caucus on Qatari \u2013 American Strategic Relations": {
+ "Congressional Caucus on Qatari – American Strategic Relations": {
   "note": "Only CRS reports and third-party mentions; no caucus website found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
@@ -844,10 +844,44 @@
   "status": "found",
   "url": "https://www.webharvest.gov/congress117th/3/https://cybercaucus-langevin.house.gov"
  },
+ "Congressional Cystic Fibrosis Caucus": {
+  "note": "Launched 2006 by Markey/Stearns; dedicated page on markey.house.gov, confirmed via webarchive.library.unt.edu snapshot; no current site",
+  "status": "found",
+  "url": "https://markey.house.gov/content/cystic-fibrosis-caucus"
+ },
+ "Congressional Czech Caucus": {
+  "note": "No dedicated caucus website found; recent co-chair statements (Diaz-Balart, Doggett) are press releases on their own house.gov sites only",
+  "status": "none"
+ },
+ "Congressional Dads Caucus": {
+  "note": "Launched 2023 by Gomez; dedicated caucus page on his house.gov site",
+  "status": "found",
+  "url": "https://gomez.house.gov/dadscaucus"
+ },
+ "Congressional Dairy Caucus": {
+  "note": "No dedicated caucus page found; relaunch covered only via press release on courtney.house.gov (sometimes called Dairy Farmer Caucus)",
+  "status": "none"
+ },
+ "Congressional Deaf Caucus": {
+  "note": "No dedicated caucus page found; co-chair relaunch statements only, on takano.house.gov and rutherford.house.gov",
+  "status": "none"
+ },
+ "Congressional Defense Spending Reduction Caucus": {
+  "note": "No dedicated caucus page found; press releases only, hosted on pocan.house.gov",
+  "status": "none"
+ },
  "Congressional Diabetes Caucus": {
   "note": "Long-running caucus site on Rep. DeGette's house.gov domain; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://diabetescaucus-degette.house.gov/"
+ },
+ "Congressional Dietary Supplement Caucus": {
+  "note": "No dedicated caucus page found; trade-association pages (npanational.org, crnusa.org) host fact sheets but are not the caucus's own site",
+  "status": "none"
+ },
+ "Congressional Digital Dollar Caucus": {
+  "note": "No dedicated caucus page found; only an announcement on lynch.house.gov",
+  "status": "none"
  },
  "Congressional Digital Health Caucus": {
   "note": "No dedicated site found; coverage only via sponsor press releases; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -868,6 +902,15 @@
   "note": "No dedicated page; announcements hosted on co-sponsors' press-release pages; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Dog Lovers Caucus": {
+  "note": "Launched May 2024 by Moskowitz, Mace, Wild; dedicated caucus page on moskowitz.house.gov",
+  "status": "found",
+  "url": "https://moskowitz.house.gov/congressional-dog-lovers-caucus"
+ },
+ "Congressional Domestic Pharmaceutical Manufacturing Caucus": {
+  "note": "No dedicated caucus page found; only a 2023 press release on bilirakis.house.gov announcing the launch",
+  "status": "none"
  },
  "Congressional Dyslexia Caucus": {
   "note": "Historically had its own site (archived copies exist); no current live equivalent URL confirmed; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -919,15 +962,29 @@
   "status": "none",
   "url": null
  },
+ "Congressional FIFA World Cup 2026": {
+  "note": "Dedicated page on co-chair/founder Rep. Sharice Davids house.gov site",
+  "status": "found",
+  "url": "https://davids.house.gov/CFWCC"
+ },
  "Congressional Family Business Caucus": {
   "note": "Only Tenney/Schneider/Correa press releases; no dedicated caucus site located.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
  },
+ "Congressional Family Caucus": {
+  "note": "Launched 2023 by Mary Miller, Harshbarger, Babin; dedicated page on marymiller.house.gov",
+  "status": "found",
+  "url": "https://marymiller.house.gov/about/committees-and-caucuses/congressional-family-caucus"
+ },
  "Congressional Farmer Cooperative Caucus": {
   "note": "Only NCFC advocacy page listing members; no dedicated caucus site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Fentanyl Prevention Caucus": {
+  "note": "No dedicated page found; goes by Bipartisan Fentanyl Prevention Caucus in press releases only (neguse.house.gov, issa.house.gov, etc.)",
+  "status": "none"
  },
  "Congressional Fertilizer Caucus": {
   "note": "Only Newhouse press release and TFI advocacy page; no dedicated caucus site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -943,6 +1000,72 @@
   "note": "Dedicated page but hosted by sponsor nonprofit CFSI, not the caucus/Congress itself.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "ambiguous",
   "url": "https://cfsi.org/legislation-advocacy/congressional-fire-services-caucus"
+ },
+ "Congressional First Responders Caucus": {
+  "note": "No dedicated page found; search mostly returns the separate Congressional Fire Services Caucus (run by cfsi.org, not house.gov)",
+  "status": "none"
+ },
+ "Congressional Florida Ports Caucus": {
+  "note": "No dedicated house.gov page found; Florida Ports Council (flaports.org) hosts advocacy/tag pages but not the caucus itself",
+  "status": "none"
+ },
+ "Congressional Food Allergy Research Caucus": {
+  "note": "No dedicated house.gov page found; FARE (foodallergy.org) hosts an advocacy page, not the caucus's own site",
+  "status": "none"
+ },
+ "Congressional Food Recovery Caucus": {
+  "note": "Co-chair Pingree's house.gov food-waste page may function as the caucus page, but not confirmed as an official dedicated caucus site; relaunched 2025 by Newhouse/Pingree",
+  "status": "ambiguous",
+  "url": "https://pingree.house.gov/foodwaste"
+ },
+ "Congressional Forensic Science Caucus": {
+  "note": "No dedicated house.gov page found; documented only via CFSO (Council of Forensic Science Organizations) newsletters, co-chairs Guest and Cleaver",
+  "status": "none"
+ },
+ "Congressional Former Mayors Caucus": {
+  "note": "No dedicated page found; only House Clerk PDFs and a 2006 archived press release; distinct from the separately active Congressional Caucus of Former Local Elected Officials (stanton.house.gov)",
+  "status": "none"
+ },
+ "Congressional Fragrance Caucus": {
+  "note": "No dedicated house.gov page found; run by trade group Fragrance Creators Association (fragrancecreators.org), co-chaired by Loudermilk and Watson Coleman",
+  "status": "none"
+ },
+ "Congressional Freethought Caucus": {
+  "note": "Founded 2018 by Huffman/Raskin; dedicated house.gov subdomain site",
+  "status": "found",
+  "url": "https://freethoughtcaucus-huffman.house.gov/"
+ },
+ "Congressional French Caucus": {
+  "note": "No dedicated page found; founded 2003 by Amo Houghton; only mentioned in member caucus-membership lists",
+  "status": "none"
+ },
+ "Congressional Friends of Denmark Caucus": {
+  "note": "No dedicated house.gov page found; covered via American-Danish Business Council (usadk.org) and co-chair Hoyer press releases",
+  "status": "none"
+ },
+ "Congressional Friends of Ecuador Caucus": {
+  "note": "No dedicated page found; launched 2023 by Miller/Sewell, only a press release on miller.house.gov",
+  "status": "none"
+ },
+ "Congressional Friends of Egypt": {
+  "note": "No dedicated page found; referred to as Friends of Egypt Caucus in press releases and foreign news coverage only",
+  "status": "none"
+ },
+ "Congressional Friends of Finland Caucus": {
+  "note": "No dedicated page found; documented via Finnish Embassy site and House Administration CMO lists only",
+  "status": "none"
+ },
+ "Congressional Friends of Indonesia Caucus": {
+  "note": "No dedicated page found; sometimes called Congressional Indonesia Caucus; documented via USINDO think-tank pages only",
+  "status": "none"
+ },
+ "Congressional Friends of Ireland Caucus": {
+  "note": "No dedicated page found; relaunched 2025 by Kelly/Neal, covered only via their press releases",
+  "status": "none"
+ },
+ "Congressional Friends of Liechtenstein Caucus": {
+  "note": "No dedicated page found; established 2007; documented only via Liechtenstein-US embassy site (liechtensteinusa.org)",
+  "status": "none"
  },
  "Congressional Friends of New Zealand Caucus": {
   "note": "Only LegiStorm/archived mentions; no dedicated site found.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -969,15 +1092,29 @@
   "status": "none",
   "url": null
  },
+ "Congressional Friends of Tunsia Caucus": {
+  "note": "Likely a CMO-PDF extraction of \"Tunisia\"; results point to the separate Congressional Tunisia Caucus (Schweikert/Hastings, founded 2013), no dedicated page found, no \"Friends of Tunisia\" variant found",
+  "status": "none"
+ },
  "Congressional Friends of Wales Caucus": {
   "note": "No dedicated site found despite active leadership; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
  },
+ "Congressional Friends of a Free, Stable, and Democratic Syria Caucus": {
+  "note": "Co-chaired by Kinzinger/Boyle, est. 115th Congress; dedicated caucus page on freesyria.org (Americans for a Free Syria), its sponsoring org",
+  "status": "found",
+  "url": "https://freesyria.org/?p=917"
+ },
  "Congressional Fusion Energy Caucus": {
   "note": "Senate caucus has a dedicated page on Sen. Cantwell's site; the House caucus has no dedicated site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://www.cantwell.senate.gov/fusion-energy-caucus"
+ },
+ "Congressional Future Forum Caucus": {
+  "note": "Founded 2015 by Swalwell; dedicated house.gov subdomain, now hosted under Rep. McGarvey",
+  "status": "found",
+  "url": "https://futureforumcaucus-mcgarvey.house.gov/"
  },
  "Congressional Gaming Caucus": {
   "note": "Only a third-party trade-association page; no house.gov caucus site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -994,10 +1131,18 @@
   "status": "ambiguous",
   "url": null
  },
+ "Congressional German American Caucus": {
+  "note": "No current dedicated page found; founded 112th Congress per gabcwashington.com, an archived 2014 Gerlach page (webharvest.gov) was the last dedicated site found",
+  "status": "none"
+ },
  "Congressional German-American Caucus": {
   "note": "No dedicated house.gov page; closest is a third-party advocacy site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Ghana Caucus": {
+  "note": "No dedicated page found; informal group registered ~2022, documented only via news coverage (theafricandream.net)",
+  "status": "none"
  },
  "Congressional Glaucoma Caucus": {
   "note": "Long-running informal group with no office/staff per Roll Call; no dedicated site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1009,10 +1154,23 @@
   "status": "none",
   "url": null
  },
+ "Congressional Global Investment in American Jobs": {
+  "note": "No dedicated caucus page found; covered via Global Business Alliance (globalbusiness.org) advocacy pages, launched 2016",
+  "status": "none"
+ },
+ "Congressional Global Road Safety Caucus": {
+  "note": "No dedicated page found; relaunched 2024 by Hudson/Cohen, covered only via press releases and ASIRT (asirt.org)",
+  "status": "none"
+ },
  "Congressional Golf Caucus": {
   "note": "No dedicated site found despite active co-chairs and 140+ members; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Graduate Research and Development Caucus": {
+  "note": "Launched 2022 (GRAD Caucus) by Doyle/Bilirakis/Lofgren/Bice; dedicated GitHub Pages site with FAQ and involvement info",
+  "status": "found",
+  "url": "https://grad-caucus.github.io/"
  },
  "Congressional Grid Innovation Caucus": {
   "note": "No dedicated site; only relaunch press release; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1024,20 +1182,61 @@
   "status": "found",
   "url": "https://pocan.house.gov/about/committees-and-caucuses/hivaids-caucus"
  },
+ "Congressional Haiti Caucus": {
+  "note": "House Haiti Caucus, est. 2021 by Clarke/Pressley/Levin/Demings; dedicated caucus section on pressley.house.gov",
+  "status": "found",
+  "url": "https://pressley.house.gov/haiti/about/"
+ },
+ "Congressional Hazards Caucus": {
+  "note": "Dedicated caucus site hosted by the Hazards Caucus Alliance/American Geophysical Union, its sponsoring org",
+  "status": "found",
+  "url": "https://hazardscaucus.org/Pages/About/congressional-hazards-caucus"
+ },
+ "Congressional Head Start to Congress Caucus": {
+  "note": "No dedicated page found; launched by Leger Fernandez/Gonzales, covered only via member press releases",
+  "status": "none"
+ },
  "Congressional Health Care Innovation Caucus": {
   "note": "No dedicated site found beyond 2018 launch press releases; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Health IT Caucus": {
+  "note": "No dedicated page found; search surfaces related but distinct groups (Health Care Innovation Caucus, Congressional Medical Technology Caucus)",
+  "status": "none"
+ },
+ "Congressional Heart and Stroke Coalition": {
+  "note": "Founded 1996; dedicated page hosted by American Heart Association, its sponsoring org; co-chairs Crapo/Durbin/Beatty/Smith",
+  "status": "found",
+  "url": "https://www.heart.org/en/get-involved/advocate/federal-priorities/heart-and-stroke-coalitions/congressional-heart-and-stroke-coalition"
  },
  "Congressional Hellenic Caucus": {
   "note": "Dedicated page on Rep. Sherman's house.gov site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://sherman.house.gov/helleniccaucus"
  },
+ "Congressional Hellenic Israel Alliance": {
+  "note": "No dedicated page found (CHIA); founded 2013 by Bilirakis/Deutch; covered only via bilirakis.house.gov press releases",
+  "status": "none"
+ },
+ "Congressional High Speed and Passenger Rail Modernization Caucus": {
+  "note": "Bicameral High-Speed & Intercity Passenger Rail Caucus, est. 2011 by Slaughter/Lautenberg; dedicated house.gov subdomain confirmed via webharvest.gov archive (113th/115th Congress snapshots) -- site itself is gone",
+  "status": "found",
+  "url": "https://highspeedintercitypassengerrailcaucus-slaughter.house.gov"
+ },
+ "Congressional High Tech Caucus": {
+  "note": "Founded by McCaul; dedicated page on his house.gov site, though content dated to 112th Congress",
+  "status": "found",
+  "url": "https://mccaul.house.gov/hightechcaucus"
+ },
  "Congressional Hindu Caucus": {
   "note": "Dedicated page exists but hosted as a subpage of Rep. Sessions' own house.gov site, not a standalone domain.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "ambiguous",
   "url": "https://sessions.house.gov/congressional-hindu-caucus"
+ },
+ "Congressional Hip Hop Power and Justice Task Force": {
+  "note": "No dedicated page found; launched by Ramirez/Bowman/Carson/Johnson, covered only via press releases and news coverage",
+  "status": "none"
  },
  "Congressional Hispanic Caucus": {
   "note": "CHC's own dedicated site, chc.house.gov, including Spanish version and history pages.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1048,6 +1247,14 @@
   "note": "Dedicated site on current chairman Tony Gonzales' house.gov subdomain.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://hispanicconference-gonzales.house.gov"
+ },
+ "Congressional Hispanic-Serving Institutions Caucus": {
+  "note": "No dedicated page found; distinct from the separate Congressional Hispanic Caucus (chc.house.gov); HSI Caucus news appears only on co-chairs' (Castro, Gonzalez-Colon, etc.) house.gov sites",
+  "status": "none"
+ },
+ "Congressional Historic Stadium Caucus": {
+  "note": "No dedicated page found; launched 2023 by Graves/Pocan, covered only via press coverage (businesswire.com etc.)",
+  "status": "none"
  },
  "Congressional History Caucus": {
   "note": "National Coalition for History hosts an advocacy page (historycoalition.org) but it's a 3rd-party sponsor, not the caucus's own site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1063,6 +1270,19 @@
   "note": "Only American Horse Council advocacy pages and member press releases; no dedicated site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional House Entrepreneurship Caucus": {
+  "note": "Launched 2019 by Hill/Foster/Schweikert/Veasey, relaunched several times; dedicated page on hill.house.gov",
+  "status": "found",
+  "url": "https://hill.house.gov/entrepreneurship"
+ },
+ "Congressional House Recycling Caucus": {
+  "note": "No dedicated page found; also called Congressional Recycling Caucus; industry group ISRI (isri.org) hosts an advocacy page but not the caucus's own site",
+  "status": "none"
+ },
+ "Congressional House Textile Caucus": {
+  "note": "No dedicated page found; relaunched 119th Congress by Espaillat/Rouzer, covered only via press releases; distinct from the separate Slow Fashion Caucus (pingree.house.gov)",
+  "status": "none"
  },
  "Congressional Humanities Caucus": {
   "note": "Only National Humanities Alliance mentions and LegiStorm; no dedicated site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1099,10 +1319,53 @@
   "status": "none",
   "url": null
  },
+ "Congressional Independent College Caucus": {
+  "note": "No dedicated house.gov page found; hosted via NAICU (naicu.edu) advocacy pages, co-chairs Cline/Ross (119th)",
+  "status": "none"
+ },
  "Congressional Independent Colleges Caucus": {
   "note": "Hosted entirely on NAICU's site (naicu.edu); no caucus-owned domain.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional International Basic Education Caucus": {
+  "note": "No dedicated page found; launched 2015 by Quigley/Reichert, covered via RESULTS (results.org) and member press releases",
+  "status": "none"
+ },
+ "Congressional International Conservation Caucus": {
+  "note": "Founded 2003 by Royce/Tanner; dedicated secretariat site run by the International Conservation Caucus Foundation, its sponsoring org, hosting rosters and leadership",
+  "status": "found",
+  "url": "https://www.internationalconservation.org"
+ },
+ "Congressional International Financial Institutions Education Caucus": {
+  "note": "No dedicated page found; launched 2023 by Rutherford/Pettersen, documented only via Bank Information Center and House CMO lists",
+  "status": "none"
+ },
+ "Congressional Internet Caucus": {
+  "note": "Founded 1996; dedicated independent site (same as \"Internet Caucus\" entry already in this manifest)",
+  "status": "found",
+  "url": "https://www.netcaucus.org"
+ },
+ "Congressional Interstate 11 Caucus": {
+  "note": "No website or coverage found at all in this search",
+  "status": "none"
+ },
+ "Congressional Iraq Caucus": {
+  "note": "No dedicated page found; launched by Moulton/Kinzinger; distinct from separate \"Out of Iraq Caucus\" and \"Victory in Iraq Caucus\"",
+  "status": "none"
+ },
+ "Congressional Jewish Caucus": {
+  "note": "No dedicated page found; became official February 2025 per Axios, co-chaired by Nadler/Schneider; only covered via schneider.house.gov statements",
+  "status": "none"
+ },
+ "Congressional Jobs Corps Caucus": {
+  "note": "Also called Friends of Job Corps Congressional Caucus; dedicated page hosted by the National Job Corps Association, its sponsoring org; co-chairs Bishop/Guthrie",
+  "status": "found",
+  "url": "https://njcaweb.org/?p=77"
+ },
+ "Congressional Joint Strike Fighter Caucus": {
+  "note": "No dedicated page found; founded 2011 by Granger/Dicks; covered only via co-chairs' (Larson, Turner) press releases",
+  "status": "none"
  },
  "Congressional Kidney Caucus": {
   "note": "No dedicated caucus site found; only member press releases and third-party pages; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1119,6 +1382,10 @@
   "status": "ambiguous",
   "url": null
  },
+ "Congressional Liberty Caucus": {
+  "note": "No dedicated page found; listed sponsor Warren Davidson per House Administration CMO list; unclear if still functioning",
+  "status": "none"
+ },
  "Congressional Library of Congress Caucus": {
   "note": "No evidence of a dedicated site; only appears in an unofficial caucus list with no URL; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
@@ -1129,10 +1396,32 @@
   "status": "none",
   "url": null
  },
+ "Congressional Long-Range Strike Caucus": {
+  "note": "No dedicated page found; relaunched 119th Congress by Alford/Davis, covered only via CMO lists and press releases",
+  "status": "none"
+ },
+ "Congressional Long-Term Care Caucus": {
+  "note": "No dedicated page found; name overlaps with several related groups (21st Century Long-Term Care Caucus, IPC-LTC Caucus); covered only via press releases",
+  "status": "none"
+ },
+ "Congressional Lupus Caucus": {
+  "note": "Dedicated page on Rep. Rooney's house.gov site, confirmed via webharvest.gov archive (114th/115th Congress snapshots); caucus persisted into 118th per lupus.org",
+  "status": "found",
+  "url": "https://rooney.house.gov/legislation/congressional-lupus-caucus"
+ },
  "Congressional Macedonian Caucus": {
   "note": "No dedicated site; covered via Wikipedia, LegiStorm, and an advocacy group; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Mach 1 Caucus": {
+  "note": "No dedicated page found; launched Feb 2022 by Garcia/Pfluger/Ellzey/Franklin, covered only via news coverage",
+  "status": "none"
+ },
+ "Congressional Mamas Caucus": {
+  "note": "Launched 2022 by Tlaib/Jayapal; dedicated caucus page on tlaib.house.gov",
+  "status": "found",
+  "url": "https://tlaib.house.gov/congressional-mamas-caucus"
  },
  "Congressional Manufacturing Caucus": {
   "note": "Former dedicated sites are now dead/archived; current relaunch has no live site found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1144,10 +1433,35 @@
   "status": "none",
   "url": null
  },
+ "Congressional Maternity Care Caucus": {
+  "note": "No dedicated page found; founded Dec 2015 by Roybal-Allard/Herrera Beutler, now co-chaired by Kelly/Kiggans; covered only via member press releases",
+  "status": "none"
+ },
+ "Congressional Mayors Caucus": {
+  "note": "No distinct group found under this exact name; likely a CMO-list variant of the separate Congressional Former Mayors Caucus",
+  "status": "none"
+ },
+ "Congressional Men's Health": {
+  "note": "No dedicated page found; relaunched 119th Congress by Carter/McCormick, covered only via member press releases",
+  "status": "none"
+ },
  "Congressional Men's Health Caucus": {
   "note": "No dedicated site found; do not confuse with APHA's separate Men's Health Caucus; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Mental Health Caucus": {
+  "note": "Bipartisan Mental Health Caucus; dedicated house.gov subdomain, earlier version (Napolitano era) also archived via webharvest.gov",
+  "status": "found",
+  "url": "https://mentalhealthcaucus-salinas.house.gov/about"
+ },
+ "Congressional Merit Caucus": {
+  "note": "No dedicated page found; launched by Owens/Williams, only mentioned in a press release on owens.house.gov",
+  "status": "none"
+ },
+ "Congressional Midwest Crossroads Caucus": {
+  "note": "No dedicated page or confirmed house presence found; only a 2019 Strictly Business Omaha article describing a kickoff event",
+  "status": "none"
  },
  "Congressional Military Family Caucus": {
   "note": "Dedicated page on co-chair Sanford Bishop's site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1159,10 +1473,27 @@
   "status": "none",
   "url": null
  },
+ "Congressional Military Sexual Assault Prevention and Response": {
+  "note": "No dedicated page found; co-founded by Turner/Tsongas; covered via an issue page on turner.house.gov, not a dedicated caucus page",
+  "status": "none"
+ },
+ "Congressional Mississippi River Caucus": {
+  "note": "No dedicated page found; formed 2013, covered only via member press releases (Crawford, Graves)",
+  "status": "none"
+ },
+ "Congressional Modeling and Simulation": {
+  "note": "Congressional M&S Caucus, founded 2005 by Forbes; dedicated page confirmed via webarchive.library.unt.edu/webharvest.gov archives -- site itself is gone",
+  "status": "found",
+  "url": "https://forbes.house.gov/Biography/MSCaucus.htm"
+ },
  "Congressional Moldova Caucus": {
   "note": "Only member press releases (Ross, Price, Pfluger); no caucus-run site found.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Mongolia Caucus": {
+  "note": "No dedicated page found; existence confirmed only via a listing on joewilson.house.gov/about/caucuses",
+  "status": "none"
  },
  "Congressional Montenegro Caucus": {
   "note": "Conflicting leadership claims across years; no dedicated caucus site found.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1184,10 +1515,29 @@
   "status": "ambiguous",
   "url": "https://posey.house.gov/motorsports/"
  },
+ "Congressional Multiple Sclerosis Caucus": {
+  "note": "Dedicated caucus page hosted by the National MS Society, its sponsoring org, with member list",
+  "status": "found",
+  "url": "https://www.nationalmssociety.org/Get-Involved/Advocate-for-Change/Take-Action/Get-to-Know-Your-Public-Officials/Congressional-MS-Caucus"
+ },
+ "Congressional Musicians' Caucus": {
+  "note": "Founded by Doggett; dedicated house.gov subdomain",
+  "status": "found",
+  "url": "https://musicianscaucus-doggett.house.gov"
+ },
+ "Congressional NExtGen9-1-1 Caucus": {
+  "note": "Also called Congressional NextGen 9-1-1 Caucus; no dedicated house.gov page found; covered via NG911 Institute (ng911institute.org) and member press releases",
+  "status": "none"
+ },
  "Congressional National Guard and Reserve Components Caucus": {
   "note": "Only archived 2013-14 site (ngrcc-hunter.house.gov) found; no current live site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional National Marine Sanctuaries Caucus": {
+  "note": "Dedicated caucus page hosted by the National Marine Sanctuary Foundation, its sponsoring org; current co-chairs Bergman/Huffman",
+  "status": "found",
+  "url": "https://marinesanctuary.org/caucus/"
  },
  "Congressional Native American Caucus": {
   "note": "Info hosted on co-chairs' (Davids, Cole) house.gov pages; no standalone dedicated site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1209,10 +1559,95 @@
   "status": "none",
   "url": null
  },
+ "Congressional Neuroscience Caucus": {
+  "note": "Formed 2010, co-chaired by Blumenauer; dedicated page confirmed via webharvest.gov archive (114th Congress)",
+  "status": "found",
+  "url": "https://blumenauer.house.gov/issues/neuroscience"
+ },
+ "Congressional New American Caucus": {
+  "note": "No website or any confirmation of this caucus found in search results",
+  "status": "none"
+ },
+ "Congressional Northern Border Security Caucus": {
+  "note": "No dedicated page found; launched Feb 2023 by Kelly/Zinke, covered only via member press releases",
+  "status": "none"
+ },
+ "Congressional Nuclear Security Working Group": {
+  "note": "Co-chaired by Fleischmann/Foster; dedicated house.gov subdomain",
+  "status": "found",
+  "url": "https://nuclearsecuritycaucus-fleischmann.house.gov"
+ },
+ "Congressional Nursing Caucus": {
+  "note": "No dedicated page found; founded 2003, relaunched 2025 by Joyce/Bonamici/Kiggans/Underwood; covered only via member press releases and ANA",
+  "status": "none"
+ },
+ "Congressional Obesity Task Force Caucus": {
+  "note": "No exact match found; closest related groups are Congressional Preventive Health and Wellness Caucus (Buchanan/Moore) and a Childhood Obesity Task Force, neither confirmed with a dedicated page",
+  "status": "none"
+ },
+ "Congressional Offshore Wind Caucus": {
+  "note": "Dedicated page on Rep. Carbajal's house.gov site; noted as possibly stale (roster not updated as of mid-2025)",
+  "status": "found",
+  "url": "https://carbajal.house.gov/offshorewindcaucus"
+ },
+ "Congressional Oil and Gas Caucus": {
+  "note": "No dedicated page found; founded 2017 by Vicente Gonzalez, covered only via his press release",
+  "status": "none"
+ },
+ "Congressional Opportunity Youth Caucus": {
+  "note": "Goes by Bipartisan Opportunity Youth Caucus (BOYC); no dedicated page found, covered only via troycarter.house.gov press releases",
+  "status": "none"
+ },
+ "Congressional Optics and Photonics Caucus": {
+  "note": "Founded Aug 2020, launched Feb 2021; co-chaired by Morelle/Mast; dedicated house.gov subdomain",
+  "status": "found",
+  "url": "https://opticsphotonicscaucus-morelle.house.gov"
+ },
+ "Congressional Organ and Tissue Donation and Transplantation Awareness Caucus": {
+  "note": "No dedicated page found; name has shifted over time (now Congressional Organ Transplant Caucus per Van Duyne/Costa); covered only via kidney.org membership PDFs and member press releases",
+  "status": "none"
+ },
+ "Congressional Pacific Islands Caucus": {
+  "note": "Established 2019 by Rep. Ed Case; dedicated house.gov subdomain",
+  "status": "found",
+  "url": "https://pacificislandscaucus-case.house.gov"
+ },
+ "Congressional Pakistan Caucus Congressional Pandemic Preparedness Caucus": {
+  "note": "Likely a CMO-list extraction artifact merging two names; no dedicated page found for the Pakistan Caucus (Suozzi/Bergman), covered only via member press releases and Pakistani government sources",
+  "status": "none"
+ },
+ "Congressional Paper and Packaging Caucus": {
+  "note": "Dedicated page hosted by the American Forest & Paper Association (AF&PA), its sponsoring org; House co-chairs Correa/Newhouse (2023)",
+  "status": "found",
+  "url": "https://afandpa.org/advocacy/paper-and-packaging-caucus"
+ },
+ "Congressional Payer State Caucus": {
+  "note": "No caucus by this name found; only a similarly-named bill (Payer State Transparency Act) appears in search results",
+  "status": "none"
+ },
+ "Congressional Payments and Financial Technology Caucus": {
+  "note": "Also called Congressional FinTech and Payments Caucus (renamed from Payments Technology Caucus, 2015); no dedicated page found, covered only via trade press and member pages",
+  "status": "none"
+ },
+ "Congressional Peace Corps Caucus": {
+  "note": "Dedicated page hosted by the National Peace Corps Association, its sponsoring org; co-chairs have included Garamendi/Graves",
+  "status": "found",
+  "url": "https://www.peacecorpsconnect.org/npca-advocacy/caucus/"
+ },
  "Congressional Peanut Caucus": {
   "note": "Only Bishop/Moore House press release page; no dedicated caucus site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Peripheral Artery Disease": {
+  "note": "Congressional PAD Caucus, formed 2019 by Payne/Bilirakis; dedicated page confirmed via webharvest.gov archive (117th Congress)",
+  "status": "found",
+  "url": "https://payne.house.gov/pad-caucus"
+ },
+ "Congressional Personalized Medicine Caucus": {
+  "note": "Launched Feb 2020 by Swalwell/Sinema/Scott/Emmer; dedicated page hosted by the Personalized Medicine Coalition, its sponsoring org",
+  "status": "found",
+  "url": "https://personalizedmedicinecoalition.org/policy/congressional-caucus/"
  },
  "Congressional Peru Caucus": {
   "note": "Only co-chairs' House pages (Garcia, Gimenez); no standalone site.; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1228,6 +1663,10 @@
   "note": "Covered by third-party pages and a Dec 2025 relaunch press release; no dedicated caucus-run page found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Pickleball Caucus": {
+  "note": "Search results only confirm a Senate pickleball caucus (Capito/Tillis/Ernst); a House version is mentioned in passing with no name or page found",
+  "status": "none"
  },
  "Congressional Pilots Caucus": {
   "note": "Confirmed to exist but no website found at all; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1254,15 +1693,28 @@
   "status": "found",
   "url": "https://robertgarcia.house.gov/about/committees-and-caucuses/popular-arts-caucus"
  },
+ "Congressional Ports, Opportunity, Renewal, Trade, and Security": {
+  "note": "PORTS Caucus, founded by Hahn/Poe; dedicated page on current co-chair Robert Garcia's house.gov site",
+  "status": "found",
+  "url": "https://robertgarcia.house.gov/about/committees-and-caucuses/congressional-ports-caucus"
+ },
  "Congressional Ports, Opportunity, Renewal, Trade, and Security (PORTS) Caucus": {
   "note": "Dedicated page on co-chair Robert Garcia's house.gov site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://robertgarcia.house.gov/about/committees-and-caucuses/congressional-ports-caucus"
  },
+ "Congressional Portuguese American Caucus": {
+  "note": "No dedicated page found; relaunched 2023 by Costa/Valadao, covered only via costa.house.gov press releases",
+  "status": "none"
+ },
  "Congressional Portuguese Caucus": {
   "note": "Only press releases about relaunches; no dedicated caucus page found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Postal Preservation Caucus": {
+  "note": "No dedicated page found for this 2020 Amodei/Maloney/Connolly/King caucus; distinct from the newer (2025) Congressional Postal Service Caucus (budzinski.house.gov)",
+  "status": "none"
  },
  "Congressional Prayer Caucus": {
   "note": "Current page on Rep. Rick Allen's house.gov site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1273,6 +1725,19 @@
   "note": "Dedicated subdomain hosted on co-chair Joaquin Castro's house.gov site; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "found",
   "url": "https://prekcaucus-castro.house.gov"
+ },
+ "Congressional Predominantly Black Institutions": {
+  "note": "No dedicated page found; est. Oct 2023 by Davis/Clarke/Jackson/Kelly, covered only via member press releases",
+  "status": "none"
+ },
+ "Congressional Preventative Health and Wellness Caucus": {
+  "note": "No dedicated page found; launched 2024 by Buchanan/Moore, covered only via buchanan.house.gov",
+  "status": "none"
+ },
+ "Congressional Primary Care Caucus": {
+  "note": "Established 2015; dedicated page on Rep. Rouzer's house.gov site, 42 members as of 118th Congress",
+  "status": "found",
+  "url": "https://rouzer.house.gov/about/primary-care-caucus.htm"
  },
  "Congressional Printing Caucus": {
   "note": "Covered only via an industry alliance's advocacy pages; no congressional-hosted page found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
@@ -1303,6 +1768,18 @@
   "note": "Only hosted/covered by an industry association; no congressional-hosted page found; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
   "status": "none",
   "url": null
+ },
+ "Congressional Protection of Civilians in Conflict Caucus": {
+  "note": "No dedicated page found; launched Aug 2022 by Jacobs/Crow/Khanna/Kim/Malinowski, covered only via member press releases",
+  "status": "none"
+ },
+ "Congressional Protein Innovation Caucus": {
+  "note": "No caucus by this exact name confirmed; only a related bill (PROTEIN Act) and a separate BIOTech Caucus found",
+  "status": "none"
+ },
+ "Congressional Psychedelics Advancing Therapies": {
+  "note": "Congressional PATH Caucus (formerly PACT); no dedicated page found, covered only via correa.house.gov and MAPS (maps.org)",
+  "status": "none"
  },
  "Congressional Public Health Caucus": {
   "note": "Only appears listed on a member's committees/caucuses page with no dedicated link; reused from the 119th caucus-website search (#1739): same caucus persisted into the 119th and was already searched there",
