@@ -34,6 +34,64 @@ Representatives"), and only when that is silent the website's. Committees
 that renamed (Government Reform; Oversight and Government Reform; Oversight
 and Accountability) are one committee, under one name.
 
+2026-12-05 (#153): recall, not just precision, measured for the first time --
+a random sample of 120 letters this module rejects, read by hand, found 6
+that are in fact committee business (5.0%, 95% CI 2.3%-10.5%), projecting to
+roughly 30% recall (95% CI 17%-48%) over the whole corpus. See
+``build/measure_committee_recall.py``. Three changes follow from what that
+sample actually found:
+
+  - **More than one committee.** ``classify()``/``by_digest()`` used to keep
+    one committee per letter; a joint letter from two committees' leadership
+    (#125's AI-companies letter, on both House Financial Services' and House
+    Foreign Affairs' letterhead) lost one. ``classify_all()`` now returns
+    every committee the "chair and ranking member" rule names, and every
+    consumer (``committee_for()``, ``by_digest()``'s cache) carries a list.
+  - **The signature block as a second source** (#41: signature blocks
+    survive in 94% of letters with text). A chairman and ranking member (of
+    one or more committees) signing together by title is committee business
+    whatever the letterhead shows -- found in the sample (a bipartisan
+    four-committee letter on contract-tower closures). Read with the same
+    chair-and-ranking precision bar as the letterhead rule, over the text
+    after the letter's closing (``CLOSING``). This rule needed three more
+    exclusions, found only by sampling what it actually caught, before it
+    was trustworthy: a word "Honorable" (an addressee, never how a letter's
+    own signer is introduced), a second "Dear ...:" salutation (a second
+    letter's boilerplate bled in, most often several earmark requests to
+    the same Appropriations chair and ranking member concatenated in one
+    text), and a "cc:"/"copy furnished" aside (everything after it is who
+    was copied, not who signed) -- without these, the standard earmark
+    letter's own addressee block, or a reply's distribution list, read as a
+    joint committee signature. ``OFFICE_FOOTER`` (district office, phone,
+    fax, a member's own ``.house.gov``) catches the same single-signer
+    letterhead-footer shape the letterhead rule's own ``PERSONAL`` guard
+    catches above the date, applied here instead to the text below it.
+    Sampled after these fixes: 25 of 25 newly-credited letters read as
+    genuine committee business. Known residual gaps, found while measuring
+    and not fixed here: a signature block often names a committee in
+    *informal* order ("Armed Services Committee"), which the ``COMMITTEES``
+    patterns -- written for the formal "Committee on X" order letterheads
+    use -- do not match; and a distribution list with no "cc:"/"Honorable"
+    marker at all (a government reply naming several committees' chairs and
+    ranking members back-to-back with no name between them) can still slip
+    through. Left for a follow-up issue.
+  - **OCR as a fallback source.** Measured directly: of 1,479 digests with
+    both a text layer and OCR, 26 (1.8%) have no letterhead in the text but
+    do in the OCR (almost always the "roster" rule) -- ``ocr_tesseract.py``
+    reads the first six pages, and the letterhead is always on page one, so
+    it is there to find. ``by_digest()`` now tries the OCR text when the
+    text layer names no committee at all.
+
+**`oversight-archive.waxman.house.gov`** (#76, #91, #153): a committee
+archive on a member's subdomain, titled on its own captured pages "Committee
+on Oversight and Government Reform :: Chairman Henry A. Waxman" -- not a
+caucus and not Waxman's personal site. ``HOST_COMMITTEES`` credits its five
+letters to House Oversight on the strength of the host alone, whatever their
+own text says. This only fixes what committee a letter from that host
+carries; *whether* it is published at all is a separate question
+(``address_holders.py`` currently keeps these letters out of every explorer
+as an unresolved caucus subdomain, #76) left to a follow-up.
+
 Run directly for counts:  python build/committees.py
 """
 from __future__ import annotations
@@ -47,7 +105,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEXTS = [ROOT / "data" / "letter-text.jsonl", ROOT / "data" / "letter-ocr.jsonl"]
 CACHE = ROOT / "data" / "letter-committees.json"
-RULES = "2026-11-13a"  # change when the rules change, so the cache is redone
+RULES = "2026-12-05a"  # change when the rules change, so the cache is redone
 
 # pattern, chamber ("any" = the letterhead's chamber), label ({C} = that chamber)
 COMMITTEES = [
@@ -141,6 +199,32 @@ OPENS = re.compile(r"\W{0,3}(?:u\.s\. |united states )?(?:house |senate )?"
 # OCR's spellings of the word: "COMMllTEE", "COMMITIEE", "C0MMITTEE".
 OCRFIX = re.compile(r"\bc[o0]m{1,2}[il1!|t]{1,4}e{1,2}(s?)\b", re.I)
 SALUTE = re.compile(r"\bdear\b[^:,\n]{0,60}[:,;]", re.I)
+# A letter's closing, before its signature block -- the same pattern
+# resolve_cosigners.py's ``CLOSING`` uses to find where signers are named;
+# kept as its own copy here so this module does not import that one (#153).
+CLOSING = re.compile(
+    r"\b(?:very\s+truly\s+yours|respectfully\s+submitted|respectfully\s+yours|"
+    r"sincerely\s+yours|yours\s+sincerely|yours\s+truly|sincerely|respectfully)\b[,:.]?",
+    re.I)
+# "The Honorable", or a second "Dear ...:" salutation, mark an addressee
+# block (often a second letter's boilerplate, concatenated) rather than a
+# real continuation of the signature block -- see classify_all()'s
+# signature-block rule. A "cc:" naming a committee officer who did not
+# otherwise sign is excluded per match, not here (CC_NEARBY). A personal
+# office footer (district office address, phone/fax, a member's own
+# ``.house.gov``/``.senate.gov``) bleeding into the span, whatever else is
+# there, means this is one member's own letterhead boilerplate, not a
+# multi-signer committee signature block -- measured while sampling for
+# #153: it is what let Grijalva's own "NATURAL RESOURCES COMMITTEE RANKING
+# MEMBER COMMITTEE ON EDUCATION AND THE WORKFORCE" (ranking member of the
+# first, plain member of the second) falsely credit the second committee,
+# since a block-wide "a chair word and a rank word are both somewhere in
+# here" check cannot tell which committee a title actually belongs to.
+ADDRESSEE = re.compile(r"\bhonorable\b", re.I)
+CC_NEARBY = re.compile(r"\bcc\b\s*[:.\-]?|\bcop(?:y|ies)\s+(?:furnished|to)\b", re.I)
+OFFICE_FOOTER = re.compile(
+    r"\bdistrict\b|\.(?:house|senate)\.gov\b|\bfax\b|\bsuite\b|\btelephone\b|"
+    r"\(\d{3}\)\s*\d{3}[- ]?\d{4}", re.I)
 BODY = re.compile(
     r"^\W*(?:the|our) (?:(?:house|senate) )?(?:permanent |special |select )?committee on "
     r"[^.]{0,120}?\b(?:is|are|will|has (?!(?:exclusive )?jurisdiction)\w+|have \w+|"
@@ -166,9 +250,41 @@ def _named(flat: str, ch: str) -> list[str]:
     return [lab for lab in dict.fromkeys(out) if not lab.startswith(" ") and "{C}" not in lab]
 
 
-def classify(text: str, host: str = "") -> tuple[str | None, str]:
-    """(committee label or None, the rule that decided)."""
+def _named_signing(block: str, ch: str) -> list[str]:
+    """Like ``_named()``, for the signature block (#153): a "cc:" marks the
+    end of the real signers, so a committee named only after it -- someone
+    copied, not someone who signed -- is not credited on that mention
+    alone."""
+    cc = CC_NEARBY.search(block)
+    cutoff = cc.start() if cc else len(block)
+    hits = []
+    for p, c, lab in PATTERNS:
+        if c not in ("any", ch, "Joint"):
+            continue
+        for m in p.finditer(block):
+            if m.start() >= cutoff:
+                continue
+            hits.append((m.start(), lab.replace("{C}", ch)))
+            break  # the first mention of this committee before any "cc:" is enough
+    out = [lab for _, lab in sorted(hits)]
+    return [lab for lab in dict.fromkeys(out) if not lab.startswith(" ") and "{C}" not in lab]
+
+
+def classify_all(text: str, host: str = "") -> list[tuple[str, str]]:
+    """[(committee label, rule)] -- every committee this letter gives
+    positive evidence of being written on behalf of. Ordinarily zero or one;
+    two when committee leadership from two committees signed together
+    (#125, #153). Checked in order: the letterhead/body evidence above the
+    date, the opening sentence, then the signature block (#153)."""
     text = OCRFIX.sub(r"committee\1", text[:3500])
+    found: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    def add(label: str, rule: str) -> None:
+        if label not in seen:
+            seen.add(label)
+            found.append((label, rule))
+
     m = DATE.search(text)
     if m and m.start() >= 15:
         flat = re.sub(r"\s+", " ", text[: m.start()])
@@ -182,29 +298,91 @@ def classify(text: str, host: str = "") -> tuple[str | None, str]:
                    else "chair and ranking member" if CHAIR.search(flat) and RANK.search(flat)
                    and not personal and roster >= 2
                    else "")
-            if why and not (len(labs) > 1 and why in ("opens with committee name",
-                                                      "chair and ranking member")):
-                return labs[0], why
+            if why == "chair and ranking member":
+                # This is the rule a joint letter trips (#125): every
+                # committee it found evidence for, not just the first.
+                for lab in labs:
+                    add(lab, why)
+            elif why and not (len(labs) > 1 and why == "opens with committee name"):
+                add(labs[0], why)
+
     s = SALUTE.search(text[:3000])
     if s:
         opening = re.sub(r"\s+", " ", text[s.end(): s.end() + 400])
         if BODY.search(opening):
-            labs = _named(opening[:200], _chamber_of(opening, host))
-            if labs:
-                return labs[0], "opening sentence"
-    return None, ""
+            for lab in _named(opening[:200], _chamber_of(opening, host)):
+                add(lab, "opening sentence")
+
+    # The signature block (#153): a chairman and ranking member -- of one
+    # committee, or of two signing jointly -- naming their committee by
+    # title under their names is committee business whatever the letterhead
+    # shows. Same precision bar as the letterhead rule above (both a CHAIR
+    # and a RANK word must appear), read over the text after the closing.
+    # Only the formal "Committee on X" order is matched here, same as
+    # elsewhere in this module -- the informal order common in signature
+    # blocks ("Armed Services Committee") is a known miss (see the module
+    # docstring). Two false-positive sources found while measuring, both
+    # excluded: "The Honorable", or a second "Dear ...:" salutation, mark an
+    # *addressee* block -- the standard earmark-request letter's own
+    # addressee (chair and ranking member of Appropriations) sometimes lands
+    # after the one ordinary requesting member's "Sincerely," in an
+    # extracted PDF's text order, and a batch of several such letters
+    # concatenated repeats its "Dear Chair X and Ranking Member Y:" each
+    # time -- neither is the letter's own signer. ``_named_signing()``
+    # separately drops a committee named only in a "cc:" aside.
+    c = CLOSING.search(text)
+    if c:
+        block = re.sub(r"\s+", " ", text[c.end(): c.end() + 4000])
+        if (CHAIR.search(block) and RANK.search(block)
+                and not ADDRESSEE.search(block) and not SALUTE.search(block)
+                and not OFFICE_FOOTER.search(block)):
+            for lab in _named_signing(block, _chamber_of(block, host)):
+                add(lab, "signature block")
+
+    return found
+
+
+def classify(text: str, host: str = "") -> tuple[str | None, str]:
+    """(committee label or None, the rule that decided) -- the first
+    committee ``classify_all()`` finds, for callers that want only one."""
+    found = classify_all(text, host)
+    return found[0] if found else (None, "")
 
 
 def _stamp() -> list:
     return [RULES] + [[str(p), p.stat().st_size, int(p.stat().st_mtime)] for p in TEXTS if p.exists()]
 
 
-def by_digest() -> dict[str, list[str]]:
-    """digest -> [label, rule] for every committee letter, cached in data/.
+def _texts_by_digest() -> dict[str, dict[str, str]]:
+    """{"text": {digest: text}, "ocr": {digest: text}} -- each restricted to
+    the >=50-char usable population, first line for a digest in each file
+    winning (unchanged from before #153)."""
+    out: dict[str, dict[str, str]] = {}
+    for label, path in (("text", TEXTS[0]), ("ocr", TEXTS[1])):
+        by_d: dict[str, str] = {}
+        if path.exists():
+            with path.open(encoding="utf-8") as fh:
+                for line in fh:
+                    r = json.loads(line)
+                    d, t = r.get("digest"), r.get("text") or ""
+                    if d and len(t) >= 50 and d not in by_d:
+                        by_d[d] = t
+        out[label] = by_d
+    return out
+
+
+def by_digest() -> dict[str, list]:
+    """digest -> [[house labels], [senate labels], why] for every committee
+    letter, cached in data/.
 
     A letter on more than one site is classified once, by its text alone
     where the letterhead names its chamber; the website's chamber decides
-    only the rest, so the cache keeps both answers for those."""
+    only the rest, so the cache keeps both answers for those. When the text
+    layer names no committee at all, the OCR of the same digest is tried as
+    a fallback (#153: 26 of 1,479 digests with both have a letterhead only
+    OCR catches) -- the usual case when the digest has no text layer at all
+    continues to work exactly as before, OCR simply being the only source.
+    """
     if CACHE.exists():
         try:
             cached = json.loads(CACHE.read_text(encoding="utf-8"))
@@ -212,39 +390,66 @@ def by_digest() -> dict[str, list[str]]:
                 return cached["letters"]
         except (ValueError, KeyError):
             pass
-    found: dict[str, list[str]] = {}
-    seen = set()
-    for path in TEXTS:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8") as fh:
-            for line in fh:
-                r = json.loads(line)
-                d, t = r.get("digest"), r.get("text") or ""
-                if not d or d in seen or len(t) < 50:
-                    continue
-                seen.add(d)
-                house, why_h = classify(t, "house.gov")
-                senate, why_s = classify(t, "senate.gov")
-                why = why_h or why_s
-                if house or senate:
-                    found[d] = [house or "", senate or "", why]
+    texts = _texts_by_digest()
+    digests = dict.fromkeys(texts["text"])
+    digests.update(dict.fromkeys(texts["ocr"]))
+
+    found: dict[str, list] = {}
+    for d in digests:
+        from_text = d in texts["text"]
+        t = texts["text"][d] if from_text else texts["ocr"][d]
+        house = classify_all(t, "house.gov")
+        senate = classify_all(t, "senate.gov")
+        from_ocr_fallback = False
+        if not house and not senate and from_text and d in texts["ocr"]:
+            ot = texts["ocr"][d]
+            house = classify_all(ot, "house.gov")
+            senate = classify_all(ot, "senate.gov")
+            from_ocr_fallback = bool(house or senate)
+        if house or senate:
+            rules = sorted({r for _, r in house} | {r for _, r in senate})
+            why = "+".join(rules) + (" (OCR fallback)" if from_ocr_fallback else "")
+            found[d] = [[lab for lab, _ in house], [lab for lab, _ in senate], why]
     tmp = CACHE.with_suffix(".tmp")
     tmp.write_text(json.dumps({"stamp": _stamp(), "letters": found}), encoding="utf-8")
     tmp.replace(CACHE)
     return found
 
 
-def committee_for(entry: list[str] | None, host: str) -> str:
-    if not entry:
-        return ""
-    house, senate, _ = entry
-    return (senate if "senate" in (host or "") else house) or house or senate
+# A letter hosted here is committee business on the strength of the host
+# alone, whatever its own text says -- the archive's own captured pages are
+# titled "Committee on Oversight and Government Reform :: Chairman Henry A.
+# Waxman" (#76, #91, decided here for #153). Publication is a separate
+# question, left to #76/#23 (see the module docstring): this only makes
+# sure that whenever these letters are published, they carry the right
+# committee.
+HOST_COMMITTEES = {
+    "oversight-archive.waxman.house.gov": "House Committee on Oversight",
+}
+
+
+def committee_for(entry: list | None, host: str) -> list[str]:
+    """Every committee a letter at ``host`` gives evidence of: whatever
+    ``HOST_COMMITTEES`` settles outright for that host, plus every committee
+    ``entry`` (from ``by_digest()``) names for ``host``'s chamber."""
+    out: list[str] = [lab for h, lab in HOST_COMMITTEES.items() if h in (host or "")]
+    if entry:
+        house, senate, _ = entry
+        chosen = (senate if "senate" in (host or "") else house) or house or senate or []
+        for lab in chosen:
+            if lab not in out:
+                out.append(lab)
+    return out
 
 
 if __name__ == "__main__":
     letters = by_digest()
     print(f"{len(letters)} letters written on a committee's behalf", file=sys.stderr)
-    for (lab, n) in Counter(e[0] or e[1] for e in letters.values()).most_common():
+    all_labels = Counter(lab for house, senate, _ in letters.values()
+                          for lab in (house or senate or []))
+    for (lab, n) in all_labels.most_common():
         print(f"{n:6}  {lab}")
+    multi = sum(1 for house, senate, _ in letters.values()
+                if len(house or senate or []) > 1)
+    print(f"{multi} letters credited to more than one committee", file=sys.stderr)
     print(Counter(e[2] for e in letters.values()), file=sys.stderr)

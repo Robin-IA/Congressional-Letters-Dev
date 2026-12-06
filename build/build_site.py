@@ -950,9 +950,9 @@ def main() -> None:
             ",".join(dict.fromkeys(
                 ([record["caucus"]] if record.get("caucus") else [])
                 + (caucus_letters.get(digest or "") or [[]])[0]
-                + ([c] if (c := committees.committee_for(
+                + committees.committee_for(
                     committee_letters.get(digest or ""),
-                    record.get("host") or record.get("key", ""))) else [])
+                    record.get("host") or record.get("key", ""))
                 + tag_topics(f"{subject or ''} {recipient or ''}")
                 + text_topics.get(digest or "", [])
                 # topics a reader saw in the letter that no rule names
