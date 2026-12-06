@@ -2369,7 +2369,7 @@ O-national-institute-of-allergy-and-infectious-diseases,National Institute of Al
 U-architect-of-the-capitol,Architect of the Capitol,unclassified,recipient,candidate,letters,,,21,a recipient as the file names give it; not reviewed
 O-executive-office-for-immigration-review,Executive Office for Immigration Review,organization,recipient,candidate,letters,,,21,a recipient as the file names give it; not reviewed
 O-veterans-health-administration,Veterans Health Administration,organization,recipient,candidate,letters,,,20,a recipient as the file names give it; not reviewed
-O-food-and-nutrition-service,Food and Nutrition Service,organization,recipient,candidate,letters,,,20,a recipient as the file names give it; not reviewed
+O-food-and-nutrition-service,Food and Nutrition Service,organization,body,preferred,reviewed,,,21,"promoted from candidate (title sweep #1657, 5 December 2026): the agency's own letter to Texas HHSC, read in full"
 O-national-security-council,National Security Council,organization,recipient,candidate,letters,,,20,a recipient as the file names give it; not reviewed
 O-port-authority-of-new-york-and-new-jersey,Port Authority of New York and New Jersey,organization,recipient,candidate,letters,,,19,a recipient as the file names give it; not reviewed
 O-risk-management-agency,Risk Management Agency,organization,recipient,candidate,letters,,,19,a recipient as the file names give it; not reviewed
@@ -14745,3 +14745,5 @@ M-H001094,Val T. Hoyle,member,person,preferred,Bioguide,https://bioguide.congres
 O-airvoice-wireless,Airvoice Wireless,organization,body,preferred,local,,,1,
 C-unpacu,UNPACU,category,group,preferred,local,,,0,
 C-cicig,CICIG,category,group,preferred,local,,,0,
+O-mayor-of-cleveland,Mayor of Cleveland,organization,body,preferred,local,,,1,"added (title sweep #1657, 5 December 2026): HUD letter to Mayor Frank Jackson"
+O-capitol-strategies,Capitol Strategies,organization,body,preferred,local,,,1,"added (title sweep #1657, 5 December 2026): government-relations firm addressed in a Pinal County, AZ public-health letter on Rep. Gosar's site"
