@@ -26,6 +26,9 @@ TOP = "State and local government"
 # (not yet arranged; see #1421), and two terms that are two places at once.
 NOT_ONE_STATE = {
     "National Governors Association", "Western Governors Association", "State attorneys general", "Public facilities",
+    # "Governors" (#1731): a class-noun recipient for a form letter addressed
+    # to every state's governor at once, not one state's.
+    "Governors",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
     "Interstate Mining Compact Commission",
     "State SNAP Agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
