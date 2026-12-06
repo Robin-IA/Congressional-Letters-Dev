@@ -115,6 +115,12 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Trade": ("trade", "export", "import", "usmca", "wto"),
     "Inflation": ("inflation", "cost of living", "price gouging", "prices"),
     "Banking": ("bank", "banking", "credit union", "fdic insurance"),
+    # Bare "insurance" is deliberately absent: it would over-match "health
+    # insurance", "unemployment insurance" and "fdic insurance", each already
+    # its own topic. These phrases are the general insurance industry only.
+    "Insurance": ("insurance company", "insurance industry", "insurer",
+                 "property insurance", "flood insurance", "auto insurance",
+                 "homeowners insurance", "life insurance"),
     "Housing": ("housing", "mortgage", "rent", "homeless", "eviction",
                 "housing cost", "cost of housing", "unhoused"),
     "Student loans": ("student loan", "student debt", "tuition", "pell"),
@@ -135,6 +141,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Immigration": ("immigration", "immigrant", "asylum", "refugee", "daca",
                     "deportation", "visa", "border wall"),
     "Border": ("border", "border security", "migrant"),
+    "Family separation": ("family separation", "separated families",
+                          "separated at the border"),
     # The ATF's name is read whole, so its "Tobacco" is not the topic.
     "Guns": ("gun", "firearm", "atf rule", "assault weapon", "gun violence",
              "alcohol tobacco firearms and explosives"),
@@ -142,6 +150,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Prisons": ("prison", "incarceration", "bureau of prisons", "inmate"),
     "Civil rights": ("civil right", "voting right", "discrimination",
                      "disability right"),
+    "Press freedom": ("press freedom", "freedom of the press",
+                      "journalist safety", "reporter's privilege"),
     "Elections": ("election", "voting", "ballot", "redistricting",
                   "election security"),
     # Under Elections (hierarchy.csv), added at Robin's request 15 November
@@ -164,6 +174,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
                            "election infrastructure", "election audit",
                            "post-election audit", "election official"),
     "Privacy": ("privacy", "surveillance", "data broker", "fisa"),
+    "Encryption": ("encryption", "encrypted", "end-to-end encryption",
+                  "going dark", "backdoor access"),
     "Cybersecurity": ("cyber", "cybersecurity", "ransomware", "hacking",
                       "data breach"),
     "Oversight": ("oversight", "investigation", "subpoena", "inspector general",
@@ -182,6 +194,7 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "China": ("china", "chinese", "ccp", "taiwan"),
     "Israel and Gaza": ("israel", "gaza", "palestinian", "hamas"),
     "Iran": ("iran", "iranian"),
+    "Tibet": ("tibet", "tibetan", "dalai lama", "central tibetan administration"),
     "Afghanistan": ("afghanistan", "afghan"),
     "Foreign aid": ("foreign aid", "usaid", "humanitarian assistance"),
 
@@ -198,6 +211,9 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
                               "transit", "amtrak", "commuter rail", "subway",
                               "bus service"),
     "Cars": ("car", "automobile", "automaker", "auto industry", "vehicle recall"),
+    "Autonomous vehicles": ("autonomous vehicle", "self-driving car",
+                            "self-driving vehicle", "driverless car",
+                            "automated driving system"),
     "Aviation": ("aviation", "airline", "airport", "faa certification",
                  "boeing"),
     # Added for #1668 (Reed's letter to Secretary Foxx, 2014): Section 403's
@@ -315,6 +331,8 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Courts": ("judicial", "federal judge", "federal court",
                "circuit court", "district court", "supreme court",
                "court of appeals", "appellate court"),
+    "Arbitration": ("arbitration", "arbitration clause", "forced arbitration",
+                    "mandatory arbitration"),
     "Violence against government officials": (
         "violence against judges", "violence against public officials",
         "violence against government officials", "violence against election",
