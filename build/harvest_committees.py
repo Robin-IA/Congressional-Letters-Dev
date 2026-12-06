@@ -1,0 +1,297 @@
+#!/usr/bin/env python3
+"""Find letters on congressional committee websites, through Wayback's CDX index.
+
+Issue #23, piece D. The committee-site equivalent of ``build/harvest.py``:
+same CDX-enumeration method, same per-host cache, same hard-won filters,
+pointed at committee hosts (from ``data/rosters/committee-directory-<N>.tsv``)
+instead of member hosts (from congress-legislators). Everything about *how*
+CDX is queried -- paging, retry/backoff, the truncation traps, the resumable
+partial-page cache -- is unchanged and reused directly from ``harvest.py``;
+see that module's docstring for why each piece of that exists. Nothing here
+re-learns those lessons.
+
+Why not the gov-pdf / gov collection-search index
+--------------------------------------------------
+Robin's original plan for this piece was to use
+``web.archive.org/collection-search/gov-pdf`` (and its HTML sibling ``gov``)
+as a cross-check, especially pre-2018 where committee letters are more often
+HTML than PDF. That was reconsidered after issue #546 measured the actual
+shape of that index: a bare-hostname query caps at roughly 4 relevance-ranked
+hits no matter what ``size`` asks for, and a specific URL or GUID query
+returns 0. It is a full-text *search* index, tuned for "find pages like this
+one", not an enumeration tool -- it cannot answer "list everything on this
+host", which is exactly what a host-by-host harvest needs. Direct CDX against
+each committee's own host is the only thing in this project that actually
+enumerates, so that is what this script does. ``gov-pdf``/``gov`` stay useful
+for narrow, targeted spot-checks afterwards (a letter known to exist but not
+on the committee's own site, e.g. reprinted by a press outlet) -- see the PR
+description for how that was used here, if at all.
+
+The one real difference from harvest.py
+----------------------------------------
+Member-site harvesting keeps an HTML capture only when its path says it is
+really a PDF served with the wrong content-type (``HTML_BUT_A_FILE``) --
+otherwise text/html under a letter-shaped path is overwhelmingly a press
+release or a Senate CMS download wrapper (see harvest.py's module docstring).
+Committee sites, especially pre-2018, often post the letter ITSELF as a plain
+HTML page with no PDF behind it at all -- there is no wrapper to recover it
+from, because there is no wrapper; the page just is the letter. So this
+script calls ``harvest.keep(row, html_requires_pdf_path=False)``, which keeps
+any HTML capture that clears every OTHER filter a press release would also
+have to clear (NOT_A_DOCUMENT, TEMPLATE_URL, PAGINATION, PRESS_RELEASE,
+SECTION_INDEX, the depth rule) -- the distinction between a letter and a page
+about one is exactly the same; only the extra PDF-path requirement on top of
+it is removed. See harvest.keep()'s own docstring.
+
+Where candidates land, and why not letters-raw.jsonl
+-----------------------------------------------------
+``data/letters-raw.jsonl`` is keyed by ``bioguide`` -- every row belongs to
+one sitting member, because that is what the existing pipeline (parsing,
+QA-analysis authorship, the per-Congress explorer) is built around. A letter
+found on a committee's own host does not have that: it may be unsigned by any
+one member, or signed by several, or by committee leadership as an office
+rather than a person -- exactly the gap the 4 December 2026 decision on issue
+#23 talks through ("filed under every member who signed", worked out by
+reading the letter, the same way build/committees.py (#153) now reads
+committee identity FROM a letter already in the corpus rather than assuming
+one). That attribution step is a reading pass, not a harvest, and is
+explicitly out of scope here (see the PR description).
+
+So this script writes a parallel file, ``data/committee-letters-raw.jsonl``,
+one row per surfaced candidate, carrying the committee identity (chamber,
+thomas_id, name) and the Congress(es) the roster listed that host under,
+rather than a bioguide. Nothing here is merged into letters-raw.jsonl or
+members.json, and nothing here is read/filed/attributed to members -- that is
+the next, separate pass, same as any other member-letter reading batch.
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+import time
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import harvest as h  # noqa: E402  sibling script, not a package
+
+
+def host_of(url: str) -> str:
+    """The bare, www-stripped host a committee URL resolves to.
+
+    www is not part of a site's identity here any more than it is for a
+    document's (harvest.canonical()) -- matchType=domain already covers both
+    the bare and www-prefixed forms of the same host, so querying both would
+    just be the same CDX scan twice.
+    """
+    netloc = re.sub(r"^https?://", "", url).split("/")[0].lower()
+    return re.sub(r"^www\.", "", netloc)
+
+
+def load_committee_hosts(roster_dir: Path) -> dict[str, dict]:
+    """Every distinct committee host across whichever roster TSVs exist.
+
+    Returns ``{host: {"congresses": [...], "committees": [...]}}`` where
+    ``committees`` holds one entry per (congress, chamber, committee) the
+    host was listed under, so a host that serves more than one committee (cha
+    .house.gov serves three: House Administration, the Joint Committee on the
+    Library, and the Joint Committee on Printing) keeps all of them rather
+    than picking one arbitrarily.
+
+    Only 106-119 are ever looked for; a Congress with no TSV present yet
+    (pieces A/B of issue #23 are still regenerating 116-118, and 106-115
+    historical rosters have not been built at all as of this run -- see the
+    PR description for exactly which existed when this ran) is silently
+    skipped rather than treated as an error, so this script runs on whatever
+    is actually in the worktree today and again, unchanged, once more rosters
+    land.
+    """
+    hosts: dict[str, dict] = {}
+    for congress in range(106, 120):
+        path = roster_dir / f"committee-directory-{congress}.tsv"
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8", newline="") as handle:
+            for row in csv.DictReader(handle, delimiter="\t"):
+                url = (row.get("url") or "").strip()
+                if not url:
+                    continue
+                host = host_of(url)
+                if not host:
+                    continue
+                entry = hosts.setdefault(host, {"congresses": set(),
+                                                 "committees": []})
+                entry["congresses"].add(congress)
+                committee = {"congress": congress,
+                            "chamber": row.get("listed_in", ""),
+                            "thomas_id": row.get("thomas_id", ""),
+                            "committee": row.get("committee", ""),
+                            "name_listed": row.get("name_listed", ""),
+                            "url": url}
+                if committee not in entry["committees"]:
+                    entry["committees"].append(committee)
+    return hosts
+
+
+def clean_committee(rows: list[dict]) -> list[dict]:
+    """Like harvest.clean(), but keeping qualifying HTML, not just PDF.
+
+    Deduplication (one record per canonical document, preferring the PDF over
+    an HTML wrapper of the same URL, then the earliest capture) is unchanged
+    from harvest.clean() -- only the keep() call underneath it differs.
+    """
+    seen: dict[str, dict] = {}
+    for row in rows:
+        if not h.keep(row, html_requires_pdf_path=False):
+            continue
+        key = h.canonical(row["url"])
+        if not key:
+            continue
+        current = seen.get(key)
+        if current is None:
+            seen[key] = row
+            continue
+        row_is_pdf = row["mimetype"].startswith("application/pdf")
+        cur_is_pdf = current["mimetype"].startswith("application/pdf")
+        if (row_is_pdf and not cur_is_pdf) or (
+                row_is_pdf == cur_is_pdf
+                and row["timestamp"] < current["timestamp"]):
+            seen[key] = row
+    return [{"key": key, **row} for key, row in sorted(seen.items())]
+
+
+def harvest_committee_host(host: str, cache_dir: Path) -> dict:
+    """Same shape as harvest.harvest_host(), for a committee host."""
+    cache_path = cache_dir / f"{host}.json"
+    cached = h.read_cache(cache_path)
+    if cached and "error" not in cached and cached.get("method") == h.CACHE_METHOD:
+        return cached
+
+    result: dict = {"host": host}
+    partial = h.partial_path_for(cache_dir, host)
+    try:
+        rows = h.cdx_rows_paged(host, partial_path=partial)
+    except Exception as exc:  # noqa: BLE001
+        result["error"] = str(exc)[:160]
+        h.write_cache(cache_path, result)
+        return result
+    result["method"] = h.CACHE_METHOD
+    result["page_size"] = h.PAGE_SIZE
+    result["rows"] = rows
+    h.write_cache(cache_path, result)
+    partial.unlink(missing_ok=True)
+    return result
+
+
+def main() -> None:
+    root = Path(__file__).resolve().parents[1]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rosters", type=Path,
+                        default=root / "data" / "rosters")
+    parser.add_argument("--cache", type=Path,
+                        default=root / "data" / "cdx-cache-committees")
+    parser.add_argument("--out", type=Path,
+                        default=root / "data" / "committee-letters-raw.jsonl")
+    parser.add_argument("--hosts-out", type=Path,
+                        default=root / "data" / "committee-hosts.json",
+                        help="the deduplicated host->committee map this run "
+                             "queried against")
+    parser.add_argument("--limit", type=int, default=0,
+                        help="probe only the first N hosts")
+    parser.add_argument("--no-timing", action="store_true")
+    parser.add_argument("--export-only", action="store_true",
+                        help="re-filter the cache without touching the network")
+    args = parser.parse_args()
+
+    args.cache.mkdir(parents=True, exist_ok=True)
+    h.TIMING_LOG = None if args.no_timing else args.cache / "requests.jsonl"
+
+    hosts = load_committee_hosts(args.rosters)
+    host_list = sorted(hosts)
+    print(f"{len(host_list)} distinct committee hosts across "
+          f"{sorted({c for e in hosts.values() for c in e['congresses']})}",
+          file=sys.stderr)
+    args.hosts_out.write_text(
+        json.dumps({host: {"congresses": sorted(entry["congresses"]),
+                           "committees": entry["committees"]}
+                   for host, entry in hosts.items()},
+                  ensure_ascii=False, indent=1),
+        encoding="utf-8")
+
+    if args.limit:
+        host_list = host_list[: args.limit]
+
+    def needs_query(host: str) -> bool:
+        cached = h.read_cache(args.cache / f"{host}.json")
+        if cached is None:
+            return True
+        return "error" in cached or cached.get("method") != h.CACHE_METHOD
+
+    actually_todo = [host for host in host_list if needs_query(host)]
+    todo = [] if args.export_only else actually_todo
+    if args.export_only:
+        print(f"  export-only: not querying; {len(host_list) - len(actually_todo)} "
+              f"of {len(host_list)} hosts have a usable cache entry",
+              file=sys.stderr)
+    else:
+        print(f"  {len(todo)} to query ({len(host_list) - len(todo)} cached)",
+              file=sys.stderr)
+
+    started = time.time()
+    done = failed = 0
+    # One worker. This shares the Wayback CDX endpoint with the harvest-23
+    # worktree's own member-site catch-up harvests and whatever else is
+    # running in this project -- per the project's politeness rule, run
+    # committee hosts one at a time rather than opening a second concurrent
+    # stream against the same rate limit.
+    for host in todo:
+        result = harvest_committee_host(host, args.cache)
+        done += 1
+        if "error" in result:
+            failed += 1
+            print(f"  [{done}/{len(todo)}] {host:<34} FAILED "
+                  f"{result['error'][:54]}", file=sys.stderr, flush=True)
+        else:
+            kept = clean_committee(result["rows"])
+            print(f"  [{done}/{len(todo)}] {host:<34} "
+                  f"{len(kept):>6,} candidates (of {len(result['rows']):,} rows)  "
+                  f"{(time.time() - started) / 60:.0f}m",
+                  file=sys.stderr, flush=True)
+
+    total = raw_total = hosts_with_cache = 0
+    with args.out.open("w", encoding="utf-8") as sink:
+        for host in host_list:
+            path = args.cache / f"{host}.json"
+            if not path.exists():
+                continue
+            cached = h.read_cache(path) or {}
+            if "error" in cached:
+                continue
+            hosts_with_cache += 1
+            rows = cached.get("rows", [])
+            raw_total += len(rows)
+            candidates = clean_committee(rows)
+            entry = hosts[host]
+            for candidate in candidates:
+                sink.write(json.dumps(
+                    {"host": host,
+                     "congresses": sorted(entry["congresses"]),
+                     "committees": entry["committees"],
+                     **candidate}, ensure_ascii=False) + "\n")
+                total += 1
+
+    print(f"\nwrote {total:,} candidates to {args.out} "
+          f"(from {raw_total:,} raw rows across {hosts_with_cache} of "
+          f"{len(host_list)} hosts -- the rest are not yet queried or failed)",
+          file=sys.stderr)
+    if failed:
+        print(f"{failed} hosts failed; re-run to retry only those",
+              file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

@@ -567,7 +567,26 @@ def letter_depth(url: str) -> int | None:
     return len(segments) - 1 - matches[-1]
 
 
-def keep(row: dict) -> bool:
+def keep(row: dict, *, html_requires_pdf_path: bool = True) -> bool:
+    """Is this capture the letter itself, not a page about it?
+
+    ``html_requires_pdf_path=True`` (the default, and member-site harvest.py's
+    only behaviour) keeps an HTML capture only when ``HTML_BUT_A_FILE``
+    matches -- i.e. only the narrow case of a PDF served with the wrong
+    content-type. That is right for member sites, where an HTML capture under
+    a letter-shaped path is overwhelmingly a press release or a download
+    wrapper (see HTML_BUT_A_FILE's docstring above: 20,338 of 89,891).
+
+    Committee sites, especially pre-2018, often post the letter itself as a
+    plain HTML page with no PDF at all -- there is no wrapper to recover it
+    from. ``html_requires_pdf_path=False`` (build/harvest_committees.py) keeps
+    any HTML capture that clears the SAME other filters an announcement would
+    fail: NOT_A_DOCUMENT, TEMPLATE_URL, PAGINATION, PRESS_RELEASE (by path),
+    SECTION_INDEX and the depth rule. It does not relax any of those -- a
+    press release or a letters-section index page is rejected exactly as it
+    is for member sites. What it adds back is the HTML page that simply IS
+    the letter, text and all.
+    """
     url = row["url"]
     if NOT_A_DOCUMENT.search(url) or TEMPLATE_URL.search(url):
         return False
@@ -584,11 +603,14 @@ def keep(row: dict) -> bool:
     mimetype = (row.get("mimetype") or "").lower()
     if mimetype.startswith("application/pdf"):
         return True
+    if not mimetype.startswith("text/html"):
+        return False
+    if not html_requires_pdf_path:
+        return True
     # See HTML_BUT_A_FILE. An HTML capture is kept only when its path says it
     # is really a file; otherwise it is an announcement or a download wrapper,
     # and neither of those is the letter.
-    return (mimetype.startswith("text/html")
-            and bool(HTML_BUT_A_FILE.search(url.split("?", 1)[0])))
+    return bool(HTML_BUT_A_FILE.search(url.split("?", 1)[0]))
 
 
 def write_cache(path: Path, payload: dict) -> None:

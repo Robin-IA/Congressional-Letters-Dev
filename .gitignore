@@ -55,3 +55,9 @@ build/render_pdf
 # (#43-adjacent "bills vs. letters" work) -- large, re-fetchable, and never
 # the deliverable; build_bills_viz.py reads it to build the published data.
 data/congress-bills-119.jsonl
+
+# Raw per-host CDX answers for committee-site harvesting (#23 piece D,
+# build/harvest_committees.py) -- same as data/cdx-cache/ above, derived and
+# resumable, not the deliverable. data/committee-letters-raw.jsonl and
+# data/committee-hosts.json ARE committed; this directory is not.
+data/cdx-cache-committees/

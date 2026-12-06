@@ -1,0 +1,709 @@
+{
+ "cha.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "",
+    "committee": "",
+    "name_listed": "Joint Committee on the Library",
+    "url": "https://cha.house.gov"
+   },
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSHA",
+    "committee": "House Committee on House Administration",
+    "name_listed": "House Administration",
+    "url": "https://cha.house.gov"
+   },
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "JSPR",
+    "committee": "Joint Committee on Printing",
+    "name_listed": "Joint Committee on Printing",
+    "url": "https://cha.house.gov"
+   }
+  ]
+ },
+ "intelligence.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HLIG",
+    "committee": "House Permanent Select Committee on Intelligence",
+    "name_listed": "Permanent Select Committee on Intelligence",
+    "url": "https://intelligence.house.gov"
+   }
+  ]
+ },
+ "agriculture.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSAG",
+    "committee": "House Committee on Agriculture",
+    "name_listed": "Agriculture",
+    "url": "https://agriculture.house.gov"
+   }
+  ]
+ },
+ "appropriations.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSAP",
+    "committee": "House Committee on Appropriations",
+    "name_listed": "Appropriations",
+    "url": "https://appropriations.house.gov"
+   }
+  ]
+ },
+ "armedservices.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSAS",
+    "committee": "House Committee on Armed Services",
+    "name_listed": "Armed Services",
+    "url": "https://armedservices.house.gov"
+   }
+  ]
+ },
+ "financialservices.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSBA",
+    "committee": "House Committee on Financial Services",
+    "name_listed": "Financial Services",
+    "url": "https://financialservices.house.gov"
+   }
+  ]
+ },
+ "budget.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSBU",
+    "committee": "House Committee on the Budget",
+    "name_listed": "Budget",
+    "url": "https://budget.house.gov"
+   }
+  ]
+ },
+ "edworkforce.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSED",
+    "committee": "House Committee on Education and Workforce",
+    "name_listed": "Education and Workforce",
+    "url": "https://edworkforce.house.gov"
+   }
+  ]
+ },
+ "foreignaffairs.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSFA",
+    "committee": "House Committee on Foreign Affairs",
+    "name_listed": "Foreign Affairs",
+    "url": "https://foreignaffairs.house.gov"
+   }
+  ]
+ },
+ "oversight.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSGO",
+    "committee": "House Committee on Oversight and Government Reform",
+    "name_listed": "Oversight and Government Reform",
+    "url": "https://oversight.house.gov"
+   }
+  ]
+ },
+ "homeland.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSHM",
+    "committee": "House Committee on Homeland Security",
+    "name_listed": "Homeland Security",
+    "url": "https://homeland.house.gov"
+   }
+  ]
+ },
+ "energycommerce.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSIF",
+    "committee": "House Committee on Energy and Commerce",
+    "name_listed": "Energy and Commerce",
+    "url": "https://energycommerce.house.gov"
+   }
+  ]
+ },
+ "naturalresources.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Natural Resources",
+    "name_listed": "Natural Resources",
+    "url": "https://naturalresources.house.gov"
+   }
+  ]
+ },
+ "judiciary.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSJU",
+    "committee": "House Committee on the Judiciary",
+    "name_listed": "Judiciary",
+    "url": "https://judiciary.house.gov"
+   }
+  ]
+ },
+ "transportation.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSPW",
+    "committee": "House Committee on Transportation and Infrastructure",
+    "name_listed": "Transportation and Infrastructure",
+    "url": "https://transportation.house.gov"
+   }
+  ]
+ },
+ "rules.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSRU",
+    "committee": "House Committee on Rules",
+    "name_listed": "Rules",
+    "url": "https://rules.house.gov"
+   }
+  ]
+ },
+ "smallbusiness.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSSM",
+    "committee": "House Committee on Small Business",
+    "name_listed": "Small Business",
+    "url": "https://smallbusiness.house.gov"
+   }
+  ]
+ },
+ "ethics.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSSO",
+    "committee": "House Committee on Ethics",
+    "name_listed": "Ethics",
+    "url": "https://ethics.house.gov"
+   }
+  ]
+ },
+ "science.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSSY",
+    "committee": "House Committee on Science, Space, and Technology",
+    "name_listed": "Science, Space, and Technology",
+    "url": "https://science.house.gov"
+   }
+  ]
+ },
+ "veterans.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSVR",
+    "committee": "House Committee on Veterans' Affairs",
+    "name_listed": "Veterans’ Affairs",
+    "url": "https://veterans.house.gov"
+   }
+  ]
+ },
+ "waysandmeans.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSWM",
+    "committee": "House Committee on Ways and Means",
+    "name_listed": "Ways and Means",
+    "url": "https://waysandmeans.house.gov"
+   }
+  ]
+ },
+ "chinaselectcommittee.house.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "HSZS",
+    "committee": "House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+    "name_listed": "Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party",
+    "url": "https://chinaselectcommittee.house.gov"
+   }
+  ]
+ },
+ "jec.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "JSEC",
+    "committee": "Joint Economic Committee",
+    "name_listed": "Joint Economic Committee",
+    "url": "https://www.jec.senate.gov"
+   },
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "JSEC",
+    "committee": "Joint Economic Committee",
+    "name_listed": "Joint Economic Committee",
+    "url": "https://www.jec.senate.gov"
+   }
+  ]
+ },
+ "jct.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "House",
+    "thomas_id": "JSTX",
+    "committee": "Joint Committee on Taxation",
+    "name_listed": "Joint Committee on Taxation",
+    "url": "https://www.jct.gov"
+   },
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "JSTX",
+    "committee": "Joint Committee on Taxation",
+    "name_listed": "Joint Committee on Taxation",
+    "url": "https://www.jct.gov"
+   }
+  ]
+ },
+ "drugcaucus.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "",
+    "committee": "",
+    "name_listed": "Senate Caucus on International Narcotics Control",
+    "url": "https://www.drugcaucus.senate.gov"
+   }
+  ]
+ },
+ "intelligence.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HLIG",
+    "committee": "House Permanent Select Committee on Intelligence",
+    "name_listed": "Select Committee on Intelligence",
+    "url": "https://www.intelligence.senate.gov"
+   }
+  ]
+ },
+ "appropriations.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSAP",
+    "committee": "House Committee on Appropriations",
+    "name_listed": "Appropriations",
+    "url": "https://www.appropriations.senate.gov"
+   }
+  ]
+ },
+ "armed-services.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSAS",
+    "committee": "House Committee on Armed Services",
+    "name_listed": "Armed Services",
+    "url": "https://www.armed-services.senate.gov"
+   }
+  ]
+ },
+ "budget.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSBU",
+    "committee": "House Committee on the Budget",
+    "name_listed": "Budget",
+    "url": "https://www.budget.senate.gov"
+   }
+  ]
+ },
+ "judiciary.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSJU",
+    "committee": "House Committee on the Judiciary",
+    "name_listed": "Judiciary",
+    "url": "https://www.judiciary.senate.gov"
+   }
+  ]
+ },
+ "ethics.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSSO",
+    "committee": "House Committee on Ethics",
+    "name_listed": "Select Committee on Ethics",
+    "url": "https://www.ethics.senate.gov"
+   }
+  ]
+ },
+ "veterans.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "HSVR",
+    "committee": "House Committee on Veterans' Affairs",
+    "name_listed": "Veterans' Affairs",
+    "url": "https://www.veterans.senate.gov"
+   }
+  ]
+ },
+ "indian.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SLIA",
+    "committee": "Senate Committee on Indian Affairs",
+    "name_listed": "Indian Affairs",
+    "url": "https://www.indian.senate.gov"
+   }
+  ]
+ },
+ "aging.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SPAG",
+    "committee": "Senate Special Committee on Aging",
+    "name_listed": "Special Committee on Aging",
+    "url": "https://www.aging.senate.gov"
+   }
+  ]
+ },
+ "agriculture.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSAF",
+    "committee": "Senate Committee on Agriculture, Nutrition, and Forestry",
+    "name_listed": "Agriculture, Nutrition, and Forestry",
+    "url": "https://www.agriculture.senate.gov"
+   }
+  ]
+ },
+ "banking.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSBK",
+    "committee": "Senate Committee on Banking, Housing, and Urban Affairs",
+    "name_listed": "Banking, Housing, and Urban Affairs",
+    "url": "https://www.banking.senate.gov"
+   }
+  ]
+ },
+ "commerce.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSCM",
+    "committee": "Senate Committee on Commerce, Science, and Transportation",
+    "name_listed": "Commerce, Science, and Transportation",
+    "url": "https://www.commerce.senate.gov"
+   }
+  ]
+ },
+ "energy.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSEG",
+    "committee": "Senate Committee on Energy and Natural Resources",
+    "name_listed": "Energy and Natural Resources",
+    "url": "https://www.energy.senate.gov"
+   }
+  ]
+ },
+ "epw.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSEV",
+    "committee": "Senate Committee on Environment and Public Works",
+    "name_listed": "Environment and Public Works",
+    "url": "https://www.epw.senate.gov"
+   }
+  ]
+ },
+ "finance.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSFI",
+    "committee": "Senate Committee on Finance",
+    "name_listed": "Finance",
+    "url": "https://www.finance.senate.gov"
+   }
+  ]
+ },
+ "foreign.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSFR",
+    "committee": "Senate Committee on Foreign Relations",
+    "name_listed": "Foreign Relations",
+    "url": "https://www.foreign.senate.gov"
+   }
+  ]
+ },
+ "hsgac.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSGA",
+    "committee": "Senate Committee on Homeland Security and Governmental Affairs",
+    "name_listed": "Homeland Security and Governmental Affairs",
+    "url": "https://www.hsgac.senate.gov"
+   }
+  ]
+ },
+ "help.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSHR",
+    "committee": "Senate Committee on Health, Education, Labor, and Pensions",
+    "name_listed": "Health, Education, Labor, and Pensions",
+    "url": "https://www.help.senate.gov"
+   }
+  ]
+ },
+ "rules.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSRA",
+    "committee": "Senate Committee on Rules and Administration",
+    "name_listed": "Rules and Administration",
+    "url": "https://www.rules.senate.gov"
+   }
+  ]
+ },
+ "sbc.senate.gov": {
+  "congresses": [
+   119
+  ],
+  "committees": [
+   {
+    "congress": 119,
+    "chamber": "Senate",
+    "thomas_id": "SSSB",
+    "committee": "Senate Committee on Small Business and Entrepreneurship",
+    "name_listed": "Small Business and Entrepreneurship",
+    "url": "https://www.sbc.senate.gov"
+   }
+  ]
+ }
+}
