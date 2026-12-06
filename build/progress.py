@@ -159,23 +159,21 @@ def status(digest: str, topics: str, chars: dict, ocr: set, reviewed: dict,
 
 def text_chars() -> tuple[dict, set]:
     """digest -> the most characters any read gave it, and the digests whose
-    usable text came from OCR (the text layer fell short)."""
-    layer: dict[str, int] = defaultdict(int)
-    ocr: dict[str, int] = defaultdict(int)
-    for path, into in ((ROOT / "data" / "letter-text.jsonl", layer),
-                       (ROOT / "data" / "letter-ocr.jsonl", ocr)):
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8") as fh:
-            for line in fh:
-                try:
-                    r = json.loads(line)
-                except ValueError:
-                    continue
-                if r.get("digest"):
-                    into[r["digest"]] = max(into[r["digest"]], int(r.get("chars") or 0))
-    best = {d: max(layer.get(d, 0), ocr.get(d, 0)) for d in set(layer) | set(ocr)}
-    from_ocr = {d for d, n in ocr.items() if n >= MIN_CHARS and layer.get(d, 0) < MIN_CHARS}
+    usable text came from OCR (the text layer fell short).
+
+    Delegates to committees.best_text_by_digest() (#1749), the canonical
+    digest -> best-text lookup: both data/letter-text.jsonl and
+    data/letter-ocr.jsonl are append-only, and a row's own "chars" field can
+    go stale or simply be wrong (a failed attempt logged with a chars count
+    but an empty text field), so the length used here is always the text
+    actually on the winning line, never a stored count taken on faith.
+    """
+    import committees  # noqa: PLC0415 - already a dependency via letter_text
+
+    texts = committees.best_text_by_digest()
+    best = {d: row["chars"] for d, row in texts.items()}
+    from_ocr = {d for d, row in texts.items()
+                if row["source"] == "ocr" and row["chars"] >= MIN_CHARS}
     return best, from_ocr
 
 
