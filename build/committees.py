@@ -353,21 +353,66 @@ def _stamp() -> list:
     return [RULES] + [[str(p), p.stat().st_size, int(p.stat().st_mtime)] for p in TEXTS if p.exists()]
 
 
+def _best_per_file(path: Path, min_chars: int = 0) -> dict[str, str]:
+    """Within one append-only jsonl log, the longest text recorded for each
+    digest -- never just the first line on file.
+
+    #1749: both ``data/letter-text.jsonl`` and ``data/letter-ocr.jsonl`` are
+    append-only, so a failed attempt and a later, successful salvage
+    recovery can both be appended as separate lines for the same digest.
+    Picking an arbitrary one of them -- the first seen, say -- is exactly
+    the bug class #1749 found evidence of: a row can carry a chars count
+    with an empty text field, and grabbing that one instead of the real
+    recovery loses the letter. Comparing ``len(t)`` (the text actually on
+    the line) rather than trusting a stored ``chars`` field means a row like
+    that can never win just because its own chars field says it did.
+    """
+    by_d: dict[str, str] = {}
+    if not path.exists():
+        return by_d
+    with path.open(encoding="utf-8-sig") as fh:
+        for line in fh:
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            d, t = r.get("digest"), r.get("text") or ""
+            if not d or len(t) < min_chars:
+                continue
+            if d not in by_d or len(t) > len(by_d[d]):
+                by_d[d] = t
+    return by_d
+
+
 def _texts_by_digest() -> dict[str, dict[str, str]]:
     """{"text": {digest: text}, "ocr": {digest: text}} -- each restricted to
-    the >=50-char usable population, first line for a digest in each file
-    winning (unchanged from before #153)."""
-    out: dict[str, dict[str, str]] = {}
+    the >=50-char usable population, and each already reduced to the longest
+    text recorded for a digest within that file (see _best_per_file;
+    unchanged in every other respect from before #153)."""
+    return {"text": _best_per_file(TEXTS[0], min_chars=50),
+            "ocr": _best_per_file(TEXTS[1], min_chars=50)}
+
+
+def best_text_by_digest(min_chars: int = 0) -> dict[str, dict]:
+    """digest -> {"text", "chars", "source"}: the most characters any
+    reading gave that digest, across both data/letter-text.jsonl and
+    data/letter-ocr.jsonl, each already de-duplicated by _best_per_file.
+
+    This is the canonical lookup recommended by #1749: the one place in the
+    project that picks a digest's text out of the two append-only logs.
+    Re-reading those files inline and keeping the first (or any arbitrary)
+    line per digest risks the same bug #1749 found evidence of. Callers
+    that need "the text layer if there is one, else OCR" regardless of
+    which is longer (committees.by_digest's own precedence, kept for
+    classification quality) should use _texts_by_digest() instead; this
+    function is for callers that just want the best available reading.
+    """
+    out: dict[str, dict] = {}
     for label, path in (("text", TEXTS[0]), ("ocr", TEXTS[1])):
-        by_d: dict[str, str] = {}
-        if path.exists():
-            with path.open(encoding="utf-8") as fh:
-                for line in fh:
-                    r = json.loads(line)
-                    d, t = r.get("digest"), r.get("text") or ""
-                    if d and len(t) >= 50 and d not in by_d:
-                        by_d[d] = t
-        out[label] = by_d
+        for d, t in _best_per_file(path, min_chars=min_chars).items():
+            cur = out.get(d)
+            if cur is None or len(t) > cur["chars"]:
+                out[d] = {"text": t, "chars": len(t), "source": label}
     return out
 
 

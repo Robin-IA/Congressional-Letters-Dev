@@ -457,23 +457,10 @@ def letterhead_by_digest() -> dict[str, str]:
     import audit_dates  # noqa: PLC0415 - imported here to keep the module light
 
     out: dict[str, str] = {}
-    seen = set()
-    for path in committees.TEXTS:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8-sig") as fh:
-            for line in fh:
-                try:
-                    r = json.loads(line)
-                except ValueError:
-                    continue
-                d, t = r.get("digest"), r.get("text") or ""
-                if not d or d in seen or len(t) < 200:
-                    continue
-                seen.add(d)
-                iso = audit_dates.letterhead_date(re.sub(r"\s+", " ", t).strip())
-                if iso:
-                    out[d] = iso
+    for d, row in committees.best_text_by_digest(min_chars=200).items():
+        iso = audit_dates.letterhead_date(re.sub(r"\s+", " ", row["text"]).strip())
+        if iso:
+            out[d] = iso
     tmp = LETTERHEADS.with_suffix(".tmp")
     tmp.write_text(json.dumps({"stamp": stamp, "dates": out}), encoding="utf-8")
     tmp.replace(LETTERHEADS)
@@ -532,21 +519,10 @@ def salutation_by_digest() -> dict[str, str]:
         except (ValueError, KeyError):
             pass
     out: dict[str, str] = {}
-    for path in committees.TEXTS:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8-sig") as fh:
-            for line in fh:
-                try:
-                    r = json.loads(line)
-                except ValueError:
-                    continue
-                d, t = r.get("digest"), r.get("text") or ""
-                if not d or d in out or len(t) < 200:
-                    continue
-                who = salutation_recipient(t)
-                if who:
-                    out[d] = who
+    for d, row in committees.best_text_by_digest(min_chars=200).items():
+        who = salutation_recipient(row["text"])
+        if who:
+            out[d] = who
     tmp = SALUTATIONS.with_suffix(".tmp")
     tmp.write_text(json.dumps({"stamp": stamp, "recipients": out}), encoding="utf-8")
     tmp.replace(SALUTATIONS)
@@ -563,23 +539,10 @@ def by_digest() -> dict[str, list[str]]:
         except (ValueError, KeyError):
             pass
     found: dict[str, list[str]] = {}
-    seen = set()
-    for path in committees.TEXTS:
-        if not path.exists():
-            continue
-        with path.open(encoding="utf-8-sig") as fh:
-            for line in fh:
-                try:
-                    r = json.loads(line)
-                except ValueError:
-                    continue
-                d, t = r.get("digest"), r.get("text") or ""
-                if not d or d in seen or len(t) < 50:
-                    continue
-                seen.add(d)
-                tops = topics_in(t)
-                if tops:
-                    found[d] = tops
+    for d, row in committees.best_text_by_digest(min_chars=50).items():
+        tops = topics_in(row["text"])
+        if tops:
+            found[d] = tops
     tmp = CACHE.with_suffix(".tmp")
     tmp.write_text(json.dumps({"stamp": _stamp(), "letters": found}), encoding="utf-8")
     tmp.replace(CACHE)
