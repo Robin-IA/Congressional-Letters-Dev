@@ -345,8 +345,17 @@ function sparkline(counts, from, to) {
 function topicTags(row) {
   const raw = get(row, 'topics');
   if (!raw) return null;
-  return raw.split(',').filter(Boolean).map(t =>
-    link({ view: 'search', q: t }, 'topic', t));
+  // text_topics (#1521) is the subset of `topics` the letter's own full text
+  // was matched against, as opposed to caucus/committee attribution, rule-based
+  // tagging from the subject/recipient fields, hand review or recipient-implied
+  // topics. Robin's label for that subset: "Mentioned in the letter".
+  const fromText = new Set((get(row, 'text_topics') || '').split(',').filter(Boolean));
+  return raw.split(',').filter(Boolean).map(t => {
+    const mentioned = fromText.has(t);
+    const a = link({ view: 'search', q: t }, mentioned ? 'topic topic-mentioned' : 'topic', t);
+    if (mentioned) a.title = 'Mentioned in the letter';
+    return a;
+  });
 }
 
 // Notes joining this letter to another by hand (vocabulary/letter-related.csv):

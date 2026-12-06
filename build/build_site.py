@@ -339,7 +339,18 @@ COLUMNS = ["key", "timestamp", "kind", "date", "precision", "recipient",
            # Every OTHER resolved signer's bioguide, comma-joined: on the
            # poster's own row, their cosigners; on a "cosigned" copy, the
            # other cosigners (not this page's own member, not the poster) (#41).
-           "signers"]
+           "signers",
+           # The subset of "topics" found by searching the letter's own full
+           # text (letter_text.by_digest()) — as opposed to caucus/committee
+           # attribution, rule-based tagging from the subject/recipient
+           # fields, hand review or recipient-implied topics, which also feed
+           # "topics" but are not in this column. The explorer UI (app.js's
+           # topicTags()) uses it to mark a topic chip "Mentioned in the
+           # letter" (#1521); "topics" itself is unchanged and still carries
+           # every source merged together. New columns go at the end: some
+           # scripts (fetch_pdfs.py) read a row by fixed position
+           # (test_columns_read_by_position_keep_their_place).
+           "text_topics"]
 
 EXCERPT_CHARS = 420
 
@@ -686,6 +697,36 @@ def tidy_subject(subject: str | None) -> str | None:
     return " ".join(out)[:140]
 
 
+def topic_lists(record: dict, subject: str | None, recipient: str | None, digest: str,
+                 caucus_letters: dict, committee_letters: dict, hand_topics: dict,
+                 companies: list[str], text_topics_for_digest: list[str]) -> tuple[str, str]:
+    """The "topics" column's full, merged, comma-joined topic list for one
+    letter, and the "text_topics" column (#1521): the subset of it that came
+    specifically from searching the letter's own full text
+    (``text_topics_for_digest``, from ``letter_text.by_digest()``), as
+    opposed to caucus/committee attribution, rule-based tagging from the
+    subject/recipient fields, hand review or recipient-implied topics -- the
+    other sources merged into "topics" alongside it. The explorer UI
+    (app.js's ``topicTags()``) uses "text_topics" to mark a chip "Mentioned
+    in the letter"; "topics" itself is unchanged by this split.
+    """
+    topics = ",".join(dict.fromkeys(
+        ([record["caucus"]] if record.get("caucus") else [])
+        + (caucus_letters.get(digest or "") or [[]])[0]
+        + committees.committee_for(
+            committee_letters.get(digest or ""),
+            record.get("host") or record.get("key", ""))
+        + tag_topics(f"{subject or ''} {recipient or ''}")
+        + text_topics_for_digest
+        # topics a reader saw in the letter that no rule names
+        # (vocabulary/letter-topics.csv, letter_text.py)
+        + [filed_orgs.tag_of(t) for t in hand_topics.get(digest or "", [])]
+        + recipient_topics().get((recipient or "").lower(), [])
+        + [filed_orgs.tag_of(c) for c in companies]))
+    text_topics_str = ",".join(dict.fromkeys(text_topics_for_digest))
+    return topics, text_topics_str
+
+
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
@@ -937,6 +978,9 @@ def main() -> None:
 
         if digest and record.get("posted_later"):
             posted_later[digest] = record["posted_later"]
+        topics_str, text_topics_str = topic_lists(
+            record, subject, recipient, digest, caucus_letters, committee_letters,
+            hand_topics, companies, text_topics.get(digest or "", []))
         by_member[bioguide].append([
             record["key"], record["timestamp"], kind, best,
             precision, shown, subject,
@@ -947,19 +991,7 @@ def main() -> None:
             # recipient carries that recipient's topics
             # (vocabulary/recipient-topics.csv: a letter to Chevron is about
             # Oil and gas whatever its file name says).
-            ",".join(dict.fromkeys(
-                ([record["caucus"]] if record.get("caucus") else [])
-                + (caucus_letters.get(digest or "") or [[]])[0]
-                + committees.committee_for(
-                    committee_letters.get(digest or ""),
-                    record.get("host") or record.get("key", ""))
-                + tag_topics(f"{subject or ''} {recipient or ''}")
-                + text_topics.get(digest or "", [])
-                # topics a reader saw in the letter that no rule names
-                # (vocabulary/letter-topics.csv, letter_text.py)
-                + [filed_orgs.tag_of(t) for t in hand_topics.get(digest or "", [])]
-                + recipient_topics().get((recipient or "").lower(), [])
-                + [filed_orgs.tag_of(c) for c in companies])),
+            topics_str,
             ",".join(record.get("cosigners") or []),
             digest,
             link_url(record),
@@ -967,6 +999,7 @@ def main() -> None:
             excerpts.get(digest, "") if record.get("format") else "",
             "",
             ",".join(sorted(authors.get(digest or "", {}).get("cosigner", set()))),
+            text_topics_str,
         ])
 
         recipient = shown
