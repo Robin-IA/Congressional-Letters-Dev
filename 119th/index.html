@@ -104,6 +104,12 @@ footer p.updated { margin: 0 0 .8rem; }
   border: 1px solid #dde3f6; min-height: 2.4rem; display: inline-flex; align-items: center; }
 .topics a.topic:hover { background: #e2e8fa; text-decoration: none; }
 .shot .topics a.topic { font-size: 1rem; }
+/* A topic found by searching the letter's own text (#1521), as opposed to
+   caucus/committee attribution, rule-based tagging or hand review: dashed
+   border reads as "found in the text" at a glance, title gives the words
+   ("Mentioned in the letter") on hover, same tooltip pattern as .chip's OCR
+   note. */
+.topics a.topic.topic-mentioned { border-style: dashed; border-color: #8f9fd1; }
 .chip { display: inline-block; padding: .05rem .5rem; border: 1px solid var(--hair); border-radius: 2px; font-size: 1.1rem; color: var(--muted); background: var(--tint); }
 /* The state and the years are what people scan a card for, so they are not
    grey furniture: the state reads as a plate, the years as a figure. */
@@ -269,6 +275,6 @@ table.letters td:last-child, table.letters th:last-child { width: 1%; white-spac
      therefore showed figures the data no longer supported — 36% where
      index.json said 46%, and a "Press releases" row for a thing this
      collection had stopped containing. Bump this whenever app.js changes. -->
-<script type="module" src="../app.js?v=2026-12-04a"></script>
+<script type="module" src="../app.js?v=2026-12-05a"></script>
 </body>
 </html>
