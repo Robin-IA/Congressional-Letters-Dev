@@ -235,7 +235,16 @@ class CaucusNames(unittest.TestCase):
     def test_rsc_chair_on(self):
         self.assertEqual(ah.rsc_chair_on("2012-02-03"), "J000289")  # Jordan
         self.assertEqual(ah.rsc_chair_on("2013-06-05"), "S001176")  # Scalise
-        self.assertEqual(ah.rsc_chair_on("2013-01-20"), "")  # Jordan-to-Scalise handover
+        # #1651: closed by the RSC homepage's own content -- a 2013-01-13
+        # capture of rsc.scalise.house.gov (the same capture rsc.jordan
+        # .house.gov's homepage 301-redirected to, one second earlier) carried
+        # a dated press release naming Scalise chairman outright: "Posted:
+        # January 11, 2013 ... Chairman Steve Scalise today announced ...".
+        self.assertEqual(ah.rsc_chair_on("2013-01-20"), "S001176")
+        # Still a real, unconfirmed gap: nothing found names a chair between
+        # Jordan's last confirmed capture (2012-12-31) and that 2013-01-11
+        # press release.
+        self.assertEqual(ah.rsc_chair_on("2013-01-05"), "")
         self.assertEqual(ah.rsc_chair_on(""), "")
 
 
