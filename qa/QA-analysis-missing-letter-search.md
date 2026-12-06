@@ -134,6 +134,36 @@ group's own site, or a later re-publication.
    names, exact date) to the issue even when the letter itself wasn't
    found, since that's real progress for the next attempt.
 
+## A found letter can still be a dead end: the cc trail (#1541)
+
+Finding the letter with certainty is not the same as finding something
+fileable. #1541 set out to find a letter attributed to Sen. Crapo and
+instead found, with full confidence (text, signers, recipients, exact
+date), a Western Governors' Association letter to Sen. Inhofe and Sen.
+Jeffords — Crapo was never its author or addressee, only **cc'd**, which is
+why it turned up archived under his site in the first place. The letter
+itself lives on the association's own site (`westgov.org`), not any
+congressional member's `.gov` host, so there is nothing in this corpus to
+file it against and no member page to attach it to.
+
+**This is a different situation from an ordinary cc'd member on an
+in-corpus letter** ([QA-analysis-recipients](QA-analysis-recipients.md)'s
+existing cc rule covers that case — a member cc'd on a letter already held
+in this corpus still gets recorded as a recipient). Here the cc line is
+instead the clue that led to an off-corpus document outside the harvest's
+scope entirely.
+
+**Don't close this kind of find as a routine out-of-scope dead end.**
+Record the full identification on the issue (title, author, recipients,
+date, URL, first-capture digest) exactly as if it had been filed, so the
+work is not lost — then open a separate issue for Robin's own review
+rather than deciding the scope question in the missing-letter issue
+itself. Whether a cc-sourced, off-corpus document like this should ever
+count as part of the congressional record this project builds is a
+standing, undecided question (#1719) — each case should flag it rather
+than silently re-deciding "out of scope" the same way every time it
+recurs.
+
 ## Option 3: which Wayback harvest to check, across a year
 
 A site was not necessarily crawled only once near a letter's date, and a
