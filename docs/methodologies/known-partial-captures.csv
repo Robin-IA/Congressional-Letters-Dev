@@ -1,0 +1,88 @@
+digest,category,congress_or_date,note,source_issue
+3FM4WU7ZC5W4CDCWPVV4F7ADRXIJHCA4,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+3MLPT2I4OTPCGNSXTXKMRITLQGHMTW5U,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+FZFDQGNVW7SCBVA5D4NCV5H6WJ7KG2OD,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+IY5MNMGXLXZIBNTE2T3BIY7UOHFCMHNR,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+JJY6GB4RSTU7PEMOFYOBA6N5ZDK7G2XI,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+JXZN5WULKJ4NVMBISHUFNFUIY2BFULGN,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+KCZ7YJUE57AT5TOZWROT75UFSSTLAOQ4,missing-opening + mismatched-metadata,,"carries Rep. Jackson's printed letterhead but posted under Rep. McClain's bioguide; looks like two documents' OCR concatenated",#1643
+O6IISCNKGO2LYQPMNNH2Q6PWHH4YWIPY,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+RLR6M23D626ULYJ5IQLOTBZZIGT6KSXL,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+RTEOEMW7IWLJIWE7SKWPZOAPFZK6JL2Q,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+SYE2TKTUIVK4PJVJQI2SAR5JG2UI2YVI,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+UK6H7JAP3BPLPSPKS7WPPF7DUXODELML,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+UMZQY6IOINOWBVZWUUU57CNGAGNBCNVH,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+WN6BM5VTWB2QGSNYJPFPY624PBICTZXQ,missing-opening,,body/closing only; no letterhead/date/address block,#1643
+XUS2N2NXTLBHRI2WAZWB23OBXQRHWJC6,missing-opening,,bare one-sentence fragment survives,#1643
+367GURQF367XVODLA72JS4D5GUGFUXLR,cover-list-only,,a cc list of insurers; no letter body captured,#1643
+KGCCKKVOGPK6WAWN4IJB2JGVSB665NWU,signature-pages-only,,pages 6-9 only, of what looks like one large sign-on letter,#1643
+XXK6CJGL6CLYAGQFGOLQ2QJYXT2RDTYP,missing-opening,,"also one of #559's 45 truncated-copy holds; djpeg re-decode (#559, 2026-12-05) matched the existing salvage:image-ocr text character-for-character -- confirmed at the recoverable ceiling for this cut point",#1643 / #559
+ZVDAJJDW77YR4M3TCJDSQUSGGIX3F4PK,missing-opening,,"also one of #559's 45 truncated-copy holds; djpeg re-decode (#559, 2026-12-05) matched the existing salvage:image-ocr text character-for-character -- confirmed at the recoverable ceiling",#1643 / #559
+S3447FF7C7RQURRBPSSWGJA65Y26PRAU,signature-pages-only,,"also one of #559's 45 truncated-copy holds (1 MiB cut, pure-text multi-signer sign-on letter, no DCTDecode); qpdf xref repair (#559, 2026-12-05) collapsed the document to one page and cross-wired font/CID resources between what were separate pages -- output was a consistent substitution-cipher-like garble, not readable text",#1643 / #559
+S3FBFOXNRDJ4L3Q25HNNSEX36KDSPWYB,missing-opening,,"ends mid-sentence, garbled OCR; only the opening of the first letter in a bundle (Paris-support letters)",#1643 / #559
+6Q2O3VK2IBMFS6ABCOYVX5SFHWN4VRXN,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+HIKTGUKTWEMUY57H3EWOPIZ76HSXNFIX,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+IHTMQ3YARPNCAPOHNABAMGKPLPJMALMC,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+N22ZBJG5FYZACWZYOEJATQJFQJM6YNCX,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+RFM6ZLTN3EQQTIHWPM2LQGHNTNLFW6VF,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+YRB7FAURWDL7NTG3CL2BJGPH6FXKJ4D4,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+YXRGTRTOG3RLZHDWGMWZSYKATMHPKGAM,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+ZXNHEWRK4JWR3SYZPBIQUUJAAKHV4IG3,letterhead-ceiling,,"text layer stops at exactly ""Congress of the United States / Washington, DC 20510""",#1643
+643VUTZAYLDZKYGI5ZUS3N5BPQQ2PD7A,letterhead-ceiling,2020-10-15,"Tester, NDAA rural-resilience letter; 12th confirmed instance of the identical letterhead-only ceiling",#1715 / #252
+IVF666NJCNR464TRFZXGKARYWXTJLEVP,letterhead-only,,"Ernst to Trump, cuts off at ""Dear Mr""; also one of #559's 45 truncated-copy holds, djpeg re-decode confirmed no new content",#1643 / #559
+SFUKMJ4YSUTRRGT3FTAHC4RORAA4CQZE,letterhead-only,,"Ernst to Sec. Carter, cuts off at ""Dear Secretarv Carter:""; also one of #559's 45 truncated-copy holds",#1643 / #559
+M7HZTIWCJHIJT6Q4RXWVAM3C5DRMWUTW,letterhead-only,,"Ernst to Asst. Sec. Darcy; also one of #559's 45 truncated-copy holds",#1643 / #559
+TGCGUEL4J7VLCHCWDKFU7P24D6PYRSQQ,letterhead-only,,"Ernst to Sec. Burwell; also one of #559's 45 truncated-copy holds",#1643 / #559
+RDBXHKGHEIHZNUZREEVVRSMYO57ZFAHL,illegible-after-reocr,,"re-OCR'd at 300dpi/6 pages: 81 characters, 0.44 confidence, still garbled; no further PDF available locally",#1643
+ISGAWWZBGN4Y3T72QPTP2CJJ62FIWCZ4,illegible-after-reocr,,"an Arabic-language letter to President Obama; re-OCR'd, still unreadable",#1643
+YMADVWQZVIZBNVZ3AS7RBUNHB6DXPVLJ,illegible-after-reocr,,"a custom/corrupted font encoding; no cached PDF to re-render",#1643
+2QL3244P2R4NBI7NV2FNL635ZYWQNBZA,garbled-glyph-index,2025,"119th Congress joint letter on pregnant women in immigration custody; text layer 9,697 chars but only 496 are letters, rest control characters -- needs OCR",#252
+3D6ARHOJMAN5T2MHDKV4SJ3HFOSVUJ4A,garbled-glyph-index,2025-04,"Massachusetts members' letter on NEH cuts; 59,361-char text layer is a stream of PDF glyph indices with no usable character map -- needs OCR",#252
+3ZLMFNQY65K5HCPZ4GH4C4UV5F43XXTX,garbled-glyph-index,,"Senators' letter to DOJ/FTC on the Compass/Anywhere Real Estate merger; substituted-character text layer, almost nothing readable -- needs OCR",#252
+4OGWCOOXMRSX4T5IS62ZD4TFPDOXJNMO,garbled-glyph-index,2025-06,"members' letter on a congressional request; 8,352-char text layer of PDF glyph indices, no usable character map -- needs OCR",#252
+LCEHR2JGKP2UFAOFMZVES6FHR6E3TXPW,signature-page-only,,"193 characters, four printed names only (McDermott, Gabbard, Gallego, Serrano); no body captured",#252 (title-sweep, #1734)
+LHNSGOZRNP3MFPUNYKMW6RV3ZSCEYLP2,missing-opening,,"Senate letter to President Biden on family detention (Heinrich's site); text cut off mid-sentence at 3,003 characters, no signature block",#252 (title-sweep, #1734)
+LOIT4ECNNNQ73LW4PY5OGRYWPYNNR3RY,missing-closing,,"Rep. Mark Alford letter to FCC on ATSC 3.0 transition; text ends at ""Sincerely,"" with no printed name or signature captured",#252 (title-sweep, #1734)
+P2AE3GNMGW5PH5U4Z7FRRT3WF54WJDMO,missing-opening,,"Mercer County KY fiscal court letter to Rep. Barr, 321 characters, cut off mid-sentence before the body; also one of #559's 45 truncated-copy holds",#252 (title-sweep, #1734) / #559
+36MDMGB4YZBQWSH7ZFLYBOOXUFTSNHBV,signatories-page-only,,"Rohrabacher-Blumenauer letter; only the list of signatories (pages 2-5), no addressee or body, no subject readable",#252
+4UW5FGQE4FXQTLTRV2SZ2FH7JSQBMVAS,missing-body,2017-10-11,"Cotton; only 153 characters survive -- the addressee lines and the date",#252
+MHXZ7Z7JVF6APCVDV7ISSY6JM24LCZDZ,enclosure-only,,"Warren; only GAO's ""Enclosure I, Terms of Work"" survives, no addressee or signer",#252
+EK2VOVTKCGM7ETW23PJ4QZGXY4ALB2RR,signers-list-only,2004-09-23,"John Peterson (108th Congress); only a list of ten signers, no body at all; the only posting found under this digest or nearby dates on Peterson's site, so no primary capture to link it to as part_of -- stays open rather than discarded per letters-discarded/README.md's own-part-of rule",#252
+3MVOWVRM6G7G,truncated-pdf-partial,,"one of #559's 45 truncated-copy holds (43 after 2 were filed in #1393); DCTDecode (JPEG) cut mid-scan, confirmed 0/43 improved by djpeg re-decode (#559, 2026-12-05)",#559 / #252
+44E2PBTMVI6A,truncated-pdf-partial,,same batch and finding as above,#559 / #252
+7FEIKXZCTU3P,truncated-pdf-partial,,"1 MiB cut, pure-text multi-signer sign-on letter, no DCTDecode; qpdf repair garbled rather than recovered (see S3447FF7C7RQ note)",#559 / #252
+BIJWSFCUJRHH,truncated-pdf-partial,,same batch and finding,#559 / #252
+FUEIPSZA3KHV,truncated-pdf-partial,,same batch and finding,#559 / #252
+NAOTVAQ3OJO7,truncated-pdf-partial,,same batch and finding,#559 / #252
+3524AG2TAEVM,truncated-pdf-partial,,same batch and finding,#559 / #252
+4DRBXPKCKPZL,truncated-pdf-partial,,same batch and finding,#559 / #252
+4YK72OFZ6FVG,truncated-pdf-partial,,same batch and finding,#559 / #252
+5ELDJLUEQQ4F,truncated-pdf-partial,,same batch and finding,#559 / #252
+5VHLPLEEOV63,truncated-pdf-partial,,same batch and finding,#559 / #252
+5YMTHF4KDOJE,truncated-pdf-partial,,same batch and finding,#559 / #252
+7BZZN7A2DZ52,truncated-pdf-partial,,same batch and finding,#559 / #252
+7IVYR2YSZA2F,truncated-pdf-partial,,same batch and finding,#559 / #252
+7ML6SAR7OIQM,truncated-pdf-partial,,same batch and finding,#559 / #252
+7QJHMCRUMOP3,truncated-pdf-partial,,same batch and finding,#559 / #252
+7RJCZWWEVYE7,truncated-pdf-partial,,same batch and finding,#559 / #252
+AYQ44LYLVDV4,truncated-pdf-partial,,same batch and finding,#559 / #252
+B5KDQZWPETQX,truncated-pdf-partial,,same batch and finding,#559 / #252
+BL6PF4OHDWLG,truncated-pdf-partial,,same batch and finding,#559 / #252
+DBCYAR6OTX3H,truncated-pdf-partial,,same batch and finding,#559 / #252
+FAEKCG52RBV6,truncated-pdf-partial,,same batch and finding,#559 / #252
+HNMA54NTJKPI,truncated-pdf-partial,,same batch and finding,#559 / #252
+HR2N3LHWNLBV,truncated-pdf-partial,,same batch and finding,#559 / #252
+HZVQXDIM72FP,truncated-pdf-partial,,same batch and finding,#559 / #252
+KNLGZTNSTVFG,truncated-pdf-partial,,same batch and finding,#559 / #252
+LOTLW2ORZH56,truncated-pdf-partial,,same batch and finding,#559 / #252
+S26P7EC3LCBG,truncated-pdf-partial,,same batch and finding,#559 / #252
+S6LFWENNIQ72,truncated-pdf-partial,,same batch and finding,#559 / #252
+VQGAQBQMQU7U,truncated-pdf-partial,,same batch and finding,#559 / #252
+WDWMV6WCQJDD,truncated-pdf-partial,,same batch and finding,#559 / #252
+WPFE2C6NCRYU,truncated-pdf-partial,,same batch and finding,#559 / #252
+YB2PWCFA7XS4,truncated-pdf-partial,,same batch and finding,#559 / #252
+YZP555TAPS5C,truncated-pdf-partial,,same batch and finding,#559 / #252
+ZFNJOJQPH2W7,truncated-pdf-partial,,same batch and finding,#559 / #252
+2PD3HZYW7QMJ,unreadable,,"letterhead-image only before the 64,000-byte cut; genuinely unreadable, no copy found anywhere (its filename recurs 4 times in a site-wide Barr pull, matching ones confirm the same cut at the source)",#559
+JD23MSKDKC6EUPEFTZZTQAUUAR5MIWE2,unreadable,2021-08-25,"Balderson; 2,876-byte PDF, only image is blank, no other capture exists and the live site serves the same file",#559
+VHTF76OPFUYSC5OYG6VGVSWULM5AW2JC,truncated-at-5mib-unresolved,2019-12-13,"Warren/Menendez et al. letter to the DHS Inspector General re Cuffari; fetches at exactly 5,242,880 bytes (this issue's documented 5-MiB crawl-truncation signature); text extraction and a full Apple Vision OCR pass both came back empty; not yet run through salvage_scan.py's image-stream decoders",#559 (found via #1715, 2026-12-06)
