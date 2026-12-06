@@ -61,6 +61,41 @@ wrote the letter, and file it under its congressional authors.
 
    If none fits, title the letter with its real author, say why in the note,
    and file an issue (label `harvest` for a posting, `dates` for a date).
+
+   **Don't confuse a late Wayback capture with a late letter (#1407).**
+   Everything above answers one question: does the *letter's own date* fall
+   outside the author's service? A capture or posting date that falls after
+   the member left office is a different, much more common situation, and by
+   itself it is not a conflict at all — it needs none of the four cases
+   above:
+   - **A letter the member wrote and posted themselves, while still
+     serving, that Wayback simply didn't capture until after they'd left**
+     (the office's last site snapshot, or a late crawl of a page that sat
+     unchanged for months). The letter's own date is inside their term; only
+     the *capture* is late. File it under the Congress covering **the
+     letter's own date**, exactly as `congress_of()` already does from the
+     date alone — there is nothing to re-route, and no flag to add. This is
+     the ordinary case, not an exception: a dateline read correctly (step 4
+     of this project's reading order, never the capture/harvest date — see
+     [issue #191](https://github.com/Robin-IA/Congressional-Letters-Dev/issues/191)
+     on why a harvest date is the least trustworthy source) already produces
+     the right Congress on its own.
+   - **Contrast** with case 4 above, which is NOT this: there the letter
+     itself is someone else's, older, and was *posted by a successor* who
+     did not hold the address when it was written — that's a different
+     author/address conflict, not a late capture of the author's own
+     correctly-dated letter.
+   - A member's bio or later career (a later Cabinet post, a governorship, a
+     presidency) is never a reason to re-route a letter they wrote while
+     serving in Congress — service-after-Congress only matters here if it
+     changes *who wrote the letter and when*, not what they did afterward.
+     Showing a later office on a member's own page is a separate, bio-display
+     idea (#1407), not an authorship or dating rule — nothing in this corpus
+     captures a document actually *written* in that later office anyway,
+     since it would live on a different, non-congressional host entirely
+     (outside this project's harvest scope; see #1719's open scope question
+     for the rare case a reference to one turns up via the missing-letter
+     search).
 6. **Record the direction** (Robin, 17 November 2026, #175). *From
    Congress*: a member or congressional group signed it (the default; no row).
    *To Congress*: written to a member, committee, caucus or chamber by someone
