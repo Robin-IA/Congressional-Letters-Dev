@@ -108,6 +108,9 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
 
     # economy
     "Taxes": ("tax", "taxation", "irs audit", "tax credit"),
+    # Added for #1668 (Baldwin's letter to Chairman Hatch, 2017): the bill
+    # is the letter's whole subject, distinct from "Taxes" generally.
+    "Carried Interest Fairness Act": ("carried interest fairness act",),
     "Tariffs": ("tariff", "trade war", "section 232", "section 301"),
     "Trade": ("trade", "export", "import", "usmca", "wto"),
     "Inflation": ("inflation", "cost of living", "price gouging", "prices"),
@@ -197,6 +200,10 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Cars": ("car", "automobile", "automaker", "auto industry", "vehicle recall"),
     "Aviation": ("aviation", "airline", "airport", "faa certification",
                  "boeing"),
+    # Added for #1668 (Reed's letter to Secretary Foxx, 2014): Section 403's
+    # musical-instrument carry-on rule is the letter's whole subject.
+    "FAA Modernization and Reform Act of 2012": (
+        "faa modernization and reform act", "faa modernization and reform act of 2012"),
     "Baggage fees": ("baggage fee", "checked-bag fee", "checked bag fee",
                       "carry-on", "carry on bag"),
     "Postal Service": ("postal", "usps delay", "mail delivery"),
@@ -209,6 +216,10 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
               "margin protection program", "dairy market"),
     "Education": ("education", "school", "teacher", "student", "university",
                   "title ix"),
+    # Added for #1668 (Markey's letter to Secretary Duncan, 2013): the
+    # letter's questions are entirely about FERPA's own rule changes.
+    "Family Educational Rights and Privacy Act": (
+        "family educational rights and privacy act", "ferpa"),
     "Childcare": ("childcare", "child care", "head start"),
     "Technology": ("artificial intelligence", "social media", "algorithm",
                    "big tech", "antitrust"),
@@ -675,6 +686,11 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "LGBTQ people": ('lgbtq', 'transgender', 'same-sex'),
     "People with disabilities": ('people with disability', 'individuals with disability',
                                  'persons with disability', 'americans with disability'),
+    # Added for #1668 (Markey/Pryor's letter to Chairman Wheeler, 2013): the
+    # law its co-authors are pressing FCC to enforce is the letter's subject.
+    "Twenty-First Century Communications and Video Accessibility Act": (
+        "twenty-first century communications and video accessibility act",
+        "21st century communications and video accessibility act", "cvaa"),
     "Older adults": ('older adult', 'older american', 'older people', 'senior citizen'),
 
     # Hand-filed only (#221; Robin, 16 November 2026): subjects the readers
