@@ -52,13 +52,13 @@ class TermsCsvWikidataColumn(unittest.TestCase):
             if r["kind"] != "member":
                 self.assertEqual(r["wikidata_qid"], "", r)
 
-    def test_val_hoyles_two_rows_agree(self):
-        # H001094 appears twice in terms.csv but once in the sourced data
-        # (member_name,bioguide_id,wikidata_qid); both rows must carry the
-        # same Q-id.
+    def test_val_hoyle_has_one_clean_row(self):
+        # #1623: H001094 briefly appeared twice in terms.csv (a hand-added
+        # stopgap row alongside a stray placeholder), both carrying the same
+        # Q-id. A real regeneration of vocabulary/terms.csv (build_vocabulary.py)
+        # supersedes that cleanly: exactly one row, still with its Q-id intact.
         hoyle = [r for r in self.members if r["term_id"] == "M-H001094"]
-        self.assertEqual(len(hoyle), 2)
-        self.assertEqual(hoyle[0]["wikidata_qid"], hoyle[1]["wikidata_qid"])
+        self.assertEqual(len(hoyle), 1)
         self.assertRegex(hoyle[0]["wikidata_qid"], r"^Q\d+$")
 
 
