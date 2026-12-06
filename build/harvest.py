@@ -344,7 +344,8 @@ def cdx_rows(host: str, *, extra_filters: list[str] | None = None,
 
 def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                    pause: float = 0.4,
-                   partial_path: Path | None = None) -> list[dict]:
+                   partial_path: Path | None = None,
+                   page_retry_pause: float | None = None) -> list[dict]:
     """Enumerate a host by walking CDX's own index pages.
 
     This is the right axis, and date ranges were the wrong one. CDX is sorted
@@ -370,6 +371,16 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     Collapsing happens within a page, so the same URL can appear on two pages.
     Results are keyed on the URL, which is also why this returns a DISTINCT
     count rather than a sum — see the note in the module docstring.
+
+    ``page_retry_pause``, when given, replaces the default
+    ``min(45, 5 * 2**attempt)`` backoff between a page's own retry attempts
+    with a single fixed pause. Every normal caller leaves this ``None`` and
+    gets the original schedule unchanged — this exists for the rare host
+    that keeps hitting sustained 503/504 under the normal pacing (see
+    ``build/harvest_committees.py``'s ``SLOW_HOST_PAGE_RETRY_PAUSE``): giving
+    Wayback's CDX index several minutes between tries, rather than seconds,
+    gives it more room to recover instead of adding to the load that is
+    already throttling it.
     """
     count_query = urllib.parse.urlencode(
         [("url", host), ("matchType", "domain"), ("collapse", "urlkey"),
@@ -414,7 +425,8 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                 break
             except Exception as exc:  # noqa: BLE001
                 last = exc
-                time.sleep(min(45, 5 * (2 ** attempt)))
+                time.sleep(page_retry_pause if page_retry_pause is not None
+                          else min(45, 5 * (2 ** attempt)))
         else:
             failed.append(page)
             if first_failure is None:

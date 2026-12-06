@@ -164,6 +164,19 @@ def clean_committee(rows: list[dict]) -> list[dict]:
     return [{"key": key, **row} for key, row in sorted(seen.items())]
 
 
+# Hosts measured to keep hitting sustained 503/504 under the normal
+# retry schedule (5s/10s/20s, capped at 45s between a page's own retry
+# attempts -- see cdx_rows_paged). Robin asked (5 December 2026) to space
+# retries for appropriations.house.gov out to roughly three minutes so
+# Wayback's CDX index gets real room to recover, rather than being hit
+# again seconds later while still under load -- this is the one host that
+# was stuck on sustained throttling at the time. This is scoped to exactly
+# that host: every other host keeps the default schedule unchanged.
+SLOW_HOST_PAGE_RETRY_PAUSE: dict[str, float] = {
+    "appropriations.house.gov": 180.0,
+}
+
+
 def harvest_committee_host(host: str, cache_dir: Path) -> dict:
     """Same shape as harvest.harvest_host(), for a committee host."""
     cache_path = cache_dir / f"{host}.json"
@@ -174,7 +187,9 @@ def harvest_committee_host(host: str, cache_dir: Path) -> dict:
     result: dict = {"host": host}
     partial = h.partial_path_for(cache_dir, host)
     try:
-        rows = h.cdx_rows_paged(host, partial_path=partial)
+        rows = h.cdx_rows_paged(
+            host, partial_path=partial,
+            page_retry_pause=SLOW_HOST_PAGE_RETRY_PAUSE.get(host))
     except Exception as exc:  # noqa: BLE001
         result["error"] = str(exc)[:160]
         h.write_cache(cache_path, result)
