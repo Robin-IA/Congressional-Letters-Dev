@@ -74,8 +74,31 @@ OFFICERS = ROOT / "data" / "caucus-officers.csv"
 # a phone-number prefix glued onto it by the same extraction bug. Dropping/
 # fixing these here (for the *search* list only) rather than editing
 # caucus-officers.csv itself, which is out of this issue's scope.
-DROP_NAMES = {"225-4876", "Vice Chairs:"}
-FIX_NAMES = {"225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus"}
+DROP_NAMES = {"225-4876", "Vice Chairs:", "225-3452", "225-4865", "225-5076"}
+FIX_NAMES = {
+    "225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus",
+    # 107th-118th extraction artifacts found while building the historical
+    # search list for #1739 (same CMO-PDF phone-number-glued-onto-name bug
+    # as the 119th ones above). The first two collapse onto names that
+    # already appear cleanly elsewhere in caucus-officers.csv.
+    "441-1286 Construction Procurement Caucus": "Construction Procurement Caucus",
+    "225-2631) Congressional Everglades Caucus": "Congressional Everglades Caucus",
+    "225-3411 Sr. Bob Casey Congressional Museum Ships Caucus": "Sr. Bob Casey Congressional Museum Ships Caucus",
+    "Congressional Academic Medicine B92:B113 Caucus": "Congressional Academic Medicine Caucus",
+}
+
+
+def _normalize_name(raw: str) -> str:
+    """Fold a curly right-single-quote (U+2019) to a plain apostrophe before
+    applying FIX_NAMES/DROP_NAMES. Found while building the 107-118 search
+    list (#1739): the same caucus name is CMO-PDF-extracted with either
+    quote style depending on the Congress/PDF, producing spurious near-
+    duplicate names (13 pairs found across 107-118) that would otherwise be
+    searched twice. Checked against the 119th's own curly-quote names: none
+    of them collide with a straight-quote twin there, so this is safe for
+    both call sites. Done here, not in caucus-officers.csv itself, which is
+    out of this issue's scope (same policy as FIX_NAMES/DROP_NAMES above)."""
+    return raw.strip().replace("’", "'")
 
 
 def caucus_names(n: int) -> dict[str, set[str]]:
@@ -86,7 +109,8 @@ def caucus_names(n: int) -> dict[str, set[str]]:
     for r in csv.DictReader(open(OFFICERS, encoding="utf-8")):
         if int(r["congress"]) != n:
             continue
-        name = FIX_NAMES.get(r["caucus"].strip(), r["caucus"].strip())
+        raw = _normalize_name(r["caucus"])
+        name = FIX_NAMES.get(raw, raw)
         if name in DROP_NAMES:
             continue
         out.setdefault(name, set()).add(r["chamber"])
@@ -98,6 +122,19 @@ def load_manifest(n: int) -> dict[str, dict]:
     if not p.exists():
         return {}
     return json.loads(p.read_text(encoding="utf-8"))
+
+
+def load_shared_manifest(path: Path) -> dict[str, dict]:
+    """A single manifest keyed by caucus name, shared across several historical
+    Congresses (107th-118th): unlike the 119th's per-Congress manifest, a
+    historical caucus's name search result does not depend on which Congress
+    it served in -- its (now-dead) site, if it ever had one, is the same
+    regardless -- so searching it once and reusing the result across every
+    Congress it appears in is the whole point of a shared file (#1739: 2,385
+    unique names across 107-118 vs. ~4,460 (congress, name) rows)."""
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def build_rows(n: int, manifest: dict[str, dict]) -> list[dict]:
@@ -128,10 +165,45 @@ def build_rows(n: int, manifest: dict[str, dict]) -> list[dict]:
     return rows
 
 
-def run(congresses: list[int], pause: float, refresh: bool, live: bool) -> Path:
+def run(congresses: list[int], pause: float, refresh: bool, live: bool,
+        shared_manifest: Path | None = None) -> Path:
     rows: list[dict] = []
-    for n in congresses:
-        rows.extend(build_rows(n, load_manifest(n)))
+    if shared_manifest is not None:
+        manifest = load_shared_manifest(shared_manifest)
+        # One row per unique name across the whole range, not per (congress,
+        # name) -- chamber_or_type merges the chambers it served in across
+        # every Congress in the range, and a name is searched/reported once
+        # even if it recurs across several Congresses.
+        merged: dict[str, set[str]] = {}
+        for n in congresses:
+            for name, chambers in caucus_names(n).items():
+                merged.setdefault(name, set()).update(chambers)
+        for name, chambers in sorted(merged.items()):
+            chamber_or_type = "/".join(sorted(chambers)) or "unknown"
+            hit = manifest.get(name)
+            if hit is None:
+                rows.append({"caucus": name, "url": "", "chamber_or_type": chamber_or_type,
+                             "notes": "not yet searched for a website in this pass (#1739); "
+                                      "needs a follow-up web-search pass"})
+                continue
+            status, url, note = hit.get("status"), hit.get("url") or "", hit.get("note", "")
+            if status == "found" and url:
+                rows.append({"caucus": name, "url": url, "chamber_or_type": chamber_or_type,
+                             "notes": f"searched: {note}" if note else "searched: dedicated site found"})
+            elif status == "ambiguous":
+                notes = "searched: candidate found but not confirmed as the caucus's own official site"
+                if note:
+                    notes += f" ({note})"
+                if url:
+                    notes += f"; candidate (not published as url): {url}"
+                rows.append({"caucus": name, "url": "", "chamber_or_type": chamber_or_type, "notes": notes})
+            else:
+                rows.append({"caucus": name, "url": "", "chamber_or_type": chamber_or_type,
+                             "notes": f"searched: no dedicated website found"
+                                      f"{' (' + note + ')' if note else ''}"})
+    else:
+        for n in congresses:
+            rows.extend(build_rows(n, load_manifest(n)))
     if not rows:
         print(f"no caucus-officers.csv rows for {congresses}", file=sys.stderr)
         sys.exit(1)
@@ -171,13 +243,19 @@ def main() -> None:
     ap.add_argument("--pause", type=float, default=3.0, help="seconds between network requests")
     ap.add_argument("--refresh", action="store_true", help="ignore the CDX cache (see wayback_lookup.py)")
     ap.add_argument("--no-live", action="store_true", help="skip the live-fetch last_live_update pass")
+    ap.add_argument("--shared-manifest", type=str, default=None,
+                     help="path to a single manifest keyed by caucus name, shared across all "
+                          "congresses given (one search per unique name, not per congress) -- "
+                          "the historical (107-118) mode; omit for the 119th's per-congress "
+                          "manifest files")
     a = ap.parse_args()
     for n in a.congress:
         if not 107 <= n <= 119:
             ap.error(f"{n}: data/caucus-officers.csv covers 107-119 only "
                      "(105th-106th: the CMO registry itself has no list that far back)")
     live = (not a.no_live) and a.congress == [119]
-    run(sorted(a.congress), a.pause, a.refresh, live)
+    shared = Path(a.shared_manifest) if a.shared_manifest else None
+    run(sorted(a.congress), a.pause, a.refresh, live, shared_manifest=shared)
 
 
 if __name__ == "__main__":
