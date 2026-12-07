@@ -37,15 +37,16 @@ def rows(name):
 
 
 class ByHand(unittest.TestCase):
-    def check_rows(self, name, columns):
+    def check_rows(self, name, columns, allow_duplicate_digest=False):
         got = rows(name)
         for i, r in enumerate(got, start=2):
             self.assertNotIn(None, r, f"{name} line {i}: more fields than columns (an unquoted comma?)")
             for c in columns:
                 self.assertIn(c, r, f"{name}: no column {c!r}")
             self.assertRegex(r["digest"], DIGEST, f"{name} line {i}: not a digest")
-        dupes = [d for d, n in Counter(r["digest"] for r in got).items() if n > 1]
-        self.assertEqual(dupes, [], f"{name}: a digest listed twice")
+        if not allow_duplicate_digest:
+            dupes = [d for d, n in Counter(r["digest"] for r in got).items() if n > 1]
+            self.assertEqual(dupes, [], f"{name}: a digest listed twice")
         return got
 
     def test_titles(self):
@@ -63,7 +64,12 @@ class ByHand(unittest.TestCase):
         self.assertEqual(len(letter_text.dates_by_hand()), len(rows("letter-dates.csv")))
 
     def test_topics_are_topics(self):
-        self.check_rows("letter-topics.csv", ["digest", "topics"])
+        # letter-topics.csv is digest-keyed with the *last* row for a digest
+        # winning (letter_text.topics_by_hand()), used on purpose by #1620's
+        # cross-file mechanism: an already-filed letter is amended by
+        # appending a new, complete row rather than editing the earlier one
+        # in place, so a digest appearing more than once here is expected.
+        self.check_rows("letter-topics.csv", ["digest", "topics"], allow_duplicate_digest=True)
         members = letter_text.members_to_file_under()
         for digest, labels in letter_text.topics_by_hand().items():
             unknown = [t for t in labels if t not in build_site.SUBJECTS
