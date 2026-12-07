@@ -56,6 +56,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import csv
 import json
 import os
 import re
@@ -64,6 +65,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
@@ -688,6 +690,65 @@ def harvest_host(member: dict, cache_dir: Path) -> dict:
     return result
 
 
+ADDRESS_HOLDERS = Path(__file__).resolve().parents[1] / "data" / "address-holders.csv"
+
+
+def load_holder_spans(path: Path = ADDRESS_HOLDERS) -> dict[str, list[tuple[str, str, str]]]:
+    """host -> [(bioguide, held_from, held_to), ...], from
+    data/address-holders.csv (build/address_holders.py), for
+    ``resolve_bioguide()``. {} when the file does not exist yet (a fresh
+    checkout before address_holders.py has run) -- every lookup then falls
+    back to the roster bioguide, same as before this existed.
+    """
+    out: dict[str, list[tuple[str, str, str]]] = defaultdict(list)
+    if not path.exists():
+        return out
+    with path.open(newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            if r.get("address") and r.get("bioguide_id"):
+                out[r["address"]].append(
+                    (r["bioguide_id"], r.get("held_from") or "", r.get("held_to") or ""))
+    return out
+
+
+def resolve_bioguide(host: str, timestamp: str, fallback: str,
+                      holders: dict[str, list[tuple[str, str, str]]]) -> str:
+    """Who held ``host`` on the date a capture (CDX ``timestamp``,
+    ``YYYYMMDDhhmmss``) was taken -- not whichever member's roster entry the
+    harvest run happens to have been given for the host.
+
+    #1797: a hostname reused by a later member (``gallagher.house.gov``,
+    ``owens.house.gov`` and 81 others in ``data/address-holders.csv``) was
+    stamping every record harvested from it with the CURRENT roster's
+    bioguide, with no per-record date check -- so re-harvesting a host after
+    its newer holder took office silently overwrote the bioguide on every
+    record already cached for it, including captures from years before that
+    member ever held the seat. This resolves it per capture instead, against
+    the holder spans ``build/address_holders.py`` already derives from the
+    rosters and Wayback lookups (the same table ``build_congress.py`` uses to
+    place a letter by its own date, via ``address_holders.attribute()``).
+
+    Falls back to ``fallback`` (the roster bioguide the caller was given) when
+    the host has no holder history at all (not in the table -- e.g. a
+    committee or caucus host, or a Congress outside 105-119) or the capture
+    date fits no recorded window (a capture just outside the measured
+    first/last capture bound, or a gap the rosters do not cover): in either
+    case there is nothing more specific to go on, so this keeps the old
+    behaviour rather than guessing. When a capture date falls inside more
+    than one holder's window (the two spans that share the handover day a
+    Congress convenes), the incoming holder wins, same tie-break as
+    ``address_holders.attribute()``.
+    """
+    spans = holders.get(host)
+    if not spans or not timestamp or len(timestamp) < 8:
+        return fallback
+    d = f"{timestamp[:4]}-{timestamp[4:6]}-{timestamp[6:8]}"
+    matches = [(bid, start) for bid, start, end in spans if start <= d <= end]
+    if not matches:
+        return fallback
+    return max(matches, key=lambda m: m[1])[0]
+
+
 def clean(rows: list[dict]) -> list[dict]:
     """Reduce a host's raw CDX rows to one record per document.
 
@@ -856,6 +917,11 @@ def main() -> None:
         print(f"  {sum(len(v) for v in resolved.values()):,} recovered from "
               f"wrappers ({args.resolved.name})", file=sys.stderr)
 
+    # #1797: each letter's bioguide is resolved against who actually held the
+    # host on the date it was captured, not stamped from whichever roster
+    # entry this export happened to be given for the whole host -- see
+    # resolve_bioguide()'s docstring.
+    holders = load_holder_spans()
     total = raw_total = recovered = 0
     with args.out.open("w", encoding="utf-8") as sink:
         for member in all_members:
@@ -876,8 +942,10 @@ def main() -> None:
                 recovered += 1
             letters.sort(key=lambda letter: letter["key"])
             for letter in letters:
+                bioguide = resolve_bioguide(member["host"], letter.get("timestamp") or "",
+                                            member["bioguide"], holders)
                 sink.write(json.dumps(
-                    {"bioguide": member["bioguide"], "host": member["host"],
+                    {"bioguide": bioguide, "host": member["host"],
                      **letter}, ensure_ascii=False) + "\n")
                 total += 1
 

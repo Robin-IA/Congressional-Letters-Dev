@@ -129,6 +129,11 @@ def main() -> None:
 
     checkpoints = load_checkpoints(args.checkpoints)
     known_keys, discarded_digests = load_known(args.known, args.discarded)
+    # #1797: a "new" letter found by this month's full re-scan can be an old
+    # capture that simply had not been kept before -- resolve its bioguide by
+    # who held the host on its own capture date, not by whoever this run's
+    # roster says holds it today (harvest.resolve_bioguide()).
+    holders = harvest.load_holder_spans()
 
     found_hosts = 0
     empty_hosts = 0
@@ -171,8 +176,10 @@ def main() -> None:
                 entry["checked_through"] = today
                 entry["last_found"] = today
                 for letter in new:
+                    bioguide = harvest.resolve_bioguide(
+                        host, letter.get("timestamp") or "", member["bioguide"], holders)
                     sink.write(json.dumps(
-                        {"bioguide": member["bioguide"], "host": host,
+                        {"bioguide": bioguide, "host": host,
                          "found_run": month, **letter},
                         ensure_ascii=False) + "\n")
                 print(f"  [{done}/{len(members)}] {host:<34} "
