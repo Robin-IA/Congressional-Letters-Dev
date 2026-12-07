@@ -172,6 +172,104 @@ class SignatureBlock(unittest.TestCase):
         self.assertEqual(C.classify_all(text, "house.gov"), [])
 
 
+class InformalOrder(unittest.TestCase):
+    """#1800: a committee named in informal order ("Armed Services
+    Committee") rather than the formal letterhead order ("Committee on
+    Armed Services") is still credited, wherever the existing rules look --
+    the signature block, the roster, and the majority/minority phones."""
+
+    def test_signature_block_informal_order_credits_the_committee(self):
+        # Same shape as the formal-order signature-block test above, but
+        # with the committee named the way signature blocks actually tend
+        # to say it.
+        text = (
+            "March 9, 2020\n"
+            "The Honorable Alex Azar\n"
+            "Secretary\n"
+            "Department of Health and Human Services\n"
+            "Washington, DC 20201\n\n"
+            "Dear Secretary Azar:\n\n"
+            "We write about a routine constituent matter unrelated to any "
+            "committee.\n\n"
+            "Sincerely,\n"
+            "Jack Reed\n"
+            "Chairman\n"
+            "Senate Armed Services Committee\n"
+            "Jim Inhofe\n"
+            "Ranking Member\n"
+            "Senate Armed Services Committee\n"
+        )
+        found = C.classify_all(text, "senate.gov")
+        self.assertEqual(labels(found), ["Senate Committee on Armed Services"])
+        self.assertEqual(found[0][1], "signature block")
+
+    def test_letterhead_roster_informal_order_credits_the_committee(self):
+        # The "roster" rule (5+ "NAME, STATE" pairs) with the committee's
+        # own name in informal order above the date.
+        text = (
+            "HOUSE ENERGY AND COMMERCE COMMITTEE\n"
+            "Frank Pallone, Jr., New Jersey, Chairman\n"
+            "Cathy McMorris Rodgers, Washington\n"
+            "Anna Eshoo, California\n"
+            "Diana DeGette, Colorado\n"
+            "Fred Upton, Michigan\n"
+            "Bobby Rush, Illinois\n"
+            "January 5, 2022\n\n"
+            "Dear Secretary Becerra:\n\n"
+            "We write regarding a public health matter. Thank you for your "
+            "attention.\n\n"
+            "Sincerely,\n"
+            "Frank Pallone, Jr.\n"
+        )
+        found = C.classify_all(text, "house.gov")
+        self.assertEqual(labels(found), ["House Committee on Energy and Commerce"])
+        self.assertEqual(found[0][1], "roster")
+
+    def test_personal_committee_list_with_informal_name_is_not_credited(self):
+        # A member's own personal letterhead listing committees they sit on
+        # -- the same PERSONAL-guard shape the formal-order rule already
+        # excludes, but now worth re-checking with an informal name, since
+        # the informal patterns are new and a short name like "Finance
+        # Committee" is exactly the kind of generic phrase that shows up in
+        # a "COMMITTEES:" list too.
+        text = (
+            "Jane Doe\n"
+            "Member of Congress\n"
+            "COMMITTEES: FINANCE, BUDGET\n"
+            "January 5, 2022\n\n"
+            "Dear Secretary Becerra:\n\n"
+            "This is a routine constituent request about a tax matter.\n\n"
+            "Sincerely,\n"
+            "Jane Doe\n"
+            "Member of Congress\n"
+        )
+        self.assertEqual(C.classify_all(text, "senate.gov"), [])
+
+    def test_bare_mention_in_running_text_is_not_credited(self):
+        # A casual mention of a committee by its informal name, in the body
+        # of an ordinary personal letter with no letterhead and no
+        # signature-block title -- the informal pattern should not, on its
+        # own, turn a passing reference into committee business.
+        text = (
+            "January 5, 2022\n\n"
+            "Dear Secretary Becerra:\n\n"
+            "I understand the Finance Committee is reviewing this issue, "
+            "and I wanted to add my own constituent's perspective as well.\n\n"
+            "Sincerely,\n"
+            "Jane Doe\n"
+            "Member of Congress\n"
+        )
+        self.assertEqual(C.classify_all(text, "senate.gov"), [])
+
+    def test_ethics_informal_name_does_not_collide_with_select_ethics(self):
+        # The House's bare informal "Ethics Committee" pattern keeps the
+        # same "not select" guard the formal pattern has, so it must not
+        # match inside the Senate's "Select Ethics Committee" (the informal
+        # name for the Senate Select Committee on Ethics, which has no
+        # informal pattern of its own -- see the comment above COMMITTEES).
+        self.assertEqual(C._named("select ethics committee", "House"), [])
+
+
 class HostOverride(unittest.TestCase):
     """#76, #91: oversight-archive.waxman.house.gov is a committee archive,
     credited outright regardless of what the letter's own text says."""
