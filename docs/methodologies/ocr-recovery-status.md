@@ -172,7 +172,7 @@ From the #1643/#1682–#1686/#1715 lineage (one population, several passes):
 
 | Category | Count | What it means |
 |---|---:|---|
-| Soft-404 / listing page at every capture | 72 | A generic CMS listing page, not the letter, at every timestamp checked |
+| Soft-404 / listing page at every capture | 81 | A generic CMS listing page, not the letter, at every timestamp checked |
 | Other non-letter content at every capture | 21 | Binary noise, unrelated bytes, or something that isn't HTML/PDF/RTF/DOCX |
 | ColdFusion/wrapper error page at every capture | 8 | Every timestamp Wayback holds for that URL is the same error page |
 | Zero-byte body at every capture | 1 | The site served an empty response, repeatedly, at crawl time |
@@ -192,6 +192,28 @@ not an OCR/salvage problem — now live in `wayback-issues/access-faults.csv`
 this table (7 digests, #1715); one of the 7 turned out on closer look to be
 ordinary byte-identical truncation at the source (folded into the row
 above instead), leaving 6 genuine access faults in the new tracker.
+
+**9 more added to the soft-404 row, 2026-12-07 (title sweep batch 34, #1787):**
+`VZZPSXNK6SNC2UUNXY3FCSWZPDKMEIDR`, `HCH7RD7UM63ZL4PGAAVWOI2WQWKKMV6E`,
+`M3Y2QXAKEP2BYXX7D3DNKU6B557X6PVW`, `YC3CBWU62LEDLWCPY2X23WU62OJGIFG4`,
+`IX77TYVSOACOV3YZVG24FIXEJPIRLKQ3`, `JA4LE4RL7MIOKV3TVVJQE2XMYAQ7R2Q7`,
+`ZSZC5PQRLJEOHX5GQCMAOHSGRC4TOY2K`, `HW7ULQMCY74WNUICCE7YM3XQYEMQTZMP`,
+`S5LLCHTTNRX32SPTTY5P3P5UW5ID6NNC` — all nine from `bilirakis.house.gov`.
+Each has `mimetype: text/html` for a `.pdf`-ending URL in `data/letters-parsed.jsonl`,
+so `thumbs.py` never rendered them (it only queues `application/pdf`
+records) and `progress.csv` shows `text=False, ocr=False` for all nine.
+Checked, in order: (1) every CDX capture of each exact URL (`&collapse=digest`,
+up to 11 captures per URL over 2018–2022) is `text/html` — the real PDF was
+never once archived; (2) `build/resolve_blog_wrappers.py --digests` against
+all nine came back `unrecoverable`/"html, no embedded pdf link found" for
+every one — the captured body is the generic "Media \| Bilirakis Blog"
+listing page (confirmed by reading it directly), not a per-letter blog post
+with an embedded file link, so this instance of the pattern step 4 usually
+recovers doesn't apply; (3) the live site 404s on all nine URLs today. No
+further recovery technique applies; these are the same "generic CMS listing
+page at every timestamp checked" dead end as the row's existing 72, not
+something this title sweep can file, hold or discard — per
+`letters-discarded/README.md`, missing text is "not a reason to discard."
 
 ### #559: the truncated-PDF salvage batch
 
