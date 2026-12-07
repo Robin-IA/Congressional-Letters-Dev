@@ -256,6 +256,22 @@ def harvest_host_ltr(member: dict, pause: float) -> dict:
     return result
 
 
+def candidate_record(host: str, member: dict, row: dict,
+                      holders: dict[str, list[tuple[str, str, str]]]) -> dict:
+    """Build one candidate's output record, resolving its bioguide against
+    who held ``host`` on the row's own capture date (#1797) rather than
+    stamping it with whichever roster entry this run was given for the host
+    -- same fix as ``harvest.py``'s export loop, reusing
+    ``harvest.resolve_bioguide()``/``harvest.load_holder_spans()`` rather
+    than re-implementing the date-span logic here."""
+    bioguide = h.resolve_bioguide(host, row.get("timestamp") or "",
+                                  member["bioguide"], holders)
+    return {"host": host, "bioguide": bioguide,
+            "url": row["url"], "timestamp": row["timestamp"],
+            "mimetype": row["mimetype"], "length": row["length"],
+            "digest": row["digest"]}
+
+
 def obviously_junk(url: str) -> bool:
     """Cheap pre-filter so the candidates file isn't full of 404 pages and
     CMS template noise -- the same categories harvest.py's own ``keep()``
@@ -300,6 +316,13 @@ def main() -> None:
     print(f"{len(members)} member hosts total; {len(todo)} not yet done",
           file=sys.stderr)
 
+    # #1797: resolve each candidate's bioguide against who actually held the
+    # host on the date it was captured, not whichever roster entry this run
+    # happens to have been given for the host -- same fix, same helpers, as
+    # harvest.py's own export loop (see harvest.resolve_bioguide()'s
+    # docstring).
+    holders = h.load_holder_spans()
+
     processed = 0
     total_candidates = 0
     out_mode = "a" if OUT_FILE.exists() else "w"
@@ -326,10 +349,7 @@ def main() -> None:
                 url = row["url"]
                 if obviously_junk(url):
                     continue
-                record = {"host": host, "bioguide": member["bioguide"],
-                         "url": url, "timestamp": row["timestamp"],
-                         "mimetype": row["mimetype"], "length": row["length"],
-                         "digest": row["digest"]}
+                record = candidate_record(host, member, row, holders)
                 sink.write(json.dumps(record, ensure_ascii=False) + "\n")
                 kept += 1
             sink.flush()
