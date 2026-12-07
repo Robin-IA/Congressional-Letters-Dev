@@ -40,6 +40,21 @@ Four branches, each alphabetical at every level:
 - **Topics**, under eleven subject areas, nested where a topic is part of
   another. Health › Public health › COVID-19, Opioids, Vaccines. Disasters ›
   Wildfires.
+
+  **A named law or bill is a topic, and is added on demand, not pre-loaded.**
+  Only add one when a filed letter is actually about it — one letter is
+  enough (#81, #1324) — never speculatively, and never for a law or bill a
+  letter only cites in passing while its real subject is something else.
+  Add it as a line in `build/topics.py`'s `SUBJECTS` (the law's name plus the
+  phrases that find it in text) and a row in `hierarchy.csv` placing it under
+  a broader topic (`Clean Air Act,Pollution`), then tag the letter(s) that
+  prompted it. A bill cited only by number (`H.R. 687`, `S. 744`) needs its
+  real short title confirmed first — a bare number is reused across
+  Congresses for unrelated bills, so resolve it against the bill's sponsor,
+  Congress, date and subject matter (e.g. congress.gov) before filing;
+  never guess a name from the number alone. If it can't be confirmed with
+  real confidence, leave it exactly as the reading note already has it
+  (the bare number, in the title) rather than inventing a title.
 - **Organizations**, by the structure of the federal government. Executive
   Office of the President; Federal agencies (the executive departments, plus OMB, EPA and GAO; Robin, 16 November 2026), each with its agencies (the
   FDA, CDC, CMS and NIH under Health and Human Services); Independent agencies

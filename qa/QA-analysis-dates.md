@@ -38,3 +38,27 @@ in [METHODOLOGY.md](../METHODOLOGY.md) "Dating".
   wrong (a misread year) is corrected from the content, never forced.
 - Write a `letter-dates.csv` row only when the date differs from the published
   one.
+
+## Troubleshooting
+
+**A letter stuck on tier 3 or 4 (scan timestamp or harvest only) is almost
+always a text problem, not a dating problem.** Tier 1 only exists where there
+is text to read, so the fix is OCR/text recovery, not a better date-guessing
+rule. #191 measured this directly: before OCR was available, 40.0% of
+postings sat on tier 3/4; once it was, that fell to 2.2%. Before spending
+time on a tier-3/4 letter's date, check
+[docs/methodologies/ocr-recovery-status.md](../docs/methodologies/ocr-recovery-status.md)'s
+recovery order first — most of these letters just need their text recovered,
+after which the letterhead settles the date automatically.
+
+**`date_best`/the parsed record's raw date is not the date to resolve a
+signer or cosigner against.** `build/resolve_cosigners.py`'s `digest_info()`
+uses the same letterhead-promoted date `build_site.py` prefers (hand date,
+else letterhead, else `date_best`) specifically because the raw `date_best`
+was six years wrong on the letter that produced #124's Kamala Harris → Andy
+Harris misattribution: a date read straight from the file pushed the true
+signer (Harris, the senator) outside her term while pulling a same-surname
+House member (Harris, the representative) inside his. Any new tool that
+matches a signer, cosigner, or officeholder against a Congress or a date
+range should use the same promoted-date order, never the file's raw date
+field directly.
