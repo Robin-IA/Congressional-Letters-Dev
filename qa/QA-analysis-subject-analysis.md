@@ -50,6 +50,19 @@ law term whose name overlaps an existing topic's match words, check that the
 tagger keeps both rather than one crowding out the other under the subject
 cap.
 
+## `tag()`'s own output is not always a valid subject label (#1787)
+
+`topics.tag(text)` can return a bare agency abbreviation (OMB, FDA, CDC, EPA,
+FTC, DHS, DOE) as a match -- these are acronym aliases the tagger recognizes
+in the letter's text, not themselves entries in `SUBJECTS` or preferred
+organization terms. Writing one straight into `letter-topics.csv` fails
+`test_vocabulary_by_hand.py`'s check that every subject is a real term. Use
+the spelled-out organization name instead (`Food and Drug Administration`,
+not `FDA`) -- check `tag()`'s raw output against `vocabulary/terms.csv`
+before writing it, not after. Caught repeatedly across #1787's reading
+batches; still worth checking by hand every time, since nothing currently
+catches it before the test suite does.
+
 ## A member's name beside a letter is one of three things (2 December 2026)
 
 A member can sit next to a letter for three different reasons, not one
