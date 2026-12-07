@@ -219,6 +219,25 @@ function wikidataLine(m) {
     : null;
 }
 
+// #1785: a second chip naming what happened after a member left Congress --
+// only the exceptional cases #1786's sweep records (a later office, or died
+// in office), never a plain "Retired" label for the ordinary case of no
+// further public role. Real text content either way, not a color alone, so
+// it reads the same under a screen reader or with color vision deficiency;
+// the citation (Wikidata or an official record) is in the title tooltip,
+// same pattern as the "Left office" chip's own `Term ended ...` tooltip.
+function postStatusChip(m) {
+  if (m.postStatus === 'later') {
+    return el('span', { class: 'chip', title: m.postSource || 'Later held another office' },
+      `Later: ${m.postDetail || 'other office'}`);
+  }
+  if (m.postStatus === 'died') {
+    return el('span', { class: 'chip', title: m.postSource || 'Died in office' },
+      'Died in Office');
+  }
+  return null;
+}
+
 function memberBadges(m) {
   return [
     el('span', { class: `badge ${m.chamber === 'sen' ? 'b-sen' : 'b-hou'}` },
@@ -230,6 +249,7 @@ function memberBadges(m) {
     m.left
       ? el('span', { class: 'chip', title: `Term ended ${m.left}` }, `Left office ${m.left.slice(0, 4)}`)
       : null,
+    postStatusChip(m),
   ];
 }
 
