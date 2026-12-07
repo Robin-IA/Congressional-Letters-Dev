@@ -184,20 +184,72 @@ acceptable substitute, however long the list.
 
 **Signed on behalf of a committee or caucus as a body → files under that
 committee/caucus too**, in addition to every individual signer, with
-members listed when the letter lists them (#1620 has the open work of
-sweeping the existing corpus for this and pinning down the exact
-detection signal; until that lands, treat any of these as the signal to
-check for case by case): a committee/caucus masthead or letterhead on the
-letter itself; closing language naming the body ("Co-Chairs, the [X]
-Caucus"); explicit "on behalf of the [X] Caucus/Committee" language in
-the body; or the letter being hosted on the committee's/caucus's own
-site rather than an individual member's. A group of members who simply
-co-signed individually, with no such marker, is not this case — they are
-filed as individual cosigners only, per the paragraph above. Two of these
-signals — a committee's own masthead/letterhead, and a caucus speaking in
-its opening sentence or stationery — can be checked mechanically against a
-measured, documented method rather than only by eye: see
-[QA-analysis-authorship's committee/caucus section](qa/QA-analysis-authorship.md#telling-a-letter-written-as-a-committee-or-caucus-from-one-that-only-names-one-91-99).
+members listed when the letter lists them (#1620, 2026-12-06, settles the
+signal and the filing mechanism below; this is purely additive, never a
+substitute for the individual-signer rows above).
+
+**The signal** is the letter *speaking as* the body, not merely naming it:
+the opening sentence read from the salutation on ("As members of the
+Congressional Hispanic Caucus, we write...", "On behalf of the Blue Dog
+Coalition"); the letterhead/masthead itself (the page opens with the
+body's own name, a chair named, and nothing personal — no district, no
+member website, no "Committee on" naming a different committee — above
+the date); or closing language naming the body as who is signing
+("Co-Chairs, the [X] Caucus", a chairman and ranking member signing
+together by title). A body only *named* — as the letter's recipient, cited
+in passing ("such as the Congressional Black Caucus Foundation"), or
+listed among the committees/caucuses a member chairs on their own personal
+letterhead ("CO-CHAIR, CONGRESSIONAL SHIPBUILDING CAUCUS" under a
+member's name and district) — is not this case: that letter is filed as
+individual cosigners only, per the paragraph above. See
+[QA-analysis-authorship's committee/caucus section](qa/QA-analysis-authorship.md#telling-a-letter-written-as-a-committee-or-caucus-from-one-that-only-names-one-91-99)
+for the full measured method, its false positives, and its precision.
+
+**Most of this is already automatic, not something a reader files by
+hand.** `build/committees.py` and `build/caucuses.py` run the
+opening-sentence/letterhead signal over *every* letter with text — not
+only letters a human has read — at every build, and `build_site.py` tags a
+matched letter with the committee's/caucus's own label as a topic with no
+CSV row written for it: a letter that matches one of their known patterns
+is cross-filed already, automatically, on the next build, no reading-pass
+action needed. `committees.py` also checks the signature block (a
+chairman and ranking member signing together by title, since
+2026-12-05); `caucuses.py` does not yet — a known gap, so a caucus naming
+itself only in the closing, with no opening-sentence or letterhead match,
+still needs a human to catch it (below).
+
+**File a row by hand only when the automatic detectors miss it**: the
+body speaks for itself only in the closing/signature block (caucuses, the
+gap above), or it is a real body speaking for itself that
+`caucuses.py`'s hand-curated list (bodies two or more letters spoke as, as
+surveyed 2026-11-13) or `committees.py`'s pattern list doesn't yet
+recognize. When that happens:
+
+1. **Resolve the exact entity name** against `data/caucus-officers.csv`
+   (column `caucus`, the House Administration CMO registry's own spelling,
+   matched to the letter's Congress) or `data/committee-rosters.csv`
+   (columns `committee`/`subcommittee`) — never the letter's own spelling
+   if the registry differs.
+2. **Check the body already has a reviewed organization term**:
+   `vocabulary/reviews.csv` needs a row with `kind=organization`,
+   `status=accepted`, `target=<exact label>`. A `kind=category` row in
+   `hierarchy.csv` alone (a hierarchy placeholder, not yet reviewed — the
+   Congressional Jewish Caucus and the Congressional-Executive Commission
+   on China both started this way) is **not** enough and must be promoted
+   the same way (§7) before a letter can be filed under it.
+3. **Add the body's exact label to `vocabulary/letter-topics.csv`** for
+   that digest: a new appended row carrying the *complete* topic list for
+   that digest (its existing subjects plus the body's label) — the file is
+   read digest-keyed and the last row for a digest wins
+   (`letter_text.topics_by_hand()`), so a digest already filed is amended
+   by appending a new, complete row for it, never by editing the earlier
+   one in place. This is the one row that actually cross-files the letter;
+   nothing else about it changes.
+4. **A body worth teaching the automatic detector** (two or more letters
+   now speak as it — the same bar `caucuses.py`'s own list already uses)
+   is a code change for the maintainer, not something a reading PR makes:
+   flag it in the batch's vocabulary issue rather than editing
+   `build/caucuses.py` or `build/committees.py` directly.
 
 Not among the signers (an agency
 reply, a letter *to* the member) → title names the real sender, and record
@@ -220,6 +272,12 @@ Check every name, office, district or title against the roster
 wrong about their own author.
 
 ## 3. Recipient
+
+**A committee or caucus addressed here is a different case from one that
+organized and signed the letter itself (§2)** — a letter can be both (a
+caucus writing *to* a committee), and the two rows are independent: being
+"As recipient" here never substitutes for the §2 cross-file, and vice
+versa.
 
 **Not a separate requirement — never hold a letter for want of one.** Read
 the address block, then the salutation, then the body
