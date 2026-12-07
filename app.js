@@ -765,7 +765,7 @@ async function viewMember(id) {
             el('span', { class: 'k' }, 'Dates of service'))
           : null,
         el('div', {}, el('span', { class: 'v tab' }, num(recipients.length)),
-          el('span', { class: 'k' }, 'Named recipients')),
+          el('span', { class: 'k' }, 'Recipients')),
       )),
     el('div', { class: 'cols' },
       el('div', {},
@@ -2016,6 +2016,10 @@ function viewAbout() {
       the same letter can be counted more than once.`),
     el('p', {}, `A letter written to a member of Congress is included when the member
       published it on their own website. It is filed under that member, as recipient.`),
+    el('p', {}, `A member's "Recipients" count is who the letters name: an agency, a
+      company, the President, another member of Congress. A letter with no named
+      addressee — a Dear Colleague letter, or a member's own open letter — is not
+      counted there, even though it was still sent or posted somewhere.`),
     el('p', {}, `The numbers will continue to grow and change as regular harvests find
       letters the Wayback Machine has newly archived, and as letters are read and filed.`),
 
