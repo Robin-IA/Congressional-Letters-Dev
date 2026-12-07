@@ -1168,6 +1168,14 @@ def main() -> None:
             # or app.js's wikidataLine(), despite PR #1674 claiming the
             # feature was done -- confirmed live, still absent, 6 December 2026.
             **({"wikidata": member["wikidata"]} if member.get("wikidata") else {}),
+            # Post-Congress status chip (build_congress.py's
+            # member_post_status(), #1785/#1786). Learn from #1615's own
+            # trap (PR #1674): roster_members() attaching a field to
+            # `member` is not enough on its own -- it has to be listed here
+            # too, or it never reaches index.json or app.js's chip.
+            **({"postStatus": member["postStatus"]} if member.get("postStatus") else {}),
+            **({"postDetail": member["postDetail"]} if member.get("postDetail") else {}),
+            **({"postSource": member["postSource"]} if member.get("postSource") else {}),
             # Letters written; letters to Congress posted here, and copies of
             # letters addressed to this member, are counted apart (#175).
             "letters": sum(1 for r in letters if not r[D]),
