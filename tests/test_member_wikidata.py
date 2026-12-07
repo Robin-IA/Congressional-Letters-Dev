@@ -1,9 +1,16 @@
 """#1615: a member's Wikidata ID, shown under their name on their own page.
 
-Three layers:
+Four layers:
 1. vocabulary/terms.csv carries the new wikidata_qid column correctly.
-2. build_congress.member_wikidata() reads it into a bioguide -> Q-id map.
-3. app.js's own wikidataUrl/wikidataLine render the link, or omit it
+2. build_congress.member_wikidata() reads it into a bioguide -> Q-id map,
+   and roster_members() attaches it to each member dict.
+3. build_site.py's index_members.append(...) carries that field through
+   into what actually gets written to index.json -- the gap PR #1674
+   missed entirely: every layer here passed, but this one dict literal
+   never listed "wikidata" as a key, so it silently never reached
+   index.json or a live page, confirmed still absent on the published
+   site a day after the PR merged (#1615, 6 December 2026).
+4. app.js's own wikidataUrl/wikidataLine render the link, or omit it
    entirely when a member has no match -- the issue's own stated default.
 
     python3 -m unittest discover -s tests
@@ -76,6 +83,26 @@ class MemberWikidataLookup(unittest.TestCase):
                          for row in csv.DictReader(handle) if row["kind"] == "member"}
         missing = sorted(bioguides - set(wikidata))
         self.assertEqual(missing, [], f"{len(missing)} bioguide id(s) with no Wikidata match: {missing}")
+
+
+class BuildSiteCarriesWikidataThrough(unittest.TestCase):
+    """The exact gap PR #1674 left: build_site.py builds each index.json
+    member entry as one explicit dict literal (index_members.append), and
+    "wikidata" was never one of the keys listed, even though the member
+    dict it reads from already carries it. A static source check, not a
+    full pipeline run (build_site.py's main() isn't structured for that
+    without a real built explorer) -- but it pins the exact line class that
+    broke, so a future edit to this dict can't silently drop the key again."""
+
+    def test_index_members_dict_carries_wikidata(self):
+        src = (ROOT / "build" / "build_site.py").read_text(encoding="utf-8")
+        start = src.index("index_members.append({")
+        end = src.index("\n        })", start)  # the dict literal's own closing, not a nested **({...} if ...)
+        block = src[start:end]
+        self.assertIn('"wikidata"', block,
+                      "index_members.append(...) no longer carries the wikidata "
+                      "field through to index.json (#1615)")
+        self.assertIn('member.get("wikidata")', block)
 
 
 NODE = shutil.which("node")
