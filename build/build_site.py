@@ -1162,6 +1162,12 @@ def main() -> None:
             # (build_congress.py's wayback_record), shown for a member with no
             # letters so the page says the site was looked at.
             **({"wayback": member["wayback"]} if member.get("wayback") else {}),
+            # Wikidata Q-id (build_congress.py's member_wikidata(), #1615).
+            # roster_members() already attaches this to `member`; it was
+            # missing from this dict entirely, so it never reached index.json
+            # or app.js's wikidataLine(), despite PR #1674 claiming the
+            # feature was done -- confirmed live, still absent, 6 December 2026.
+            **({"wikidata": member["wikidata"]} if member.get("wikidata") else {}),
             # Letters written; letters to Congress posted here, and copies of
             # letters addressed to this member, are counted apart (#175).
             "letters": sum(1 for r in letters if not r[D]),
