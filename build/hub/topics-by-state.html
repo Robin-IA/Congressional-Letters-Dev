@@ -72,7 +72,7 @@ h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-dee
    for those (patterns.html, this page's own lede). */
 .map-grid { display: block; max-width: 72rem; margin: 0 auto; width: 100%; height: auto; }
 .state-shape { fill: var(--hair); stroke: var(--page); stroke-width: 1; cursor: pointer; }
-.state-shape:hover, .state-shape:focus-visible { stroke: var(--blue-deep); stroke-width: 2; outline: none; }
+.state-shape:hover, .state-shape:focus-visible { stroke: var(--focus-stroke, var(--blue-deep)); stroke-width: 2; outline: none; }
 .state-shape.no-data { fill: var(--chart-surface); }
 
 .legend-scale { display: flex; align-items: center; gap: .8rem; justify-content: center; margin-top: 2rem; font-size: 1.25rem; color: var(--muted); }
@@ -251,6 +251,31 @@ footer p + p { margin-top: 1em; }
     return "rgb(" + rgb.join(",") + ")";
   }
 
+  // The hover/focus stroke needs >= 3:1 against whatever fill a state
+  // happens to have (WCAG 1.4.11) -- a single static color fails at the
+  // dark end of the ramp (var(--blue-deep) is literally the ramp's own
+  // darkest fill, so it vanishes there). Pick white or --blue-deep per
+  // state, whichever actually contrasts against that state's own fill.
+  function luminance(rgb) {
+    var a = rgb.map(function (c) {
+      var s = c / 255;
+      return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+  }
+  function contrast(rgb1, rgb2) {
+    var l1 = luminance(rgb1), l2 = luminance(rgb2);
+    var lighter = Math.max(l1, l2), darker = Math.min(l1, l2);
+    return (lighter + 0.05) / (darker + 0.05);
+  }
+  var BLUE_DEEP_RGB = [31, 70, 130]; // var(--blue-deep), matches DARK above
+  function strokeFor(t) {
+    var fillRgb = LIGHT.map(function (c, i) { return Math.round(c + (DARK[i] - c) * t); });
+    var white = contrast(fillRgb, [255, 255, 255]);
+    var blue = contrast(fillRgb, BLUE_DEEP_RGB);
+    return white >= blue ? "#fff" : "var(--blue-deep)";
+  }
+
   function render() {
     if (!DATA) return;
     var topic = topicSelect.value || DATA.topics[0];
@@ -280,6 +305,7 @@ footer p + p { margin-top: 1em; }
       if (v.total) {
         var t = v.share / maxShare;
         path.style.fill = fillFor(t);
+        path.style.setProperty("--focus-stroke", strokeFor(t));
       }
       var show = function (evt) {
         var x = evt.clientX, y = evt.clientY;
