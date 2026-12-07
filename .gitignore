@@ -40,6 +40,11 @@ harvest/letters/ltr-cache/
 # congress-legislators JSON, fetched for build_vocabulary.py (14 MB; re-fetchable)
 data/legislators/
 data/vocabulary-wikidata-cache.json
+
+# Raw Wikidata "position held" (P39) bindings, resumable cache for
+# build/member_post_congress_status.py (#1786) -- same idea as
+# data/vocabulary-wikidata-cache.json above: re-fetchable, not the deliverable.
+harvest/wikidata-position-held-cache.json
 data/letter-committees.json
 data/letter-caucuses.json
 data/letter-text-info.json
