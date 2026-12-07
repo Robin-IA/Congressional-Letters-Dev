@@ -71,10 +71,76 @@ sample actually found:
     and not fixed here: a signature block often names a committee in
     *informal* order ("Armed Services Committee"), which the ``COMMITTEES``
     patterns -- written for the formal "Committee on X" order letterheads
-    use -- do not match; and a distribution list with no "cc:"/"Honorable"
-    marker at all (a government reply naming several committees' chairs and
-    ranking members back-to-back with no name between them) can still slip
-    through. Left for a follow-up issue.
+    use -- do not match (**fixed in #1800**, below); and a distribution list
+    with no "cc:"/"Honorable" marker at all (a government reply naming
+    several committees' chairs and ranking members back-to-back with no
+    name between them) can still slip through. Left for a follow-up issue.
+
+2026-12-07 (#1800): the informal-order gap above, fixed. Every standing and
+joint ``COMMITTEES`` entry (not the select/special/subcommittee ones, whose
+informal names don't reorder the same mechanical way -- see the comment
+above ``COMMITTEES``) now matches its informal order too, so a signature
+block reading "Armed Services Committee" credits House/Senate Armed
+Services the same as "Committee on Armed Services" would.
+
+Measured directly (not sampled): re-running the whole corpus before and
+after the change finds 1,693 committee letters before (1,697 by the simple
+first-file reading ``measure_committee_recall.py`` uses, minus 4 that read
+to the same reading as pre-existing false positives -- see below) and 1,725
+after: **32 letters newly credited**, 30 of them via the signature block, in
+informal order throughout. A 120-letter sample of what the rules still
+reject (seed 153, same method as #153) found 2 true misses before (1.7%,
+95% CI 0.5%-5.9%; 57.0% recall, 95% CI 27.3%-82.8%) and 0 after (95% CI
+0.0%-3.1%; nominally 100% recall, 95% CI 42.0%-100%) -- both estimates from
+a sample this small, and both CIs overlap heavily, so the sample itself
+cannot distinguish a 32-letter gain from noise; the direct before/after
+count is the real evidence here.
+
+Reviewing the 32 newly-credited letters by hand (the same discipline #153
+used) found two things worth recording:
+
+  - **A real bug, found and fixed.** ``CLOSING`` treated a bare
+    "respectfully"/"sincerely" as the letter's own valediction even
+    mid-sentence ("I respectfully request...", "I sincerely appreciate...")
+    -- a false anchor that pre-dates this issue, but that informal
+    committee names, being more common in running prose than the formal
+    "Committee on X" order, newly tripped: a Dean Heller letter addressing
+    (not signing for) "the Budget Committee" read the several thousand
+    characters after his own stray "I respectfully encourage..." as if it
+    were a signature block. Now guarded by requiring the word not be
+    followed by another lowercase word, which only a true valediction
+    satisfies. Re-running the corpus with the fix found 4 further letters
+    the *formal*-order patterns had already been crediting via this exact
+    bug (e.g. a member's own "I respectfully request" read as the
+    signature block of the committee *he was writing to*, not one he
+    belonged to) -- so this fix is a net precision gain for the module as
+    a whole, not only for the informal patterns.
+  - **A pre-existing ambiguity, not new, left alone.** One newly-credited
+    letter (a 2007 House Republican leadership letter to the Speaker,
+    signed individually by seven members each naming their own different
+    committee's ranking-member title) reads like a leadership roster, not
+    joint committee authorship -- the same "a chair word and a rank word
+    are both somewhere in the block" imprecision the module docstring
+    already names (see the Grijalva example above). Checked: this is not
+    new. Re-run against the formal-only patterns, 7 of 8 sampled letters
+    already crediting more than two committees via the signature block
+    read the identical way, pre-dating #1800 entirely -- informal names
+    simply reach the same existing tradeoff through more letters, not a
+    new one. Left alone rather than re-scoped here, since fixing it is a
+    bigger, separately-measurable change to the multi-committee crediting
+    rule itself, not a name-order matter.
+
+Also watched for new false positives among the short, generic informal
+forms ("Finance Committee", "Resources Committee", "Rules Committee") that
+read ambiguously outside a congressional context -- unlike the formal
+"Committee on Finance" etc., which reads unambiguously as Congress even
+alone. None of the 32 were false positives of that shape: every rule that
+credits a committee still requires more than a bare name match (a roster,
+the majority/minority phones, a chair-and-ranking-member pair, or the
+BODY/OPENS opening-sentence pattern -- itself still formal-order only,
+since it matches text starting with the word "committee", not ending with
+it), so a short informal name alone, with none of that surrounding
+evidence, still credits nothing.
   - **OCR as a fallback source.** Measured directly: of 1,479 digests with
     both a text layer and OCR, 26 (1.8%) have no letterhead in the text but
     do in the OCR (almost always the "roster" rule) -- ``ocr_tesseract.py``
@@ -105,41 +171,73 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEXTS = [ROOT / "data" / "letter-text.jsonl", ROOT / "data" / "letter-ocr.jsonl"]
 CACHE = ROOT / "data" / "letter-committees.json"
-RULES = "2026-12-05a"  # change when the rules change, so the cache is redone
+RULES = "2026-12-07a"  # change when the rules change, so the cache is redone
 
 # pattern, chamber ("any" = the letterhead's chamber), label ({C} = that chamber)
+#
+# #1800: each standing/joint committee below also carries its *informal*
+# name order ("Armed Services Committee") alongside the formal letterhead
+# order ("Committee on Armed Services") -- both signature blocks and
+# running text favor the informal order, which the formal-only patterns
+# used to miss entirely (see the module docstring's 2026-12-05 note).
+# Built mechanically from each formal pattern (`build/gen_informal_committees.py`,
+# not committed -- a one-off used to draft these, then every line was
+# reviewed by hand) rather than hand-typed one at a time, then checked
+# against a sample of letters for new false positives (see the PR). Three
+# judgment calls made while reviewing the draft:
+#   - No extra disambiguation guard was needed beyond what already existed:
+#     in every case the formal name that comes right after the shared
+#     opening word ("agriculture", "homeland security", "rules", "ethics")
+#     is followed by a *longer* name before "committee" (", nutrition ...",
+#     " and governmental affairs", " and administration", a leading
+#     "select "), so the short informal form ("Agriculture Committee") and
+#     the long one ("Agriculture, Nutrition, and Forestry Committee") never
+#     collide as substrings.
+#   - The House Ethics entry keeps its "not select" guard on the informal
+#     side too (`(?<!select )`), since a bare "Ethics Committee" could
+#     otherwise match inside "Select Ethics Committee" (an informal name
+#     for the Senate's select committee, which deliberately has no informal
+#     pattern of its own below -- see the next point).
+#   - The select/special/joint/subcommittee entries (ethics, intelligence,
+#     aging, the climate crisis, global warming, modernization, the
+#     coronavirus, the CCP, and Joint Committee on Taxation) are NOT given
+#     an informal variant here. Their formal names don't reorder the same
+#     mechanical way ("Select Committee on the Climate Crisis" isn't
+#     commonly said as "Climate Crisis Select Committee"), and "Joint
+#     Economic Committee" is already in informal order. Left as a residual
+#     gap, same as this module already documents others.
 COMMITTEES = [
-    (r"committee on agriculture, nutrition,? (?:and|&) forestry", "Senate", "Senate Committee on Agriculture, Nutrition, and Forestry"),
-    (r"committee on agriculture\b(?!,)", "House", "House Committee on Agriculture"),
-    (r"committee on appropriations", "any", "{C} Committee on Appropriations"),
-    (r"committee on armed services", "any", "{C} Committee on Armed Services"),
-    (r"committee on (?:the )?budget", "any", "{C} Committee on the Budget"),
-    (r"committee on banking, housing,? (?:and|&) urban affairs", "Senate", "Senate Committee on Banking, Housing, and Urban Affairs"),
-    (r"committee on (?:banking and )?financial services", "House", "House Committee on Financial Services"),
-    (r"committee on commerce, science,? (?:and|&) transportation", "Senate", "Senate Committee on Commerce, Science, and Transportation"),
-    (r"committee on energy (?:and|&) commerce", "House", "House Committee on Energy and Commerce"),
-    (r"committee on energy (?:and|&) natural resources", "Senate", "Senate Committee on Energy and Natural Resources"),
-    (r"committee on environment (?:and|&) public works", "Senate", "Senate Committee on Environment and Public Works"),
-    (r"committee on finance\b", "Senate", "Senate Committee on Finance"),
-    (r"committee on foreign relations", "Senate", "Senate Committee on Foreign Relations"),
-    (r"committee on (?:foreign affairs|international relations)", "House", "House Committee on Foreign Affairs"),
-    (r"committee on health, education, labor,? (?:and|&) pensions", "Senate", "Senate Committee on Health, Education, Labor, and Pensions"),
-    (r"committee on homeland security (?:and|&) governmental affairs|committee on governmental affairs", "Senate", "Senate Committee on Homeland Security and Governmental Affairs"),
-    (r"committee on homeland security\b(?! (?:and|&))", "House", "House Committee on Homeland Security"),
-    (r"committee on indian affairs", "Senate", "Senate Committee on Indian Affairs"),
-    (r"committee on (?:the )?judiciary", "any", "{C} Committee on the Judiciary"),
-    (r"committee on rules (?:and|&) administration", "Senate", "Senate Committee on Rules and Administration"),
-    (r"committee on rules\b(?! (?:and|&|of))", "House", "House Committee on Rules"),
-    (r"committee on small business", "any", "{C} Committee on Small Business"),
-    (r"committee on veterans'? ?affairs", "any", "{C} Committee on Veterans' Affairs"),
-    (r"committee on ways (?:and|&) means", "House", "House Committee on Ways and Means"),
-    (r"committee on (?:education (?:and|&) (?:the )?workforce|education (?:and|&) labor)", "House", "House Committee on Education and the Workforce"),
-    (r"committee on (?:the )?(?:natural )?resources\b", "House", "House Committee on Natural Resources"),
-    (r"committee on (?:oversight (?:and|&) (?:government )?reform|oversight (?:and|&) accountability|government reform)", "House", "House Committee on Oversight"),
-    (r"committee on science(?:, space,? (?:and|&) technology| (?:and|&) technology)?\b", "House", "House Committee on Science, Space, and Technology"),
-    (r"committee on transportation (?:and|&) infrastructure", "House", "House Committee on Transportation and Infrastructure"),
-    (r"committee on house administration", "House", "Committee on House Administration"),
-    (r"(?<!select )committee on (?:ethics|standards of official conduct)", "House", "House Committee on Ethics"),
+    (r"committee on agriculture, nutrition,? (?:and|&) forestry|agriculture, nutrition,? (?:and|&) forestry committee", "Senate", "Senate Committee on Agriculture, Nutrition, and Forestry"),
+    (r"committee on agriculture\b(?!,)|agriculture committee\b", "House", "House Committee on Agriculture"),
+    (r"committee on appropriations|appropriations committee", "any", "{C} Committee on Appropriations"),
+    (r"committee on armed services|armed services committee", "any", "{C} Committee on Armed Services"),
+    (r"committee on (?:the )?budget|(?:the )?budget committee", "any", "{C} Committee on the Budget"),
+    (r"committee on banking, housing,? (?:and|&) urban affairs|banking, housing,? (?:and|&) urban affairs committee", "Senate", "Senate Committee on Banking, Housing, and Urban Affairs"),
+    (r"committee on (?:banking and )?financial services|(?:banking and )?financial services committee", "House", "House Committee on Financial Services"),
+    (r"committee on commerce, science,? (?:and|&) transportation|commerce, science,? (?:and|&) transportation committee", "Senate", "Senate Committee on Commerce, Science, and Transportation"),
+    (r"committee on energy (?:and|&) commerce|energy (?:and|&) commerce committee", "House", "House Committee on Energy and Commerce"),
+    (r"committee on energy (?:and|&) natural resources|energy (?:and|&) natural resources committee", "Senate", "Senate Committee on Energy and Natural Resources"),
+    (r"committee on environment (?:and|&) public works|environment (?:and|&) public works committee", "Senate", "Senate Committee on Environment and Public Works"),
+    (r"committee on finance\b|finance committee\b", "Senate", "Senate Committee on Finance"),
+    (r"committee on foreign relations|foreign relations committee", "Senate", "Senate Committee on Foreign Relations"),
+    (r"committee on (?:foreign affairs|international relations)|(?:foreign affairs|international relations) committee", "House", "House Committee on Foreign Affairs"),
+    (r"committee on health, education, labor,? (?:and|&) pensions|health, education, labor,? (?:and|&) pensions committee", "Senate", "Senate Committee on Health, Education, Labor, and Pensions"),
+    (r"committee on homeland security (?:and|&) governmental affairs|committee on governmental affairs|homeland security (?:and|&) governmental affairs committee|governmental affairs committee", "Senate", "Senate Committee on Homeland Security and Governmental Affairs"),
+    (r"committee on homeland security\b(?! (?:and|&))|homeland security committee\b(?! (?:and|&))", "House", "House Committee on Homeland Security"),
+    (r"committee on indian affairs|indian affairs committee", "Senate", "Senate Committee on Indian Affairs"),
+    (r"committee on (?:the )?judiciary|(?:the )?judiciary committee", "any", "{C} Committee on the Judiciary"),
+    (r"committee on rules (?:and|&) administration|rules (?:and|&) administration committee", "Senate", "Senate Committee on Rules and Administration"),
+    (r"committee on rules\b(?! (?:and|&|of))|rules committee\b(?! (?:and|&|of))", "House", "House Committee on Rules"),
+    (r"committee on small business|small business committee", "any", "{C} Committee on Small Business"),
+    (r"committee on veterans'? ?affairs|veterans'? ?affairs committee", "any", "{C} Committee on Veterans' Affairs"),
+    (r"committee on ways (?:and|&) means|ways (?:and|&) means committee", "House", "House Committee on Ways and Means"),
+    (r"committee on (?:education (?:and|&) (?:the )?workforce|education (?:and|&) labor)|(?:education (?:and|&) (?:the )?workforce|education (?:and|&) labor) committee", "House", "House Committee on Education and the Workforce"),
+    (r"committee on (?:the )?(?:natural )?resources\b|(?:natural )?resources committee\b", "House", "House Committee on Natural Resources"),
+    (r"committee on (?:oversight (?:and|&) (?:government )?reform|oversight (?:and|&) accountability|government reform)|(?:oversight (?:and|&) (?:government )?reform|oversight (?:and|&) accountability|government reform) committee", "House", "House Committee on Oversight"),
+    (r"committee on science(?:, space,? (?:and|&) technology| (?:and|&) technology)?\b|science(?:, space,? (?:and|&) technology| (?:and|&) technology)? committee", "House", "House Committee on Science, Space, and Technology"),
+    (r"committee on transportation (?:and|&) infrastructure|transportation (?:and|&) infrastructure committee", "House", "House Committee on Transportation and Infrastructure"),
+    (r"committee on house administration|house administration committee", "House", "Committee on House Administration"),
+    (r"(?<!select )committee on (?:ethics|standards of official conduct)|(?<!select )(?:ethics|standards of official conduct) committee", "House", "House Committee on Ethics"),
     (r"select committee on ethics", "Senate", "Senate Select Committee on Ethics"),
     (r"(?<!permanent )select committee on intelligence", "Senate", "Senate Select Committee on Intelligence"),
     (r"permanent select committee on intelligence", "House", "House Permanent Select Committee on Intelligence"),
@@ -204,7 +302,20 @@ SALUTE = re.compile(r"\bdear\b[^:,\n]{0,60}[:,;]", re.I)
 # kept as its own copy here so this module does not import that one (#153).
 CLOSING = re.compile(
     r"\b(?:very\s+truly\s+yours|respectfully\s+submitted|respectfully\s+yours|"
-    r"sincerely\s+yours|yours\s+sincerely|yours\s+truly|sincerely|respectfully)\b[,:.]?",
+    r"sincerely\s+yours|yours\s+sincerely|yours\s+truly|"
+    # Bare "sincerely"/"respectfully" is a valediction only when it ends the
+    # word there -- a trailing lowercase word ("I sincerely appreciate...",
+    # "I respectfully encourage...") means it is an ordinary adverb in
+    # running prose, not "Sincerely,"/"Respectfully," closing the letter.
+    # Found by #1800: this bare-word false anchor pre-dates the informal
+    # committee-name patterns, but informal names are more likely to turn
+    # up in running prose than the formal "Committee on X" ones, so a
+    # stray "I respectfully encourage ... the Budget Committee" body
+    # sentence newly tripped the signature-block rule once "budget
+    # committee" became a pattern -- not a one-off: fixed here rather than
+    # narrowed to one committee, since the same risk applies to every
+    # informal pattern this issue added.
+    r"sincerely(?!\s+[a-z])|respectfully(?!\s+[a-z]))\b[,:.]?",
     re.I)
 # "The Honorable", or a second "Dear ...:" salutation, mark an addressee
 # block (often a second letter's boilerplate, concatenated) rather than a
