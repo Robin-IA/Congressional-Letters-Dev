@@ -174,20 +174,37 @@ def shared_pairs() -> list[tuple[str, str, str]]:
 AUTHORS = ROOT / "vocabulary" / "letter-authors.csv"
 
 
+SUPERSEDES = re.compile(r"supersedes (\S+)")
+
+
 def cosigners_by_digest() -> dict[str, dict[str, set[str]]]:
     """digest -> {"posted": {bioguide,...}, "cosigner": {bioguide,...}},
     from vocabulary/letter-authors.csv (build/resolve_cosigners.py, #41): who
     actually posted the file, and who else's resolved, service-date-verified
     signature is in it but didn't post it themselves. A cosigner is listed
     on their own member page too, marked apart from the posting member
-    (build_site.py)."""
+    (build_site.py).
+
+    The file is append-only (resolve_cosigners.py --write rewrites it from
+    the parsed records, but a hand correction is never edited in place): a
+    "posted" row whose evidence reads "#1797: supersedes <bioguide> -- ..."
+    (build/harvest.py's reused-host bioguide bug, corrected by hand against
+    data/address-holders.csv once the harvest itself could not be re-run)
+    removes that bioguide from the digest's posted set, read in file order,
+    so a later row for the same digest wins over an earlier wrong one
+    instead of just adding to it -- one real poster per posting, same as
+    harvest.py would produce were it re-run today."""
     out: dict[str, dict[str, set[str]]] = defaultdict(lambda: {"posted": set(), "cosigner": set()})
     if not AUTHORS.exists():
         return out
     with AUTHORS.open(encoding="utf-8", newline="") as fh:
         for r in csv.DictReader(fh):
-            if r.get("digest") and r.get("bioguide") and r.get("role") in ("posted", "cosigner"):
-                out[r["digest"]][r["role"]].add(r["bioguide"])
+            if not (r.get("digest") and r.get("bioguide") and r.get("role") in ("posted", "cosigner")):
+                continue
+            digest, role = r["digest"], r["role"]
+            if role == "posted" and (m := SUPERSEDES.search(r.get("evidence") or "")):
+                out[digest]["posted"].discard(m.group(1))
+            out[digest][role].add(r["bioguide"])
     return out
 
 
