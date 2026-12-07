@@ -677,7 +677,7 @@ async function viewMember(id) {
     cosigned: all.filter(r => dirOf(r) === 'cosigned'),
   };
   const LABELS = {
-    written: 'Letters written', received: 'Correspondence received',
+    written: 'Letters written', received: 'Letters Posted on Website As Received',
     posted: 'Other documents posted', cosigned: 'Cosigned, posted by someone else',
   };
   const pdir = params().get('dir');
@@ -737,7 +737,7 @@ async function viewMember(id) {
               : 'Letters written')),
         groups.received.length
           ? el('div', {}, el('span', { class: 'v tab' }, num(groups.received.length)),
-            el('span', { class: 'k' }, 'Correspondence received'))
+            el('span', { class: 'k' }, 'Letters Posted on Website As Received'))
           : null,
         m.since
           ? el('div', {},
