@@ -63,6 +63,18 @@ before writing it, not after. Caught repeatedly across #1787's reading
 batches; still worth checking by hand every time, since nothing currently
 catches it before the test suite does.
 
+## A `hierarchy.csv` category placeholder is not a valid subject either (#1787)
+
+A `kind=category` row in `vocabulary/hierarchy.csv` ("State of South Dakota",
+"Market Facilitation Program") only places a future term under a broader
+heading -- it is not itself an accepted `organization`/`office` term or a
+`SUBJECTS` entry, the same gap #1408 and #1582 already established for
+filing a term, not just for writing a topic label by hand. Writing a
+category placeholder straight into `letter-topics.csv` fails the same
+vocabulary-by-hand test the bare-abbreviation trap above does. Promote it
+to a real reviewed term first (`reviews.csv`, same as any new organization)
+or use the organization/office it actually names.
+
 ## A member's name beside a letter is one of three things (2 December 2026)
 
 A member can sit next to a letter for three different reasons, not one
