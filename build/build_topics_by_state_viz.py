@@ -41,22 +41,17 @@ EXPLORERS = ROOT.parent / "explorers"
 NAME = "Explorer-Letters"
 TOP_N = 30
 
-# The 50 states + DC on an 8-row x 12-col grid cartogram (geofacet's
-# us_state_grid2, the NPR-style layout widely reused for this exact
-# purpose -- an equal-tile US map needs no coastline data). 1-indexed as
-# published; converted to 0-indexed here for SVG/CSS grid placement.
-STATE_GRID = {
-    "AL": (6, 7), "AK": (1, 1), "AZ": (6, 2), "AR": (6, 5), "CA": (6, 1),
-    "CO": (5, 3), "CT": (2, 10), "DE": (4, 11), "FL": (7, 9), "GA": (6, 8),
-    "HI": (8, 1), "ID": (4, 2), "IL": (4, 6), "IN": (4, 7), "IA": (4, 5),
-    "KS": (5, 4), "KY": (5, 7), "LA": (7, 5), "ME": (1, 12), "MD": (5, 10),
-    "MA": (2, 11), "MI": (3, 7), "MN": (3, 5), "MS": (6, 6), "MO": (5, 5),
-    "MT": (3, 2), "NE": (4, 4), "NV": (5, 1), "NH": (1, 11), "NJ": (3, 10),
-    "NM": (6, 3), "NY": (2, 9), "NC": (5, 9), "ND": (3, 3), "OH": (4, 8),
-    "OK": (6, 4), "OR": (4, 1), "PA": (3, 9), "RI": (3, 11), "SC": (6, 9),
-    "SD": (3, 4), "TN": (5, 6), "TX": (7, 4), "UT": (5, 2), "VT": (1, 10),
-    "VA": (4, 9), "WA": (3, 1), "WV": (5, 8), "WI": (3, 6), "WY": (4, 3),
-    "DC": (4, 10),
+# The 50 states + DC this page knows how to place. Used only as a validity
+# filter below -- the geometry itself is the true-shape map embedded in
+# build/hub/us-states-paths.js, keyed by the same postal codes, not
+# generated here.
+STATE_CODES = {
+    "AL", "AK", "AZ", "AR", "CA", "CO", "CT", "DE", "FL", "GA",
+    "HI", "ID", "IL", "IN", "IA", "KS", "KY", "LA", "ME", "MD",
+    "MA", "MI", "MN", "MS", "MO", "MT", "NE", "NV", "NH", "NJ",
+    "NM", "NY", "NC", "ND", "OH", "OK", "OR", "PA", "RI", "SC",
+    "SD", "TN", "TX", "UT", "VT", "VA", "WA", "WV", "WI", "WY",
+    "DC",
 }
 STATE_NAMES = {
     "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
@@ -105,7 +100,7 @@ def state_topic_counts(explorers: Path, labels: set[str]) -> tuple[dict, Counter
         data_base = idx.get("data_base", "payload/member/")
         for mem in idx["members"]:
             state = mem.get("state")
-            if not state or state not in STATE_GRID or not mem.get("letters"):
+            if not state or state not in STATE_CODES or not mem.get("letters"):
                 continue
             path = d / data_base / f"{mem['id']}.json"
             if not path.exists():
@@ -146,8 +141,8 @@ def main() -> int:
         "congresses": congresses,
         "topics": top,
         "states": [
-            {"code": code, "name": STATE_NAMES[code], "row": row - 1, "col": col - 1}
-            for code, (row, col) in STATE_GRID.items()
+            {"code": code, "name": STATE_NAMES[code]}
+            for code in sorted(STATE_CODES)
         ],
         "letters": {
             state: {str(n): b["letters"] for n, b in congs.items()}
@@ -166,6 +161,10 @@ def main() -> int:
 
     src = ROOT / "build" / "hub" / "topics-by-state.html"
     shutil.copy2(src, out / "topics-by-state.html")
+    # The real US state shapes: static, built-in-no-CDN data the page
+    # loads with a plain <script src>, refreshed here the same as the page
+    # itself since it never changes on its own.
+    shutil.copy2(ROOT / "build" / "hub" / "us-states-paths.js", out / "us-states-paths.js")
 
     total_letters = sum(sum(c.values()) for c in data["letters"].values())
     print(f"{len(by_state)} states, {len(top)} topics, {len(congresses)} Congresses, "
