@@ -1,0 +1,4402 @@
+[
+ {
+  "bioguide": "K000394",
+  "name": "Andy Kim",
+  "last": "Kim",
+  "host": "kim.senate.gov",
+  "chamber": "Senate",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "S001150",
+  "name": "Adam B. Schiff",
+  "last": "Schiff",
+  "host": "schiff.senate.gov",
+  "chamber": "Senate",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000605",
+  "name": "Erica Lee Carter",
+  "last": "Carter",
+  "host": "ericaleecarter.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "W000829",
+  "name": "Tony Wied",
+  "last": "Wied",
+  "host": "wied.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "M001229",
+  "name": "LaMonica McIver",
+  "last": "McIver",
+  "host": "mciver.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "H001097",
+  "name": "George S. Helmy",
+  "last": "Helmy",
+  "host": "helmy.senate.gov",
+  "chamber": "Senate",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "L000604",
+  "name": "Greg Lopez",
+  "last": "Lopez",
+  "host": "lopez.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "R000619",
+  "name": "Michael A. Rulli",
+  "last": "Rulli",
+  "host": "rulli.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "F000480",
+  "name": "Vince Fong",
+  "last": "Fong",
+  "host": "fong.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000402",
+  "name": "Timothy M. Kennedy",
+  "last": "Kennedy",
+  "host": "kennedy.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "M001228",
+  "name": "Celeste Maloy",
+  "last": "Maloy",
+  "host": "maloy.house.gov",
+  "chamber": "House",
+  "state": "UT"
+ },
+ {
+  "bioguide": "A000380",
+  "name": "Gabe Amo",
+  "last": "Amo",
+  "host": "amo.house.gov",
+  "chamber": "House",
+  "state": "RI"
+ },
+ {
+  "bioguide": "B001320",
+  "name": "Laphonza R. Butler",
+  "last": "Butler",
+  "host": "butler.senate.gov",
+  "chamber": "Senate",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M001227",
+  "name": "Jennifer L. McClellan",
+  "last": "McClellan",
+  "host": "mcclellan.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "R000618",
+  "name": "Pete Ricketts",
+  "last": "Ricketts",
+  "host": "ricketts.senate.gov",
+  "chamber": "Senate",
+  "state": "NE"
+ },
+ {
+  "bioguide": "A000379",
+  "name": "Mark Alford",
+  "last": "Alford",
+  "host": "alford.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "B001318",
+  "name": "Becca Balint",
+  "last": "Balint",
+  "host": "balint.house.gov",
+  "chamber": "House",
+  "state": "VT"
+ },
+ {
+  "bioguide": "B001314",
+  "name": "Aaron Bean",
+  "last": "Bean",
+  "host": "bean.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "W000828",
+  "name": "Brandon Williams",
+  "last": "Williams",
+  "host": "brandonwilliams.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "B001317",
+  "name": "Josh Brecheen",
+  "last": "Brecheen",
+  "host": "brecheen.house.gov",
+  "chamber": "House",
+  "state": "OK"
+ },
+ {
+  "bioguide": "B001319",
+  "name": "Katie Boyd Britt",
+  "last": "Britt",
+  "host": "britt.senate.gov",
+  "chamber": "Senate",
+  "state": "AL"
+ },
+ {
+  "bioguide": "B001305",
+  "name": "Ted Budd",
+  "last": "Budd",
+  "host": "budd.senate.gov",
+  "chamber": "Senate",
+  "state": "NC"
+ },
+ {
+  "bioguide": "B001315",
+  "name": "Nikki Budzinski",
+  "last": "Budzinski",
+  "host": "budzinski.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "B001316",
+  "name": "Eric Burlison",
+  "last": "Burlison",
+  "host": "burlison.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "C001134",
+  "name": "Yadira Caraveo",
+  "last": "Caraveo",
+  "host": "caraveo.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "C001131",
+  "name": "Greg Casar",
+  "last": "Casar",
+  "host": "casar.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "C001135",
+  "name": "Lori Chavez-DeRemer",
+  "last": "Chavez-DeRemer",
+  "host": "chavez-deremer.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "C001133",
+  "name": "Juan Ciscomani",
+  "last": "Ciscomani",
+  "host": "ciscomani.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "C001129",
+  "name": "Mike Collins",
+  "last": "Collins",
+  "host": "collins.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "C001132",
+  "name": "Elijah Crane",
+  "last": "Crane",
+  "host": "crane.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "C001130",
+  "name": "Jasmine Crockett",
+  "last": "Crockett",
+  "host": "crockett.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "D000594",
+  "name": "Monica De La Cruz",
+  "last": "De La Cruz",
+  "host": "delacruz.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "D000530",
+  "name": "Christopher R. Deluzio",
+  "last": "Deluzio",
+  "host": "deluzio.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "D000632",
+  "name": "Anthony D\u2019Esposito",
+  "last": "D'Esposito",
+  "host": "desposito.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "D000230",
+  "name": "Donald G. Davis",
+  "last": "Davis",
+  "host": "dondavis.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "D000633",
+  "name": "John S. Duarte",
+  "last": "Duarte",
+  "host": "duarte.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "E000246",
+  "name": "Chuck Edwards",
+  "last": "Edwards",
+  "host": "edwards.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "E000235",
+  "name": "Mike Ezell",
+  "last": "Ezell",
+  "host": "ezell.house.gov",
+  "chamber": "House",
+  "state": "MS"
+ },
+ {
+  "bioguide": "F000479",
+  "name": "John Fetterman",
+  "last": "Fetterman",
+  "host": "fetterman.senate.gov",
+  "chamber": "Senate",
+  "state": "PA"
+ },
+ {
+  "bioguide": "F000477",
+  "name": "Valerie P. Foushee",
+  "last": "Foushee",
+  "host": "foushee.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "F000476",
+  "name": "Maxwell Frost",
+  "last": "Frost",
+  "host": "frost.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "F000478",
+  "name": "Russell Fry",
+  "last": "Fry",
+  "host": "fry.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "G000600",
+  "name": "Marie Gluesenkamp Perez",
+  "last": "Gluesenkamp Perez",
+  "host": "gluesenkampperez.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "G000599",
+  "name": "Daniel S. Goldman",
+  "last": "Goldman",
+  "host": "goldman.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "H001096",
+  "name": "Harriet M. Hageman",
+  "last": "Hageman",
+  "host": "hageman.house.gov",
+  "chamber": "House",
+  "state": "WY"
+ },
+ {
+  "bioguide": "H001093",
+  "name": "Erin Houchin",
+  "last": "Houchin",
+  "host": "houchin.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "H001094",
+  "name": "Val T. Hoyle",
+  "last": "Hoyle",
+  "host": "hoyle.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "H001095",
+  "name": "Wesley Hunt",
+  "last": "Hunt",
+  "host": "hunt.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "I000058",
+  "name": "Glenn Ivey",
+  "last": "Ivey",
+  "host": "ivey.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "J000307",
+  "name": "John James",
+  "last": "James",
+  "host": "james.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "J000308",
+  "name": "Jeff Jackson",
+  "last": "Jackson",
+  "host": "jeffjackson.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "J000309",
+  "name": "Jonathan L. Jackson",
+  "last": "Jackson",
+  "host": "jonathanjackson.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "K000400",
+  "name": "Sydney Kamlager-Dove",
+  "last": "Kamlager-Dove",
+  "host": "kamlager-dove.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000398",
+  "name": "Thomas H. Kean, Jr.",
+  "last": "Kean",
+  "host": "kean.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "S001224",
+  "name": "Keith Self",
+  "last": "Self",
+  "host": "keithself.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "M001225",
+  "name": "Kevin Mullin",
+  "last": "Mullin",
+  "host": "kevinmullin.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000399",
+  "name": "Jennifer A. Kiggans",
+  "last": "Kiggans",
+  "host": "kiggans.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "K000401",
+  "name": "Kevin Kiley",
+  "last": "Kiley",
+  "host": "kiley.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000598",
+  "name": "Nick LaLota",
+  "last": "LaLota",
+  "host": "lalota.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "L000601",
+  "name": "Greg Landsman",
+  "last": "Landsman",
+  "host": "landsman.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "L000600",
+  "name": "Nicholas A. Langworthy",
+  "last": "Langworthy",
+  "host": "langworthy.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "L000597",
+  "name": "Laurel M. Lee",
+  "last": "Lee",
+  "host": "laurellee.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "L000599",
+  "name": "Michael Lawler",
+  "last": "Lawler",
+  "host": "lawler.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "L000593",
+  "name": "Mike Levin",
+  "last": "Levin",
+  "host": "levin.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000596",
+  "name": "Anna Paulina Luna",
+  "last": "Luna",
+  "host": "luna.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "L000603",
+  "name": "Morgan Luttrell",
+  "last": "Luttrell",
+  "host": "luttrell.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "M001223",
+  "name": "Seth Magaziner",
+  "last": "Magaziner",
+  "host": "magaziner.house.gov",
+  "chamber": "House",
+  "state": "RI"
+ },
+ {
+  "bioguide": "M001222",
+  "name": "Max L. Miller",
+  "last": "Miller",
+  "host": "maxmiller.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "M001218",
+  "name": "Richard McCormick",
+  "last": "McCormick",
+  "host": "mccormick.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "M001220",
+  "name": "Morgan McGarvey",
+  "last": "McGarvey",
+  "host": "mcgarvey.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "M001226",
+  "name": "Robert Menendez",
+  "last": "Menendez",
+  "host": "menendez.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "M001216",
+  "name": "Cory Mills",
+  "last": "Mills",
+  "host": "mills.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "M001221",
+  "name": "Marcus J. Molinaro",
+  "last": "Molinaro",
+  "host": "molinaro.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "M001224",
+  "name": "Nathaniel Moran",
+  "last": "Moran",
+  "host": "moran.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "M001217",
+  "name": "Jared Moskowitz",
+  "last": "Moskowitz",
+  "host": "moskowitz.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "M001219",
+  "name": "James C. Moylan",
+  "last": "Moylan",
+  "host": "moylan.house.gov",
+  "chamber": "House",
+  "state": "GU"
+ },
+ {
+  "bioguide": "M001190",
+  "name": "Markwayne Mullin",
+  "last": "Mullin",
+  "host": "mullin.senate.gov",
+  "chamber": "Senate",
+  "state": "OK"
+ },
+ {
+  "bioguide": "M001210",
+  "name": "Gregory F. Murphy",
+  "last": "Murphy",
+  "host": "murphy.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "N000194",
+  "name": "Wiley Nickel",
+  "last": "Nickel",
+  "host": "nickel.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "N000193",
+  "name": "Zachary Nunn",
+  "last": "Nunn",
+  "host": "nunn.house.gov",
+  "chamber": "House",
+  "state": "IA"
+ },
+ {
+  "bioguide": "O000175",
+  "name": "Andrew Ogles",
+  "last": "Ogles",
+  "host": "ogles.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "P000620",
+  "name": "Brittany Pettersen",
+  "last": "Pettersen",
+  "host": "pettersen.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "R000617",
+  "name": "Delia C. Ramirez",
+  "last": "Ramirez",
+  "host": "ramirez.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "G000598",
+  "name": "Robert Garcia",
+  "last": "Garcia",
+  "host": "robertgarcia.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S001226",
+  "name": "Andrea Salinas",
+  "last": "Salinas",
+  "host": "salinas.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "S001227",
+  "name": "Eric Schmitt",
+  "last": "Schmitt",
+  "host": "schmitt.senate.gov",
+  "chamber": "Senate",
+  "state": "MO"
+ },
+ {
+  "bioguide": "S001221",
+  "name": "Hillary J. Scholten",
+  "last": "Scholten",
+  "host": "scholten.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "S001225",
+  "name": "Eric Sorensen",
+  "last": "Sorensen",
+  "host": "sorensen.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "S001220",
+  "name": "Dale W. Strong",
+  "last": "Strong",
+  "host": "strong.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "L000602",
+  "name": "Summer L. Lee",
+  "last": "Lee",
+  "host": "summerlee.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "S001223",
+  "name": "Emilia Strong Sykes",
+  "last": "Sykes",
+  "host": "sykes.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "T000488",
+  "name": "Shri Thanedar",
+  "last": "Thanedar",
+  "host": "thanedar.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "T000487",
+  "name": "Jill N. Tokuda",
+  "last": "Tokuda",
+  "host": "tokuda.house.gov",
+  "chamber": "House",
+  "state": "HI"
+ },
+ {
+  "bioguide": "V000137",
+  "name": "J.D. Vance",
+  "last": "Vance",
+  "host": "vance.senate.gov",
+  "chamber": "Senate",
+  "state": "OH"
+ },
+ {
+  "bioguide": "V000135",
+  "name": "Derrick Van Orden",
+  "last": "Van Orden",
+  "host": "vanorden.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "V000136",
+  "name": "Gabe Vasquez",
+  "last": "Vasquez",
+  "host": "vasquez.house.gov",
+  "chamber": "House",
+  "state": "NM"
+ },
+ {
+  "bioguide": "W000800",
+  "name": "Peter Welch",
+  "last": "Welch",
+  "host": "welch.senate.gov",
+  "chamber": "Senate",
+  "state": "VT"
+ },
+ {
+  "bioguide": "Z000018",
+  "name": "Ryan K. Zinke",
+  "last": "Zinke",
+  "host": "zinke.house.gov",
+  "chamber": "House",
+  "state": "MT"
+ },
+ {
+  "bioguide": "Y000067",
+  "name": "Rudy Yakym III",
+  "last": "Yakym",
+  "host": "yakym.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "R000579",
+  "name": "Patrick Ryan",
+  "last": "Ryan",
+  "host": "patryan.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "P000619",
+  "name": "Mary Sattler Peltola",
+  "last": "Peltola",
+  "host": "peltola.house.gov",
+  "chamber": "House",
+  "state": "AK"
+ },
+ {
+  "bioguide": "F000475",
+  "name": "Brad Finstad",
+  "last": "Finstad",
+  "host": "finstad.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "F000474",
+  "name": "Mike Flood",
+  "last": "Flood",
+  "host": "flood.house.gov",
+  "chamber": "House",
+  "state": "NE"
+ },
+ {
+  "bioguide": "C001127",
+  "name": "Sheila Cherfilus-McCormick",
+  "last": "Cherfilus-McCormick",
+  "host": "cherfilus-mccormick.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "C001126",
+  "name": "Mike Carey",
+  "last": "Carey",
+  "host": "carey.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "B001313",
+  "name": "Shontel M. Brown",
+  "last": "Brown",
+  "host": "shontelbrown.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "E000071",
+  "name": "Jake Ellzey",
+  "last": "Ellzey",
+  "host": "ellzey.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "S001218",
+  "name": "Melanie A. Stansbury",
+  "last": "Stansbury",
+  "host": "stansbury.house.gov",
+  "chamber": "House",
+  "state": "NM"
+ },
+ {
+  "bioguide": "C001125",
+  "name": "Troy A. Carter",
+  "last": "Carter",
+  "host": "troycarter.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "L000595",
+  "name": "Julia Letlow",
+  "last": "Letlow",
+  "host": "letlow.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "T000478",
+  "name": "Claudia Tenney",
+  "last": "Tenney",
+  "host": "tenney.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "O000174",
+  "name": "Jon Ossoff",
+  "last": "Ossoff",
+  "host": "ossoff.senate.gov",
+  "chamber": "Senate",
+  "state": "GA"
+ },
+ {
+  "bioguide": "P000145",
+  "name": "Alex Padilla",
+  "last": "Padilla",
+  "host": "padilla.senate.gov",
+  "chamber": "Senate",
+  "state": "CA"
+ },
+ {
+  "bioguide": "W000790",
+  "name": "Raphael G. Warnock",
+  "last": "Warnock",
+  "host": "warnock.senate.gov",
+  "chamber": "Senate",
+  "state": "GA"
+ },
+ {
+  "bioguide": "A000148",
+  "name": "Jake Auchincloss",
+  "last": "Auchincloss",
+  "host": "auchincloss.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "M001212",
+  "name": "Barry Moore",
+  "last": "Moore",
+  "host": "barrymoore.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "B000668",
+  "name": "Cliff Bentz",
+  "last": "Bentz",
+  "host": "bentz.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "B000740",
+  "name": "Stephanie I. Bice",
+  "last": "Bice",
+  "host": "bice.house.gov",
+  "chamber": "House",
+  "state": "OK"
+ },
+ {
+  "bioguide": "M001213",
+  "name": "Blake D. Moore",
+  "last": "Moore",
+  "host": "blakemoore.house.gov",
+  "chamber": "House",
+  "state": "UT"
+ },
+ {
+  "bioguide": "B000825",
+  "name": "Lauren Boebert",
+  "last": "Boebert",
+  "host": "boebert.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "B001223",
+  "name": "Jamaal Bowman",
+  "last": "Bowman",
+  "host": "bowman.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "B001224",
+  "name": "Cori Bush",
+  "last": "Bush",
+  "host": "bush.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "C001039",
+  "name": "Kat Cammack",
+  "last": "Cammack",
+  "host": "cammack.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "C001054",
+  "name": "Jerry L. Carl",
+  "last": "Carl",
+  "host": "carl.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "C001116",
+  "name": "Andrew S. Clyde",
+  "last": "Clyde",
+  "host": "clyde.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "D000032",
+  "name": "Byron Donalds",
+  "last": "Donalds",
+  "host": "donalds.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "F000246",
+  "name": "Pat Fallon",
+  "last": "Fallon",
+  "host": "fallon.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "F000446",
+  "name": "Randy Feenstra",
+  "last": "Feenstra",
+  "host": "feenstra.house.gov",
+  "chamber": "House",
+  "state": "IA"
+ },
+ {
+  "bioguide": "L000273",
+  "name": "Teresa Leger Fernandez",
+  "last": "Leger Fernandez",
+  "host": "fernandez.house.gov",
+  "chamber": "House",
+  "state": "NM"
+ },
+ {
+  "bioguide": "F000470",
+  "name": "Michelle Fischbach",
+  "last": "Fischbach",
+  "host": "fischbach.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "F000471",
+  "name": "Scott Fitzgerald",
+  "last": "Fitzgerald",
+  "host": "fitzgerald.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "F000472",
+  "name": "Scott Franklin",
+  "last": "Franklin",
+  "host": "franklin.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "G000597",
+  "name": "Andrew R. Garbarino",
+  "last": "Garbarino",
+  "host": "garbarino.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "G000593",
+  "name": "Carlos A. Gimenez",
+  "last": "Gimenez",
+  "host": "gimenez.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "G000594",
+  "name": "Tony Gonzales",
+  "last": "Gonzales",
+  "host": "gonzales.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "G000595",
+  "name": "Bob Good",
+  "last": "Good",
+  "host": "good.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "G000596",
+  "name": "Marjorie Taylor Greene",
+  "last": "Greene",
+  "host": "greene.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "H000601",
+  "name": "Bill Hagerty",
+  "last": "Hagerty",
+  "host": "hagerty.senate.gov",
+  "chamber": "Senate",
+  "state": "TN"
+ },
+ {
+  "bioguide": "H001086",
+  "name": "Diana Harshbarger",
+  "last": "Harshbarger",
+  "host": "harshbarger.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "H000273",
+  "name": "John W. Hickenlooper",
+  "last": "Hickenlooper",
+  "host": "hickenlooper.senate.gov",
+  "chamber": "Senate",
+  "state": "CO"
+ },
+ {
+  "bioguide": "H001091",
+  "name": "Ashley Hinson",
+  "last": "Hinson",
+  "host": "hinson.house.gov",
+  "chamber": "House",
+  "state": "IA"
+ },
+ {
+  "bioguide": "I000056",
+  "name": "Darrell Issa",
+  "last": "Issa",
+  "host": "issa.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "J000304",
+  "name": "Ronny Jackson",
+  "last": "Jackson",
+  "host": "jackson.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "L000266",
+  "name": "Jake LaTurner",
+  "last": "LaTurner",
+  "host": "laturner.house.gov",
+  "chamber": "House",
+  "state": "KS"
+ },
+ {
+  "bioguide": "L000570",
+  "name": "Ben Ray Luj\u00e1n",
+  "last": "Luj\u00e1n",
+  "host": "lujan.senate.gov",
+  "chamber": "Senate",
+  "state": "NM"
+ },
+ {
+  "bioguide": "L000571",
+  "name": "Cynthia M. Lummis",
+  "last": "Lummis",
+  "host": "lummis.senate.gov",
+  "chamber": "Senate",
+  "state": "WY"
+ },
+ {
+  "bioguide": "M000194",
+  "name": "Nancy Mace",
+  "last": "Mace",
+  "host": "mace.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "M000317",
+  "name": "Nicole Malliotakis",
+  "last": "Malliotakis",
+  "host": "malliotakis.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "M000871",
+  "name": "Tracey Mann",
+  "last": "Mann",
+  "host": "mann.house.gov",
+  "chamber": "House",
+  "state": "KS"
+ },
+ {
+  "bioguide": "M001135",
+  "name": "Kathy E. Manning",
+  "last": "Manning",
+  "host": "manning.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "M001198",
+  "name": "Roger Marshall",
+  "last": "Marshall",
+  "host": "marshall.senate.gov",
+  "chamber": "Senate",
+  "state": "KS"
+ },
+ {
+  "bioguide": "M001211",
+  "name": "Mary E. Miller",
+  "last": "Miller",
+  "host": "marymiller.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "M001136",
+  "name": "Lisa C. McClain",
+  "last": "McClain",
+  "host": "mcclain.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "M001215",
+  "name": "Mariannette Miller-Meeks",
+  "last": "Miller-Meeks",
+  "host": "millermeeks.house.gov",
+  "chamber": "House",
+  "state": "IA"
+ },
+ {
+  "bioguide": "M001214",
+  "name": "Frank J. Mrvan",
+  "last": "Mrvan",
+  "host": "mrvan.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "N000026",
+  "name": "Troy E. Nehls",
+  "last": "Nehls",
+  "host": "nehls.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "W000788",
+  "name": "Nikema Williams",
+  "last": "Williams",
+  "host": "nikemawilliams.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "O000019",
+  "name": "Jay Obernolte",
+  "last": "Obernolte",
+  "host": "obernolte.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "O000086",
+  "name": "Burgess Owens",
+  "last": "Owens",
+  "host": "owens.house.gov",
+  "chamber": "House",
+  "state": "UT"
+ },
+ {
+  "bioguide": "P000048",
+  "name": "August Pfluger",
+  "last": "Pfluger",
+  "host": "pfluger.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "T000486",
+  "name": "Ritchie Torres",
+  "last": "Torres",
+  "host": "ritchietorres.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "R000103",
+  "name": "Matthew M. Rosendale, Sr.",
+  "last": "Rosendale",
+  "host": "rosendale.house.gov",
+  "chamber": "House",
+  "state": "MT"
+ },
+ {
+  "bioguide": "R000305",
+  "name": "Deborah K. Ross",
+  "last": "Ross",
+  "host": "ross.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "S000168",
+  "name": "Maria Elvira Salazar",
+  "last": "Salazar",
+  "host": "salazar.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "J000305",
+  "name": "Sara Jacobs",
+  "last": "Jacobs",
+  "host": "sarajacobs.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S000250",
+  "name": "Pete Sessions",
+  "last": "Sessions",
+  "host": "sessions.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "S000929",
+  "name": "Victoria Spartz",
+  "last": "Spartz",
+  "host": "spartz.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "S001135",
+  "name": "Michelle Steel",
+  "last": "Steel",
+  "host": "steel.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S001159",
+  "name": "Marilyn Strickland",
+  "last": "Strickland",
+  "host": "strickland.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "T000278",
+  "name": "Tommy Tuberville",
+  "last": "Tuberville",
+  "host": "tuberville.senate.gov",
+  "chamber": "Senate",
+  "state": "AL"
+ },
+ {
+  "bioguide": "V000129",
+  "name": "David G. Valadao",
+  "last": "Valadao",
+  "host": "valadao.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "V000134",
+  "name": "Beth Van Duyne",
+  "last": "Van Duyne",
+  "host": "vanduyne.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "K000397",
+  "name": "Young Kim",
+  "last": "Kim",
+  "host": "youngkim.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000377",
+  "name": "Mark Kelly",
+  "last": "Kelly",
+  "host": "kelly.senate.gov",
+  "chamber": "Senate",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "G000061",
+  "name": "Mike Garcia",
+  "last": "Garcia",
+  "host": "mikegarcia.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "T000165",
+  "name": "Thomas P. Tiffany",
+  "last": "Tiffany",
+  "host": "tiffany.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "M000687",
+  "name": "Kweisi Mfume",
+  "last": "Mfume",
+  "host": "mfume.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "B001311",
+  "name": "Dan Bishop",
+  "last": "Bishop",
+  "host": "danbishop.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "S001217",
+  "name": "Rick Scott",
+  "last": "Scott",
+  "host": "rickscott.senate.gov",
+  "chamber": "Senate",
+  "state": "FL"
+ },
+ {
+  "bioguide": "A000376",
+  "name": "Colin Z. Allred",
+  "last": "Allred",
+  "host": "allred.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "A000377",
+  "name": "Kelly Armstrong",
+  "last": "Armstrong",
+  "host": "armstrong.house.gov",
+  "chamber": "House",
+  "state": "ND"
+ },
+ {
+  "bioguide": "B001307",
+  "name": "James R. Baird",
+  "last": "Baird",
+  "host": "baird.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "B001243",
+  "name": "Marsha Blackburn",
+  "last": "Blackburn",
+  "host": "blackburn.senate.gov",
+  "chamber": "Senate",
+  "state": "TN"
+ },
+ {
+  "bioguide": "B001310",
+  "name": "Mike Braun",
+  "last": "Braun",
+  "host": "braun.senate.gov",
+  "chamber": "Senate",
+  "state": "IN"
+ },
+ {
+  "bioguide": "B001309",
+  "name": "Tim Burchett",
+  "last": "Burchett",
+  "host": "burchett.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "C001055",
+  "name": "Ed Case",
+  "last": "Case",
+  "host": "case.house.gov",
+  "chamber": "House",
+  "state": "HI"
+ },
+ {
+  "bioguide": "C001117",
+  "name": "Sean Casten",
+  "last": "Casten",
+  "host": "casten.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "G000586",
+  "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
+  "last": "Garc\u00eda",
+  "host": "chuygarcia.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "C001118",
+  "name": "Ben Cline",
+  "last": "Cline",
+  "host": "cline.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "C001119",
+  "name": "Angie Craig",
+  "last": "Craig",
+  "host": "craig.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "C001096",
+  "name": "Kevin Cramer",
+  "last": "Cramer",
+  "host": "cramer.senate.gov",
+  "chamber": "Senate",
+  "state": "ND"
+ },
+ {
+  "bioguide": "C001120",
+  "name": "Dan Crenshaw",
+  "last": "Crenshaw",
+  "host": "crenshaw.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "C001121",
+  "name": "Jason Crow",
+  "last": "Crow",
+  "host": "crow.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "D000629",
+  "name": "Sharice Davids",
+  "last": "Davids",
+  "host": "davids.house.gov",
+  "chamber": "House",
+  "state": "KS"
+ },
+ {
+  "bioguide": "D000631",
+  "name": "Madeleine Dean",
+  "last": "Dean",
+  "host": "dean.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "J000301",
+  "name": "Dusty Johnson",
+  "last": "Johnson",
+  "host": "dustyjohnson.house.gov",
+  "chamber": "House",
+  "state": "SD"
+ },
+ {
+  "bioguide": "E000299",
+  "name": "Veronica Escobar",
+  "last": "Escobar",
+  "host": "escobar.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "F000468",
+  "name": "Lizzie Fletcher",
+  "last": "Fletcher",
+  "host": "fletcher.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "F000469",
+  "name": "Russ Fulcher",
+  "last": "Fulcher",
+  "host": "fulcher.house.gov",
+  "chamber": "House",
+  "state": "ID"
+ },
+ {
+  "bioguide": "G000592",
+  "name": "Jared F. Golden",
+  "last": "Golden",
+  "host": "golden.house.gov",
+  "chamber": "House",
+  "state": "ME"
+ },
+ {
+  "bioguide": "G000589",
+  "name": "Lance Gooden",
+  "last": "Gooden",
+  "host": "gooden.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "G000591",
+  "name": "Michael Guest",
+  "last": "Guest",
+  "host": "guest.house.gov",
+  "chamber": "House",
+  "state": "MS"
+ },
+ {
+  "bioguide": "H001090",
+  "name": "Josh Harder",
+  "last": "Harder",
+  "host": "harder.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "H001089",
+  "name": "Josh Hawley",
+  "last": "Hawley",
+  "host": "hawley.senate.gov",
+  "chamber": "Senate",
+  "state": "MO"
+ },
+ {
+  "bioguide": "H001081",
+  "name": "Jahana Hayes",
+  "last": "Hayes",
+  "host": "hayes.house.gov",
+  "chamber": "House",
+  "state": "CT"
+ },
+ {
+  "bioguide": "H001066",
+  "name": "Steven Horsford",
+  "last": "Horsford",
+  "host": "horsford.house.gov",
+  "chamber": "House",
+  "state": "NV"
+ },
+ {
+  "bioguide": "H001085",
+  "name": "Chrissy Houlahan",
+  "last": "Houlahan",
+  "host": "houlahan.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "J000302",
+  "name": "John Joyce",
+  "last": "Joyce",
+  "host": "johnjoyce.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "R000612",
+  "name": "John W. Rose",
+  "last": "Rose",
+  "host": "johnrose.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "K000394",
+  "name": "Andy Kim",
+  "last": "Kim",
+  "host": "kim.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "G000590",
+  "name": "Mark E. Green",
+  "last": "Green",
+  "host": "markgreen.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "M001208",
+  "name": "Lucy McBath",
+  "last": "McBath",
+  "host": "mcbath.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "M001204",
+  "name": "Daniel Meuser",
+  "last": "Meuser",
+  "host": "meuser.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "M001205",
+  "name": "Carol D. Miller",
+  "last": "Miller",
+  "host": "miller.house.gov",
+  "chamber": "House",
+  "state": "WV"
+ },
+ {
+  "bioguide": "N000191",
+  "name": "Joe Neguse",
+  "last": "Neguse",
+  "host": "neguse.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "O000172",
+  "name": "Alexandria Ocasio-Cortez",
+  "last": "Ocasio-Cortez",
+  "host": "ocasio-cortez.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "O000173",
+  "name": "Ilhan Omar",
+  "last": "Omar",
+  "host": "omar.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "P000614",
+  "name": "Chris Pappas",
+  "last": "Pappas",
+  "host": "pappas.house.gov",
+  "chamber": "House",
+  "state": "NH"
+ },
+ {
+  "bioguide": "P000615",
+  "name": "Greg Pence",
+  "last": "Pence",
+  "host": "pence.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "P000616",
+  "name": "Dean Phillips",
+  "last": "Phillips",
+  "host": "phillips.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "P000618",
+  "name": "Katie Porter",
+  "last": "Porter",
+  "host": "porter.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "P000617",
+  "name": "Ayanna Pressley",
+  "last": "Pressley",
+  "host": "pressley.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "R000610",
+  "name": "Guy Reschenthaler",
+  "last": "Reschenthaler",
+  "host": "reschenthaler.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "R000615",
+  "name": "Mitt Romney",
+  "last": "Romney",
+  "host": "romney.senate.gov",
+  "chamber": "Senate",
+  "state": "UT"
+ },
+ {
+  "bioguide": "R000608",
+  "name": "Jacky Rosen",
+  "last": "Rosen",
+  "host": "rosen.senate.gov",
+  "chamber": "Senate",
+  "state": "NV"
+ },
+ {
+  "bioguide": "R000614",
+  "name": "Chip Roy",
+  "last": "Roy",
+  "host": "roy.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "S001216",
+  "name": "Kim Schrier",
+  "last": "Schrier",
+  "host": "schrier.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "S001207",
+  "name": "Mikie Sherrill",
+  "last": "Sherrill",
+  "host": "sherrill.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "S001191",
+  "name": "Kyrsten Sinema",
+  "last": "Sinema",
+  "host": "sinema.senate.gov",
+  "chamber": "Senate",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "S001208",
+  "name": "Elissa Slotkin",
+  "last": "Slotkin",
+  "host": "slotkin.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "S001209",
+  "name": "Abigail Davis Spanberger",
+  "last": "Spanberger",
+  "host": "spanberger.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "S001211",
+  "name": "Greg Stanton",
+  "last": "Stanton",
+  "host": "stanton.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "S001212",
+  "name": "Pete Stauber",
+  "last": "Stauber",
+  "host": "stauber.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "S001213",
+  "name": "Bryan Steil",
+  "last": "Steil",
+  "host": "steil.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "S001214",
+  "name": "W. Gregory Steube",
+  "last": "Steube",
+  "host": "steube.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "S001215",
+  "name": "Haley M. Stevens",
+  "last": "Stevens",
+  "host": "stevens.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "L000590",
+  "name": "Susie Lee",
+  "last": "Lee",
+  "host": "susielee.house.gov",
+  "chamber": "House",
+  "state": "NV"
+ },
+ {
+  "bioguide": "G000587",
+  "name": "Sylvia R. Garcia",
+  "last": "Garcia",
+  "host": "sylviagarcia.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "T000480",
+  "name": "William R. Timmons IV",
+  "last": "Timmons",
+  "host": "timmons.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "T000481",
+  "name": "Rashida Tlaib",
+  "last": "Tlaib",
+  "host": "tlaib.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "T000482",
+  "name": "Lori Trahan",
+  "last": "Trahan",
+  "host": "trahan.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "T000483",
+  "name": "David J. Trone",
+  "last": "Trone",
+  "host": "trone.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "U000040",
+  "name": "Lauren Underwood",
+  "last": "Underwood",
+  "host": "underwood.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "V000133",
+  "name": "Jefferson Van Drew",
+  "last": "Van Drew",
+  "host": "vandrew.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "W000823",
+  "name": "Michael Waltz",
+  "last": "Waltz",
+  "host": "waltz.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "W000825",
+  "name": "Jennifer Wexton",
+  "last": "Wexton",
+  "host": "wexton.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "W000826",
+  "name": "Susan Wild",
+  "last": "Wild",
+  "host": "wild.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "H001082",
+  "name": "Kevin Hern",
+  "last": "Hern",
+  "host": "hern.house.gov",
+  "chamber": "House",
+  "state": "OK"
+ },
+ {
+  "bioguide": "M001206",
+  "name": "Joseph D. Morelle",
+  "last": "Morelle",
+  "host": "morelle.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "S001205",
+  "name": "Mary Gay Scanlon",
+  "last": "Scanlon",
+  "host": "scanlon.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "B001306",
+  "name": "Troy Balderson",
+  "last": "Balderson",
+  "host": "balderson.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "C001115",
+  "name": "Michael Cloud",
+  "last": "Cloud",
+  "host": "cloud.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "L000589",
+  "name": "Debbie Lesko",
+  "last": "Lesko",
+  "host": "lesko.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "H001079",
+  "name": "Cindy Hyde-Smith",
+  "last": "Hyde-Smith",
+  "host": "hydesmith.senate.gov",
+  "chamber": "Senate",
+  "state": "MS"
+ },
+ {
+  "bioguide": "S001203",
+  "name": "Tina Smith",
+  "last": "Smith",
+  "host": "smith.senate.gov",
+  "chamber": "Senate",
+  "state": "MN"
+ },
+ {
+  "bioguide": "C001114",
+  "name": "John R. Curtis",
+  "last": "Curtis",
+  "host": "curtis.house.gov",
+  "chamber": "House",
+  "state": "UT"
+ },
+ {
+  "bioguide": "G000585",
+  "name": "Jimmy Gomez",
+  "last": "Gomez",
+  "host": "gomez.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "N000190",
+  "name": "Ralph Norman",
+  "last": "Norman",
+  "host": "norman.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "E000298",
+  "name": "Ron Estes",
+  "last": "Estes",
+  "host": "estes.house.gov",
+  "chamber": "House",
+  "state": "KS"
+ },
+ {
+  "bioguide": "A000375",
+  "name": "Jodey C. Arrington",
+  "last": "Arrington",
+  "host": "arrington.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "B001298",
+  "name": "Don Bacon",
+  "last": "Bacon",
+  "host": "bacon.house.gov",
+  "chamber": "House",
+  "state": "NE"
+ },
+ {
+  "bioguide": "B001299",
+  "name": "Jim Banks",
+  "last": "Banks",
+  "host": "banks.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "B001300",
+  "name": "Nanette Diaz Barrag\u00e1n",
+  "last": "Barrag\u00e1n",
+  "host": "barragan.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "B001301",
+  "name": "Jack Bergman",
+  "last": "Bergman",
+  "host": "bergman.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "B001302",
+  "name": "Andy Biggs",
+  "last": "Biggs",
+  "host": "biggs.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "B001303",
+  "name": "Lisa Blunt Rochester",
+  "last": "Blunt Rochester",
+  "host": "bluntrochester.house.gov",
+  "chamber": "House",
+  "state": "DE"
+ },
+ {
+  "bioguide": "C001112",
+  "name": "Salud O. Carbajal",
+  "last": "Carbajal",
+  "host": "carbajal.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "H001077",
+  "name": "Clay Higgins",
+  "last": "Higgins",
+  "host": "clayhiggins.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "C001110",
+  "name": "J. Luis Correa",
+  "last": "Correa",
+  "host": "correa.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "C001113",
+  "name": "Catherine Cortez Masto",
+  "last": "Cortez Masto",
+  "host": "cortezmasto.senate.gov",
+  "chamber": "Senate",
+  "state": "NV"
+ },
+ {
+  "bioguide": "D000622",
+  "name": "Tammy Duckworth",
+  "last": "Duckworth",
+  "host": "duckworth.senate.gov",
+  "chamber": "Senate",
+  "state": "IL"
+ },
+ {
+  "bioguide": "D000628",
+  "name": "Neal P. Dunn",
+  "last": "Dunn",
+  "host": "dunn.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "E000297",
+  "name": "Adriano Espaillat",
+  "last": "Espaillat",
+  "host": "espaillat.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "F000465",
+  "name": "A. Drew Ferguson IV",
+  "last": "Ferguson",
+  "host": "ferguson.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "F000466",
+  "name": "Brian K. Fitzpatrick",
+  "last": "Fitzpatrick",
+  "host": "fitzpatrick.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "G000578",
+  "name": "Matt Gaetz",
+  "last": "Gaetz",
+  "host": "gaetz.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "G000579",
+  "name": "Mike Gallagher",
+  "last": "Gallagher",
+  "host": "gallagher.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "G000582",
+  "name": "Jenniffer Gonz\u00e1lez-Col\u00f3n",
+  "last": "Gonz\u00e1lez-Col\u00f3n",
+  "host": "gonzalez-colon.house.gov",
+  "chamber": "House",
+  "state": "PR"
+ },
+ {
+  "bioguide": "G000581",
+  "name": "Vicente Gonzalez",
+  "last": "Gonzalez",
+  "host": "gonzalez.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "G000583",
+  "name": "Josh Gottheimer",
+  "last": "Gottheimer",
+  "host": "gottheimer.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "H001076",
+  "name": "Margaret Wood Hassan",
+  "last": "Hassan",
+  "host": "hassan.senate.gov",
+  "chamber": "Senate",
+  "state": "NH"
+ },
+ {
+  "bioguide": "J000298",
+  "name": "Pramila Jayapal",
+  "last": "Jayapal",
+  "host": "jayapal.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "K000393",
+  "name": "John Kennedy",
+  "last": "Kennedy",
+  "host": "kennedy.senate.gov",
+  "chamber": "Senate",
+  "state": "LA"
+ },
+ {
+  "bioguide": "K000389",
+  "name": "Ro Khanna",
+  "last": "Khanna",
+  "host": "khanna.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000391",
+  "name": "Raja Krishnamoorthi",
+  "last": "Krishnamoorthi",
+  "host": "krishnamoorthi.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "K000392",
+  "name": "David Kustoff",
+  "last": "Kustoff",
+  "host": "kustoff.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "M001199",
+  "name": "Brian J. Mast",
+  "last": "Mast",
+  "host": "mast.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "J000299",
+  "name": "Mike Johnson",
+  "last": "Johnson",
+  "host": "mikejohnson.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "P000613",
+  "name": "Jimmy Panetta",
+  "last": "Panetta",
+  "host": "panetta.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "R000606",
+  "name": "Jamie Raskin",
+  "last": "Raskin",
+  "host": "raskin.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "R000609",
+  "name": "John H. Rutherford",
+  "last": "Rutherford",
+  "host": "rutherford.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "S001190",
+  "name": "Bradley Scott Schneider",
+  "last": "Schneider",
+  "host": "schneider.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "S001199",
+  "name": "Lloyd Smucker",
+  "last": "Smucker",
+  "host": "smucker.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "S001200",
+  "name": "Darren Soto",
+  "last": "Soto",
+  "host": "soto.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "S001201",
+  "name": "Thomas R. Suozzi",
+  "last": "Suozzi",
+  "host": "suozzi.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "V000128",
+  "name": "Chris Van Hollen",
+  "last": "Van Hollen",
+  "host": "vanhollen.senate.gov",
+  "chamber": "Senate",
+  "state": "MD"
+ },
+ {
+  "bioguide": "Y000064",
+  "name": "Todd Young",
+  "last": "Young",
+  "host": "young.senate.gov",
+  "chamber": "Senate",
+  "state": "IN"
+ },
+ {
+  "bioguide": "C001108",
+  "name": "James Comer",
+  "last": "Comer",
+  "host": "comer.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "E000296",
+  "name": "Dwight Evans",
+  "last": "Evans",
+  "host": "evans.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "D000626",
+  "name": "Warren Davidson",
+  "last": "Davidson",
+  "host": "davidson.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "L000585",
+  "name": "Darin LaHood",
+  "last": "LaHood",
+  "host": "lahood.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "K000388",
+  "name": "Trent Kelly",
+  "last": "Kelly",
+  "host": "trentkelly.house.gov",
+  "chamber": "House",
+  "state": "MS"
+ },
+ {
+  "bioguide": "A000371",
+  "name": "Pete Aguilar",
+  "last": "Aguilar",
+  "host": "aguilar.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "A000372",
+  "name": "Rick W. Allen",
+  "last": "Allen",
+  "host": "allen.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "B001291",
+  "name": "Brian Babin",
+  "last": "Babin",
+  "host": "babin.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "B001292",
+  "name": "Donald S. Beyer, Jr.",
+  "last": "Beyer",
+  "host": "beyer.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "B001295",
+  "name": "Mike Bost",
+  "last": "Bost",
+  "host": "bost.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "B001296",
+  "name": "Brendan F. Boyle",
+  "last": "Boyle",
+  "host": "boyle.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "B001297",
+  "name": "Ken Buck",
+  "last": "Buck",
+  "host": "buck.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "C001103",
+  "name": "Earl L. \"Buddy\" Carter",
+  "last": "Carter",
+  "host": "buddycarter.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "C001047",
+  "name": "Shelley Moore Capito",
+  "last": "Capito",
+  "host": "capito.senate.gov",
+  "chamber": "Senate",
+  "state": "WV"
+ },
+ {
+  "bioguide": "C001075",
+  "name": "Bill Cassidy",
+  "last": "Cassidy",
+  "host": "cassidy.senate.gov",
+  "chamber": "Senate",
+  "state": "LA"
+ },
+ {
+  "bioguide": "C001095",
+  "name": "Tom Cotton",
+  "last": "Cotton",
+  "host": "cotton.senate.gov",
+  "chamber": "Senate",
+  "state": "AR"
+ },
+ {
+  "bioguide": "D000618",
+  "name": "Steve Daines",
+  "last": "Daines",
+  "host": "daines.senate.gov",
+  "chamber": "Senate",
+  "state": "MT"
+ },
+ {
+  "bioguide": "D000624",
+  "name": "Debbie Dingell",
+  "last": "Dingell",
+  "host": "debbiedingell.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "D000623",
+  "name": "Mark DeSaulnier",
+  "last": "DeSaulnier",
+  "host": "desaulnier.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "E000294",
+  "name": "Tom Emmer",
+  "last": "Emmer",
+  "host": "emmer.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "E000295",
+  "name": "Joni Ernst",
+  "last": "Ernst",
+  "host": "ernst.senate.gov",
+  "chamber": "Senate",
+  "state": "IA"
+ },
+ {
+  "bioguide": "G000577",
+  "name": "Garret Graves",
+  "last": "Graves",
+  "host": "garretgraves.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "G000576",
+  "name": "Glenn Grothman",
+  "last": "Grothman",
+  "host": "grothman.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "H001072",
+  "name": "J. French Hill",
+  "last": "Hill",
+  "host": "hill.house.gov",
+  "chamber": "House",
+  "state": "AR"
+ },
+ {
+  "bioguide": "L000575",
+  "name": "James Lankford",
+  "last": "Lankford",
+  "host": "lankford.senate.gov",
+  "chamber": "Senate",
+  "state": "OK"
+ },
+ {
+  "bioguide": "L000582",
+  "name": "Ted Lieu",
+  "last": "Lieu",
+  "host": "lieu.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000583",
+  "name": "Barry Loudermilk",
+  "last": "Loudermilk",
+  "host": "loudermilk.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "R000575",
+  "name": "Mike Rogers",
+  "last": "Rogers",
+  "host": "mikerogers.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "M001194",
+  "name": "John R. Moolenaar",
+  "last": "Moolenaar",
+  "host": "moolenaar.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "M001195",
+  "name": "Alexander X. Mooney",
+  "last": "Mooney",
+  "host": "mooney.house.gov",
+  "chamber": "House",
+  "state": "WV"
+ },
+ {
+  "bioguide": "M001196",
+  "name": "Seth Moulton",
+  "last": "Moulton",
+  "host": "moulton.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "N000189",
+  "name": "Dan Newhouse",
+  "last": "Newhouse",
+  "host": "newhouse.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "P000609",
+  "name": "Gary J. Palmer",
+  "last": "Palmer",
+  "host": "palmer.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "P000595",
+  "name": "Gary C. Peters",
+  "last": "Peters",
+  "host": "peters.senate.gov",
+  "chamber": "Senate",
+  "state": "MI"
+ },
+ {
+  "bioguide": "P000610",
+  "name": "Stacey E. Plaskett",
+  "last": "Plaskett",
+  "host": "plaskett.house.gov",
+  "chamber": "House",
+  "state": "VI"
+ },
+ {
+  "bioguide": "R000600",
+  "name": "Aumua Amata Coleman Radewagen",
+  "last": "Radewagen",
+  "host": "radewagen.house.gov",
+  "chamber": "House",
+  "state": "AS"
+ },
+ {
+  "bioguide": "R000605",
+  "name": "Mike Rounds",
+  "last": "Rounds",
+  "host": "rounds.senate.gov",
+  "chamber": "Senate",
+  "state": "SD"
+ },
+ {
+  "bioguide": "R000603",
+  "name": "David Rouzer",
+  "last": "Rouzer",
+  "host": "rouzer.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "G000574",
+  "name": "Ruben Gallego",
+  "last": "Gallego",
+  "host": "rubengallego.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "S000344",
+  "name": "Brad Sherman",
+  "last": "Sherman",
+  "host": "sherman.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S001196",
+  "name": "Elise M. Stefanik",
+  "last": "Stefanik",
+  "host": "stefanik.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "S001198",
+  "name": "Dan Sullivan",
+  "last": "Sullivan",
+  "host": "sullivan.senate.gov",
+  "chamber": "Senate",
+  "state": "AK"
+ },
+ {
+  "bioguide": "T000476",
+  "name": "Thom Tillis",
+  "last": "Tillis",
+  "host": "tillis.senate.gov",
+  "chamber": "Senate",
+  "state": "NC"
+ },
+ {
+  "bioguide": "T000474",
+  "name": "Norma J. Torres",
+  "last": "Torres",
+  "host": "torres.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "V000081",
+  "name": "Nydia M. Vel\u00e1zquez",
+  "last": "Vel\u00e1zquez",
+  "host": "velazquez.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "W000822",
+  "name": "Bonnie Watson Coleman",
+  "last": "Watson Coleman",
+  "host": "watsoncoleman.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "W000821",
+  "name": "Bruce Westerman",
+  "last": "Westerman",
+  "host": "westerman.house.gov",
+  "chamber": "House",
+  "state": "AR"
+ },
+ {
+  "bioguide": "A000370",
+  "name": "Alma S. Adams",
+  "last": "Adams",
+  "host": "adams.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "N000188",
+  "name": "Donald Norcross",
+  "last": "Norcross",
+  "host": "norcross.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "C001101",
+  "name": "Katherine M. Clark",
+  "last": "Clark",
+  "host": "katherineclark.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "B001288",
+  "name": "Cory A. Booker",
+  "last": "Booker",
+  "host": "booker.senate.gov",
+  "chamber": "Senate",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "M000133",
+  "name": "Edward J. Markey",
+  "last": "Markey",
+  "host": "markey.senate.gov",
+  "chamber": "Senate",
+  "state": "MA"
+ },
+ {
+  "bioguide": "S001195",
+  "name": "Jason Smith",
+  "last": "Smith",
+  "host": "jasonsmith.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "K000385",
+  "name": "Robin L. Kelly",
+  "last": "Kelly",
+  "host": "robinkelly.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "S000510",
+  "name": "Adam Smith",
+  "last": "Smith",
+  "host": "adamsmith.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "G000553",
+  "name": "Al Green",
+  "last": "Green",
+  "host": "algreen.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "B001230",
+  "name": "Tammy Baldwin",
+  "last": "Baldwin",
+  "host": "baldwin.senate.gov",
+  "chamber": "Senate",
+  "state": "WI"
+ },
+ {
+  "bioguide": "B001282",
+  "name": "Andy Barr",
+  "last": "Barr",
+  "host": "barr.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "B001281",
+  "name": "Joyce Beatty",
+  "last": "Beatty",
+  "host": "beatty.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "B001287",
+  "name": "Ami Bera",
+  "last": "Bera",
+  "host": "bera.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S000185",
+  "name": "Robert C. \"Bobby\" Scott",
+  "last": "Scott",
+  "host": "bobbyscott.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "C001097",
+  "name": "Tony C\u00e1rdenas",
+  "last": "C\u00e1rdenas",
+  "host": "cardenas.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "C001090",
+  "name": "Matt Cartwright",
+  "last": "Cartwright",
+  "host": "cartwright.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "C001091",
+  "name": "Joaquin Castro",
+  "last": "Castro",
+  "host": "castro.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "C001061",
+  "name": "Emanuel Cleaver",
+  "last": "Cleaver",
+  "host": "cleaver.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "C001098",
+  "name": "Ted Cruz",
+  "last": "Cruz",
+  "host": "cruz.senate.gov",
+  "chamber": "Senate",
+  "state": "TX"
+ },
+ {
+  "bioguide": "K000380",
+  "name": "Daniel T. Kildee",
+  "last": "Kildee",
+  "host": "dankildee.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "D000096",
+  "name": "Danny K. Davis",
+  "last": "Davis",
+  "host": "davis.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "D000197",
+  "name": "Diana DeGette",
+  "last": "DeGette",
+  "host": "degette.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "D000216",
+  "name": "Rosa L. DeLauro",
+  "last": "DeLauro",
+  "host": "delauro.house.gov",
+  "chamber": "House",
+  "state": "CT"
+ },
+ {
+  "bioguide": "F000463",
+  "name": "Deb Fischer",
+  "last": "Fischer",
+  "host": "fischer.senate.gov",
+  "chamber": "Senate",
+  "state": "NE"
+ },
+ {
+  "bioguide": "F000454",
+  "name": "Bill Foster",
+  "last": "Foster",
+  "host": "foster.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "F000462",
+  "name": "Lois Frankel",
+  "last": "Frankel",
+  "host": "frankel.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "M001160",
+  "name": "Gwen Moore",
+  "last": "Moore",
+  "host": "gwenmoore.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "H001046",
+  "name": "Martin Heinrich",
+  "last": "Heinrich",
+  "host": "heinrich.senate.gov",
+  "chamber": "Senate",
+  "state": "NM"
+ },
+ {
+  "bioguide": "H001038",
+  "name": "Brian Higgins",
+  "last": "Higgins",
+  "host": "higgins.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "H001042",
+  "name": "Mazie K. Hirono",
+  "last": "Hirono",
+  "host": "hirono.senate.gov",
+  "chamber": "Senate",
+  "state": "HI"
+ },
+ {
+  "bioguide": "H001067",
+  "name": "Richard Hudson",
+  "last": "Hudson",
+  "host": "hudson.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "H001068",
+  "name": "Jared Huffman",
+  "last": "Huffman",
+  "host": "huffman.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "J000294",
+  "name": "Hakeem S. Jeffries",
+  "last": "Jeffries",
+  "host": "jeffries.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "J000295",
+  "name": "David P. Joyce",
+  "last": "Joyce",
+  "host": "joyce.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "B001285",
+  "name": "Julia Brownley",
+  "last": "Brownley",
+  "host": "juliabrownley.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "K000384",
+  "name": "Tim Kaine",
+  "last": "Kaine",
+  "host": "kaine.senate.gov",
+  "chamber": "Senate",
+  "state": "VA"
+ },
+ {
+  "bioguide": "K000381",
+  "name": "Derek Kilmer",
+  "last": "Kilmer",
+  "host": "kilmer.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "K000383",
+  "name": "Angus S. King, Jr.",
+  "last": "King",
+  "host": "king.senate.gov",
+  "chamber": "Senate",
+  "state": "ME"
+ },
+ {
+  "bioguide": "K000382",
+  "name": "Ann M. Kuster",
+  "last": "Kuster",
+  "host": "kuster.house.gov",
+  "chamber": "House",
+  "state": "NH"
+ },
+ {
+  "bioguide": "L000578",
+  "name": "Doug LaMalfa",
+  "last": "LaMalfa",
+  "host": "lamalfa.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000560",
+  "name": "Rick Larsen",
+  "last": "Larsen",
+  "host": "larsen.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "L000397",
+  "name": "Zoe Lofgren",
+  "last": "Lofgren",
+  "host": "lofgren.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "L000491",
+  "name": "Frank D. Lucas",
+  "last": "Lucas",
+  "host": "lucas.house.gov",
+  "chamber": "House",
+  "state": "OK"
+ },
+ {
+  "bioguide": "M001157",
+  "name": "Michael T. McCaul",
+  "last": "McCaul",
+  "host": "mccaul.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "M001143",
+  "name": "Betty McCollum",
+  "last": "McCollum",
+  "host": "mccollum.house.gov",
+  "chamber": "House",
+  "state": "MN"
+ },
+ {
+  "bioguide": "M001156",
+  "name": "Patrick T. McHenry",
+  "last": "McHenry",
+  "host": "mchenry.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "M001137",
+  "name": "Gregory W. Meeks",
+  "last": "Meeks",
+  "host": "meeks.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "M001188",
+  "name": "Grace Meng",
+  "last": "Meng",
+  "host": "meng.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "M001169",
+  "name": "Christopher Murphy",
+  "last": "Murphy",
+  "host": "murphy.senate.gov",
+  "chamber": "Senate",
+  "state": "CT"
+ },
+ {
+  "bioguide": "N000002",
+  "name": "Jerrold Nadler",
+  "last": "Nadler",
+  "host": "nadler.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "N000147",
+  "name": "Eleanor Holmes Norton",
+  "last": "Norton",
+  "host": "norton.house.gov",
+  "chamber": "House",
+  "state": "DC"
+ },
+ {
+  "bioguide": "P000034",
+  "name": "Frank Pallone, Jr.",
+  "last": "Pallone",
+  "host": "pallone.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "P000605",
+  "name": "Scott Perry",
+  "last": "Perry",
+  "host": "perry.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "P000607",
+  "name": "Mark Pocan",
+  "last": "Pocan",
+  "host": "pocan.house.gov",
+  "chamber": "House",
+  "state": "WI"
+ },
+ {
+  "bioguide": "R000599",
+  "name": "Raul Ruiz",
+  "last": "Ruiz",
+  "host": "ruiz.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "R000576",
+  "name": "C. A. Dutch Ruppersberger",
+  "last": "Ruppersberger",
+  "host": "ruppersberger.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "S001145",
+  "name": "Janice D. Schakowsky",
+  "last": "Schakowsky",
+  "host": "schakowsky.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "S001184",
+  "name": "Tim Scott",
+  "last": "Scott",
+  "host": "scott.senate.gov",
+  "chamber": "Senate",
+  "state": "SC"
+ },
+ {
+  "bioguide": "P000608",
+  "name": "Scott H. Peters",
+  "last": "Peters",
+  "host": "scottpeters.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "S001148",
+  "name": "Michael K. Simpson",
+  "last": "Simpson",
+  "host": "simpson.house.gov",
+  "chamber": "House",
+  "state": "ID"
+ },
+ {
+  "bioguide": "S001193",
+  "name": "Eric Swalwell",
+  "last": "Swalwell",
+  "host": "swalwell.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "T000472",
+  "name": "Mark Takano",
+  "last": "Takano",
+  "host": "takano.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "T000468",
+  "name": "Dina Titus",
+  "last": "Titus",
+  "host": "titus.house.gov",
+  "chamber": "House",
+  "state": "NV"
+ },
+ {
+  "bioguide": "V000130",
+  "name": "Juan Vargas",
+  "last": "Vargas",
+  "host": "vargas.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "V000131",
+  "name": "Marc A. Veasey",
+  "last": "Veasey",
+  "host": "veasey.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "W000812",
+  "name": "Ann Wagner",
+  "last": "Wagner",
+  "host": "wagner.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "W000817",
+  "name": "Elizabeth Warren",
+  "last": "Warren",
+  "host": "warren.senate.gov",
+  "chamber": "Senate",
+  "state": "MA"
+ },
+ {
+  "bioguide": "W000187",
+  "name": "Maxine Waters",
+  "last": "Waters",
+  "host": "waters.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "W000814",
+  "name": "Randy K. Weber, Sr.",
+  "last": "Weber",
+  "host": "weber.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "W000815",
+  "name": "Brad R. Wenstrup",
+  "last": "Wenstrup",
+  "host": "wenstrup.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "W000816",
+  "name": "Roger Williams",
+  "last": "Williams",
+  "host": "williams.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "S001194",
+  "name": "Brian Schatz",
+  "last": "Schatz",
+  "host": "schatz.senate.gov",
+  "chamber": "Senate",
+  "state": "HI"
+ },
+ {
+  "bioguide": "P000604",
+  "name": "Donald M. Payne, Jr.",
+  "last": "Payne",
+  "host": "payne.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "D000617",
+  "name": "Suzan K. DelBene",
+  "last": "DelBene",
+  "host": "delbene.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "M001184",
+  "name": "Thomas Massie",
+  "last": "Massie",
+  "host": "massie.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "B001278",
+  "name": "Suzanne Bonamici",
+  "last": "Bonamici",
+  "host": "bonamici.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "A000369",
+  "name": "Mark E. Amodei",
+  "last": "Amodei",
+  "host": "amodei.house.gov",
+  "chamber": "House",
+  "state": "NV"
+ },
+ {
+  "bioguide": "S001189",
+  "name": "Austin Scott",
+  "last": "Scott",
+  "host": "austinscott.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "J000292",
+  "name": "Bill Johnson",
+  "last": "Johnson",
+  "host": "billjohnson.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "B001277",
+  "name": "Richard Blumenthal",
+  "last": "Blumenthal",
+  "host": "blumenthal.senate.gov",
+  "chamber": "Senate",
+  "state": "CT"
+ },
+ {
+  "bioguide": "B001236",
+  "name": "John Boozman",
+  "last": "Boozman",
+  "host": "boozman.senate.gov",
+  "chamber": "Senate",
+  "state": "AR"
+ },
+ {
+  "bioguide": "B001275",
+  "name": "Larry Bucshon",
+  "last": "Bucshon",
+  "host": "bucshon.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "C001053",
+  "name": "Tom Cole",
+  "last": "Cole",
+  "host": "cole.house.gov",
+  "chamber": "House",
+  "state": "OK"
+ },
+ {
+  "bioguide": "C001059",
+  "name": "Jim Costa",
+  "last": "Costa",
+  "host": "costa.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "C001087",
+  "name": "Eric A. \"Rick\" Crawford",
+  "last": "Crawford",
+  "host": "crawford.house.gov",
+  "chamber": "House",
+  "state": "AR"
+ },
+ {
+  "bioguide": "D000616",
+  "name": "Scott DesJarlais",
+  "last": "DesJarlais",
+  "host": "desjarlais.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "D000399",
+  "name": "Lloyd Doggett",
+  "last": "Doggett",
+  "host": "doggett.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "F000459",
+  "name": "Charles J. \"Chuck\" Fleischmann",
+  "last": "Fleischmann",
+  "host": "fleischmann.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "G000565",
+  "name": "Paul A. Gosar",
+  "last": "Gosar",
+  "host": "gosar.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "G000546",
+  "name": "Sam Graves",
+  "last": "Graves",
+  "host": "graves.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "H001052",
+  "name": "Andy Harris",
+  "last": "Harris",
+  "host": "harris.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "H001061",
+  "name": "John Hoeven",
+  "last": "Hoeven",
+  "host": "hoeven.senate.gov",
+  "chamber": "Senate",
+  "state": "ND"
+ },
+ {
+  "bioguide": "H001058",
+  "name": "Bill Huizenga",
+  "last": "Huizenga",
+  "host": "huizenga.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "D000615",
+  "name": "Jeff Duncan",
+  "last": "Duncan",
+  "host": "jeffduncan.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "K000375",
+  "name": "William R. Keating",
+  "last": "Keating",
+  "host": "keating.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "K000376",
+  "name": "Mike Kelly",
+  "last": "Kelly",
+  "host": "kelly.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "L000577",
+  "name": "Mike Lee",
+  "last": "Lee",
+  "host": "lee.senate.gov",
+  "chamber": "Senate",
+  "state": "UT"
+ },
+ {
+  "bioguide": "D000600",
+  "name": "Mario Diaz-Balart",
+  "last": "Diaz-Balart",
+  "host": "mariodiazbalart.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "M001163",
+  "name": "Doris O. Matsui",
+  "last": "Matsui",
+  "host": "matsui.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M000934",
+  "name": "Jerry Moran",
+  "last": "Moran",
+  "host": "moran.senate.gov",
+  "chamber": "Senate",
+  "state": "KS"
+ },
+ {
+  "bioguide": "G000568",
+  "name": "H. Morgan Griffith",
+  "last": "Griffith",
+  "host": "morgangriffith.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "N000015",
+  "name": "Richard E. Neal",
+  "last": "Neal",
+  "host": "neal.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "P000603",
+  "name": "Rand Paul",
+  "last": "Paul",
+  "host": "paul.senate.gov",
+  "chamber": "Senate",
+  "state": "KY"
+ },
+ {
+  "bioguide": "J000293",
+  "name": "Ron Johnson",
+  "last": "Johnson",
+  "host": "ronjohnson.senate.gov",
+  "chamber": "Senate",
+  "state": "WI"
+ },
+ {
+  "bioguide": "R000595",
+  "name": "Marco Rubio",
+  "last": "Rubio",
+  "host": "rubio.senate.gov",
+  "chamber": "Senate",
+  "state": "FL"
+ },
+ {
+  "bioguide": "S001183",
+  "name": "David Schweikert",
+  "last": "Schweikert",
+  "host": "schweikert.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "S001185",
+  "name": "Terri A. Sewell",
+  "last": "Sewell",
+  "host": "sewell.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "T000463",
+  "name": "Michael R. Turner",
+  "last": "Turner",
+  "host": "turner.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "W000798",
+  "name": "Tim Walberg",
+  "last": "Walberg",
+  "host": "walberg.house.gov",
+  "chamber": "House",
+  "state": "MI"
+ },
+ {
+  "bioguide": "W000806",
+  "name": "Daniel Webster",
+  "last": "Webster",
+  "host": "webster.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "W000808",
+  "name": "Frederica S. Wilson",
+  "last": "Wilson",
+  "host": "wilson.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "W000809",
+  "name": "Steve Womack",
+  "last": "Womack",
+  "host": "womack.house.gov",
+  "chamber": "House",
+  "state": "AR"
+ },
+ {
+  "bioguide": "C001088",
+  "name": "Christopher A. Coons",
+  "last": "Coons",
+  "host": "coons.senate.gov",
+  "chamber": "Senate",
+  "state": "DE"
+ },
+ {
+  "bioguide": "M001183",
+  "name": "Joe Manchin, III",
+  "last": "Manchin",
+  "host": "manchin.senate.gov",
+  "chamber": "Senate",
+  "state": "WV"
+ },
+ {
+  "bioguide": "G000559",
+  "name": "John Garamendi",
+  "last": "Garamendi",
+  "host": "garamendi.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "C001080",
+  "name": "Judy Chu",
+  "last": "Chu",
+  "host": "chu.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "Q000023",
+  "name": "Mike Quigley",
+  "last": "Quigley",
+  "host": "quigley.house.gov",
+  "chamber": "House",
+  "state": "IL"
+ },
+ {
+  "bioguide": "G000555",
+  "name": "Kirsten E. Gillibrand",
+  "last": "Gillibrand",
+  "host": "gillibrand.senate.gov",
+  "chamber": "Senate",
+  "state": "NY"
+ },
+ {
+  "bioguide": "B001267",
+  "name": "Michael F. Bennet",
+  "last": "Bennet",
+  "host": "bennet.senate.gov",
+  "chamber": "Senate",
+  "state": "CO"
+ },
+ {
+  "bioguide": "C001078",
+  "name": "Gerald E. Connolly",
+  "last": "Connolly",
+  "host": "connolly.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "G000558",
+  "name": "Brett Guthrie",
+  "last": "Guthrie",
+  "host": "guthrie.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "H001047",
+  "name": "James A. Himes",
+  "last": "Himes",
+  "host": "himes.house.gov",
+  "chamber": "House",
+  "state": "CT"
+ },
+ {
+  "bioguide": "L000569",
+  "name": "Blaine Luetkemeyer",
+  "last": "Luetkemeyer",
+  "host": "luetkemeyer.house.gov",
+  "chamber": "House",
+  "state": "MO"
+ },
+ {
+  "bioguide": "L000562",
+  "name": "Stephen F. Lynch",
+  "last": "Lynch",
+  "host": "lynch.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "M001177",
+  "name": "Tom McClintock",
+  "last": "McClintock",
+  "host": "mcclintock.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M001176",
+  "name": "Jeff Merkley",
+  "last": "Merkley",
+  "host": "merkley.senate.gov",
+  "chamber": "Senate",
+  "state": "OR"
+ },
+ {
+  "bioguide": "P000197",
+  "name": "Nancy Pelosi",
+  "last": "Pelosi",
+  "host": "pelosi.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "P000597",
+  "name": "Chellie Pingree",
+  "last": "Pingree",
+  "host": "pingree.house.gov",
+  "chamber": "House",
+  "state": "ME"
+ },
+ {
+  "bioguide": "P000599",
+  "name": "Bill Posey",
+  "last": "Posey",
+  "host": "posey.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "R000584",
+  "name": "James E. Risch",
+  "last": "Risch",
+  "host": "risch.senate.gov",
+  "chamber": "Senate",
+  "state": "ID"
+ },
+ {
+  "bioguide": "S001177",
+  "name": "Gregorio Kilili Camacho Sablan",
+  "last": "Sablan",
+  "host": "sablan.house.gov",
+  "chamber": "House",
+  "state": "MP"
+ },
+ {
+  "bioguide": "S001181",
+  "name": "Jeanne Shaheen",
+  "last": "Shaheen",
+  "host": "shaheen.senate.gov",
+  "chamber": "Senate",
+  "state": "NH"
+ },
+ {
+  "bioguide": "T000467",
+  "name": "Glenn Thompson",
+  "last": "Thompson",
+  "host": "thompson.house.gov",
+  "chamber": "House",
+  "state": "PA"
+ },
+ {
+  "bioguide": "T000469",
+  "name": "Paul Tonko",
+  "last": "Tonko",
+  "host": "tonko.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "W000805",
+  "name": "Mark R. Warner",
+  "last": "Warner",
+  "host": "warner.senate.gov",
+  "chamber": "Senate",
+  "state": "VA"
+ },
+ {
+  "bioguide": "S001176",
+  "name": "Steve Scalise",
+  "last": "Scalise",
+  "host": "scalise.house.gov",
+  "chamber": "House",
+  "state": "LA"
+ },
+ {
+  "bioguide": "C001072",
+  "name": "Andr\u00e9 Carson",
+  "last": "Carson",
+  "host": "carson.house.gov",
+  "chamber": "House",
+  "state": "IN"
+ },
+ {
+  "bioguide": "W000437",
+  "name": "Roger F. Wicker",
+  "last": "Wicker",
+  "host": "wicker.senate.gov",
+  "chamber": "Senate",
+  "state": "MS"
+ },
+ {
+  "bioguide": "L000566",
+  "name": "Robert E. Latta",
+  "last": "Latta",
+  "host": "latta.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "W000804",
+  "name": "Robert J. Wittman",
+  "last": "Wittman",
+  "host": "wittman.house.gov",
+  "chamber": "House",
+  "state": "VA"
+ },
+ {
+  "bioguide": "B001261",
+  "name": "John Barrasso",
+  "last": "Barrasso",
+  "host": "barrasso.senate.gov",
+  "chamber": "Senate",
+  "state": "WY"
+ },
+ {
+  "bioguide": "S001172",
+  "name": "Adrian Smith",
+  "last": "Smith",
+  "host": "adriansmith.house.gov",
+  "chamber": "House",
+  "state": "NE"
+ },
+ {
+  "bioguide": "B001257",
+  "name": "Gus M. Bilirakis",
+  "last": "Bilirakis",
+  "host": "bilirakis.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "B000944",
+  "name": "Sherrod Brown",
+  "last": "Brown",
+  "host": "brown.senate.gov",
+  "chamber": "Senate",
+  "state": "OH"
+ },
+ {
+  "bioguide": "B001260",
+  "name": "Vern Buchanan",
+  "last": "Buchanan",
+  "host": "buchanan.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "C000141",
+  "name": "Benjamin L. Cardin",
+  "last": "Cardin",
+  "host": "cardin.senate.gov",
+  "chamber": "Senate",
+  "state": "MD"
+ },
+ {
+  "bioguide": "C001070",
+  "name": "Robert P. Casey, Jr.",
+  "last": "Casey",
+  "host": "casey.senate.gov",
+  "chamber": "Senate",
+  "state": "PA"
+ },
+ {
+  "bioguide": "C001066",
+  "name": "Kathy Castor",
+  "last": "Castor",
+  "host": "castor.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "S000522",
+  "name": "Christopher H. Smith",
+  "last": "Smith",
+  "host": "chrissmith.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "C001067",
+  "name": "Yvette D. Clarke",
+  "last": "Clarke",
+  "host": "clarke.house.gov",
+  "chamber": "House",
+  "state": "NY"
+ },
+ {
+  "bioguide": "C001068",
+  "name": "Steve Cohen",
+  "last": "Cohen",
+  "host": "cohen.house.gov",
+  "chamber": "House",
+  "state": "TN"
+ },
+ {
+  "bioguide": "C001069",
+  "name": "Joe Courtney",
+  "last": "Courtney",
+  "host": "courtney.house.gov",
+  "chamber": "House",
+  "state": "CT"
+ },
+ {
+  "bioguide": "C001063",
+  "name": "Henry Cuellar",
+  "last": "Cuellar",
+  "host": "cuellar.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "G000551",
+  "name": "Ra\u00fal M. Grijalva",
+  "last": "Grijalva",
+  "host": "grijalva.house.gov",
+  "chamber": "House",
+  "state": "AZ"
+ },
+ {
+  "bioguide": "J000288",
+  "name": "Henry C. \"Hank\" Johnson, Jr.",
+  "last": "Johnson",
+  "host": "hankjohnson.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "J000289",
+  "name": "Jim Jordan",
+  "last": "Jordan",
+  "host": "jordan.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "K000367",
+  "name": "Amy Klobuchar",
+  "last": "Klobuchar",
+  "host": "klobuchar.senate.gov",
+  "chamber": "Senate",
+  "state": "MN"
+ },
+ {
+  "bioguide": "L000564",
+  "name": "Doug Lamborn",
+  "last": "Lamborn",
+  "host": "lamborn.house.gov",
+  "chamber": "House",
+  "state": "CO"
+ },
+ {
+  "bioguide": "L000557",
+  "name": "John B. Larson",
+  "last": "Larson",
+  "host": "larson.house.gov",
+  "chamber": "House",
+  "state": "CT"
+ },
+ {
+  "bioguide": "S001156",
+  "name": "Linda T. S\u00e1nchez",
+  "last": "S\u00e1nchez",
+  "host": "lindasanchez.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M000312",
+  "name": "James P. McGovern",
+  "last": "McGovern",
+  "host": "mcgovern.house.gov",
+  "chamber": "House",
+  "state": "MA"
+ },
+ {
+  "bioguide": "S000033",
+  "name": "Bernard Sanders",
+  "last": "Sanders",
+  "host": "sanders.senate.gov",
+  "chamber": "Senate",
+  "state": "VT"
+ },
+ {
+  "bioguide": "S001168",
+  "name": "John P. Sarbanes",
+  "last": "Sarbanes",
+  "host": "sarbanes.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "T000464",
+  "name": "Jon Tester",
+  "last": "Tester",
+  "host": "tester.senate.gov",
+  "chamber": "Senate",
+  "state": "MT"
+ },
+ {
+  "bioguide": "W000797",
+  "name": "Debbie Wasserman Schultz",
+  "last": "Wasserman Schultz",
+  "host": "wassermanschultz.house.gov",
+  "chamber": "House",
+  "state": "FL"
+ },
+ {
+  "bioguide": "W000802",
+  "name": "Sheldon Whitehouse",
+  "last": "Whitehouse",
+  "host": "whitehouse.senate.gov",
+  "chamber": "Senate",
+  "state": "RI"
+ },
+ {
+  "bioguide": "M000639",
+  "name": "Robert Menendez",
+  "last": "Menendez",
+  "host": "menendez.senate.gov",
+  "chamber": "Senate",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "B000490",
+  "name": "Sanford D. Bishop, Jr.",
+  "last": "Bishop",
+  "host": "bishop.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "C000059",
+  "name": "Ken Calvert",
+  "last": "Calvert",
+  "host": "calvert.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "C001051",
+  "name": "John R. Carter",
+  "last": "Carter",
+  "host": "carter.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "C000537",
+  "name": "James E. Clyburn",
+  "last": "Clyburn",
+  "host": "clyburn.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "S001157",
+  "name": "David Scott",
+  "last": "Scott",
+  "host": "davidscott.house.gov",
+  "chamber": "House",
+  "state": "GA"
+ },
+ {
+  "bioguide": "E000215",
+  "name": "Anna G. Eshoo",
+  "last": "Eshoo",
+  "host": "eshoo.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "F000450",
+  "name": "Virginia Foxx",
+  "last": "Foxx",
+  "host": "foxx.house.gov",
+  "chamber": "House",
+  "state": "NC"
+ },
+ {
+  "bioguide": "R000395",
+  "name": "Harold Rogers",
+  "last": "Rogers",
+  "host": "halrogers.house.gov",
+  "chamber": "House",
+  "state": "KY"
+ },
+ {
+  "bioguide": "H000874",
+  "name": "Steny H. Hoyer",
+  "last": "Hoyer",
+  "host": "hoyer.house.gov",
+  "chamber": "House",
+  "state": "MD"
+ },
+ {
+  "bioguide": "K000009",
+  "name": "Marcy Kaptur",
+  "last": "Kaptur",
+  "host": "kaptur.house.gov",
+  "chamber": "House",
+  "state": "OH"
+ },
+ {
+  "bioguide": "L000551",
+  "name": "Barbara Lee",
+  "last": "Lee",
+  "host": "lee.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M001159",
+  "name": "Cathy McMorris Rodgers",
+  "last": "McMorris Rodgers",
+  "host": "mcmorris.house.gov",
+  "chamber": "House",
+  "state": "WA"
+ },
+ {
+  "bioguide": "S001150",
+  "name": "Adam B. Schiff",
+  "last": "Schiff",
+  "host": "schiff.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "T000250",
+  "name": "John Thune",
+  "last": "Thune",
+  "host": "thune.senate.gov",
+  "chamber": "Senate",
+  "state": "SD"
+ },
+ {
+  "bioguide": "A000055",
+  "name": "Robert B. Aderholt",
+  "last": "Aderholt",
+  "host": "aderholt.house.gov",
+  "chamber": "House",
+  "state": "AL"
+ },
+ {
+  "bioguide": "T000193",
+  "name": "Bennie G. Thompson",
+  "last": "Thompson",
+  "host": "benniethompson.house.gov",
+  "chamber": "House",
+  "state": "MS"
+ },
+ {
+  "bioguide": "B000574",
+  "name": "Earl Blumenauer",
+  "last": "Blumenauer",
+  "host": "blumenauer.house.gov",
+  "chamber": "House",
+  "state": "OR"
+ },
+ {
+  "bioguide": "B001248",
+  "name": "Michael C. Burgess",
+  "last": "Burgess",
+  "host": "burgess.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "J000032",
+  "name": "Sheila Jackson Lee",
+  "last": "Jackson Lee",
+  "host": "jacksonlee.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "W000795",
+  "name": "Joe Wilson",
+  "last": "Wilson",
+  "host": "joewilson.house.gov",
+  "chamber": "House",
+  "state": "SC"
+ },
+ {
+  "bioguide": "G000359",
+  "name": "Lindsey Graham",
+  "last": "Graham",
+  "host": "lgraham.senate.gov",
+  "chamber": "Senate",
+  "state": "SC"
+ },
+ {
+  "bioguide": "T000460",
+  "name": "Mike Thompson",
+  "last": "Thompson",
+  "host": "mikethompson.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "M001153",
+  "name": "Lisa Murkowski",
+  "last": "Murkowski",
+  "host": "murkowski.senate.gov",
+  "chamber": "Senate",
+  "state": "AK"
+ },
+ {
+  "bioguide": "C001056",
+  "name": "John Cornyn",
+  "last": "Cornyn",
+  "host": "cornyn.senate.gov",
+  "chamber": "Senate",
+  "state": "TX"
+ },
+ {
+  "bioguide": "C000127",
+  "name": "Maria Cantwell",
+  "last": "Cantwell",
+  "host": "cantwell.senate.gov",
+  "chamber": "Senate",
+  "state": "WA"
+ },
+ {
+  "bioguide": "C000174",
+  "name": "Thomas R. Carper",
+  "last": "Carper",
+  "host": "carper.senate.gov",
+  "chamber": "Senate",
+  "state": "DE"
+ },
+ {
+  "bioguide": "C001035",
+  "name": "Susan M. Collins",
+  "last": "Collins",
+  "host": "collins.senate.gov",
+  "chamber": "Senate",
+  "state": "ME"
+ },
+ {
+  "bioguide": "D000563",
+  "name": "Richard J. Durbin",
+  "last": "Durbin",
+  "host": "durbin.senate.gov",
+  "chamber": "Senate",
+  "state": "IL"
+ },
+ {
+  "bioguide": "G000377",
+  "name": "Kay Granger",
+  "last": "Granger",
+  "host": "kaygranger.house.gov",
+  "chamber": "House",
+  "state": "TX"
+ },
+ {
+  "bioguide": "M000355",
+  "name": "Mitch McConnell",
+  "last": "McConnell",
+  "host": "mcconnell.senate.gov",
+  "chamber": "Senate",
+  "state": "KY"
+ },
+ {
+  "bioguide": "N000179",
+  "name": "Grace F. Napolitano",
+  "last": "Napolitano",
+  "host": "napolitano.house.gov",
+  "chamber": "House",
+  "state": "CA"
+ },
+ {
+  "bioguide": "P000096",
+  "name": "Bill Pascrell, Jr.",
+  "last": "Pascrell",
+  "host": "pascrell.house.gov",
+  "chamber": "House",
+  "state": "NJ"
+ },
+ {
+  "bioguide": "R000122",
+  "name": "Jack Reed",
+  "last": "Reed",
+  "host": "reed.senate.gov",
+  "chamber": "Senate",
+  "state": "RI"
+ },
+ {
+  "bioguide": "S000770",
+  "name": "Debbie Stabenow",
+  "last": "Stabenow",
+  "host": "stabenow.senate.gov",
+  "chamber": "Senate",
+  "state": "MI"
+ },
+ {
+  "bioguide": "C000880",
+  "name": "Mike Crapo",
+  "last": "Crapo",
+  "host": "crapo.senate.gov",
+  "chamber": "Senate",
+  "state": "ID"
+ },
+ {
+  "bioguide": "G000386",
+  "name": "Chuck Grassley",
+  "last": "Grassley",
+  "host": "grassley.senate.gov",
+  "chamber": "Senate",
+  "state": "IA"
+ },
+ {
+  "bioguide": "M001111",
+  "name": "Patty Murray",
+  "last": "Murray",
+  "host": "murray.senate.gov",
+  "chamber": "Senate",
+  "state": "WA"
+ },
+ {
+  "bioguide": "W000779",
+  "name": "Ron Wyden",
+  "last": "Wyden",
+  "host": "wyden.senate.gov",
+  "chamber": "Senate",
+  "state": "OR"
+ },
+ {
+  "bioguide": "S000148",
+  "name": "Charles E. Schumer",
+  "last": "Schumer",
+  "host": "schumer.senate.gov",
+  "chamber": "Senate",
+  "state": "NY"
+ }
+]
