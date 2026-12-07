@@ -256,12 +256,93 @@ def member_wikidata() -> dict[str, str]:
     return _MEMBER_WIKIDATA
 
 
+_MEMBER_POST_STATUS: dict[str, dict] | None = None
+
+
+def _post_status_title(row: dict) -> str:
+    """The chip's tooltip: the dated range plus citation, so the claim is
+    checkable without leaving the page (same spirit as the "Left office"
+    chip's own `Term ended ...` tooltip)."""
+    start, end = row.get("start_date") or "", row.get("end_date") or ""
+    span = f"{start[:4]}–{end[:4] if end else 'present'}" if start else ""
+    source = row.get("source") or ""
+    return " · ".join(p for p in (span, source) if p)
+
+
+def member_post_status() -> dict[str, dict]:
+    """bioguide -> {"status", "detail", "source"} naming what happened to a
+    member after they left Congress (#1785), fed by #1786's Wikidata sweep
+    (data/member-post-congress-status.csv, merged 2026-12-07: columns
+    bioguide,name,wikidata_qid,status,role,start_date,end_date,source,note;
+    2,101 rows across 1,623 members; a member can have more than one row).
+
+    Only the exceptional cases get a chip at all, per #1785's own scope
+    decision -- an ordinary retirement with no further public role gets
+    none, same spirit as the existing chips not over-labeling:
+
+    - "died_in_office" -> chip status "died". Shown whenever present;
+      takes priority over any other row for the same member (the most
+      notable terminal fact).
+    - "later_office" / "resigned_for_office" -> chip status "later", with
+      `detail` the office name (role). These two source buckets differ
+      only in *why* the member left (term simply ended vs. resigned to
+      take the post) -- #1785 treats them the same for display, since
+      both mean "went on to hold this office". When a member has more
+      than one such row (305 members do, e.g. ambassador then judge),
+      this picks the one with the latest start_date -- a recommendation
+      (most-recent-known role), not a settled rule; Robin may prefer
+      first-held, or "most senior" if that's ever rankable.
+    - "retired" and "ambiguous" get no chip. #1786's own author flagged
+      both as open questions for Robin, not settled here: whether
+      "retired" should ever get its own displayed row, and how
+      "ambiguous" rows (Wikidata data present but not trustworthy enough
+      to assert) should surface, if at all. This function's default is to
+      show nothing for either rather than guess.
+
+    Returns {} if the CSV doesn't exist yet, same as member_notes()/
+    member_wikidata() behave when their own source file is absent."""
+    global _MEMBER_POST_STATUS
+    if _MEMBER_POST_STATUS is None:
+        _MEMBER_POST_STATUS = {}
+        path = ROOT / "data" / "member-post-congress-status.csv"
+        if path.exists():
+            by_bioguide: dict[str, list[dict]] = {}
+            with path.open(encoding="utf-8") as handle:
+                for row in csv.DictReader(handle):
+                    bioguide = (row.get("bioguide") or "").strip()
+                    if bioguide and row.get("status") in (
+                            "died_in_office", "later_office", "resigned_for_office"):
+                        by_bioguide.setdefault(bioguide, []).append(row)
+            for bioguide, rows in by_bioguide.items():
+                died = [r for r in rows if r["status"] == "died_in_office"]
+                if died:
+                    chosen = died[0]
+                    _MEMBER_POST_STATUS[bioguide] = {
+                        "status": "died",
+                        "detail": "",
+                        "source": _post_status_title(chosen),
+                    }
+                    continue
+                later = sorted(
+                    (r for r in rows if r["status"] in ("later_office", "resigned_for_office")),
+                    key=lambda r: r.get("start_date") or "")
+                if later:
+                    chosen = later[-1]
+                    _MEMBER_POST_STATUS[bioguide] = {
+                        "status": "later",
+                        "detail": (chosen.get("role") or "").strip(),
+                        "source": _post_status_title(chosen),
+                    }
+    return _MEMBER_POST_STATUS
+
+
 def roster_members(n: int) -> list[dict]:
     """N's roster in the shape build_site.py reads members.json in."""
     path = ROSTERS / f"congress{n}-roster.csv"
     wayback = wayback_record(n)
     notes = member_notes()
     wikidata = member_wikidata()
+    post_status = member_post_status()
     start, end = bounds(n)
     out = []
     with path.open(encoding="utf-8") as handle:
@@ -303,6 +384,12 @@ def roster_members(n: int) -> list[dict]:
                    if row["bioguide_id"] in notes else {}),
                 **({"wikidata": wikidata[row["bioguide_id"]]}
                    if row["bioguide_id"] in wikidata else {}),
+                **({"postStatus": post_status[row["bioguide_id"]]["status"],
+                    **({"postDetail": post_status[row["bioguide_id"]]["detail"]}
+                       if post_status[row["bioguide_id"]]["detail"] else {}),
+                    **({"postSource": post_status[row["bioguide_id"]]["source"]}
+                       if post_status[row["bioguide_id"]]["source"] else {})}
+                   if row["bioguide_id"] in post_status else {}),
             })
     # A member who served twice in one Congress appears twice; keep the first.
     seen, unique = set(), []
