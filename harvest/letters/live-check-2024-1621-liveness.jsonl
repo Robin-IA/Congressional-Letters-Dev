@@ -1,0 +1,550 @@
+{"host": "kim.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "schiff.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "ericaleecarter.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "wied.house.gov", "status": "alive", "code": 200, "final_url": "https://wied.house.gov"}
+{"host": "mciver.house.gov", "status": "alive", "code": 200, "final_url": "https://mciver.house.gov"}
+{"host": "helmy.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "lopez.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "rulli.house.gov", "status": "alive", "code": 200, "final_url": "https://rulli.house.gov"}
+{"host": "fong.house.gov", "status": "alive", "code": 200, "final_url": "https://fong.house.gov"}
+{"host": "kennedy.house.gov", "status": "alive", "code": 200, "final_url": "https://kennedy.house.gov"}
+{"host": "maloy.house.gov", "status": "alive", "code": 200, "final_url": "https://maloy.house.gov"}
+{"host": "amo.house.gov", "status": "alive", "code": 200, "final_url": "https://amo.house.gov"}
+{"host": "butler.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "mcclellan.house.gov", "status": "alive", "code": 200, "final_url": "https://mcclellan.house.gov"}
+{"host": "ricketts.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "alford.house.gov", "status": "alive", "code": 200, "final_url": "https://alford.house.gov"}
+{"host": "balint.house.gov", "status": "alive", "code": 200, "final_url": "https://balint.house.gov"}
+{"host": "bean.house.gov", "status": "alive", "code": 200, "final_url": "https://bean.house.gov"}
+{"host": "brandonwilliams.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "brecheen.house.gov", "status": "alive", "code": 200, "final_url": "https://brecheen.house.gov"}
+{"host": "britt.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "budd.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "budzinski.house.gov", "status": "alive", "code": 200, "final_url": "https://budzinski.house.gov"}
+{"host": "burlison.house.gov", "status": "alive", "code": 200, "final_url": "https://burlison.house.gov"}
+{"host": "caraveo.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "casar.house.gov", "status": "alive", "code": 200, "final_url": "https://casar.house.gov"}
+{"host": "chavez-deremer.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "ciscomani.house.gov", "status": "alive", "code": 200, "final_url": "https://ciscomani.house.gov"}
+{"host": "collins.house.gov", "status": "alive", "code": 200, "final_url": "https://collins.house.gov"}
+{"host": "crane.house.gov", "status": "alive", "code": 200, "final_url": "https://crane.house.gov"}
+{"host": "crockett.house.gov", "status": "alive", "code": 200, "final_url": "https://crockett.house.gov"}
+{"host": "delacruz.house.gov", "status": "alive", "code": 200, "final_url": "https://delacruz.house.gov"}
+{"host": "deluzio.house.gov", "status": "alive", "code": 200, "final_url": "https://deluzio.house.gov"}
+{"host": "desposito.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "dondavis.house.gov", "status": "alive", "code": 200, "final_url": "https://dondavis.house.gov"}
+{"host": "duarte.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "edwards.house.gov", "status": "alive", "code": 200, "final_url": "https://edwards.house.gov"}
+{"host": "ezell.house.gov", "status": "alive", "code": 200, "final_url": "https://ezell.house.gov"}
+{"host": "fetterman.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "foushee.house.gov", "status": "alive", "code": 200, "final_url": "https://foushee.house.gov"}
+{"host": "frost.house.gov", "status": "alive", "code": 200, "final_url": "https://frost.house.gov"}
+{"host": "fry.house.gov", "status": "alive", "code": 200, "final_url": "https://fry.house.gov"}
+{"host": "gluesenkampperez.house.gov", "status": "alive", "code": 200, "final_url": "https://gluesenkampperez.house.gov"}
+{"host": "goldman.house.gov", "status": "alive", "code": 200, "final_url": "https://goldman.house.gov"}
+{"host": "hageman.house.gov", "status": "alive", "code": 200, "final_url": "https://hageman.house.gov"}
+{"host": "houchin.house.gov", "status": "alive", "code": 200, "final_url": "https://houchin.house.gov"}
+{"host": "hoyle.house.gov", "status": "alive", "code": 200, "final_url": "https://hoyle.house.gov"}
+{"host": "hunt.house.gov", "status": "alive", "code": 200, "final_url": "https://hunt.house.gov"}
+{"host": "ivey.house.gov", "status": "alive", "code": 200, "final_url": "https://ivey.house.gov"}
+{"host": "james.house.gov", "status": "alive", "code": 200, "final_url": "https://james.house.gov"}
+{"host": "jeffjackson.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "jonathanjackson.house.gov", "status": "alive", "code": 200, "final_url": "https://jonathanjackson.house.gov"}
+{"host": "kamlager-dove.house.gov", "status": "alive", "code": 200, "final_url": "https://kamlager-dove.house.gov"}
+{"host": "kean.house.gov", "status": "alive", "code": 200, "final_url": "https://kean.house.gov"}
+{"host": "keithself.house.gov", "status": "alive", "code": 200, "final_url": "https://keithself.house.gov"}
+{"host": "kevinmullin.house.gov", "status": "alive", "code": 200, "final_url": "https://kevinmullin.house.gov"}
+{"host": "kiggans.house.gov", "status": "alive", "code": 200, "final_url": "https://kiggans.house.gov"}
+{"host": "kiley.house.gov", "status": "alive", "code": 200, "final_url": "https://kiley.house.gov"}
+{"host": "lalota.house.gov", "status": "alive", "code": 200, "final_url": "https://lalota.house.gov"}
+{"host": "landsman.house.gov", "status": "alive", "code": 200, "final_url": "https://landsman.house.gov"}
+{"host": "langworthy.house.gov", "status": "alive", "code": 200, "final_url": "https://langworthy.house.gov"}
+{"host": "laurellee.house.gov", "status": "alive", "code": 200, "final_url": "https://laurellee.house.gov"}
+{"host": "lawler.house.gov", "status": "alive", "code": 200, "final_url": "https://lawler.house.gov"}
+{"host": "levin.house.gov", "status": "alive", "code": 200, "final_url": "https://levin.house.gov"}
+{"host": "luna.house.gov", "status": "alive", "code": 200, "final_url": "https://luna.house.gov"}
+{"host": "luttrell.house.gov", "status": "alive", "code": 200, "final_url": "https://luttrell.house.gov"}
+{"host": "magaziner.house.gov", "status": "alive", "code": 200, "final_url": "https://magaziner.house.gov"}
+{"host": "maxmiller.house.gov", "status": "alive", "code": 200, "final_url": "https://maxmiller.house.gov"}
+{"host": "mccormick.house.gov", "status": "alive", "code": 200, "final_url": "https://mccormick.house.gov"}
+{"host": "mcgarvey.house.gov", "status": "alive", "code": 200, "final_url": "https://mcgarvey.house.gov"}
+{"host": "menendez.house.gov", "status": "alive", "code": 200, "final_url": "https://menendez.house.gov"}
+{"host": "mills.house.gov", "status": "alive", "code": 200, "final_url": "https://mills.house.gov"}
+{"host": "molinaro.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "moran.house.gov", "status": "alive", "code": 200, "final_url": "https://moran.house.gov"}
+{"host": "moskowitz.house.gov", "status": "alive", "code": 200, "final_url": "https://moskowitz.house.gov"}
+{"host": "moylan.house.gov", "status": "alive", "code": 200, "final_url": "https://moylan.house.gov"}
+{"host": "mullin.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "murphy.house.gov", "status": "alive", "code": 200, "final_url": "https://murphy.house.gov"}
+{"host": "nickel.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "nunn.house.gov", "status": "alive", "code": 200, "final_url": "https://nunn.house.gov"}
+{"host": "ogles.house.gov", "status": "alive", "code": 200, "final_url": "https://ogles.house.gov"}
+{"host": "pettersen.house.gov", "status": "alive", "code": 200, "final_url": "https://pettersen.house.gov"}
+{"host": "ramirez.house.gov", "status": "alive", "code": 200, "final_url": "https://ramirez.house.gov"}
+{"host": "robertgarcia.house.gov", "status": "alive", "code": 200, "final_url": "https://robertgarcia.house.gov"}
+{"host": "salinas.house.gov", "status": "alive", "code": 200, "final_url": "https://salinas.house.gov"}
+{"host": "schmitt.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "scholten.house.gov", "status": "alive", "code": 200, "final_url": "https://scholten.house.gov"}
+{"host": "sorensen.house.gov", "status": "alive", "code": 200, "final_url": "https://sorensen.house.gov"}
+{"host": "strong.house.gov", "status": "alive", "code": 200, "final_url": "https://strong.house.gov"}
+{"host": "summerlee.house.gov", "status": "alive", "code": 200, "final_url": "https://summerlee.house.gov"}
+{"host": "sykes.house.gov", "status": "alive", "code": 200, "final_url": "https://sykes.house.gov"}
+{"host": "thanedar.house.gov", "status": "alive", "code": 200, "final_url": "https://thanedar.house.gov"}
+{"host": "tokuda.house.gov", "status": "alive", "code": 200, "final_url": "https://tokuda.house.gov"}
+{"host": "vance.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "vanorden.house.gov", "status": "alive", "code": 200, "final_url": "https://vanorden.house.gov"}
+{"host": "vasquez.house.gov", "status": "alive", "code": 200, "final_url": "https://vasquez.house.gov"}
+{"host": "welch.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "zinke.house.gov", "status": "alive", "code": 200, "final_url": "https://zinke.house.gov"}
+{"host": "yakym.house.gov", "status": "alive", "code": 200, "final_url": "https://yakym.house.gov"}
+{"host": "patryan.house.gov", "status": "alive", "code": 200, "final_url": "https://patryan.house.gov"}
+{"host": "peltola.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "finstad.house.gov", "status": "alive", "code": 200, "final_url": "https://finstad.house.gov"}
+{"host": "flood.house.gov", "status": "alive", "code": 200, "final_url": "https://flood.house.gov"}
+{"host": "cherfilus-mccormick.house.gov", "status": "redirected_offdomain", "code": 200, "final_url": "https://clerk.house.gov/members/FL20/vacancy"}
+{"host": "carey.house.gov", "status": "alive", "code": 200, "final_url": "https://carey.house.gov"}
+{"host": "shontelbrown.house.gov", "status": "alive", "code": 200, "final_url": "https://shontelbrown.house.gov"}
+{"host": "ellzey.house.gov", "status": "alive", "code": 200, "final_url": "https://ellzey.house.gov"}
+{"host": "stansbury.house.gov", "status": "alive", "code": 200, "final_url": "https://stansbury.house.gov"}
+{"host": "troycarter.house.gov", "status": "alive", "code": 200, "final_url": "https://troycarter.house.gov"}
+{"host": "letlow.house.gov", "status": "alive", "code": 200, "final_url": "https://letlow.house.gov"}
+{"host": "tenney.house.gov", "status": "alive", "code": 200, "final_url": "https://tenney.house.gov"}
+{"host": "ossoff.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "padilla.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "warnock.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "auchincloss.house.gov", "status": "alive", "code": 200, "final_url": "https://auchincloss.house.gov"}
+{"host": "barrymoore.house.gov", "status": "alive", "code": 200, "final_url": "https://barrymoore.house.gov"}
+{"host": "bentz.house.gov", "status": "alive", "code": 200, "final_url": "https://bentz.house.gov"}
+{"host": "bice.house.gov", "status": "alive", "code": 200, "final_url": "https://bice.house.gov"}
+{"host": "blakemoore.house.gov", "status": "alive", "code": 200, "final_url": "https://blakemoore.house.gov"}
+{"host": "boebert.house.gov", "status": "alive", "code": 200, "final_url": "https://boebert.house.gov"}
+{"host": "bowman.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "bush.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "cammack.house.gov", "status": "alive", "code": 200, "final_url": "https://cammack.house.gov"}
+{"host": "carl.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "clyde.house.gov", "status": "alive", "code": 200, "final_url": "https://clyde.house.gov"}
+{"host": "donalds.house.gov", "status": "alive", "code": 200, "final_url": "https://donalds.house.gov"}
+{"host": "fallon.house.gov", "status": "alive", "code": 200, "final_url": "https://fallon.house.gov"}
+{"host": "feenstra.house.gov", "status": "alive", "code": 200, "final_url": "https://feenstra.house.gov"}
+{"host": "fernandez.house.gov", "status": "alive", "code": 200, "final_url": "https://fernandez.house.gov"}
+{"host": "fischbach.house.gov", "status": "alive", "code": 200, "final_url": "https://fischbach.house.gov"}
+{"host": "fitzgerald.house.gov", "status": "alive", "code": 200, "final_url": "https://fitzgerald.house.gov"}
+{"host": "franklin.house.gov", "status": "alive", "code": 200, "final_url": "https://franklin.house.gov"}
+{"host": "garbarino.house.gov", "status": "alive", "code": 200, "final_url": "https://garbarino.house.gov"}
+{"host": "gimenez.house.gov", "status": "alive", "code": 200, "final_url": "https://gimenez.house.gov"}
+{"host": "gonzales.house.gov", "status": "redirected_offdomain", "code": 200, "final_url": "https://clerk.house.gov/members/TX23/vacancy"}
+{"host": "good.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "greene.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "hagerty.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "harshbarger.house.gov", "status": "alive", "code": 200, "final_url": "https://harshbarger.house.gov"}
+{"host": "hickenlooper.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "hinson.house.gov", "status": "alive", "code": 200, "final_url": "https://hinson.house.gov"}
+{"host": "issa.house.gov", "status": "alive", "code": 200, "final_url": "https://issa.house.gov"}
+{"host": "jackson.house.gov", "status": "alive", "code": 200, "final_url": "https://jackson.house.gov"}
+{"host": "laturner.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "lujan.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "lummis.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "mace.house.gov", "status": "alive", "code": 200, "final_url": "https://mace.house.gov"}
+{"host": "malliotakis.house.gov", "status": "alive", "code": 200, "final_url": "https://malliotakis.house.gov"}
+{"host": "mann.house.gov", "status": "alive", "code": 200, "final_url": "https://mann.house.gov"}
+{"host": "manning.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "marshall.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "marymiller.house.gov", "status": "alive", "code": 200, "final_url": "https://marymiller.house.gov"}
+{"host": "mcclain.house.gov", "status": "alive", "code": 200, "final_url": "https://mcclain.house.gov"}
+{"host": "millermeeks.house.gov", "status": "alive", "code": 200, "final_url": "https://millermeeks.house.gov"}
+{"host": "mrvan.house.gov", "status": "alive", "code": 200, "final_url": "https://mrvan.house.gov"}
+{"host": "nehls.house.gov", "status": "alive", "code": 200, "final_url": "https://nehls.house.gov"}
+{"host": "nikemawilliams.house.gov", "status": "alive", "code": 200, "final_url": "https://nikemawilliams.house.gov"}
+{"host": "obernolte.house.gov", "status": "alive", "code": 200, "final_url": "https://obernolte.house.gov"}
+{"host": "owens.house.gov", "status": "alive", "code": 200, "final_url": "https://owens.house.gov"}
+{"host": "pfluger.house.gov", "status": "alive", "code": 200, "final_url": "https://pfluger.house.gov"}
+{"host": "ritchietorres.house.gov", "status": "alive", "code": 200, "final_url": "https://ritchietorres.house.gov"}
+{"host": "rosendale.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "ross.house.gov", "status": "alive", "code": 200, "final_url": "https://ross.house.gov"}
+{"host": "salazar.house.gov", "status": "alive", "code": 200, "final_url": "https://salazar.house.gov"}
+{"host": "sarajacobs.house.gov", "status": "alive", "code": 200, "final_url": "https://sarajacobs.house.gov"}
+{"host": "sessions.house.gov", "status": "alive", "code": 200, "final_url": "https://sessions.house.gov"}
+{"host": "spartz.house.gov", "status": "alive", "code": 200, "final_url": "https://spartz.house.gov"}
+{"host": "steel.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "strickland.house.gov", "status": "alive", "code": 200, "final_url": "https://strickland.house.gov"}
+{"host": "tuberville.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "valadao.house.gov", "status": "alive", "code": 200, "final_url": "https://valadao.house.gov"}
+{"host": "vanduyne.house.gov", "status": "alive", "code": 200, "final_url": "https://vanduyne.house.gov"}
+{"host": "youngkim.house.gov", "status": "alive", "code": 200, "final_url": "https://youngkim.house.gov"}
+{"host": "kelly.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "mikegarcia.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "tiffany.house.gov", "status": "alive", "code": 200, "final_url": "https://tiffany.house.gov"}
+{"host": "mfume.house.gov", "status": "alive", "code": 200, "final_url": "https://mfume.house.gov"}
+{"host": "danbishop.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "rickscott.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "allred.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "armstrong.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "baird.house.gov", "status": "alive", "code": 200, "final_url": "https://baird.house.gov"}
+{"host": "blackburn.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "braun.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "burchett.house.gov", "status": "alive", "code": 200, "final_url": "https://burchett.house.gov"}
+{"host": "case.house.gov", "status": "alive", "code": 200, "final_url": "https://case.house.gov"}
+{"host": "casten.house.gov", "status": "alive", "code": 200, "final_url": "https://casten.house.gov"}
+{"host": "chuygarcia.house.gov", "status": "alive", "code": 200, "final_url": "https://chuygarcia.house.gov"}
+{"host": "cline.house.gov", "status": "alive", "code": 200, "final_url": "https://cline.house.gov"}
+{"host": "craig.house.gov", "status": "alive", "code": 200, "final_url": "https://craig.house.gov"}
+{"host": "cramer.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "crenshaw.house.gov", "status": "alive", "code": 200, "final_url": "https://crenshaw.house.gov"}
+{"host": "crow.house.gov", "status": "alive", "code": 200, "final_url": "https://crow.house.gov"}
+{"host": "davids.house.gov", "status": "alive", "code": 200, "final_url": "https://davids.house.gov"}
+{"host": "dean.house.gov", "status": "alive", "code": 200, "final_url": "https://dean.house.gov"}
+{"host": "dustyjohnson.house.gov", "status": "alive", "code": 200, "final_url": "https://dustyjohnson.house.gov"}
+{"host": "escobar.house.gov", "status": "alive", "code": 200, "final_url": "https://escobar.house.gov"}
+{"host": "fletcher.house.gov", "status": "alive", "code": 200, "final_url": "https://fletcher.house.gov"}
+{"host": "fulcher.house.gov", "status": "alive", "code": 200, "final_url": "https://fulcher.house.gov"}
+{"host": "golden.house.gov", "status": "alive", "code": 200, "final_url": "https://golden.house.gov"}
+{"host": "gooden.house.gov", "status": "alive", "code": 200, "final_url": "https://gooden.house.gov"}
+{"host": "guest.house.gov", "status": "alive", "code": 200, "final_url": "https://guest.house.gov"}
+{"host": "harder.house.gov", "status": "alive", "code": 200, "final_url": "https://harder.house.gov"}
+{"host": "hawley.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "hayes.house.gov", "status": "alive", "code": 200, "final_url": "https://hayes.house.gov"}
+{"host": "horsford.house.gov", "status": "alive", "code": 200, "final_url": "https://horsford.house.gov"}
+{"host": "houlahan.house.gov", "status": "alive", "code": 200, "final_url": "https://houlahan.house.gov"}
+{"host": "johnjoyce.house.gov", "status": "alive", "code": 200, "final_url": "https://johnjoyce.house.gov"}
+{"host": "johnrose.house.gov", "status": "alive", "code": 200, "final_url": "https://johnrose.house.gov"}
+{"host": "kim.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "markgreen.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "mcbath.house.gov", "status": "alive", "code": 200, "final_url": "https://mcbath.house.gov"}
+{"host": "meuser.house.gov", "status": "alive", "code": 200, "final_url": "https://meuser.house.gov"}
+{"host": "miller.house.gov", "status": "alive", "code": 200, "final_url": "https://miller.house.gov"}
+{"host": "neguse.house.gov", "status": "alive", "code": 200, "final_url": "https://neguse.house.gov"}
+{"host": "ocasio-cortez.house.gov", "status": "alive", "code": 200, "final_url": "https://ocasio-cortez.house.gov"}
+{"host": "omar.house.gov", "status": "alive", "code": 200, "final_url": "https://omar.house.gov"}
+{"host": "pappas.house.gov", "status": "alive", "code": 200, "final_url": "https://pappas.house.gov"}
+{"host": "pence.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "phillips.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "porter.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "pressley.house.gov", "status": "alive", "code": 200, "final_url": "https://pressley.house.gov"}
+{"host": "reschenthaler.house.gov", "status": "alive", "code": 200, "final_url": "https://reschenthaler.house.gov"}
+{"host": "romney.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "rosen.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "roy.house.gov", "status": "alive", "code": 200, "final_url": "https://roy.house.gov"}
+{"host": "schrier.house.gov", "status": "alive", "code": 200, "final_url": "https://schrier.house.gov"}
+{"host": "sherrill.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "sinema.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "slotkin.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "spanberger.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "stanton.house.gov", "status": "alive", "code": 200, "final_url": "https://stanton.house.gov"}
+{"host": "stauber.house.gov", "status": "alive", "code": 200, "final_url": "https://stauber.house.gov"}
+{"host": "steil.house.gov", "status": "alive", "code": 200, "final_url": "https://steil.house.gov"}
+{"host": "steube.house.gov", "status": "alive", "code": 200, "final_url": "https://steube.house.gov"}
+{"host": "stevens.house.gov", "status": "alive", "code": 200, "final_url": "https://stevens.house.gov"}
+{"host": "susielee.house.gov", "status": "alive", "code": 200, "final_url": "https://susielee.house.gov"}
+{"host": "sylviagarcia.house.gov", "status": "alive", "code": 200, "final_url": "https://sylviagarcia.house.gov"}
+{"host": "timmons.house.gov", "status": "alive", "code": 200, "final_url": "https://timmons.house.gov"}
+{"host": "tlaib.house.gov", "status": "alive", "code": 200, "final_url": "https://tlaib.house.gov"}
+{"host": "trahan.house.gov", "status": "alive", "code": 200, "final_url": "https://trahan.house.gov"}
+{"host": "trone.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "underwood.house.gov", "status": "alive", "code": 200, "final_url": "https://underwood.house.gov"}
+{"host": "vandrew.house.gov", "status": "alive", "code": 200, "final_url": "https://vandrew.house.gov"}
+{"host": "waltz.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "wexton.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "wild.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "hern.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "morelle.house.gov", "status": "alive", "code": 200, "final_url": "https://morelle.house.gov"}
+{"host": "scanlon.house.gov", "status": "alive", "code": 200, "final_url": "https://scanlon.house.gov"}
+{"host": "balderson.house.gov", "status": "alive", "code": 200, "final_url": "https://balderson.house.gov"}
+{"host": "cloud.house.gov", "status": "alive", "code": 200, "final_url": "https://cloud.house.gov"}
+{"host": "lesko.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "hydesmith.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "smith.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "curtis.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "gomez.house.gov", "status": "redirected_offdomain", "code": 200, "final_url": "https://clerk.house.gov/Members#Vacancies"}
+{"host": "norman.house.gov", "status": "alive", "code": 200, "final_url": "https://norman.house.gov"}
+{"host": "estes.house.gov", "status": "alive", "code": 200, "final_url": "https://estes.house.gov"}
+{"host": "arrington.house.gov", "status": "alive", "code": 200, "final_url": "https://arrington.house.gov"}
+{"host": "bacon.house.gov", "status": "alive", "code": 200, "final_url": "https://bacon.house.gov"}
+{"host": "banks.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "barragan.house.gov", "status": "alive", "code": 200, "final_url": "https://barragan.house.gov"}
+{"host": "bergman.house.gov", "status": "alive", "code": 200, "final_url": "https://bergman.house.gov"}
+{"host": "biggs.house.gov", "status": "alive", "code": 200, "final_url": "https://biggs.house.gov"}
+{"host": "bluntrochester.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "carbajal.house.gov", "status": "alive", "code": 200, "final_url": "https://carbajal.house.gov"}
+{"host": "clayhiggins.house.gov", "status": "alive", "code": 200, "final_url": "https://clayhiggins.house.gov"}
+{"host": "correa.house.gov", "status": "alive", "code": 200, "final_url": "https://correa.house.gov"}
+{"host": "cortezmasto.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "duckworth.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "dunn.house.gov", "status": "alive", "code": 200, "final_url": "https://dunn.house.gov"}
+{"host": "espaillat.house.gov", "status": "alive", "code": 200, "final_url": "https://espaillat.house.gov"}
+{"host": "ferguson.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "fitzpatrick.house.gov", "status": "alive", "code": 200, "final_url": "https://fitzpatrick.house.gov"}
+{"host": "gaetz.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "gallagher.house.gov", "status": "alive", "code": 200, "final_url": "https://gallagher.house.gov"}
+{"host": "gonzalez-colon.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "gonzalez.house.gov", "status": "alive", "code": 200, "final_url": "https://gonzalez.house.gov"}
+{"host": "gottheimer.house.gov", "status": "alive", "code": 200, "final_url": "https://gottheimer.house.gov"}
+{"host": "hassan.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "jayapal.house.gov", "status": "alive", "code": 200, "final_url": "https://jayapal.house.gov"}
+{"host": "kennedy.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "khanna.house.gov", "status": "alive", "code": 200, "final_url": "https://khanna.house.gov"}
+{"host": "krishnamoorthi.house.gov", "status": "alive", "code": 200, "final_url": "https://krishnamoorthi.house.gov"}
+{"host": "kustoff.house.gov", "status": "alive", "code": 200, "final_url": "https://kustoff.house.gov"}
+{"host": "mast.house.gov", "status": "alive", "code": 200, "final_url": "https://mast.house.gov"}
+{"host": "mikejohnson.house.gov", "status": "alive", "code": 200, "final_url": "https://mikejohnson.house.gov"}
+{"host": "panetta.house.gov", "status": "alive", "code": 200, "final_url": "https://panetta.house.gov"}
+{"host": "raskin.house.gov", "status": "alive", "code": 200, "final_url": "https://raskin.house.gov"}
+{"host": "rutherford.house.gov", "status": "alive", "code": 200, "final_url": "https://rutherford.house.gov"}
+{"host": "schneider.house.gov", "status": "alive", "code": 200, "final_url": "https://schneider.house.gov"}
+{"host": "smucker.house.gov", "status": "alive", "code": 200, "final_url": "https://smucker.house.gov"}
+{"host": "soto.house.gov", "status": "alive", "code": 200, "final_url": "https://soto.house.gov"}
+{"host": "suozzi.house.gov", "status": "alive", "code": 200, "final_url": "https://suozzi.house.gov"}
+{"host": "vanhollen.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "young.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "comer.house.gov", "status": "alive", "code": 200, "final_url": "https://comer.house.gov"}
+{"host": "evans.house.gov", "status": "alive", "code": 200, "final_url": "https://evans.house.gov"}
+{"host": "davidson.house.gov", "status": "alive", "code": 200, "final_url": "https://davidson.house.gov"}
+{"host": "lahood.house.gov", "status": "alive", "code": 200, "final_url": "https://lahood.house.gov"}
+{"host": "trentkelly.house.gov", "status": "alive", "code": 200, "final_url": "https://trentkelly.house.gov"}
+{"host": "aguilar.house.gov", "status": "alive", "code": 200, "final_url": "https://aguilar.house.gov"}
+{"host": "allen.house.gov", "status": "alive", "code": 200, "final_url": "https://allen.house.gov"}
+{"host": "babin.house.gov", "status": "alive", "code": 200, "final_url": "https://babin.house.gov"}
+{"host": "beyer.house.gov", "status": "alive", "code": 200, "final_url": "https://beyer.house.gov"}
+{"host": "bost.house.gov", "status": "alive", "code": 200, "final_url": "https://bost.house.gov"}
+{"host": "boyle.house.gov", "status": "alive", "code": 200, "final_url": "https://boyle.house.gov"}
+{"host": "buck.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "buddycarter.house.gov", "status": "alive", "code": 200, "final_url": "https://buddycarter.house.gov"}
+{"host": "capito.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "cassidy.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "cotton.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "daines.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "debbiedingell.house.gov", "status": "alive", "code": 200, "final_url": "https://debbiedingell.house.gov"}
+{"host": "desaulnier.house.gov", "status": "alive", "code": 200, "final_url": "https://desaulnier.house.gov"}
+{"host": "emmer.house.gov", "status": "alive", "code": 200, "final_url": "https://emmer.house.gov"}
+{"host": "ernst.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "garretgraves.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "grothman.house.gov", "status": "alive", "code": 200, "final_url": "https://grothman.house.gov"}
+{"host": "hill.house.gov", "status": "alive", "code": 200, "final_url": "https://hill.house.gov"}
+{"host": "lankford.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "lieu.house.gov", "status": "alive", "code": 200, "final_url": "https://lieu.house.gov"}
+{"host": "loudermilk.house.gov", "status": "alive", "code": 200, "final_url": "https://loudermilk.house.gov"}
+{"host": "mikerogers.house.gov", "status": "alive", "code": 200, "final_url": "https://mikerogers.house.gov"}
+{"host": "moolenaar.house.gov", "status": "alive", "code": 200, "final_url": "https://moolenaar.house.gov"}
+{"host": "mooney.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "moulton.house.gov", "status": "alive", "code": 200, "final_url": "https://moulton.house.gov"}
+{"host": "newhouse.house.gov", "status": "alive", "code": 200, "final_url": "https://newhouse.house.gov"}
+{"host": "palmer.house.gov", "status": "alive", "code": 200, "final_url": "https://palmer.house.gov"}
+{"host": "peters.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "plaskett.house.gov", "status": "alive", "code": 200, "final_url": "https://plaskett.house.gov"}
+{"host": "radewagen.house.gov", "status": "alive", "code": 200, "final_url": "https://radewagen.house.gov"}
+{"host": "rounds.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "rouzer.house.gov", "status": "alive", "code": 200, "final_url": "https://rouzer.house.gov"}
+{"host": "rubengallego.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "sherman.house.gov", "status": "alive", "code": 200, "final_url": "https://sherman.house.gov"}
+{"host": "stefanik.house.gov", "status": "alive", "code": 200, "final_url": "https://stefanik.house.gov"}
+{"host": "sullivan.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "tillis.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "torres.house.gov", "status": "alive", "code": 200, "final_url": "https://torres.house.gov"}
+{"host": "velazquez.house.gov", "status": "alive", "code": 200, "final_url": "https://velazquez.house.gov"}
+{"host": "watsoncoleman.house.gov", "status": "alive", "code": 200, "final_url": "https://watsoncoleman.house.gov"}
+{"host": "westerman.house.gov", "status": "alive", "code": 200, "final_url": "https://westerman.house.gov"}
+{"host": "adams.house.gov", "status": "alive", "code": 200, "final_url": "https://adams.house.gov"}
+{"host": "norcross.house.gov", "status": "alive", "code": 200, "final_url": "https://norcross.house.gov"}
+{"host": "katherineclark.house.gov", "status": "alive", "code": 200, "final_url": "https://katherineclark.house.gov"}
+{"host": "booker.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "markey.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "jasonsmith.house.gov", "status": "alive", "code": 200, "final_url": "https://jasonsmith.house.gov"}
+{"host": "robinkelly.house.gov", "status": "alive", "code": 200, "final_url": "https://robinkelly.house.gov"}
+{"host": "adamsmith.house.gov", "status": "alive", "code": 200, "final_url": "https://adamsmith.house.gov"}
+{"host": "algreen.house.gov", "status": "alive", "code": 200, "final_url": "https://algreen.house.gov"}
+{"host": "baldwin.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "barr.house.gov", "status": "alive", "code": 200, "final_url": "https://barr.house.gov"}
+{"host": "beatty.house.gov", "status": "alive", "code": 200, "final_url": "https://beatty.house.gov"}
+{"host": "bera.house.gov", "status": "alive", "code": 200, "final_url": "https://bera.house.gov"}
+{"host": "bobbyscott.house.gov", "status": "alive", "code": 200, "final_url": "https://bobbyscott.house.gov"}
+{"host": "cardenas.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "cartwright.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "castro.house.gov", "status": "alive", "code": 200, "final_url": "https://castro.house.gov"}
+{"host": "cleaver.house.gov", "status": "alive", "code": 200, "final_url": "https://cleaver.house.gov"}
+{"host": "cruz.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "dankildee.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "davis.house.gov", "status": "alive", "code": 200, "final_url": "https://davis.house.gov"}
+{"host": "degette.house.gov", "status": "alive", "code": 200, "final_url": "https://degette.house.gov"}
+{"host": "delauro.house.gov", "status": "alive", "code": 200, "final_url": "https://delauro.house.gov"}
+{"host": "fischer.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "foster.house.gov", "status": "alive", "code": 200, "final_url": "https://foster.house.gov"}
+{"host": "frankel.house.gov", "status": "alive", "code": 200, "final_url": "https://frankel.house.gov"}
+{"host": "gwenmoore.house.gov", "status": "alive", "code": 200, "final_url": "https://gwenmoore.house.gov"}
+{"host": "heinrich.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "higgins.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "hirono.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "hudson.house.gov", "status": "alive", "code": 200, "final_url": "https://hudson.house.gov"}
+{"host": "huffman.house.gov", "status": "alive", "code": 200, "final_url": "https://huffman.house.gov"}
+{"host": "jeffries.house.gov", "status": "alive", "code": 200, "final_url": "https://jeffries.house.gov"}
+{"host": "joyce.house.gov", "status": "alive", "code": 200, "final_url": "https://joyce.house.gov"}
+{"host": "juliabrownley.house.gov", "status": "alive", "code": 200, "final_url": "https://juliabrownley.house.gov"}
+{"host": "kaine.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "kilmer.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "king.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "kuster.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "lamalfa.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "larsen.house.gov", "status": "alive", "code": 200, "final_url": "https://larsen.house.gov"}
+{"host": "lofgren.house.gov", "status": "alive", "code": 200, "final_url": "https://lofgren.house.gov"}
+{"host": "lucas.house.gov", "status": "alive", "code": 200, "final_url": "https://lucas.house.gov"}
+{"host": "mccaul.house.gov", "status": "alive", "code": 200, "final_url": "https://mccaul.house.gov"}
+{"host": "mccollum.house.gov", "status": "alive", "code": 200, "final_url": "https://mccollum.house.gov"}
+{"host": "mchenry.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "meeks.house.gov", "status": "alive", "code": 200, "final_url": "https://meeks.house.gov"}
+{"host": "meng.house.gov", "status": "alive", "code": 200, "final_url": "https://meng.house.gov"}
+{"host": "murphy.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "nadler.house.gov", "status": "alive", "code": 200, "final_url": "https://nadler.house.gov"}
+{"host": "norton.house.gov", "status": "alive", "code": 200, "final_url": "https://norton.house.gov"}
+{"host": "pallone.house.gov", "status": "alive", "code": 200, "final_url": "https://pallone.house.gov"}
+{"host": "perry.house.gov", "status": "alive", "code": 200, "final_url": "https://perry.house.gov"}
+{"host": "pocan.house.gov", "status": "alive", "code": 200, "final_url": "https://pocan.house.gov"}
+{"host": "ruiz.house.gov", "status": "alive", "code": 200, "final_url": "https://ruiz.house.gov"}
+{"host": "ruppersberger.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "schakowsky.house.gov", "status": "alive", "code": 200, "final_url": "https://schakowsky.house.gov"}
+{"host": "scott.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "scottpeters.house.gov", "status": "alive", "code": 200, "final_url": "https://scottpeters.house.gov"}
+{"host": "simpson.house.gov", "status": "alive", "code": 200, "final_url": "https://simpson.house.gov"}
+{"host": "swalwell.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "takano.house.gov", "status": "alive", "code": 200, "final_url": "https://takano.house.gov"}
+{"host": "titus.house.gov", "status": "alive", "code": 200, "final_url": "https://titus.house.gov"}
+{"host": "vargas.house.gov", "status": "alive", "code": 200, "final_url": "https://vargas.house.gov"}
+{"host": "veasey.house.gov", "status": "alive", "code": 200, "final_url": "https://veasey.house.gov"}
+{"host": "wagner.house.gov", "status": "alive", "code": 200, "final_url": "https://wagner.house.gov"}
+{"host": "warren.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "waters.house.gov", "status": "alive", "code": 200, "final_url": "https://waters.house.gov"}
+{"host": "weber.house.gov", "status": "alive", "code": 200, "final_url": "https://weber.house.gov"}
+{"host": "wenstrup.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "williams.house.gov", "status": "alive", "code": 200, "final_url": "https://williams.house.gov"}
+{"host": "schatz.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "payne.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "delbene.house.gov", "status": "alive", "code": 200, "final_url": "https://delbene.house.gov"}
+{"host": "massie.house.gov", "status": "alive", "code": 200, "final_url": "https://massie.house.gov"}
+{"host": "bonamici.house.gov", "status": "alive", "code": 200, "final_url": "https://bonamici.house.gov"}
+{"host": "amodei.house.gov", "status": "alive", "code": 200, "final_url": "https://amodei.house.gov"}
+{"host": "austinscott.house.gov", "status": "alive", "code": 200, "final_url": "https://austinscott.house.gov"}
+{"host": "billjohnson.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "blumenthal.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "boozman.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "bucshon.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "cole.house.gov", "status": "alive", "code": 200, "final_url": "https://cole.house.gov"}
+{"host": "costa.house.gov", "status": "alive", "code": 200, "final_url": "https://costa.house.gov"}
+{"host": "crawford.house.gov", "status": "alive", "code": 200, "final_url": "https://crawford.house.gov"}
+{"host": "desjarlais.house.gov", "status": "alive", "code": 200, "final_url": "https://desjarlais.house.gov"}
+{"host": "doggett.house.gov", "status": "alive", "code": 200, "final_url": "https://doggett.house.gov"}
+{"host": "fleischmann.house.gov", "status": "alive", "code": 200, "final_url": "https://fleischmann.house.gov"}
+{"host": "gosar.house.gov", "status": "alive", "code": 200, "final_url": "https://gosar.house.gov"}
+{"host": "graves.house.gov", "status": "alive", "code": 200, "final_url": "https://graves.house.gov"}
+{"host": "harris.house.gov", "status": "alive", "code": 200, "final_url": "https://harris.house.gov"}
+{"host": "hoeven.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "huizenga.house.gov", "status": "alive", "code": 200, "final_url": "https://huizenga.house.gov"}
+{"host": "jeffduncan.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "keating.house.gov", "status": "alive", "code": 200, "final_url": "https://keating.house.gov"}
+{"host": "kelly.house.gov", "status": "alive", "code": 200, "final_url": "https://kelly.house.gov"}
+{"host": "lee.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "mariodiazbalart.house.gov", "status": "alive", "code": 200, "final_url": "https://mariodiazbalart.house.gov"}
+{"host": "matsui.house.gov", "status": "alive", "code": 200, "final_url": "https://matsui.house.gov"}
+{"host": "moran.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "morgangriffith.house.gov", "status": "alive", "code": 200, "final_url": "https://morgangriffith.house.gov"}
+{"host": "neal.house.gov", "status": "alive", "code": 200, "final_url": "https://neal.house.gov"}
+{"host": "paul.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "ronjohnson.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "rubio.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "schweikert.house.gov", "status": "alive", "code": 200, "final_url": "https://schweikert.house.gov"}
+{"host": "sewell.house.gov", "status": "alive", "code": 200, "final_url": "https://sewell.house.gov"}
+{"host": "turner.house.gov", "status": "alive", "code": 200, "final_url": "https://turner.house.gov"}
+{"host": "walberg.house.gov", "status": "alive", "code": 200, "final_url": "https://walberg.house.gov"}
+{"host": "webster.house.gov", "status": "alive", "code": 200, "final_url": "https://webster.house.gov"}
+{"host": "wilson.house.gov", "status": "alive", "code": 200, "final_url": "https://wilson.house.gov"}
+{"host": "womack.house.gov", "status": "alive", "code": 200, "final_url": "https://womack.house.gov"}
+{"host": "coons.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "manchin.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "garamendi.house.gov", "status": "alive", "code": 200, "final_url": "https://garamendi.house.gov"}
+{"host": "chu.house.gov", "status": "alive", "code": 200, "final_url": "https://chu.house.gov"}
+{"host": "quigley.house.gov", "status": "alive", "code": 200, "final_url": "https://quigley.house.gov"}
+{"host": "gillibrand.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "bennet.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "connolly.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "guthrie.house.gov", "status": "alive", "code": 200, "final_url": "https://guthrie.house.gov"}
+{"host": "himes.house.gov", "status": "alive", "code": 200, "final_url": "https://himes.house.gov"}
+{"host": "luetkemeyer.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "lynch.house.gov", "status": "alive", "code": 200, "final_url": "https://lynch.house.gov"}
+{"host": "mcclintock.house.gov", "status": "alive", "code": 200, "final_url": "https://mcclintock.house.gov"}
+{"host": "merkley.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "pelosi.house.gov", "status": "alive", "code": 200, "final_url": "https://pelosi.house.gov"}
+{"host": "pingree.house.gov", "status": "alive", "code": 200, "final_url": "https://pingree.house.gov"}
+{"host": "posey.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "risch.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "sablan.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "shaheen.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "thompson.house.gov", "status": "alive", "code": 200, "final_url": "https://thompson.house.gov"}
+{"host": "tonko.house.gov", "status": "alive", "code": 200, "final_url": "https://tonko.house.gov"}
+{"host": "warner.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "scalise.house.gov", "status": "alive", "code": 200, "final_url": "https://scalise.house.gov"}
+{"host": "carson.house.gov", "status": "alive", "code": 200, "final_url": "https://carson.house.gov"}
+{"host": "wicker.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "latta.house.gov", "status": "alive", "code": 200, "final_url": "https://latta.house.gov"}
+{"host": "wittman.house.gov", "status": "alive", "code": 200, "final_url": "https://wittman.house.gov"}
+{"host": "barrasso.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "adriansmith.house.gov", "status": "alive", "code": 200, "final_url": "https://adriansmith.house.gov"}
+{"host": "bilirakis.house.gov", "status": "alive", "code": 200, "final_url": "https://bilirakis.house.gov"}
+{"host": "brown.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "buchanan.house.gov", "status": "alive", "code": 200, "final_url": "https://buchanan.house.gov"}
+{"host": "cardin.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "casey.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "castor.house.gov", "status": "alive", "code": 200, "final_url": "https://castor.house.gov"}
+{"host": "chrissmith.house.gov", "status": "alive", "code": 200, "final_url": "https://chrissmith.house.gov"}
+{"host": "clarke.house.gov", "status": "alive", "code": 200, "final_url": "https://clarke.house.gov"}
+{"host": "cohen.house.gov", "status": "alive", "code": 200, "final_url": "https://cohen.house.gov"}
+{"host": "courtney.house.gov", "status": "alive", "code": 200, "final_url": "https://courtney.house.gov"}
+{"host": "cuellar.house.gov", "status": "alive", "code": 200, "final_url": "https://cuellar.house.gov"}
+{"host": "grijalva.house.gov", "status": "alive", "code": 200, "final_url": "https://grijalva.house.gov"}
+{"host": "hankjohnson.house.gov", "status": "alive", "code": 200, "final_url": "https://hankjohnson.house.gov"}
+{"host": "jordan.house.gov", "status": "alive", "code": 200, "final_url": "https://jordan.house.gov"}
+{"host": "klobuchar.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "lamborn.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "larson.house.gov", "status": "alive", "code": 200, "final_url": "https://larson.house.gov"}
+{"host": "lindasanchez.house.gov", "status": "alive", "code": 200, "final_url": "https://lindasanchez.house.gov"}
+{"host": "mcgovern.house.gov", "status": "alive", "code": 200, "final_url": "https://mcgovern.house.gov"}
+{"host": "sanders.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "sarbanes.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "tester.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "wassermanschultz.house.gov", "status": "alive", "code": 200, "final_url": "https://wassermanschultz.house.gov"}
+{"host": "whitehouse.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "menendez.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "bishop.house.gov", "status": "alive", "code": 200, "final_url": "https://bishop.house.gov"}
+{"host": "calvert.house.gov", "status": "alive", "code": 200, "final_url": "https://calvert.house.gov"}
+{"host": "carter.house.gov", "status": "alive", "code": 200, "final_url": "https://carter.house.gov"}
+{"host": "clyburn.house.gov", "status": "alive", "code": 200, "final_url": "https://clyburn.house.gov"}
+{"host": "davidscott.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "eshoo.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "foxx.house.gov", "status": "alive", "code": 200, "final_url": "https://foxx.house.gov"}
+{"host": "halrogers.house.gov", "status": "alive", "code": 200, "final_url": "https://halrogers.house.gov"}
+{"host": "hoyer.house.gov", "status": "alive", "code": 200, "final_url": "https://hoyer.house.gov"}
+{"host": "kaptur.house.gov", "status": "alive", "code": 200, "final_url": "https://kaptur.house.gov"}
+{"host": "lee.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "mcmorris.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "schiff.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "thune.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "aderholt.house.gov", "status": "alive", "code": 200, "final_url": "https://aderholt.house.gov"}
+{"host": "benniethompson.house.gov", "status": "alive", "code": 200, "final_url": "https://benniethompson.house.gov"}
+{"host": "blumenauer.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "burgess.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "jacksonlee.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "joewilson.house.gov", "status": "alive", "code": 200, "final_url": "https://joewilson.house.gov"}
+{"host": "lgraham.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "mikethompson.house.gov", "status": "alive", "code": 200, "final_url": "https://mikethompson.house.gov"}
+{"host": "murkowski.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "cornyn.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "cantwell.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "carper.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "collins.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "durbin.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "kaygranger.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "mcconnell.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "napolitano.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "pascrell.house.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "reed.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "stabenow.senate.gov", "status": "dead_URLError", "code": 0, "final_url": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"}
+{"host": "crapo.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "grassley.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "murray.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "wyden.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
+{"host": "schumer.senate.gov", "status": "http_error_403", "code": 403, "final_url": ""}
