@@ -155,7 +155,16 @@ def main() -> int:
         rows = []
         for m in idx["members"]:
             path = d / idx.get("data_base", "payload/member/") / f"{m['id']}.json"
-            if not m.get("letters") or not path.exists():
+            # A member can carry only a "to" (counted under "received", #175)
+            # or "neither" (counted under "posted") letter and no letter of
+            # their own -- m["letters"] alone is 0 for them even though their
+            # payload file holds a real, non-"received" row the CSV should
+            # include. Checked the same way the page itself decides whether
+            # to fetch a member's file (app.js's `m.letters || m.received ||
+            # m.posted || m.cosigned`), or four such letters are silently
+            # dropped from the export (#1627).
+            if not (m.get("letters") or m.get("received") or m.get("posted")
+                    or m.get("cosigned")) or not path.exists():
                 continue
             common = {
                 "congress": n, "member_name": m["name"], "bioguide_id": m["id"],
