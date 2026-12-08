@@ -13,6 +13,7 @@ line per unique digest to stdout/a file for a human to read.
 Not a general-purpose tool and not wired into the real build -- scoped to
 this batch only, per the batch's own instructions.
 """
+import gzip
 import json
 import re
 import sys
@@ -79,6 +80,19 @@ def fetch(record: dict, pause: float = 1.5) -> dict:
         req = urllib.request.Request(wb_url, headers=UA)
         with urllib.request.urlopen(req, timeout=60) as resp:
             blob = resp.read()
+            # id_ mode replays the capture's original response bytes
+            # untouched, headers included -- no Accept-Encoding was sent,
+            # but a page captured gzip-compressed is still served
+            # gzip-compressed. Undetected, this doesn't fail loudly: the
+            # garbled bytes still decode (as replacement-char-laden
+            # "text") and can even pass a length check, so a gzip-encoded
+            # capture silently looks like real, if odd, content instead
+            # of an obvious empty fetch (#23 batch 3).
+            if (resp.headers.get("Content-Encoding", "") or "").lower() == "gzip":
+                try:
+                    blob = gzip.decompress(blob)
+                except Exception:  # noqa: BLE001
+                    pass
     except Exception as exc:  # noqa: BLE001
         return {**record, "fetch_error": str(exc), "text": "", "chars": 0}
     finally:
