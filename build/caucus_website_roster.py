@@ -376,6 +376,62 @@ FIX_NAMES = {
     # manifest's already-searched, status "found" entry below, whose own
     # note names him as founder.
     "Unexploded Ordinance Caucus": "Congressional Unexploded Ordnance(UXO)/Demining Caucus",
+    # 109th-Congress-specific CMO-PDF (109.pdf) extraction artifacts found
+    # while computing #1739's 109th-Congress remaining count.
+    #
+    # A co-chair's name header glued onto the end of the real caucus name
+    # (same family as the "Co-Chair(s):"/"Board Member(s):" glued-label bugs
+    # above, but with an actual officer name rather than a generic label).
+    # Confirmed by the 107th/108th Congress's own clean "Congressional Travel
+    # and Tourism Caucus" rows, which list the same two officers (Sam Farr,
+    # Mark Foley) that this row's name/officer fields split across.
+    "Congressional Travel and Tourism Caucus (CTTC) Reps. Mark Foley": "Congressional Travel and Tourism Caucus",
+    # Same bug, immediately following row: the preceding row's own "(CTTC)"
+    # abbreviation leaked down onto this row's name in addition to a
+    # co-chair-name header being glued on. The row's own officers (Melvin
+    # Watt, then-CBC chair; Michael Honda, then-CAPAC chair) are a Tri-Caucus
+    # (CBC/CHC/CAPAC) officer slate, not a Travel and Tourism one, confirming
+    # this is a distinct, genuine caucus ("Congressional Tri-Caucus") rather
+    # than a continuation of the Travel and Tourism row above it.
+    "Congressional Tri-Caucus (CTTC) Reps. Grace Napolitano": "Congressional Tri-Caucus",
+    # Two adjacent caucus rows merged, with the first caucus's own co-chairs
+    # header glued in between (same family as the 113th/112th/110th merges
+    # above). The row's own listed officers (Tom Reynolds, Tom Davis, Eric
+    # Cantor) match exactly the 107th/108th/110th Congress's own clean "House
+    # Republican Israel Caucus" officer rows, confirming the collapse target
+    # is the second, trailing caucus name; "House Recycling Caucus Co-chairs
+    # - Frank Pallone Jr., and Paul Gillmor" is the preceding row's own real
+    # name and co-chairs, unaffected (not separately present as its own row
+    # in the 109th Congress's extraction, but already attested as a clean
+    # name in the 112th/113th rows elsewhere in caucus-officers.csv).
+    "House Recycling Caucus Co-chairs - Frank Pallone Jr., and Paul Gillmor House Republican Israel Caucus":
+        "House Republican Israel Caucus",
+    # A row-split bug, same family as the 113th's "Walz"/"Norton"/etc. above:
+    # the preceding "Congressional Global Health Caucus" row's own officer
+    # list overflowed into a garbled, multi-name officer field ("Betty
+    # McCollum Rep. Joe Schwarz Rep. Vic Snyder Rep. Wayne Gilchrest Rep.
+    # Donna"), and the last officer's surname, "Christensen" (Rep. Donna
+    # Christensen), spilled over to glue onto the front of the *next* row's
+    # real caucus name. The real name survives intact after the spilled
+    # surname, and the row's own listed officers (Jerry Moran, Earl Pomeroy)
+    # match exactly the 108th Congress's own clean "Congressional Grains
+    # Caucus" officer rows, confirming the fix.
+    "Christensen Congressional Grains Caucus": "Congressional Grains Caucus",
+    # Same row-split family: "Robert Andrews" (a documented officer of the
+    # Iran Working Group in the neighboring 110th/111th Congresses) is the
+    # preceding "Iran Working Group" row's own second officer, spilled over
+    # to glue onto the front of the next row's real caucus name. The row's
+    # own listed officers (Gregory Meeks, Tom Tancredo) are not themselves
+    # independently attested elsewhere, but the row-split pattern and the
+    # recoverable trailing caucus name match this family exactly.
+    "Robert Andrews Kenya Caucus": "Kenya Caucus",
+    # A CMO-PDF-source typo variant ("on" for "for"), not a glued-label
+    # artifact -- same typo-collapse policy as "Problems Solvers Caucus"
+    # above. Collapses onto the clean name already searched (status: found)
+    # specifically from a 109th-Congress Wayback snapshot of Rep. Doyle's own
+    # site, the best-matching already-searched entry for this exact
+    # Congress's row.
+    "Coalition on Autism Research and Education": "Congressional Coalition for Autism Research and Education",
 }
 
 
