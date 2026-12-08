@@ -497,6 +497,13 @@ footer p + p { margin-top: 1em; }
     svg.setAttribute("height", displaySize);
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     setStatus("");
+    // A busy focus view can be scrolled well past the overview's much
+    // smaller natural size; the browser doesn't re-scroll to (0,0) just
+    // because the content shrank, so a reader who scrolled around before
+    // clicking Reset lands on a now-empty patch of the scroll container
+    // and sees what looks like nothing happening (Robin, live feedback).
+    var scroller = svg.closest(".graph-scroll");
+    if (scroller) { scroller.scrollLeft = 0; scroller.scrollTop = 0; }
 
     var edgeGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
     placed.links.forEach(function (l) {
