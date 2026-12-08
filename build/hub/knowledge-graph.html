@@ -92,6 +92,11 @@ h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-dee
 .legend .swatch.member { border-radius: 50%; background: var(--node-member); }
 .legend .swatch.topic { background: var(--node-topic); transform: rotate(45deg); }
 
+.node-detail { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; font-size: 1.4rem; background: var(--panel); border: 1px solid var(--hair); border-left: 4px solid var(--blue); border-radius: 4px; padding: 1.4rem 2rem; margin-bottom: 1.2rem; }
+.node-detail .name { font-weight: 700; }
+.node-detail .sub { color: var(--muted); }
+.node-detail a.open-letters { font-weight: 700; }
+
 .graph-scroll { overflow: hidden; border: 1px solid var(--hair); border-radius: 4px; background: var(--chart-surface); }
 #graph { display: block; width: 100%; height: auto; cursor: grab; }
 #graph:active { cursor: grabbing; }
@@ -161,6 +166,7 @@ footer p + p { margin-top: 1em; }
       <span style="color:var(--faint)">Bigger shapes mean more letters. Search for a name or topic to zoom in,
         or click "Reset" to go back to the most common topics.</span>
     </p>
+    <p id="node-detail" class="node-detail" role="status" hidden></p>
     <div class="graph-scroll">
       <svg id="graph" viewBox="0 0 960 640" role="img" aria-label="Loading the knowledge graph…"></svg>
       <p id="graph-status" class="graph-empty" hidden>Loading&hellip;</p>
@@ -190,6 +196,7 @@ footer p + p { margin-top: 1em; }
   var svg = document.getElementById("graph");
   var statusEl = document.getElementById("graph-status");
   var tooltip = document.getElementById("tooltip");
+  var detailEl = document.getElementById("node-detail");
   var searchInput = document.getElementById("search");
   var searchResults = document.getElementById("search-results");
   var resetBtn = document.getElementById("reset-btn");
@@ -218,7 +225,7 @@ footer p + p { margin-top: 1em; }
   }).then(function (data) {
     DATA = data;
     memberList = Object.keys(data.members).map(function (id) { return [id, data.members[id]]; });
-    topicList = Object.keys(data.topics).map(function (t) { return [t, data.topics[t]]; });
+    topicList = Object.keys(data.topics).map(function (t) { return [t, data.topics[t].letters]; });
     data.edges.forEach(function (e) {
       var id = e[0], topic = e[1], w = e[2];
       (edgesByMember[id] = edgesByMember[id] || []).push([topic, w]);
@@ -229,10 +236,24 @@ footer p + p { margin-top: 1em; }
     setStatus("Could not load the graph data (" + err.message + ").");
   });
 
-  function topicRec(label) { return { kind: "topic", id: label, label: label, letters: DATA.topics[label] || 0 }; }
+  // The real letters behind a node (#1872): the graph aggregates across
+  // every Congress, but each Congress's explorer is a separate static site
+  // (its own ?member=/?view=search view) with no cross-Congress page to
+  // link to -- build_knowledge_graph.py already picked the single busiest
+  // Congress for this node (the one most likely to actually show what a
+  // reader clicked for) and recorded it as "congress".
+  function explorerBase(congress) { return "../Explorer-Congressional-Letters-" + congress + "/"; }
+  function topicRec(label) {
+    var t = DATA.topics[label] || { letters: 0, congress: null };
+    return { kind: "topic", id: label, label: label, letters: t.letters,
+      href: t.congress ? explorerBase(t.congress) + "?view=search&q=" + encodeURIComponent(label) : null,
+      hrefCongress: t.congress };
+  }
   function memberRec(id) {
     var m = DATA.members[id];
-    return { kind: "member", id: id, label: m.name, letters: m.letters, party: m.party, chamber: m.chamber, state: m.state };
+    return { kind: "member", id: id, label: m.name, letters: m.letters, party: m.party, chamber: m.chamber, state: m.state,
+      href: m.congress ? explorerBase(m.congress) + "?member=" + encodeURIComponent(id) : null,
+      hrefCongress: m.congress };
   }
 
   function buildOverviewGraph() {
@@ -403,6 +424,35 @@ footer p + p { margin-top: 1em; }
     return Math.max(4, Math.min(22, 4 + Math.sqrt(letters) * 2.2));
   }
 
+  // The real-letters link (#1872: "Click a name to see the real letters
+  // behind it" -- previously a click only re-centered the graph on that
+  // node, with nothing actually linking out). This panel is separate from
+  // the ephemeral mouse tooltip above: it persists after mouseleave/blur
+  // so a mouse user can move from the node to the link, and it updates on
+  // keyboard focus too, so the link is reachable without a mouse at all.
+  function showDetail(node, sub) {
+    var congressWord = node.hrefCongress ? ordinal(node.hrefCongress) + " Congress" : null;
+    var link = node.href
+      ? '<a class="open-letters" href="' + node.href + '">Open ' + (node.kind === "member" ? "their" : "its") +
+        " letters in the " + congressWord + " explorer →</a>"
+      : '<span class="sub">No explorer page has this ' + node.kind + " (too few letters to pass the explorer's own cutoff).</span>";
+    detailEl.innerHTML = '<span class="name">' + escapeHtml(node.label) + '</span>' +
+      '<span class="sub">' + escapeHtml(sub) + " &middot; " + node.letters + " letter" + (node.letters === 1 ? "" : "s") + "</span>" +
+      link;
+    detailEl.hidden = false;
+  }
+
+  function ordinal(n) {
+    var r = n % 100;
+    if (r >= 11 && r <= 13) return n + "th";
+    switch (n % 10) {
+      case 1: return n + "st";
+      case 2: return n + "nd";
+      case 3: return n + "rd";
+      default: return n + "th";
+    }
+  }
+
   // .node-label is 1.5rem (15px); ~9.5px/char is a safe estimate for this
   // font at that size. Capped the same way the label text itself is
   // truncated, so the estimate matches what's actually drawn.
@@ -484,6 +534,7 @@ footer p + p { margin-top: 1em; }
         tooltip.innerHTML = '<div class="ttl">' + escapeHtml(node.label) + '</div><div class="sub">' +
           escapeHtml(sub) + " &middot; " + node.letters + " letter" + (node.letters === 1 ? "" : "s") + "</div>";
         tooltip.hidden = false;
+        showDetail(node, sub);
       };
       var move = function (evt) {
         tooltip.style.left = (evt.clientX + 14) + "px";
@@ -511,6 +562,7 @@ footer p + p { margin-top: 1em; }
     toggleBtn.setAttribute("aria-pressed", "false");
     tableWrap.hidden = true;
     svg.closest(".graph-scroll").hidden = false;
+    detailEl.hidden = true;
     renderTable(render(buildOverviewGraph(), null));
   }
 
@@ -518,6 +570,11 @@ footer p + p { margin-top: 1em; }
     var graph = buildFocusGraph(kind, key);
     renderTable(render(graph, graph.center));
     searchInput.value = (kind === "topic" ? key : DATA.members[key].name);
+    var centerRec = kind === "topic" ? topicRec(key) : memberRec(key);
+    var sub = kind === "member"
+      ? [centerRec.chamber === "sen" ? "Senate" : "House", centerRec.party, centerRec.state].filter(Boolean).join(" · ")
+      : "Topic";
+    showDetail(centerRec, sub);
   }
 
   function renderTable(graph) {
