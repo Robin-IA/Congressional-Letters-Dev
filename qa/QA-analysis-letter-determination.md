@@ -54,6 +54,25 @@ newspaper (Robin, 18 November 2026, #1330); the newspaper is a name. A
 "welcome to my web page" message is a web page, discarded under test 1;
 one that says more than a welcome is read as a letter (#1332).
 
+**Not a letter: an op-ed or column that mentions a newspaper, with no
+addressee** (Robin, 8 December 2026, #242). The bullet above is for a letter
+genuinely addressed to a newspaper or its editor — test 1's ordinary
+addressee requirement, just naming an institution instead of a person. It is
+not a carve-out for anything that discusses what a newspaper printed. A
+piece that opens straight into argument, with no salutation or addressee at
+all, fails test 1 the same as any other unaddressed writing, whatever it is
+about. Two examples read and discarded on this basis:
+- Blumenauer's `Lettertoeditorillegallogging.doc` (digest
+  `F7DSLALE3DWG5PPNKPAX27IN6DEG3YN5`, dated 17 April 2007): opens "The illegal
+  timber trade is an affront to..." citing a specific Washington Post article
+  by headline and date, and closes with his name, title and city — a
+  signature, but no salutation or addressee anywhere in it.
+- King's `letter-to-des-moines-register-from-congressman-steve-king` (digest
+  `KJEBZ2PE6GZZ2XS5ZLSU73HBWW3KZKIH`, dated 21 May 2004): the site's own
+  category is "Column", formatted as a press release ("FOR IMMEDIATE
+  RELEASE", with a press contact's name, phone and fax), opening "The Des
+  Moines Register has called..." straight into argument. No salutation.
+
 ## Test 2: does it belong to Congress?
 
 A letter is **kept** if any one holds:
