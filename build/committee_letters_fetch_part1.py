@@ -4,6 +4,7 @@ stdout immediately (not just at the end), so a partial run is still usable.
 Scoped to a smaller host subset for a fast, real Part 1 (#23 batch 2 pickup,
 2026-12-08): the full 1,591-digest, 7-host run only writes output at the
 very end, so a partial run of it produces nothing usable."""
+import gzip
 import json
 import re
 import sys
@@ -69,6 +70,19 @@ def fetch(record: dict, pause: float = 0.8, timeout: int = 20) -> dict:
         req = urllib.request.Request(wb_url, headers=UA)
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             blob = resp.read()
+            # id_ mode replays the capture's original response bytes
+            # untouched, headers included -- no Accept-Encoding was sent,
+            # but a page captured gzip-compressed is still served
+            # gzip-compressed. Undetected, this doesn't fail loudly: the
+            # garbled bytes still decode (as replacement-char-laden
+            # "text") and can even pass a >=50-char length check, so a
+            # gzip-encoded capture silently looks like real, if odd,
+            # content instead of an obvious empty fetch (#23 batch 3).
+            if (resp.headers.get("Content-Encoding", "") or "").lower() == "gzip":
+                try:
+                    blob = gzip.decompress(blob)
+                except Exception:
+                    pass
     except Exception as exc:
         return {**record, "fetch_error": str(exc), "text": "", "chars": 0}
     finally:
