@@ -346,6 +346,36 @@ FIX_NAMES = {
     # same mismatch pushed back one Congress further and is flagged again in
     # this pass's report rather than acted on.
     "Unexploded Ordinance (UXO) Caucus": "Unexploded Ordnance (UXO) Caucus",
+    # 110th-Congress-specific CMO-PDF (110.pdf) extraction artifacts found
+    # while computing #1739's 110th-Congress remaining count.
+    #
+    # Two adjacent caucus rows merged, with the first caucus's own officers
+    # glued in between (same family as the 113th/112th merges above). The
+    # row's own listed officers (Robert Wexler, Dan Burton) match exactly
+    # the 109th/111th Congress's "Friends of Paraguay Caucus" officer rows
+    # (also Wexler/Burton) -- confirming the collapse target is the second,
+    # trailing caucus name, not the first. "David Price Tammy Baldwin
+    # Louise Slaughter" are themselves the preceding "Future of American
+    # Media Caucus" row's own 109th-Congress officers, glued on rather than
+    # starting a new row (that caucus is unaffected, already present as its
+    # own clean, already-searched entry -- "Future of American Media (FAM)
+    # Caucus" -- elsewhere in caucus-officers.csv).
+    "Future of American Media Caucus David Price Tammy Baldwin Louise Slaughter Friends of Paraguay Caucus":
+        "Friends of Paraguay Caucus",
+    # Same two-adjacent-rows-merged pattern: the row's own listed officers
+    # (Vernon Ehlers, John Dingell, Mark Kirk, Louise Slaughter) match
+    # exactly the 109th Congress's "Great Lakes Task Force" officer rows,
+    # confirming the collapse target is the second, trailing name. "Global
+    # Family Day Caucus" is the preceding row's own real name with no
+    # officers glued on (unaffected; not separately searched here since no
+    # officer evidence ties it to this merged row).
+    "Global Family Day Caucus Great Lakes Task Force": "Great Lakes Task Force",
+    # A typo/truncation variant distinct from the "Unexploded Ordinance
+    # (UXO) Caucus" fix above: 110.pdf's own text drops "(UXO)" entirely.
+    # The row's own officer, Earl Blumenauer, is an exact match for the
+    # manifest's already-searched, status "found" entry below, whose own
+    # note names him as founder.
+    "Unexploded Ordinance Caucus": "Congressional Unexploded Ordnance(UXO)/Demining Caucus",
 }
 
 
