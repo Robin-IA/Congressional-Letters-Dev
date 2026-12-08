@@ -114,6 +114,31 @@ FIX_NAMES = {
     # collapses onto the 113th/114th's clean name for the same caucus.
     "Hidden Heroes Caucus for Military and Veteran Caregivers Democrat Leader Nancy Pelosi":
         "Congressional Hidden Heroes Caucus for Military and Veteran Caregivers",
+    # 115th-Congress-specific CMO-PDF (115.pdf) extraction artifacts found
+    # while searching the true-remaining 115th names (#1739 Part C): a
+    # "Rep." officer-title prefix OCR-misread as "Reo." glued onto the front
+    # of the real caucus name, in the same way a trailing label gets glued
+    # onto the end elsewhere in this dict. Sits alphabetically between
+    # "Congressional Jazz Caucus" and "Congressional Kidney Caucus" in the
+    # raw CSV (i.e. where a "Congressional Jo..." name belongs), and
+    # "Congressional Joint Strike Fighter Caucus" is the clean name already
+    # searched (status: none) via its 112th/113th/114th/118th rows.
+    "Reo. Doug Collins Congressional Joint Strike Fighter Caucus": "Congressional Joint Strike Fighter Caucus",
+    # A "Eligible Congressional Member Organizations (ECMO)" section-header
+    # label (the CMO-PDF's own heading for a block of recognized ECMOs)
+    # glued onto the front of "Congressional Black Caucus" instead of
+    # starting a new heading row; "Congressional Black Caucus" is the clean
+    # name already searched (status: found, cbc.house.gov) via its
+    # 107th-114th/117th-119th rows.
+    "Eligible Congressional Member Organizations (ECMO) Congressional Black Caucus": "Congressional Black Caucus",
+    # 115.pdf's own text reads "Problems Solvers Caucus" (extra "s"), a
+    # CMO-PDF-source typo rather than a glued-label artifact, but the same
+    # caucus as "Problem Solvers Caucus" (116th-118th) / "Congressional
+    # Problem Solvers Caucus" (113th-114th, 119th) -- same officers (Tom
+    # Reed, Josh Gottheimer) across 113th-116th. Collapsed onto the shorter
+    # form already searched (status: found, problemsolverscaucus.house.gov)
+    # rather than searched again as if it were a distinct caucus.
+    "Problems Solvers Caucus": "Problem Solvers Caucus",
 }
 
 
