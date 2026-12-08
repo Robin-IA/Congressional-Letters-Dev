@@ -97,6 +97,20 @@ DROP_NAMES = {
     # policy as the unrecoverable 115th drops above: dropped rather than
     # guessed at.
     " Lydia Griggsby", " Reed Linsk",
+    # 113th-Congress-specific CMO-PDF (113.pdf) extraction artifacts found while
+    # computing #1739's 113th-Congress remaining count: a different flavor of
+    # row-split bug than the ones above. Here a row's final officer's first
+    # name is cut off (e.g. "Tim" where "Tim Walz" belongs), its surname spills
+    # into the *next* row's caucus-name column by itself (e.g. "Walz"), and
+    # that next row's real caucus name -- the one its own first officer
+    # actually belongs to -- is lost entirely, with no recoverable name
+    # anywhere in the row or its CSV neighbors (confirmed by inspecting the
+    # surrounding alphabetically-ordered rows for each one). Same "unrecoverable,
+    # drop rather than guess" policy as the 114th/115th artifacts above. Two of
+    # these ("Larsen", "Steve Cohen") each absorbed two officer rows rather
+    # than one.
+    "Walz", "Kinzinger", "Larsen", "Sessions", "Ros-Lehtinen", "Honda",
+    "John Cornyn", "Steve Cohen", "Schultz",
 }
 FIX_NAMES = {
     "225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus",
