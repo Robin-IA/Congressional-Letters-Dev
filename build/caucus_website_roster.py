@@ -89,6 +89,14 @@ DROP_NAMES = {
     # dropped from the search list rather than guessed at or searched as if
     # they were real caucus names.
     "Rep.Marc Veasey", "Diane Black", "Frank LoBiondo", "Jackie Speier",
+    # 114th-Congress-specific CMO-PDF (114.pdf) extraction artifacts found
+    # while computing #1739's 114th-Congress remaining count: a Wingdings
+    # bullet glyph (U+F0B7) followed by a staff contact's own name, with no
+    # recoverable caucus name anywhere in the row or its CSV neighbors (the
+    # surrounding rows are unrelated, already-complete caucuses) -- same
+    # policy as the unrecoverable 115th drops above: dropped rather than
+    # guessed at.
+    " Lydia Griggsby", " Reed Linsk",
 }
 FIX_NAMES = {
     "225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus",
@@ -139,6 +147,43 @@ FIX_NAMES = {
     # form already searched (status: found, problemsolverscaucus.house.gov)
     # rather than searched again as if it were a distinct caucus.
     "Problems Solvers Caucus": "Problem Solvers Caucus",
+    # 114th-Congress-specific CMO-PDF (114.pdf) extraction artifacts found
+    # while computing #1739's 114th-Congress remaining count: a Wingdings
+    # bullet glyph (U+F0B7, rendered from a PDF bullet-list font) followed by
+    # a staff contact's own name, glued onto the front of the real caucus
+    # name -- the same "label glued onto the name" bug as the 115th's
+    # "Reo. Doug Collins ..." entry above, just with a bullet-point contact
+    # name instead of an OCR-misread officer title. Each collapses onto a
+    # name already present (and already searched) elsewhere in the 107-118
+    # manifest.
+    " Brendon Plack Congressional Interstate 11 Caucus": "Congressional Interstate 11 Caucus",
+    " Tom Tucker Congressional Ukraine Caucus": "Congressional Ukraine Caucus",
+    " Melanie Rhinehart Van Tassell Congressional Women's High Tech Caucus": "Congressional Women's High Tech Caucus",
+    # Same 114th-Congress bullet-glyph-plus-name artifact, but here the real
+    # caucus name was lost entirely -- only the bullet and a staff contact's
+    # own name survived extraction, with no caucus name recoverable from the
+    # row itself or its CSV neighbors (same situation as the 115th's
+    # "Rep.Marc Veasey" / "Diane Black" / etc. drops above). Dropped rather
+    # than guessed at.
+    # (see DROP_NAMES below for " Lydia Griggsby" and " Reed Linsk")
+    #
+    # A "Board Member(s):" column-header label glued onto the end of the
+    # caucus name (same family as the "Co-Chair(s):" bug above, different
+    # label text and position).
+    "Congressional My Brother's Keeper Caucus Board Member(s):": "Congressional My Brother's Keeper Caucus",
+    # Two adjacent caucus rows merged into one during PDF extraction: the
+    # true "Congressional Prayer Caucus" row (chaired by J. Randy Forbes,
+    # confirmed in the 107-118 manifest as its own entry) lost its row break
+    # before the next caucus, "Congressional Pre-K Caucus" -- whose name
+    # header absorbed "J. Randy Forbes" as if it were part of the name, and
+    # whose own officers (Castro, Clark, Cole, Hanna -- the Pre-K Caucus's
+    # actual, already-confirmed officer slate) are the ones actually listed
+    # under this merged row. Collapsed onto "Congressional Pre-K Caucus"
+    # (already searched, status: found, prekcaucus-castro.house.gov) rather
+    # than treated as a new, unsearchable combined name; the Prayer Caucus
+    # itself is unaffected since it is already a separate, already-searched
+    # entry elsewhere in caucus-officers.csv.
+    "Congressional Prayer Caucus J. Randy Forbes Congressional Pre-K Caucus": "Congressional Pre-K Caucus",
 }
 
 
