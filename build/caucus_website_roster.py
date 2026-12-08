@@ -111,6 +111,14 @@ DROP_NAMES = {
     # than one.
     "Walz", "Kinzinger", "Larsen", "Sessions", "Ros-Lehtinen", "Honda",
     "John Cornyn", "Steve Cohen", "Schultz",
+    # 112th-Congress-specific CMO-PDF (112.pdf) extraction artifacts found
+    # while computing #1739's 112th-Congress remaining count: same "row-split,
+    # real caucus name lost entirely, only an officer's own name survived"
+    # bug as the 113th drops above, but here the surviving fragment is a full
+    # name rather than a bare surname. Confirmed unrecoverable by inspecting
+    # the surrounding alphabetically-ordered rows for each (no caucus name
+    # recoverable from the row or its CSV neighbors).
+    "Corrine Brown", "Mike Honda",
 }
 FIX_NAMES = {
     "225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus",
@@ -198,6 +206,146 @@ FIX_NAMES = {
     # itself is unaffected since it is already a separate, already-searched
     # entry elsewhere in caucus-officers.csv.
     "Congressional Prayer Caucus J. Randy Forbes Congressional Pre-K Caucus": "Congressional Pre-K Caucus",
+    # 112th-Congress-specific CMO-PDF (112.pdf) extraction artifacts found
+    # while computing #1739's 112th-Congress remaining count: the same
+    # "two adjacent caucus rows merged, with the first caucus's own officer
+    # name(s) glued in between" bug as the 113th's "Congressional Prayer
+    # Caucus J. Randy Forbes Congressional Pre-K Caucus" fix above, just with
+    # a different pair of caucuses each time. In each case the row's own
+    # listed officers (confirmed against the second caucus's known chairs,
+    # where the manifest or other-Congress rows already attest them) belong
+    # to the *second*, collapsed-onto caucus, not the first (which is
+    # unaffected, already present as its own clean entry elsewhere in
+    # caucus-officers.csv).
+    "Congressional Boating Caucus Candice Miller; Joe Donnelly Congressional Bourbon Caucus":
+        "Congressional Bourbon Caucus",  # row's officers Guthrie/Yarmuth match the
+        # manifest's own "Founded 2009 by Yarmuth/Guthrie" note for Bourbon Caucus
+    "Congressional Global Health Caucus Betty McCollum; Dave Reichert Congressional Global Road Safety Caucus":
+        "Congressional Global Road Safety Caucus",
+    "Congressional Philanthropy Caucus Patrick J. Tiberi; John Lewis Congressional Ports-to-Plains Caucus":
+        "Congressional Ports-to-Plains Caucus",  # row's officers (Neugebauer, Smith,
+        # Cornyn, Nelson) fit the Texas/Plains-corridor Ports-to-Plains Caucus
+    "John Senger (Sullivan) Jeremy Woodrum (Crowley) Congressional Friends of Panama Caucus":
+        "Congressional Friends of Panama Caucus",  # "(Sullivan)"/"(Crowley)" are the
+        # preceding "Congressional Friends of Liechtenstein Caucus" row's own
+        # confirmed officers (John Sullivan, Joseph Crowley); the glued names
+        # are their staff contacts, not a new caucus
+    "Tim Aiken (Moran) Gary Kline (Bilbray) Congressional Taiwan Caucus":
+        "Congressional Taiwan Caucus",  # same pattern: "(Moran)"/"(Bilbray)" are the
+        # preceding "Congressional Synthetic Biology Caucus" row's own confirmed
+        # officers (James Moran, Brian Bilbray); Taiwan Caucus already searched
+        # (status: found, sherman.house.gov/taiwancaucus)
+    # Same family, but a single real caucus name with an officer's title or
+    # name glued onto one end only (no second caucus absorbed) -- same
+    # pattern as the 119th's "Reo. Doug Collins ..." / "... Board Member(s):"
+    # fixes above.
+    "Congressional China Caucus Rep. J Randy Forbes": "Congressional China Caucus",
+    "Congressional Efficiency Caucus Date Approve: 1/4/2012": "Congressional Efficiency Caucus",
+    "Congressional Hispanic Caucus Co-Chairs": "Congressional Hispanic Caucus",
+    "Justin Law (Miller) California Democratic Congressional Delegation":
+        "California Democratic Congressional Delegation",  # "Justin Law (Miller)" is
+        # the preceding "Building a Better America Caucus" row's own chair's
+        # (Gary Miller) staff contact, glued onto the front
+    "Taylor Share Coalition for Autism Research and Education (C.A.R.E.)":
+        "Coalition for Autism Research and Education (C.A.R.E.)",  # a staff-contact
+        # name glued onto the front, same family as the bullet-glyph-plus-name
+        # 114th artifacts above, but recoverable here since the real name survives
+    # A truncated version of the "two caucuses merged" bug above: the second
+    # caucus's name itself was cut off mid-extraction ("Congressional Public
+    # Service" with no trailing "Caucus"), but it matches the already-searched
+    # "Congressional Public Service Caucus" entry (status: none) closely enough
+    # (same officer-glue pattern, "Henry Cuellar" being the preceding Pro-Trade
+    # Caucus's own chair) to collapse onto it rather than invent a new name.
+    "Congressional Pro-Trade Caucus Henry Cuellar Congressional Public Service":
+        "Congressional Public Service Caucus",
+    # A row-split bug, same family as the 113th's "Walz"/"Larsen"/etc. above:
+    # the preceding "Congressional Down Syndrome Caucus" row's final officer,
+    # "Eleanor Holmes" (Norton), lost her surname to a split, and "Norton"
+    # spilled over to glue onto the front of the *next* row's real caucus
+    # name instead of landing back on her own row. Unlike the unrecoverable
+    # 113th cases, the real caucus name here survives intact after the
+    # spilled surname, so it is fixed rather than dropped.
+    "Norton Congressional Dyslexia Caucus": "Congressional Dyslexia Caucus",
+    # Same row-split family: "John Shimkus" (a known Congressional Coal Caucus
+    # co-chair) glued onto the front of the next real caucus name, which also
+    # carries a CMO-PDF-source typo ("Adaption" for "Adaptation") -- collapsed
+    # onto the correctly-spelled name already used in other Congresses'
+    # caucus-officers.csv rows, same policy as the 115th's "Problems Solvers
+    # Caucus" -> "Problem Solvers Caucus" typo fix.
+    "John Shimkus Congressional Coalition on Adaption": "Congressional Coalition on Adaptation",
+    # A third officer-name-glued-onto-a-real-caucus-name case, but with BOTH a
+    # chair's name in front AND a co-chair's name appended after a single real
+    # caucus name (no second caucus absorbed): "Mike Simpson" and "Maurice D.
+    # Hinchey" are the Congressional Defense Energy Security Caucus's actual,
+    # historically-documented co-chairs.
+    "Mike Simpson Congressional Defense Energy Security Caucus Maurice D. Hinchey":
+        "Congressional Defense Energy Security Caucus",
+    # Collapses onto the exact-string name already searched (status: none) in
+    # the 113th/114th manifest entries rather than the differently-prefixed
+    # "Congressional Savings and Ownership Caucus" seen in the 109th-111th --
+    # the row's own officers (Cooper, Petri, Pitts, Tsongas) match that
+    # existing entry's own note verbatim ("later Cooper/Petri/Pitts/Tsongas").
+    # "Melanie Rhinehart Van Tassell (Thompson)"/"Kimberly Betz (McMorris
+    # Rodgers)" are the preceding "Rural Health Care Coalition (RHCC)" row's
+    # own confirmed co-chairs' (Mike Thompson, Cathy McMorris Rodgers) staff
+    # contacts, glued onto the front.
+    "Melanie Rhinehart Van Tassell (Thompson) Kimberly Betz (McMorris Rodgers) Saving and Ownership Caucus":
+        "Savings and Ownership Caucus",
+    # 111th-Congress-specific CMO-PDF (111.pdf) extraction artifacts found
+    # while computing #1739's 111th-Congress remaining count: the same
+    # "chair/officer's own name glued onto the front of the real caucus name"
+    # bug as the 112th/114th fixes above. Each collapses onto a clean name
+    # already present (and already searched) in the 107-118 manifest, and
+    # each row's own listed officers match that existing entry's confirmed
+    # officers or notes, confirming the collapse:
+    "Charles Boustany Congressional Friends of Liechtenstein Caucus":
+        "Congressional Friends of Liechtenstein Caucus",  # row's officers (John
+        # Sullivan, Joseph Crowley) match exactly the officers already
+        # recorded for this caucus via the "Congressional Friends of Panama
+        # Caucus" fix's own note above ("(Sullivan)"/"(Crowley)" are Friends
+        # of Liechtenstein's confirmed officers)
+    "Delegate Eleanor Holmes Norton Congressional Entertainment Industries Caucus":
+        "Congressional Entertainment Industries Caucus",  # matches the
+        # manifest's own ambiguous-status note naming founding chair Diane
+        # Watson; "Delegate Eleanor Holmes Norton" here is a different
+        # officer's name/title glued onto the front, not Watson's, but the
+        # caucus name itself is unambiguous
+    "Frank Lobiondo Coalition on Autism Research and Education (CARE)":
+        "Coalition for Autism Research and Education (C.A.R.E.)",  # row's
+        # officers (Michael Doyle, Christopher Smith) match this caucus's
+        # already-confirmed founders (Chris Smith and Mike Doyle, 107th
+        # Congress) per the manifest's own note; "Frank Lobiondo" (a
+        # misspelling of Frank LoBiondo) is a chair name glued onto the
+        # front, with "on"/"(CARE)" extraction variants of "for"/"(C.A.R.E.)"
+    "Gus M. Bilirakis Congressional Caucus on Homelessness":
+        "Congressional Caucus on Homelessness",  # same chair-name-glued-onto-
+        # front pattern; the clean name is already searched (status: none)
+        # and reused from the 119th caucus-website search
+    "Joe Wilson Congressional Rural Caucus": "Congressional Rural Caucus",
+        # row's officer Adrian Smith matches the manifest's own note
+        # (ruralcaucus-adriansmith.house.gov)
+    "Rep.Collin Peterson Congressional Pollinator Protection Caucus":
+        "Congressional Pollinator Protection Caucus",  # row's officers
+        # (Alcee Hastings, Timothy Johnson) match the manifest's own note
+        # ("Launched c.2010 by Reps. Hastings and Johnson")
+    "Rob Bishop Democratic Israel Working Group": "Democratic Israel Working Group",
+        # same chair-name-glued-onto-front pattern; clean name already
+        # searched (status: none, no congressional body by this name found)
+    "Todd Russell Platts Congressional Buy American Caucus":
+        "Congressional Buy American Caucus",  # matches the manifest's own
+        # note ("Inaugural meeting dated to 2010")
+    # A typo variant, not a glued-name artifact: 111.pdf spells this caucus
+    # "Unexploded Ordinance (UXO) Caucus" ("Ordinance" for "Ordnance"), same
+    # caucus as "Unexploded Ordnance (UXO) Caucus" already searched (status:
+    # ambiguous, halousa.org) for later Congresses -- same
+    # typo-collapse policy as "Problems Solvers Caucus" above. Note: the
+    # manifest's own note for this caucus already flags it as "Formed
+    # November 2018 ... AFTER the 112th Congress" (a pre-existing
+    # caucus-officers.csv data-quality issue noted in a prior pass); its
+    # appearance here in the 111th Congress (2009-11), earlier still, is the
+    # same mismatch pushed back one Congress further and is flagged again in
+    # this pass's report rather than acted on.
+    "Unexploded Ordinance (UXO) Caucus": "Unexploded Ordnance (UXO) Caucus",
 }
 
 
