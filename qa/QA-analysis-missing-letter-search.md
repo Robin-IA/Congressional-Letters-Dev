@@ -153,16 +153,20 @@ in this corpus still gets recorded as a recipient). Here the cc line is
 instead the clue that led to an off-corpus document outside the harvest's
 scope entirely.
 
-**Don't close this kind of find as a routine out-of-scope dead end.**
-Record the full identification on the issue (title, author, recipients,
-date, URL, first-capture digest) exactly as if it had been filed, so the
-work is not lost — then open a separate issue for Robin's own review
-rather than deciding the scope question in the missing-letter issue
-itself. Whether a cc-sourced, off-corpus document like this should ever
-count as part of the congressional record this project builds is a
-standing, undecided question (#1719) — each case should flag it rather
-than silently re-deciding "out of scope" the same way every time it
-recurs.
+**Decided (Robin, #1719): a cc-sourced, off-corpus document is in scope
+only when a member's own site actually hosts/reposts the document's full
+text — not when it merely links to, cites, or references a copy that
+lives on the host organization's own site.** Neither #1541 (the WGA letter
+lives only on `westgov.org`) nor #1637 (Lantos's cosigned letter to
+President Uribe lives only on human-rights-NGO archives, derechos.org/
+nizkor and lawg.org) was actually reposted on any member's own site, so
+both stay out of scope under this rule — consistent with how each was
+closed individually before the rule existed.
+
+**Still record the full identification on the issue** (title, author,
+recipients, date, URL, first-capture digest) exactly as if it had been
+filed, so the work is not lost, even when the document itself turns out
+to be out of scope under this rule.
 
 ## Option 3: which Wayback harvest to check, across a year
 
