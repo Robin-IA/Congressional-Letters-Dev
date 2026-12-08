@@ -97,23 +97,33 @@ RECIPIENTS = [
 ]
 
 # ---------------------------------------------------------------- titles
+# Role phrase added for every signer filed with an institutional role
+# (chair/ranking_member/acting_chair/acting_ranking_member/vice_chairman) --
+# matching batches 1/2's "...as Chairman and Ranking Member of the
+# [Committee], D Month YYYY" style. The UK Ambassador letter is the one
+# exception: its signers are filed as plain cosigners (no institutional
+# role invoked in the signature block), so it correctly carries no role
+# phrase. No exact precedent existed yet for three chairs from three
+# different committees signing one letter together (the SBIR/STTR series):
+# this batch establishes "as Chairmen of the [Committee], the [Committee],
+# and the [Committee]" for that case (Robin, 2026-12-08 review on PR #1889).
 TITLES = {
-    "6ML7GRVSN32F6DDAHTUNF4VDJXRKNUML": "On NVIDIA Chip Exports to DeepSeek-Linked Entities — to NVIDIA, 16 April 2025",
+    "6ML7GRVSN32F6DDAHTUNF4VDJXRKNUML": "On NVIDIA Chip Exports to DeepSeek-Linked Entities — to NVIDIA, as Chairman and Ranking Member of the House Select Committee on the Chinese Communist Party, 16 April 2025",
     "ZFRKIU42CPMBXHCEMLEH7BR3JKIALANN": "On the Proposed Chinese Embassy in London and Jimmy Lai's Detention — to the Embassy of the United Kingdom, 26 February 2025",
-    "MAS3PD2F4DBB4UUA2YWC6A5XSBWICRHC": "On Distinguishing Somaliland From Somalia in State Department Travel Advisories — to Secretary Rubio, 2 September 2025",
-    "JZ75RAD4MYLZOXBIKPUOEEBSO3GBD7CU": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Maryland, 19 March 2025",
-    "UXNIQFGDQGKVBDHCV5B4Y5NB223WJTYW": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Illinois, 19 March 2025",
-    "DLYUOTJWSFTCUTYTPDVFG7QZGXRGDXDO": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Southern California, 19 March 2025",
-    "RICYA6DIFGX36CBJBBNXIT5BQFPIYFDX": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Purdue University, 19 March 2025",
-    "A44PGWBUNNZDNCRGECCB57ZYVRDFQCR5": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Stanford University, 19 March 2025",
-    "ZLMFVC5R4WOW5XDQFSJMXSDI4LNM4IWC": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Carnegie Mellon University, 19 March 2025",
-    "G7HKW5C4JD3ZWNHZAEYQZM5RGTZAX22N": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Education, 26 February 2025",
-    "2B74CRXEXXHWS5ZBZCCZWLI6MBOZJIPA": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Defense, 26 February 2025",
-    "ORMKCAHIIKY2YTCE4YYP6X6MQJGN2ROZ": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Commerce, 26 February 2025",
-    "XDN3BWYSAACEK4GPXAGCAPAYGZSWGOD3": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Agriculture, 26 February 2025",
-    "EJ7COEXRMCLCKUE6TU2XBEPRNZC772H4": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Homeland Security, 26 February 2025",
-    "GMZHARBJWXUR5DUMM5CJUASTU3K363MX": "On Foreign Exploitation of SBIR and STTR Programs — to Environmental Protection Agency, 26 February 2025",
-    "ZLIVYSBBW42H4HOOMHFJSFG7HS67DOPO": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Transportation, 26 February 2025",
+    "MAS3PD2F4DBB4UUA2YWC6A5XSBWICRHC": "On Distinguishing Somaliland From Somalia in State Department Travel Advisories — to Secretary Rubio, as Co-Chair of the Congressional-Executive Commission on China and Chairman of the House Select Committee on the Chinese Communist Party, 2 September 2025",
+    "JZ75RAD4MYLZOXBIKPUOEEBSO3GBD7CU": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Maryland, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "UXNIQFGDQGKVBDHCV5B4Y5NB223WJTYW": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Illinois, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "DLYUOTJWSFTCUTYTPDVFG7QZGXRGDXDO": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to University of Southern California, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "RICYA6DIFGX36CBJBBNXIT5BQFPIYFDX": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Purdue University, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "A44PGWBUNNZDNCRGECCB57ZYVRDFQCR5": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Stanford University, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "ZLMFVC5R4WOW5XDQFSJMXSDI4LNM4IWC": "On Transparency From Universities on National Security Risks Posed by Chinese Nationals in STEM Programs — to Carnegie Mellon University, as Chairman of the House Select Committee on the Chinese Communist Party, 19 March 2025",
+    "G7HKW5C4JD3ZWNHZAEYQZM5RGTZAX22N": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Education, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "2B74CRXEXXHWS5ZBZCCZWLI6MBOZJIPA": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Defense, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "ORMKCAHIIKY2YTCE4YYP6X6MQJGN2ROZ": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Commerce, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "XDN3BWYSAACEK4GPXAGCAPAYGZSWGOD3": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Agriculture, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "EJ7COEXRMCLCKUE6TU2XBEPRNZC772H4": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Homeland Security, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "GMZHARBJWXUR5DUMM5CJUASTU3K363MX": "On Foreign Exploitation of SBIR and STTR Programs — to Environmental Protection Agency, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
+    "ZLIVYSBBW42H4HOOMHFJSFG7HS67DOPO": "On Foreign Exploitation of SBIR and STTR Programs — to Department of Transportation, as Chairmen of the House Committee on Small Business, the House Committee on Science, Space, and Technology, and the House Select Committee on the Chinese Communist Party, 26 February 2025",
 }
 
 # ---------------------------------------------------------------- topics
