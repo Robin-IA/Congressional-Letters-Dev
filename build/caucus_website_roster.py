@@ -74,7 +74,22 @@ OFFICERS = ROOT / "data" / "caucus-officers.csv"
 # a phone-number prefix glued onto it by the same extraction bug. Dropping/
 # fixing these here (for the *search* list only) rather than editing
 # caucus-officers.csv itself, which is out of this issue's scope.
-DROP_NAMES = {"225-4876", "Vice Chairs:", "225-3452", "225-4865", "225-5076"}
+DROP_NAMES = {
+    "225-4876", "Vice Chairs:", "225-3452", "225-4865", "225-5076",
+    # 115th-Congress-specific CMO-PDF (115.pdf) extraction artifacts found
+    # while computing #1739's 115th-Congress remaining count: a caucus row's
+    # real name was lost and an officer's own name leaked into the `caucus`
+    # column instead (confirmed by inspecting the surrounding rows -- each
+    # sits between two unrelated, alphabetically-ordered real caucus names,
+    # e.g. "Congressional Coastal Communities Caucus" / "Congressional Coast
+    # Guard Caucus" around "Frank LoBiondo"). Unlike the single-letter-prefix
+    # and phone-number-glued-onto-name bugs below, there is no recoverable
+    # clean caucus name to fix these onto from the CSV alone, so (per this
+    # script's own policy of not editing caucus-officers.csv itself) they are
+    # dropped from the search list rather than guessed at or searched as if
+    # they were real caucus names.
+    "Rep.Marc Veasey", "Diane Black", "Frank LoBiondo", "Jackie Speier",
+}
 FIX_NAMES = {
     "225-5076 Sustainable Investment Caucus": "Sustainable Investment Caucus",
     # 107th-118th extraction artifacts found while building the historical
@@ -85,6 +100,20 @@ FIX_NAMES = {
     "225-2631) Congressional Everglades Caucus": "Congressional Everglades Caucus",
     "225-3411 Sr. Bob Casey Congressional Museum Ships Caucus": "Sr. Bob Casey Congressional Museum Ships Caucus",
     "Congressional Academic Medicine B92:B113 Caucus": "Congressional Academic Medicine Caucus",
+    # 115th-Congress-specific CMO-PDF (115.pdf) extraction artifacts found
+    # while computing #1739's 115th-Congress remaining count: a "Co-Chair(s):"
+    # (or misspelled "Co-Cahir(s):"/"Co-Chiar(s):") column header glued onto
+    # the end of the caucus name instead of starting a new column/row.
+    "Congressional Burn Pits Caucus /Co-Cahir(s):": "Congressional Burn Pits Caucus",
+    "Congressional Liberia Caucus /Co-Cahir(s):": "Congressional Liberia Caucus",
+    "Congressional Solar Caucus /Co-Chiar(s):": "Congressional Solar Caucus",
+    "Congressional Songwriters' Caucus /Co-Chiar(s):": "Congressional Songwriters' Caucus",
+    "GOP Doctors Caucus / Co-Chair(s):": "GOP Doctors Caucus",
+    # 115th-Congress-specific: a "Democrat Leader Nancy Pelosi" officer/title
+    # label glued onto the end of the caucus name by the same extraction bug;
+    # collapses onto the 113th/114th's clean name for the same caucus.
+    "Hidden Heroes Caucus for Military and Veteran Caregivers Democrat Leader Nancy Pelosi":
+        "Congressional Hidden Heroes Caucus for Military and Veteran Caregivers",
 }
 
 
