@@ -291,6 +291,61 @@ FIX_NAMES = {
     # contacts, glued onto the front.
     "Melanie Rhinehart Van Tassell (Thompson) Kimberly Betz (McMorris Rodgers) Saving and Ownership Caucus":
         "Savings and Ownership Caucus",
+    # 111th-Congress-specific CMO-PDF (111.pdf) extraction artifacts found
+    # while computing #1739's 111th-Congress remaining count: the same
+    # "chair/officer's own name glued onto the front of the real caucus name"
+    # bug as the 112th/114th fixes above. Each collapses onto a clean name
+    # already present (and already searched) in the 107-118 manifest, and
+    # each row's own listed officers match that existing entry's confirmed
+    # officers or notes, confirming the collapse:
+    "Charles Boustany Congressional Friends of Liechtenstein Caucus":
+        "Congressional Friends of Liechtenstein Caucus",  # row's officers (John
+        # Sullivan, Joseph Crowley) match exactly the officers already
+        # recorded for this caucus via the "Congressional Friends of Panama
+        # Caucus" fix's own note above ("(Sullivan)"/"(Crowley)" are Friends
+        # of Liechtenstein's confirmed officers)
+    "Delegate Eleanor Holmes Norton Congressional Entertainment Industries Caucus":
+        "Congressional Entertainment Industries Caucus",  # matches the
+        # manifest's own ambiguous-status note naming founding chair Diane
+        # Watson; "Delegate Eleanor Holmes Norton" here is a different
+        # officer's name/title glued onto the front, not Watson's, but the
+        # caucus name itself is unambiguous
+    "Frank Lobiondo Coalition on Autism Research and Education (CARE)":
+        "Coalition for Autism Research and Education (C.A.R.E.)",  # row's
+        # officers (Michael Doyle, Christopher Smith) match this caucus's
+        # already-confirmed founders (Chris Smith and Mike Doyle, 107th
+        # Congress) per the manifest's own note; "Frank Lobiondo" (a
+        # misspelling of Frank LoBiondo) is a chair name glued onto the
+        # front, with "on"/"(CARE)" extraction variants of "for"/"(C.A.R.E.)"
+    "Gus M. Bilirakis Congressional Caucus on Homelessness":
+        "Congressional Caucus on Homelessness",  # same chair-name-glued-onto-
+        # front pattern; the clean name is already searched (status: none)
+        # and reused from the 119th caucus-website search
+    "Joe Wilson Congressional Rural Caucus": "Congressional Rural Caucus",
+        # row's officer Adrian Smith matches the manifest's own note
+        # (ruralcaucus-adriansmith.house.gov)
+    "Rep.Collin Peterson Congressional Pollinator Protection Caucus":
+        "Congressional Pollinator Protection Caucus",  # row's officers
+        # (Alcee Hastings, Timothy Johnson) match the manifest's own note
+        # ("Launched c.2010 by Reps. Hastings and Johnson")
+    "Rob Bishop Democratic Israel Working Group": "Democratic Israel Working Group",
+        # same chair-name-glued-onto-front pattern; clean name already
+        # searched (status: none, no congressional body by this name found)
+    "Todd Russell Platts Congressional Buy American Caucus":
+        "Congressional Buy American Caucus",  # matches the manifest's own
+        # note ("Inaugural meeting dated to 2010")
+    # A typo variant, not a glued-name artifact: 111.pdf spells this caucus
+    # "Unexploded Ordinance (UXO) Caucus" ("Ordinance" for "Ordnance"), same
+    # caucus as "Unexploded Ordnance (UXO) Caucus" already searched (status:
+    # ambiguous, halousa.org) for later Congresses -- same
+    # typo-collapse policy as "Problems Solvers Caucus" above. Note: the
+    # manifest's own note for this caucus already flags it as "Formed
+    # November 2018 ... AFTER the 112th Congress" (a pre-existing
+    # caucus-officers.csv data-quality issue noted in a prior pass); its
+    # appearance here in the 111th Congress (2009-11), earlier still, is the
+    # same mismatch pushed back one Congress further and is flagged again in
+    # this pass's report rather than acted on.
+    "Unexploded Ordinance (UXO) Caucus": "Unexploded Ordnance (UXO) Caucus",
 }
 
 
