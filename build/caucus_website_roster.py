@@ -432,6 +432,58 @@ FIX_NAMES = {
     # site, the best-matching already-searched entry for this exact
     # Congress's row.
     "Coalition on Autism Research and Education": "Congressional Coalition for Autism Research and Education",
+    # 108th-Congress-specific CMO-PDF (108.pdf) extraction artifacts found
+    # while computing #1739's 108th-Congress remaining count. Each was
+    # confirmed by matching the row's own listed officer bioguide IDs (or,
+    # where a bioguide is blank in the CSV, the officer's name string)
+    # against an already-searched manifest entry's officers in another
+    # Congress, same method as the "Christensen Congressional Grains
+    # Caucus" row-split case above.
+    #
+    # A contact-info prefix (chair name, staffer, phone extension) glued
+    # onto the real caucus name, same family as the phone-number-prefix
+    # bugs noted at the top of DROP_NAMES. Row's own officers (Mark Kirk,
+    # Rob Andrews) match the 109th/110th/111th Congresses' clean "Iran
+    # Working Group" rows exactly.
+    "Rep, Mike Ross (Toby Stephens - 53772) Iran Working Group": "Iran Working Group",
+    # A CMO-PDF-source typo/variant ("Innitiatives Coalition" for
+    # "Initiatives Caucus"), not a glued-label artifact. Row's own officers
+    # (Harold Ford, Mark Green) match the 109th Congress's clean
+    # "Community Solutions and Initiatives Caucus" rows exactly.
+    "Community Solutions and Innitiatives Coalition": "Community Solutions and Initiatives Caucus",
+    # The remaining entries below are CMO-PDF-source spelling/punctuation/
+    # wording variants (not glued-label artifacts), each confirmed by an
+    # officer-bioguide overlap with an already-searched manifest entry:
+    "Caucus on India and Indian Americans": "Congressional Caucus on India and Indian-Americans",
+    "Congressional Caucus to Control and Fight Methamphetamine": "Congressional Caucus to Fight and Control Methamphetamine",
+    "Congressional Human Rights Caucus (CHRC)": "Congressional Human Rights Caucus",
+    "Congressional Sex and Violence in the Media Caucus": "Sex and Violence in the Media Caucus",
+    "Congressional Ukranian Caucus": "Congressional Ukrainian Caucus",
+    "House Navy/Marine Corps Caucus": "Navy-Marine Corps Caucus",
+    "House New Democrat Coalition (NDC)": "New Democrat Coalition (NDC)",
+    "House Immigration Reform Caucus": "Congressional Immigration Reform Caucus",
+    "Malaysia Trade, Security, and Economic Cooperation Caucus": "Malaysia Trade, Security and Economic Cooperation Caucus",
+    "School Health and Safety Caucus": "Congressional School Health and Safety Caucus",
+    "U.S. - Vietnam Caucus": "U.S.-Vietnam Caucus",
+    "Washington Waste Watchers": "Washington Waste Watchers Caucus",
+    "Qatari-American Economic, Strategic Defense, Cultural and Educational Partnership Caucus":
+        "Qatari-American Economic Strategic Defense, Cultural, and Educational Partnership Caucus",
+    "Congressional Caucus on Ethiopia and Ethiopian-Americans": "Congressional Ethiopia and Ethiopian American Caucus",
+    "U.S. House Law Enforcement Caucus": "Law Enforcement Caucus",
+    "U.S.-Philippines Caucus": "U.S.-Philippines Friendship Caucus",
+    "Congressional Entertainment Caucus": "Congressional Entertainment Industries Caucus",
+    # 107th-Congress-specific CMO-PDF (107.pdf) spelling/wording/formatting
+    # variants (not glued-label artifacts), each confirmed by an
+    # officer-bioguide overlap with an already-searched manifest entry,
+    # same method as the 108th-Congress block above.
+    "Coalition for Autism Research and Education": "Congressional Coalition for Autism Research and Education",
+    "The Kashmir Forum": "Kashmir Forum",
+    "Pell Grant Caucus": "Congressional Pell Grant Caucus",
+    "The School Health & Safety Caucus": "Congressional School Health and Safety Caucus",
+    "The Malaysia Trade Security and Economic Cooperation Caucus": "Malaysia Trade, Security and Economic Cooperation Caucus",
+    "Strengthening the Mid-Atlantic Region for Tomorrow": "Strengthening the Mid-Atlantic Region for Tomorrow (SMART) Congressional Caucus",
+    "The Northeast-Midwest Congressional Coalition": "Northeast-Midwest Congressional Coalition",
+    "Congressional Philatelic (Stamp) Caucus": "Philatelic Caucus",
 }
 
 
