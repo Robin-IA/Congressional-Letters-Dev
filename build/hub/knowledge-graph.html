@@ -314,7 +314,7 @@ footer p + p { margin-top: 1em; }
     var byId = {}; graph.nodes.forEach(function (n) { byId[n.id] = n; });
 
     var nT = topicNodes.length;
-    var topicGap = 150;
+    var topicGap = 190;
     var topicRingRadius = Math.max(220, (nT * topicGap) / (2 * Math.PI));
     topicNodes.forEach(function (n, i) {
       var a = (i / nT) * Math.PI * 2 - Math.PI / 2;
@@ -338,7 +338,7 @@ footer p + p { margin-top: 1em; }
       var anchor = byId[topicLabel];
       if (!anchor) return;
       var members = groups[topicLabel];
-      var satRadius = 95;
+      var satRadius = 120;
       var spread = Math.min(Math.PI * 0.85, 0.5 * members.length);
       members.forEach(function (n, i) {
         var a = members.length > 1
@@ -362,7 +362,7 @@ footer p + p { margin-top: 1em; }
           var a = all[i], b = all[j];
           var dx = a.x - b.x, dy = a.y - b.y;
           var d = Math.sqrt(dx * dx + dy * dy) || 0.01;
-          var minD = sizeFor(a) + sizeFor(b) + labelHalfWidth(a) + labelHalfWidth(b) + 20;
+          var minD = sizeFor(a) + sizeFor(b) + labelHalfWidth(a) + labelHalfWidth(b) + 48;
           if (d < minD) {
             var push = (minD - d) / 2;
             var ux = dx / d, uy = dy / d;
@@ -378,7 +378,7 @@ footer p + p { margin-top: 1em; }
       minX = Math.min(minX, n.x); maxX = Math.max(maxX, n.x);
       minY = Math.min(minY, n.y); maxY = Math.max(maxY, n.y);
     });
-    var pad = 90;
+    var pad = 130;
     var w = (maxX - minX) + pad * 2, h = (maxY - minY) + pad * 2;
     var size = Math.max(w, h);
     var shiftX = pad - minX + (size - w) / 2, shiftY = pad - minY + (size - h) / 2;
@@ -401,7 +401,7 @@ footer p + p { margin-top: 1em; }
     var neighbors = graph.nodes.filter(function (n) { return n.id !== graph.center; });
     neighbors.sort(function (a, b) { return sizeFor(b) - sizeFor(a); });
 
-    var gap = 14;
+    var gap = 32;
     var widths = neighbors.map(function (n) {
       return Math.max(sizeFor(n) * 2, labelHalfWidth(n) * 2) + gap;
     });
@@ -410,7 +410,7 @@ footer p + p { margin-top: 1em; }
     // to fit a fixed box -- that's what caused the overlap in the first
     // place. The SVG's own viewBox grows to match instead (see render()).
     var radius = Math.max(170, totalWidth / (2 * Math.PI));
-    var size = radius + 110;
+    var size = radius + 140;
     center.x = size; center.y = size;
 
     var angle = -Math.PI / 2;
