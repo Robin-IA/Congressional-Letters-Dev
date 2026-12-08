@@ -153,20 +153,36 @@ in this corpus still gets recorded as a recipient). Here the cc line is
 instead the clue that led to an off-corpus document outside the harvest's
 scope entirely.
 
-**Decided (Robin, #1719): a cc-sourced, off-corpus document is in scope
-only when a member's own site actually hosts/reposts the document's full
-text — not when it merely links to, cites, or references a copy that
-lives on the host organization's own site.** Neither #1541 (the WGA letter
-lives only on `westgov.org`) nor #1637 (Lantos's cosigned letter to
-President Uribe lives only on human-rights-NGO archives, derechos.org/
-nizkor and lawg.org) was actually reposted on any member's own site, so
-both stay out of scope under this rule — consistent with how each was
-closed individually before the rule existed.
+**Decided (Robin, #1719), refined after #1541 and #1637 turned out not to
+be the same kind of case — check authorship first, then hosting:**
 
-**Still record the full identification on the issue** (title, author,
+1. **Who actually wrote it?** If the document was authored or initiated by
+   a member, a congressional committee, or a caucus — not merely cc'd or
+   referenced — it is a genuine missing letter, full stop, the same as any
+   other letter this project hasn't yet found a corpus copy of. Keep its
+   issue open and tracked, even though there is nothing to file today: a
+   future harvest or a member's own repost could still surface an in-corpus
+   copy. **#1637** is this case — Lantos initiated the letter to President
+   Uribe, with 56 member cosigners; it simply isn't captured anywhere on a
+   member's own site yet, only on two human-rights-NGO archives.
+2. **If it's not member/committee/caucus-authored** — a non-congressional
+   party (an advocacy group, a state agency, a foreign government) wrote
+   it, and a member only appears as a cc' recipient — it was never
+   congressional correspondence to begin with, so it stays out of scope
+   regardless of hosting. **#1541** is this case: the Western Governors'
+   Association wrote the letter to Sens. Inhofe and Jeffords; Crapo was
+   only cc'd, which is the only reason it surfaced on his site at all.
+
+Hosting location matters only within case 1, as the thing that decides
+whether the letter is *filed* versus merely *tracked*: a member-authored
+document is in scope to file only once a member's own site is found to
+actually host/repost its full text, not merely link to or cite an
+off-corpus copy. For #1637 that hasn't happened yet, so it stays a
+tracked, open missing-letter issue rather than something filed today.
+
+**Record the full identification on the issue either way** (title, author,
 recipients, date, URL, first-capture digest) exactly as if it had been
-filed, so the work is not lost, even when the document itself turns out
-to be out of scope under this rule.
+filed, so the work is not lost regardless of which case it falls into.
 
 ## Option 3: which Wayback harvest to check, across a year
 
