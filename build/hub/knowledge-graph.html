@@ -97,8 +97,18 @@ h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-dee
 .node-detail .sub { color: var(--muted); }
 .node-detail a.open-letters { font-weight: 700; }
 
-.graph-scroll { overflow: hidden; border: 1px solid var(--hair); border-radius: 4px; background: var(--chart-surface); }
-#graph { display: block; width: 100%; height: auto; cursor: grab; }
+/* A focus (ego) graph with many neighbors needs a viewBox far bigger than
+   the overview's -- stretching that to the container's fixed CSS width
+   (the old width:100%) scaled every label down with it, to the point of
+   being unreadable on a busy topic (#1872: Robin, "when you open a topic,
+   there is way too much space and the font is unreadable because it is
+   too small"). The SVG now renders at its own true pixel size (set as
+   width/height attributes in JS, one viewBox unit per px) instead of
+   being force-fit to the container, so label text stays its real
+   14-15px regardless of how many nodes are on screen; the scroll
+   container below picks up the overflow instead of shrinking it away. */
+.graph-scroll { overflow: auto; max-height: 75vh; border: 1px solid var(--hair); border-radius: 4px; background: var(--chart-surface); }
+#graph { display: block; cursor: grab; }
 #graph:active { cursor: grabbing; }
 .node-topic { fill: var(--node-topic); }
 .node-member { fill: var(--node-member); }
@@ -469,9 +479,22 @@ footer p + p { margin-top: 1em; }
     });
   }
 
+  // A floor on the rendered size, not a ceiling: a graph smaller than this
+  // (a 2-3 neighbor focus, say) still displays at a comfortable size
+  // instead of a tiny box, but nothing above it is ever scaled down --
+  // see the width/height attributes below.
+  var MIN_DISPLAY_SIZE = 480;
   function render(graph, centerId) {
     var placed = centerId ? radialLayout(graph) : clusterLayout(graph);
-    svg.setAttribute("viewBox", "0 0 " + (placed.viewSize || W) + " " + (placed.viewSize || H));
+    var size = placed.viewSize || W;
+    svg.setAttribute("viewBox", "0 0 " + size + " " + size);
+    // One viewBox unit per on-screen pixel, so label font-size (set in CSS,
+    // in rem) is never shrunk by the browser stretching a big viewBox down
+    // to a fixed container width -- a graph bigger than the container
+    // scrolls (.graph-scroll) instead of shrinking (#1872).
+    var displaySize = Math.max(size, MIN_DISPLAY_SIZE);
+    svg.setAttribute("width", displaySize);
+    svg.setAttribute("height", displaySize);
     while (svg.firstChild) svg.removeChild(svg.firstChild);
     setStatus("");
 
