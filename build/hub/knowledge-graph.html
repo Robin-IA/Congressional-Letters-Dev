@@ -160,15 +160,17 @@ footer p + p { margin-top: 1em; }
       <button type="button" class="reset-btn" id="reset-btn">Reset</button>
       <button type="button" class="view-toggle" id="toggle-table" aria-pressed="false">View as table</button>
     </div>
-    <p class="legend" role="list">
-      <span class="key"><span class="swatch member"></span> Member (circle)</span>
-      <span class="key"><span class="swatch topic"></span> Topic (diamond)</span>
+    <p class="legend">
+      <span role="list" style="display:contents">
+        <span class="key" role="listitem"><span class="swatch member"></span> Member (circle)</span>
+        <span class="key" role="listitem"><span class="swatch topic"></span> Topic (diamond)</span>
+      </span>
       <span style="color:var(--faint)">Bigger shapes mean more letters. Search for a name or topic to zoom in,
         or click "Reset" to go back to the most common topics.</span>
     </p>
     <p id="node-detail" class="node-detail" role="status" hidden></p>
     <div class="graph-scroll">
-      <svg id="graph" viewBox="0 0 960 640" role="img" aria-label="Loading the knowledge graph…"></svg>
+      <svg id="graph" viewBox="0 0 960 640" role="group" aria-label="Loading the knowledge graph…"></svg>
       <p id="graph-status" class="graph-empty" hidden>Loading&hellip;</p>
     </div>
     <div class="table-wrap" id="table-view" hidden></div>
