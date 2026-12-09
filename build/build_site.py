@@ -355,6 +355,31 @@ COLUMNS = ["key", "timestamp", "kind", "date", "precision", "recipient",
 EXCERPT_CHARS = 420
 
 
+def nonpdf_format_digests(lines) -> set[str]:
+    """Every digest, among records carrying a truthy "format" field, whose
+    format isn't literally "pdf" -- the only ones that actually lack a
+    renderable page and need an excerpt in its place.
+
+    "format" is overloaded: build_congress.sort_letters() also uses a bare
+    truthy "format" to recognise a hand-attributed record (a letter credited
+    to its author directly rather than by address) -- #1330's 105th Congress
+    HTML letters first, now also #23's committee letters
+    (build/committee_letters_to_corpus.py), most of which are genuine PDFs.
+    Those must still get a normal thumbnail, not fall into excerpt-only
+    display just because the field is present (#23, 9 December 2026)."""
+    out: set[str] = set()
+    for line in lines:
+        if '"format"' not in line:
+            continue
+        try:
+            rec = json.loads(line)
+        except ValueError:
+            continue
+        if rec.get("format") not in (None, "", "pdf"):
+            out.add(rec.get("digest") or "")
+    return out
+
+
 def nonpdf_excerpts(digests: set[str], store: Path) -> dict[str, str]:
     """digest -> the opening of its text, from the OCR store (engine html, word
     or pdf-text rows written when the letter was read). Only the few non-PDF
@@ -855,9 +880,8 @@ def main() -> None:
     sibling_dates = dates_from_siblings(parsed_lines())
     # Letters that are not PDFs (data/letters-nonpdf.jsonl, #1330) carry a
     # "format"; their opening lines are shown in place of a thumbnail.
-    excerpts = nonpdf_excerpts(
-        {json.loads(l).get("digest") or "" for l in parsed_lines() if '"format"' in l},
-        root / "data" / "letter-ocr.jsonl")
+    excerpts = nonpdf_excerpts(nonpdf_format_digests(parsed_lines()),
+                               root / "data" / "letter-ocr.jsonl")
     letterheads = letter_text.letterhead_by_digest()
     salutations = letter_text.salutation_by_digest()
     hand_recipients = letter_text.recipients_by_hand()
