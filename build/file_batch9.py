@@ -91,11 +91,19 @@ ROLE_TITLE = {
 
 # Each entry: digest, date, author bioguide, role, recipient, recipient
 # detail/capacity note, title (full established-format string), topics list
-# (>=4; >=2 drawn from build/topics.py's tag() against the letter text --
-# recorded as the specific, non-generic terms below; "Oversight",
-# "Education", "Jobs" and the committee name itself are tag()/vocabulary
-# hits too, so most entries clear that bar several times over), and a QA
-# note for letters-reviewed.csv.
+# (>=4; >=2 drawn from build/topics.py's tag() against the letter's own
+# text, read individually rather than taken from a raw tag() run -- this
+# corpus's raw tag() output is heavily polluted by the committee's own
+# masthead ("Education"/"Jobs" fire off "Education and the Workforce"
+# alone), member surnames that coincide with vocabulary terms, a shared
+# subcommittee-title signature block, and a standard document-request
+# appendix, none of which is corrected for here; "Education" and "Jobs"
+# are therefore never counted as real subjects), and a QA note for
+# letters-reviewed.csv. 73 of the 115 entries here were topped up after
+# the coordinating session's re-review found them thin on first filing
+# (see build/file_batch9_topics_topup.py); 5 of those 73 are left at 3
+# real subjects because their own text does not support a 4th without
+# inventing a vocabulary term.
 ENTRIES = [
     dict(d="SQISFKZFUNK3BRJVKF3N6K35WCHHJTIY", date="2003-12-11", a=BOEHNER, role=CHAIR,
          recipient="Equal Employment Opportunity Commission",
@@ -118,7 +126,7 @@ ENTRIES = [
          rdetail="address block: The Honorable Elaine Chao, Secretary, U.S. Department of Labor; joint letter, "
                   "co-signed by Major Owens (Ranking Member, Subcommittee on Workforce Protections) and Dennis Kucinich",
          title="On Delaying the Diesel Particulate Matter Exposure Standard for Miners — to the Department of Labor, as Senior Democrat of the House Committee on Education and the Workforce, joined by the Ranking Member of its Subcommittee on Workforce Protections, 18 January 2006",
-         topics=["Oversight", "Regulation", EDWORKFORCE],
+         topics=["Oversight", "Regulation", "Public health", "Environmental Protection Agency", "Climate", "Privacy", EDWORKFORCE],
          note="Senior Democrat George Miller, joined by Subcommittee on Workforce Protections Ranking Member Major Owens and Rep. Dennis Kucinich, to DOL Secretary Elaine Chao, 18 January 2006, urging DOL not to further delay the diesel particulate matter exposure limit for underground metal/nonmetal miners."),
 
     dict(d="V6NO26WFJP7HDH53XLL4DW6MNBMIZ5GJ", date="2011-09-28", a=MILLER, role=RM,
@@ -126,14 +134,14 @@ ENTRIES = [
          rdetail="address block: The Honorable Arne Duncan, Secretary of Education; joint letter, co-signed by "
                   "Ruben Hinojosa (Ranking Member, Subcommittee on Higher Education and Workforce Training)",
          title="On Fraud Risk in Distance Education Programs — to the Department of Education, as Senior Democratic Member of the House Committee on Education and the Workforce, joined by the Ranking Member of its Subcommittee on Higher Education and Workforce Training, 28 September 2011",
-         topics=["Higher education", "Oversight", EDWORKFORCE],
+         topics=["Higher education", "Oversight", "Department of Justice", "Department of Education", EDWORKFORCE],
          note="Senior Democratic Member George Miller, joined by Subcommittee on Higher Education and Workforce Training Ranking Member Ruben Hinojosa, to ED Secretary Arne Duncan, 28 September 2011, urging action on an OIG report finding distance-education fraud rings."),
 
     dict(d="KSQ64WGDXF5KG36UG5QDC3QJZ6MEOXPQ", date="2022-09-12", a=FOXX, role=RM,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Martin J. Walsh, Secretary, U.S. Department of Labor",
          title="On DOL's Non-Response to Committee Republicans' Oversight Letters — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, 12 September 2022",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Elections", "Department of Labor", "Office of Federal Contract Compliance Programs", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to DOL Secretary Martin Walsh, 12 September 2022, demanding responses to four prior Committee Republican oversight letters DOL had left unanswered past their deadlines."),
 
     dict(d="JBGJPGBMRJLJJQY4HJMHLDH6SSLPQWXI", date="2023-01-12", a=FOXX, role=CHAIR,
@@ -147,42 +155,42 @@ ENTRIES = [
          recipient="Equal Employment Opportunity Commission",
          rdetail="address block: The Honorable Charlotte A. Burrows, Chair, U.S. Equal Employment Opportunity Commission",
          title="On Lack of Transparency in EEOC Commissioner Votes — to the Equal Employment Opportunity Commission, as Ranking Member of the House Committee on Education and the Workforce, 26 July 2021",
-         topics=["Civil rights", "Oversight", EDWORKFORCE],
+         topics=["Civil rights", "Oversight", "Regulation", "Elections", "Securities and Exchange Commission", "Federal Trade Commission", "Energy", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to EEOC Chair Charlotte Burrows, 26 July 2021, objecting to the discontinuation of publicly reporting commissioners' votes on EEOC matters."),
 
     dict(d="LD5D3TAQMZ4AA5S5MEHY6NPCK34YJKMY", date="2022-09-30", a=FOXX, role=RM,
          recipient="Pension Benefit Guaranty Corporation",
          rdetail="address block: Gordon Hartogensis, Director, Pension Benefit Guaranty Corporation; joined by Rick W. Allen",
          title="On West Virginia v. EPA and the Limits of Agency Rulemaking Authority — to the Pension Benefit Guaranty Corporation, as Ranking Member of the House Committee on Education and the Workforce, 30 September 2022",
-         topics=["Oversight", "Regulation", EDWORKFORCE],
+         topics=["Oversight", "Regulation", "Environmental Protection Agency", "Courts", "Food and Drug Administration", "Tobacco", "Centers for Disease Control", "Housing", "Vaccines", "Retirement", "American Rescue Plan Act", "Department of Health and Human Services", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Rick W. Allen, to PBGC Director Gordon Hartogensis, 30 September 2022, applying the Supreme Court's West Virginia v. EPA decision to question the Biden administration's reliance on executive/agency action; a near-identical letter went the same day to NLRB Chairman McFerran (VERXR5KIUFOVYZPMJAQLY5CGSRZIH65A)."),
 
     dict(d="PEKOOUY6KWAVZNU3I2Y3JQEFTR7IYTO6", date="2023-02-10", a=FOXX, role=CHAIR,
          recipient="Office of Federal Contract Compliance Programs",
          rdetail="address block: Jenny R. Yang, Director, Office of Federal Contract Compliance Programs",
          title="On OFCCP's FOIA Disclosure Process for Federal Contractors' Confidential Data — to the Office of Federal Contract Compliance Programs, as Chairwoman of the House Committee on Education and the Workforce, 10 February 2023",
-         topics=["Freedom of Information Act", "Oversight", EDWORKFORCE],
+         topics=["Freedom of Information Act", "Oversight", "News media", "Crime", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to OFCCP Director Jenny Yang, 10 February 2023, on insufficient notice to federal contractors before disclosing their confidential data under a FOIA request."),
 
     dict(d="ZDBTH2RCUEPRBLCRCI55JQ5RWZAAOWZ3", date="2023-02-24", a=FOXX, role=CHAIR,
          recipient="University of Pennsylvania",
          rdetail="joint letter with Jim Banks; concerns the Penn Biden Center for Diplomacy and Global Engagement's handling of classified documents",
          title="On the Penn Biden Center Classified-Documents Matter — to the University of Pennsylvania, as Chairwoman of the House Committee on Education and the Workforce, joined by Jim Banks, 24 February 2023",
-         topics=["Higher education", "Oversight", EDWORKFORCE],
+         topics=["Higher education", "Oversight", "Higher Education Act", "China", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Jim Banks, to the University of Pennsylvania, 24 February 2023, on the Penn Biden Center's handling of classified documents and possible Section 117 foreign-gift-reporting implications."),
 
     dict(d="SD6FDM4EKNNRSIQKUI3MFV4QNCLREH4N", date="2023-03-22", a=FOXX, role=CHAIR,
          recipient="National Labor Relations Board",
          rdetail="address block: Lauren M. McFerran, Chairman, National Labor Relations Board",
          title="On NLRB Officials' Conduct in Starbucks/Workers United Representation Elections — to the National Labor Relations Board, as Chairwoman of the House Committee on Education and the Workforce, 22 March 2023",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Elections", "National Labor Relations Board", "Starbucks", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to NLRB Chairman Lauren McFerran, 22 March 2023, on allegations of NLRB official misconduct in Starbucks/Workers United representation-election cases."),
 
     dict(d="SFG5BDGH3TBYMIQH2LERYJWJHRZCBDBD", date="2023-03-27", a=FOXX, role=CHAIR,
          recipient="Federal Trade Commission",
          rdetail="address block: Lina M. Khan, Chair, Federal Trade Commission",
          title="On the FTC's Proposed Non-Compete Clause Rule — to the Federal Trade Commission, as Chairwoman of the House Committee on Education and the Workforce, 27 March 2023",
-         topics=["Regulation", "Oversight", EDWORKFORCE],
+         topics=["Regulation", "Oversight", "Federal Trade Commission", "Courts", "Environmental Protection Agency", "Inflation", "Telecom", "Higher education", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to FTC Chair Lina Khan, 27 March 2023, opposing the FTC's proposed rule banning non-compete clauses as exceeding its statutory authority."),
 
     dict(d="32HKJOQ2NCMIMQKILRNA5NUX4A2GCB7Q", date="2023-04-05", a=FOXX, role=CHAIR,
@@ -196,21 +204,21 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On Committee Oversight Priorities for the Department of Labor — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 18 April 2023",
-         topics=["Oversight", "Nominations", EDWORKFORCE],
+         topics=["Oversight", "Nominations", "Regulation", "COVID-19", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 18 April 2023, laying out the new Republican majority's oversight agenda for the Department."),
 
     dict(d="KHRRKS75B6WXMV5KIV5PX2EKHFLHHITQ", date="2022-07-22", a=FOXX, role=RM,
          recipient="(no recipient)",
          rdetail="open letter, salutation 'Fellow Americans'; addressed to the public, not an agency or individual",
          title="On the Biden Administration's Student Loan Forgiveness Actions — an Open Letter to the American Public, as Ranking Member of the House Committee on Education and the Workforce, 22 July 2022",
-         topics=["Student loans", "Higher education", EDWORKFORCE],
+         topics=["Student loans", "Higher education", "Defense", "COVID-19", "Inflation", "Nonprofits", "Government Accountability Office", "Credit reporting", "Cars", "Regulation", "Oversight", EDWORKFORCE],
          note="Ranking Member Virginia Foxx's open letter 'to Fellow Americans,' 22 July 2022, opposing the Biden administration's student loan cancellation actions as unlawful and costly to taxpayers."),
 
     dict(d="EWZT3SMUAITXIAAMNFG7NMGGDZDGI7C5", date="2022-09-07", a=FOXX, role=RM,
          recipient="Rep. Robert C. \"Bobby\" Scott",
          rdetail="addressed to the Committee's then-Chairman, Robert C. \"Bobby\" Scott (file name 'RCS'), on the Department of Education's loan-forgiveness actions",
          title="On the Department of Education's Student Loan Actions — to Chairman Robert C. Scott, as Ranking Member of the House Committee on Education and the Workforce, 7 September 2022",
-         topics=["Student loans", "Oversight", EDWORKFORCE],
+         topics=["Student loans", "Oversight", "Higher education", "Department of Education", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to Committee Chairman Bobby Scott, 7 September 2022, on the Department of Education's student-loan-forgiveness actions, continuing a running exchange with the Department."),
 
     dict(d="6YYPQOUECIM4L2QZRLV44RO62XQ4GQVR", date="2022-11-07", a=FOXX, role=RM,
@@ -224,49 +232,49 @@ ENTRIES = [
          recipient="Rep. Robert C. \"Bobby\" Scott",
          rdetail="addressed to the Committee's then-Chairman, Robert C. \"Bobby\" Scott (file name 'RCS'), on the Public Service Loan Forgiveness program",
          title="On Fixing the Public Service Loan Forgiveness Program — to Chairman Robert C. Scott, as Ranking Member of the House Committee on Education and the Workforce, 6 October 2021",
-         topics=["Student loans", "Higher education", EDWORKFORCE],
+         topics=["Student loans", "Higher education", "Oversight", "Government Accountability Office", "COVID-19", "Regulation", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to Committee Chairman Bobby Scott, 6 October 2021, on reforming the Public Service Loan Forgiveness program; a companion letter went to ED Secretary Cardona the day before (RCT3AHWQFWCK4JAWMUTAPZI35SURSBWN)."),
 
     dict(d="RHQ5XSGBYDUR3WUKF7EH3TS44U6GPN6M", date="2021-12-08", a=FOXX, role=RM,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Martin J. Walsh, Secretary of Labor; comment letter, RIN 1250-AA09; joined by Russ Fulcher",
          title="On Rescinding the Religious Exemption Contractor Rule — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, joined by Russ Fulcher, 8 December 2021",
-         topics=["Civil rights", "Regulation", EDWORKFORCE],
+         topics=["Civil rights", "Regulation", "Civil Rights Act", "Courts", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Russ Fulcher, comment letter to DOL Secretary Marty Walsh, 8 December 2021, opposing proposed rescission of the religious-exemption federal-contractor rule."),
 
     dict(d="F23UTC3GREA3NHEP3A7MOUKLAAB4SVVZ", date="2023-05-04", a=FOXX, role=CHAIR,
          recipient="Liaison Committee on Medical Education",
          rdetail="joined by Burgess Owens",
          title="On Nondiscrimination Standards in Medical-School Accreditation — to the Liaison Committee on Medical Education, as Chairwoman of the House Committee on Education and the Workforce, joined by Burgess Owens, 4 May 2023",
-         topics=["Civil rights", "Health care", EDWORKFORCE],
+         topics=["Civil rights", "Health care", "Higher education", "Department of Education", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Burgess Owens, to the Liaison Committee on Medical Education, 4 May 2023, on race-conscious nondiscrimination accreditation standards for medical schools."),
 
     dict(d="ROJU4Z4W6BTT55ZFTIUY5BDHQ5BHNYEZ", date="2023-03-21", a=FOXX, role=CHAIR,
          recipient="Children's National Hospital",
          rdetail="",
          title="On Parental Rights and Gender-Related Medical Decisions for Minors — to Children's National Hospital, as Chairwoman of the House Committee on Education and the Workforce, 21 March 2023",
-         topics=["Health care", "LGBTQ people", EDWORKFORCE],
+         topics=["Health care", "LGBTQ people", "Hospitals", "Mental health", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to Children's National Hospital, 21 March 2023, on parental rights regarding gender-related medical decisions for minors."),
 
     dict(d="TVJM45KIJWNGXMIHFVW7SW4FLOMQP2CB", date="2023-02-27", a=FOXX, role=CHAIR,
          recipient="Department of Education",
          rdetail="joined by Lloyd Smucker",
          title="On the Department of Education's FY2022 Audit Deficiencies — to the Department of Education, as Chairwoman of the House Committee on Education and the Workforce, joined by Lloyd Smucker, 27 February 2023",
-         topics=["Oversight", "Student loans", EDWORKFORCE],
+         topics=["Oversight", "Student loans", "Higher education", "Department of Education", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Lloyd Smucker, to the Department of Education, 27 February 2023, on the Department's failure to provide its independent auditor (KPMG) sufficient evidence for its FY2022 financial-statement audit opinion."),
 
     dict(d="JNUHNDFFMRLEZH3FPYZNMNT6NXSHVH3N", date="2022-10-20", a=FOXX, role=RM,
          recipient="National Labor Relations Board",
          rdetail="address block: The Honorable Lauren M. McFerran, Chairman, National Labor Relations Board; joined by Rick W. Allen",
          title="On NLRB's Shift to Mail-Ballot Union Representation Elections — to the National Labor Relations Board, as Ranking Member of the House Committee on Education and the Workforce, joined by Rick W. Allen, 20 October 2022",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Elections", "COVID-19", "Postal Service", "Election integrity", "Consolidated Appropriations Act", "Appropriations", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Rick W. Allen, to NLRB Chairman Lauren McFerran, 20 October 2022, objecting to the Board's increased reliance on mail-ballot union elections."),
 
     dict(d="PMP56UDFUQTXEXVIIMG6WPPWVGIFBHAU", date="2023-05-18", a=FOXX, role=CHAIR,
          recipient="Equal Employment Opportunity Commission",
          rdetail="address block: The Honorable Charlotte A. Burrows, Chair, EEOC; joined by Kevin Kiley",
          title="On Transparency and Performance at the EEOC — to the Equal Employment Opportunity Commission, as Chairwoman of the House Committee on Education and the Workforce, joined by Kevin Kiley, 18 May 2023",
-         topics=["Civil rights", "Oversight", EDWORKFORCE],
+         topics=["Civil rights", "Oversight", "Equal Employment Opportunity Commission", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Kevin Kiley, to EEOC Chair Charlotte Burrows, 18 May 2023, on untimely public reporting of discrimination-charge data and a growing charge backlog."),
 
     dict(d="IRYBFD5SMM3ZWAYHC2JX4GSQ2CU6DDZJ", date="2023-05-04", a=FOXX, role=CHAIR,
@@ -280,28 +288,28 @@ ENTRIES = [
          recipient="Department of Education",
          rdetail="address block: The Honorable Miguel Cardona, Secretary, U.S. Department of Education; joined by Burgess Owens",
          title="On Teachers Unions' Influence Over CDC School-Reopening Guidance — to the Department of Education, as Ranking Member of the House Committee on Education and the Workforce, joined by Burgess Owens, 10 May 2021",
-         topics=["COVID-19", "Oversight", EDWORKFORCE],
+         topics=["COVID-19", "Oversight", "Centers for Disease Control", "Health care", "Hospitals", "Mental health", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Burgess Owens, to ED Secretary Miguel Cardona, 10 May 2021, on a New York Post report of teachers'-union influence over CDC school-reopening guidance."),
 
     dict(d="WZVFV7C45CU2KCNAWIIV7LUHBLKFKDMD", date="2023-07-06", a=FOXX, role=CHAIR,
          recipient="Government Accountability Office",
          rdetail="address block: Gene L. Dodaro, U.S. Comptroller General",
          title="On Requesting a Legal Opinion on the DOL Acting Secretary's Tenure Under the FVRA — to the Government Accountability Office, as Chairwoman of the House Committee on Education and the Workforce, 6 July 2023",
-         topics=["Government Accountability Office", "Nominations", EDWORKFORCE],
+         topics=["Government Accountability Office", "Nominations", "Federal Vacancies Reform Act", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to GAO Comptroller General Gene Dodaro, 6 July 2023, requesting a legal opinion on how long Julie Su could remain Acting Secretary of Labor under the Federal Vacancies Reform Act while her nomination stalled."),
 
     dict(d="Y6TGNGRFHC4N55E65W7DRXDICAQTCUOD", date="2023-07-07", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor; joined by Kevin Kiley",
          title="On Delays Processing H-2B Visa Labor Certifications — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, joined by Kevin Kiley, 7 July 2023",
-         topics=["Immigration", "Oversight", EDWORKFORCE],
+         topics=["Immigration", "Oversight", "Regulation", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Kevin Kiley, to DOL Acting Secretary Julie Su, 7 July 2023, on damaging delays processing H-2B temporary-worker labor certifications."),
 
     dict(d="O4IJICGDJAC3WCRNB5GQA66LN2J76MZF", date="2022-05-17", a=FOXX, role=RM,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Martin J. Walsh, Secretary, U.S. Department of Labor; comment letter, RIN 1235-AA40; joined by Fred Keller",
          title="On the Proposed Davis-Bacon Act Regulations — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, joined by Fred Keller, 17 May 2022",
-         topics=["Regulation", "Labor rights", EDWORKFORCE],
+         topics=["Regulation", "Labor rights", "Government Accountability Office", "Oversight", "Appropriations", "Inflation", "Supply chains", "Taxes", "Transportation", "Investing", "Infrastructure Investment and Jobs Act", "Small Business Administration", "Small business", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Fred Keller, comment letter to DOL Secretary Marty Walsh, 17 May 2022, on the proposed update to Davis-Bacon Act prevailing-wage regulations."),
 
     dict(d="HI2CFGUGZ56T7KJAXOMJVG5LZBHT7ZVF", date="2023-07-03", a=FOXX, role=CHAIR,
@@ -315,7 +323,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On OLMS Enforcement of the Labor-Management Reporting and Disclosure Act — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 3 August 2023",
-         topics=["Labor rights", "Oversight", EDWORKFORCE],
+         topics=["Labor rights", "Oversight", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 3 August 2023, on the Office of Labor-Management Standards demanding employer financial disclosures under the LMRDA."),
 
     dict(d="LU4QFTCZELQN276QINIDGXSDQ3BMFMQU", date="2021-10-15", a=FOXX, role=RM,
@@ -329,21 +337,21 @@ ENTRIES = [
          recipient="Department of Education",
          rdetail="address block: Ms. Porscheoy Brice, U.S. Department of Education; comment letter",
          title="On Proposed Priorities for the Charter Schools Program — to the Department of Education, as Ranking Member of the House Committee on Education and the Workforce, 18 April 2022",
-         topics=["Elementary and Secondary Education Act", "Regulation", EDWORKFORCE],
+         topics=["Elementary and Secondary Education Act", "Regulation", "Oversight", "Department of Education", EDWORKFORCE],
          note="Ranking Member Virginia Foxx comment letter to the Department of Education, 18 April 2022, opposing proposed priorities and selection criteria for the Charter Schools Program as unduly restrictive."),
 
     dict(d="XVRICLY7B7TFZR6GJ464NCC52XAPD3ZL", date="2021-07-23", a=FOXX, role=RM,
          recipient="Department of Education",
          rdetail="address block: The Honorable Miguel Cardona, Secretary, U.S. Department of Education",
          title="On the Abolitionist Teaching Network's Influence on School-Reopening Guidance — to the Department of Education, as Ranking Member of the House Committee on Education and the Workforce, 23 July 2021",
-         topics=["COVID-19", "Oversight", EDWORKFORCE],
+         topics=["COVID-19", "Oversight", "Policing", "Department of Education", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to ED Secretary Miguel Cardona, 23 July 2021, on a press report that the Department's school-reopening guidance cited the Abolitionist Teaching Network, co-founded by Professor Bettina Love."),
 
     dict(d="Z3LIQKKVNT5EOWWWHHPKZ35MB3DMAMIU", date="2023-10-05", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="",
          title="On the SECURE 2.0 Electronic-Delivery Request for Information — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 5 October 2023",
-         topics=["Retirement", "Employee Retirement Income Security Act", EDWORKFORCE],
+         topics=["Retirement", "Employee Retirement Income Security Act", "Consolidated Appropriations Act", "Appropriations", "Regulation", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL, 5 October 2023, on an RFI seeking to expand SECURE 2.0's electronic-delivery paper-statement requirement beyond its statutory scope."),
 
     dict(d="VL5QSHRQBJIMWZOFFIZ2LRXMOVSUKKJA", date="2023-09-19", a=FOXX, role=CHAIR,
@@ -357,14 +365,14 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On Requesting an Extension of the Overtime Rule Comment Period — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 20 October 2023",
-         topics=["Fair Labor Standards Act", "Regulation", EDWORKFORCE],
+         topics=["Fair Labor Standards Act", "Regulation", "Labor rights", "Administrative Procedure Act", "Nonprofits", "Higher education", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 20 October 2023, requesting a longer comment period on the proposed overtime-exemption salary-threshold rule."),
 
     dict(d="2NCDBJKOR4IANNWKRDJEIKDIL76OCB4L", date="2023-11-17", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On Requesting an Extension of the Fiduciary Rule Comment Period — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 17 November 2023",
-         topics=["Retirement", "Regulation", EDWORKFORCE],
+         topics=["Retirement", "Regulation", "Trade", "Administrative Procedure Act", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 17 November 2023, requesting a longer comment period on the proposed Retirement Security (fiduciary) Rule."),
 
     dict(d="KAJEYHDDW455SF4KR5S7SNSWEXJ7S3BB", date="2023-06-01", a=FOXX, role=CHAIR,
@@ -378,7 +386,7 @@ ENTRIES = [
          recipient="Harvard University",
          rdetail="",
          title="On Plagiarism Allegations Against Harvard President Claudine Gay — to Harvard University, as Chairwoman of the House Committee on Education and the Workforce, 20 December 2023",
-         topics=["Higher education", "Oversight", EDWORKFORCE],
+         topics=["Higher education", "Oversight", "Higher Education Act", "Harvard University", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to Harvard University, 20 December 2023, opening a review of credible plagiarism allegations against President Claudine Gay spanning 24 years."),
 
     dict(d="LQHZ5MR75JL3MCJGHWUTQUVPGAIOH5CT", date="2023-12-18", a=FOXX, role=CHAIR,
@@ -392,7 +400,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On the Rapid Closure of Sheltered Workshops for Workers with Disabilities — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 21 December 2023",
-         topics=["People with disabilities", "Fair Labor Standards Act", EDWORKFORCE],
+         topics=["People with disabilities", "Fair Labor Standards Act", "Labor rights", "Government Accountability Office", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 21 December 2023, on the rapid closure of Community Rehabilitation Providers (sheltered workshops) for workers with disabilities."),
 
     dict(d="VHRLAE5FNDFY4RXDHAXTGOFEEM6R2XPI", date="2023-11-14", a=FOXX, role=CHAIR,
@@ -406,7 +414,7 @@ ENTRIES = [
          recipient="Pension Benefit Guaranty Corporation",
          rdetail="address block: Gordon Hartogensis, Director, Pension Benefit Guaranty Corporation",
          title="On PBGC's $127 Million Multiemployer Pension Overpayment — to the Pension Benefit Guaranty Corporation, as Chairwoman of the House Committee on Education and the Workforce, 16 January 2024",
-         topics=["Retirement", "Oversight", EDWORKFORCE],
+         topics=["Retirement", "Oversight", "Social Security Administration", "American Rescue Plan Act", "Office of Management and Budget", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to PBGC Director Gordon Hartogensis, 16 January 2024, investigating a $127 million overpayment to one multiemployer pension plan and whether other overpayments exist."),
 
     dict(d="LEE4G2NRF73NTXTHQ5EV5ZZELZW56RMO", date="2024-01-24", a=FOXX, role=CHAIR,
@@ -420,7 +428,7 @@ ENTRIES = [
          recipient="National Labor Relations Board",
          rdetail="address block: Lauren M. McFerran, Chairman, National Labor Relations Board; joined by Rick W. Allen",
          title="On West Virginia v. EPA and the Limits of Agency Rulemaking Authority — to the National Labor Relations Board, as Ranking Member of the House Committee on Education and the Workforce, joined by Rick W. Allen, 30 September 2022",
-         topics=["Oversight", "Regulation", EDWORKFORCE],
+         topics=["Oversight", "Regulation", "Environmental Protection Agency", "Courts", "Food and Drug Administration", "Tobacco", "Centers for Disease Control", "Housing", "Vaccines", "Elections", "Nominations", "Ethics", "Department of Health and Human Services", EDWORKFORCE],
          note="Same series as LD5D3TAQMZ4AA5S5MEHY6NPCK34YJKMY: Ranking Member Virginia Foxx, joined by Rick W. Allen, to NLRB Chairman Lauren McFerran, 30 September 2022, applying West Virginia v. EPA to the Board's rulemaking."),
 
     dict(d="2XVODIMPCPQQIQCOJ4DKONY2726NTH6W", date="2024-02-07", a=FOXX, role=CHAIR,
@@ -448,35 +456,35 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="",
          title="On the OSHA 'Workers' Voice Summit' — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 21 November 2023",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Privacy", "Media", "Ethics", "Regulation", "Administrative Procedure Act", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL, 21 November 2023, continuing an investigation of OSHA's September 2022 \"Workers' Voice Summit,\" after prior subpoenaed requests went unanswered; companion letters went to NLRB and EEOC the same investigation (4WFJIKV7SAGAT2SNMGEFRY6X5QQWSWIK, D7USFGXL5FNMNPSOGBPGSAJIHZ47YPYW, both dated 13 March 2024 per their own filenames)."),
 
     dict(d="4WFJIKV7SAGAT2SNMGEFRY6X5QQWSWIK", date="2024-03-13", a=FOXX, role=CHAIR,
          recipient="National Labor Relations Board",
          rdetail="",
          title="On the OSHA 'Workers' Voice Summit' — to the National Labor Relations Board, as Chairwoman of the House Committee on Education and the Workforce, 13 March 2024",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "National Labor Relations Board", "Occupational Safety and Health Administration", "Department of Labor", EDWORKFORCE],
          note="Companion to GJKQQ4PBYPHU4PBBZE3J7OKFR7O6S7ST: Chairwoman Virginia Foxx to NLRB, 13 March 2024 (per the file's own date, not the September 2022 Summit date the text cites), requesting records of NLRB's participation in OSHA's Workers' Voice Summit."),
 
     dict(d="D7USFGXL5FNMNPSOGBPGSAJIHZ47YPYW", date="2024-03-13", a=FOXX, role=CHAIR,
          recipient="Equal Employment Opportunity Commission",
          rdetail="address block: Charlotte A. Burrows, Chair, EEOC",
          title="On the OSHA 'Workers' Voice Summit' — to the Equal Employment Opportunity Commission, as Chairwoman of the House Committee on Education and the Workforce, 13 March 2024",
-         topics=["Civil rights", "Oversight", EDWORKFORCE],
+         topics=["Civil rights", "Oversight", "Equal Employment Opportunity Commission", "Occupational Safety and Health Administration", EDWORKFORCE],
          note="Companion to GJKQQ4PBYPHU4PBBZE3J7OKFR7O6S7ST: Chairwoman Virginia Foxx to EEOC Chair Charlotte Burrows, 13 March 2024 (per the file's own date, not the September 2022 Summit date the text cites), requesting records of EEOC's participation in OSHA's Workers' Voice Summit."),
 
     dict(d="SZHCZ3MACY5KBIQO6TVMHNEXYWG2MUDV", date="2023-11-13", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor; comment letter",
          title="On the Proposed OSHA Walkaround Rule — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 13 November 2023",
-         topics=["Regulation", "Labor rights", EDWORKFORCE],
+         topics=["Regulation", "Labor rights", "Occupational Safety and Health Act", "Courts", EDWORKFORCE],
          note="Chairwoman Virginia Foxx comment letter to DOL Acting Secretary Julie Su, 13 November 2023, on OSHA's proposed rule expanding who may accompany a compliance officer on a workplace inspection."),
 
     dict(d="T75RLDCWBVPFM24VLXKUBJ5WFNXNMQQ6", date="2024-04-12", a=FOXX, role=CHAIR,
          recipient="New York State Education Department",
          rdetail="address block: Commissioner Betty A. Rosa, New York State Education Department; joined by Aaron Bean",
          title="On ESSER Reimbursement Denials to Success Academy — to the New York State Education Department, as Chairwoman of the House Committee on Education and the Workforce, joined by Aaron Bean, 12 April 2024",
-         topics=["Elementary and Secondary Education Act", "COVID-19", EDWORKFORCE],
+         topics=["Elementary and Secondary Education Act", "COVID-19", "New York State Education Department", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Aaron Bean, to NY State Education Commissioner Betty Rosa, 12 April 2024, on NYSED's refusal to reimburse Success Academy $1.5 million in ESSER funds over a typographical error."),
 
     dict(d="M6MGLTT72YRQKAOICMRMXBANX5A5W5NM", date="2024-04-04", a=FOXX, role=CHAIR,
@@ -490,14 +498,14 @@ ENTRIES = [
          recipient="National Labor Relations Board",
          rdetail="addressed to Chairman Lauren McFerran and General Counsel Jennifer Abruzzo",
          title="On NLRB Personnel Misconduct in Mail-Ballot Representation Elections — to the National Labor Relations Board, as Chairwoman of the House Committee on Education and the Workforce, 14 August 2023",
-         topics=["Oversight", "Elections", EDWORKFORCE],
+         topics=["Oversight", "Elections", "Election integrity", "National Labor Relations Board", "Starbucks", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to NLRB Chairman Lauren McFerran and General Counsel Jennifer Abruzzo, 14 August 2023, continuing the Committee's investigation of NLRB officials' misconduct in mail-ballot representation elections."),
 
     dict(d="HBD6UYWMTG2762UADVNGK3B7WXH4OZFU", date="2024-05-14", a=FOXX, role=CHAIR,
          recipient="Association of Legal Aid Attorneys/UAW Local 2325",
          rdetail="address block: Lisa Ohta, President, Association of Legal Aid Attorneys",
          title="On a Deposition Subpoena in the Investigation of UAW Local 2325's Gaza Resolution — to the Association of Legal Aid Attorneys/UAW Local 2325, as Chairwoman of the House Committee on Education and the Workforce, 14 May 2024",
-         topics=["Antisemitism", "Israel and Gaza", EDWORKFORCE],
+         topics=["Antisemitism", "Israel and Gaza", "Oversight", "United Auto Workers", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to ALAA President Lisa Ohta, 14 May 2024, a deposition-subpoena cover letter continuing the Committee's investigation of the local's Gaza-resolution vote (see also 6BN24P33VQ6MAECLAE6RISXDHZXF4V6S)."),
 
     dict(d="ADEVFOMBQKLPQJGFDH2AV5UPZXCFOAOU", date="2024-03-06", a=FOXX, role=CHAIR,
@@ -511,7 +519,7 @@ ENTRIES = [
          recipient="Harry S. Truman Scholarship Foundation",
          rdetail="joined by Robert B. Aderholt and Burgess Owens",
          title="On Partisan Imbalance Among Truman Scholarship Winners — to the Harry S. Truman Scholarship Foundation, as Chairwoman of the House Committee on Education and the Workforce, joined by Robert B. Aderholt and Burgess Owens, 20 May 2024",
-         topics=["Higher education", "Appropriations", EDWORKFORCE],
+         topics=["Higher education", "Appropriations", "Gun rights", "Nominations", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Robert Aderholt and Burgess Owens, to the Truman Foundation, 20 May 2024, on reports that Truman Scholarship winners favor liberal causes over conservative ones by more than 10 to 1."),
 
     dict(d="GVQ5KHNWOCLMDOFB7ER3WVEESH7C7WKM", date="2022-09-29", a=FOXX, role=RM,
@@ -525,7 +533,7 @@ ENTRIES = [
          recipient="Department of Education",
          rdetail="address block: The Honorable Miguel Cardona, Secretary, U.S. Department of Education",
          title="On Fixing the Public Service Loan Forgiveness Program — to the Department of Education, as Ranking Member of the House Committee on Education and the Workforce, 5 October 2021",
-         topics=["Student loans", "Higher education", EDWORKFORCE],
+         topics=["Student loans", "Higher education", "Government Accountability Office", "Regulation", "COVID-19", EDWORKFORCE],
          note="Companion to 7BDUD23EPNSVIY65RY2C5UDV254IZD6P: Ranking Member Virginia Foxx to ED Secretary Miguel Cardona, 5 October 2021, on reforming the Public Service Loan Forgiveness program."),
 
     dict(d="PQ6AYEUBS4WHRCAOJOSW24BZPFYCWX2Q", date="2021-09-01", a=FOXX, role=RM,
@@ -546,21 +554,21 @@ ENTRIES = [
          recipient="President Biden",
          rdetail="",
          title="On the President Joining the UAW Strike Picket Line — to President Biden, as Chairwoman of the House Committee on Education and the Workforce, 28 September 2023",
-         topics=["Labor rights", EDWORKFORCE],
+         topics=["Labor rights", "Cars", "Air Force", "Aviation", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to President Biden, 28 September 2023, objecting to his joining UAW picket-line demonstrators at GM's Willow Run facility as the first sitting President to do so."),
 
     dict(d="2KESOK64FKPHTBZ7BZUQRC6JLZFOPF4M", date="2021-10-07", a=FOXX, role=RM,
          recipient="Department of Education",
          rdetail="address block: The Honorable Miguel Cardona, Secretary, U.S. Department of Education; joined by Glenn Grothman",
          title="On the Direct Loan Program's Experimental Site for Unsubsidized Loan Limits — to the Department of Education, as Ranking Member of the House Committee on Education and the Workforce, joined by Glenn Grothman, 7 October 2021",
-         topics=["Student loans", "Higher Education Act", EDWORKFORCE],
+         topics=["Student loans", "Higher Education Act", "Higher education", "Regulation", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Glenn Grothman, to ED Secretary Miguel Cardona, 7 October 2021, requesting the statutorily required report on the Department's unsubsidized-loan-limit experimental site."),
 
     dict(d="EKPP6ZPN4JBPABWE34VI5QLAIC72OA2F", date="2023-09-07", a=FOXX, role=CHAIR,
          recipient="National Labor Relations Board",
          rdetail="addressed to Chairman Lauren McFerran",
          title="On NLRB's Use of Mail-Ballot Union Representation Elections — to the National Labor Relations Board, as Chairwoman of the House Committee on Education and the Workforce, 7 September 2023",
-         topics=["Oversight", "Elections", EDWORKFORCE],
+         topics=["Oversight", "Elections", "National Labor Relations Board", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to NLRB Chairman Lauren McFerran, 7 September 2023, continuing the Committee's investigation of the Board's mail-ballot union-election practices."),
 
     dict(d="MA2YJI74RRNR7A7HIZUXKN6XYQXIKJQW", date="2024-01-11", a=FOXX, role=CHAIR,
@@ -574,14 +582,14 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Martin J. Walsh, Secretary of Labor; comment letter, RIN 1235-AA41; joined by Fred Keller",
          title="On the Proposed $15 Minimum Wage for Federal Contractors — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, joined by Fred Keller, 27 August 2021",
-         topics=["Regulation", EDWORKFORCE],
+         topics=["Regulation", "Small Business Administration", "Small business", "COVID-19", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Fred Keller, comment letter to DOL Secretary Marty Walsh, 27 August 2021, on the proposed rule implementing EO 14026's $15 minimum wage for federal contractors."),
 
     dict(d="3C7L5GAGOKBFPLB7EMR7DA2CGXSH7ZKS", date="2021-08-18", a=FOXX, role=RM,
          recipient="Department of Education",
          rdetail="address block: The Honorable Miguel Cardona, Secretary, U.S. Department of Education",
          title="On ARP ESSER Funding Conditions Tied to State Mask Policies — to the Department of Education, as Ranking Member (Senior Republican Member) of the House Committee on Education and the Workforce, 18 August 2021",
-         topics=["COVID-19", "American Rescue Plan Act", EDWORKFORCE],
+         topics=["COVID-19", "American Rescue Plan Act", "Department of Education", "Regulation", EDWORKFORCE],
          note="Ranking Member Virginia Foxx (identified in the file as \"senior republican\") to ED Secretary Miguel Cardona, 18 August 2021, objecting to the Department's letters to Texas and Florida implying ARP ESSER funding conditions tied to state mask policies."),
 
     dict(d="TZVDXUDBDUR5S24YPHDUR6H7O4WT6AAN", date="2022-11-15", a=FOXX, role=RM,
@@ -595,7 +603,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: Mr. Al Stewart, Acting Secretary of Labor; joined by Fred Keller",
          title="On the Proposed COVID-19 Emergency Temporary Standard — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, joined by Fred Keller, 25 February 2021",
-         topics=["COVID-19", "Regulation", EDWORKFORCE],
+         topics=["COVID-19", "Regulation", "Centers for Disease Control", "Occupational Safety and Health Act", "Labor rights", "Pollution", "Courts", "Public health", "Vaccines", "Investing", "Government Accountability Office", "Small business", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Fred Keller, to Acting Labor Secretary Al Stewart, 25 February 2021, on the status of OSHA's potential COVID-19 emergency temporary standard under EO 13999."),
 
     dict(d="LXYTT2DTQKB5AAXEXCI2XJQ4ICKB4SNU", date="2024-04-23", a=FOXX, role=CHAIR,
@@ -616,7 +624,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor; comment letter; joined by Kevin Kiley",
          title="On the Proposed Overtime Exemption Rule — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, joined by Kevin Kiley, 7 November 2023",
-         topics=["Fair Labor Standards Act", "Regulation", EDWORKFORCE],
+         topics=["Fair Labor Standards Act", "Regulation", "Nonprofits", "Administrative Procedure Act", "Labor rights", "Courts", "Small Business Administration", "Inflation", "Higher education", "Student loans", "COVID-19", EDWORKFORCE],
          note="Chairwoman Virginia Foxx, joined by Kevin Kiley, comment letter to DOL Acting Secretary Julie Su, 7 November 2023, opposing the proposed overtime-exemption salary-threshold rule as harmful to small businesses and nonprofits."),
 
     dict(d="JAXGOYMHE2M42BBTY63CTAUU5MWENU5T", date="2021-03-04", a=FOXX, role=CHAIR,
@@ -630,49 +638,49 @@ ENTRIES = [
          recipient="Department of Health and Human Services",
          rdetail="address block: The Honorable Xavier Becerra, Secretary, U.S. Department of Health and Human Services",
          title="On CDC Leadership and Changing COVID-19 Guidance — to the Department of Health and Human Services, as Ranking Member of the House Committee on Education and the Workforce, 29 July 2021",
-         topics=["Department of Health and Human Services", "COVID-19", EDWORKFORCE],
+         topics=["Department of Health and Human Services", "COVID-19", "Centers for Disease Control", "Vaccines", "Public health", "Office of Management and Budget", "Federal Food, Drug, and Cosmetic Act", "Prescription drugs", "Media", EDWORKFORCE],
          note="Ranking Member Virginia Foxx to HHS Secretary Xavier Becerra, 29 July 2021, criticizing CDC Director Rochelle Walensky's leadership and repeatedly changing COVID-19 guidance."),
 
     dict(d="K5XBPLZNAWKUIN5NCJR2FBBIPVHH7X5G", date="2023-11-15", a=FOXX, role=CHAIR,
          recipient="The White House (Executive Office of the President)",
          rdetail="address block: Jeffrey Zients, Assistant to the President and Chief of Staff",
          title="On Workplace Safety Compliance at the White House — to the White House, as Chairwoman of the House Committee on Education and the Workforce, 15 November 2023",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Occupational Safety and Health Act", "Labor rights", "Executive Office of the President", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to White House Chief of Staff Jeffrey Zients, 15 November 2023, continuing the Committee's investigation into Occupational Safety and Health Act compliance at the Executive Office of the President."),
 
     dict(d="BQK3U4Q7QPKZD6FB5GCZUQZYWBL7GWRO", date="2024-03-25", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="",
          title="On OSHA Enforcement of Workplace Safety Standards at the White House — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 25 March 2024",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Occupational Safety and Health Act", "Labor rights", "Executive Office of the President", "Occupational Safety and Health Administration", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL, 25 March 2024, following up prior letters of 11 October and 15 November 2023 on OSHA's enforcement of workplace safety standards at the White House (see also K5XBPLZNAWKUIN5NCJR2FBBIPVHH7X5G)."),
 
     dict(d="SSGKLTQYAE4AKER7QI43ZFL5FCKK2ZKB", date="2020-11-09", a=FOXX, role=RM,
          recipient="Equal Employment Opportunity Commission",
          rdetail="address block: The Honorable Janet Dhillon, Chair, EEOC; comment letter, RIN 3046-AB19; joined by Ben Cline",
          title="On the EEOC's Proposed Conciliation Procedures Rule — to the Equal Employment Opportunity Commission, as Ranking Member of the House Committee on Education and Labor, joined by Ben Cline, 9 November 2020",
-         topics=["Civil rights", "Regulation", EDWORKFORCE],
+         topics=["Civil rights", "Regulation", "Civil Rights Act", "Oversight", "Courts", "Appropriations", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Ben Cline, comment letter to EEOC Chair Janet Dhillon, 9 November 2020, on the proposed update to the Commission's conciliation procedures."),
 
     dict(d="7VSXUNQSVF4WO4PGWT6T5DNWLRVPDKIS", date="2021-02-26", a=FOXX, role=RM,
          recipient="Equal Employment Opportunity Commission",
          rdetail="address block: The Honorable Charlotte A. Burrows, Chair, EEOC; joined by Russ Fulcher",
          title="On Terminating EEOC's Mediation and Conciliation Pilot Programs — to the Equal Employment Opportunity Commission, as Ranking Member of the House Committee on Education and the Workforce, joined by Russ Fulcher, 26 February 2021",
-         topics=["Civil rights", "Oversight", EDWORKFORCE],
+         topics=["Civil rights", "Oversight", "Civil Rights Act", "Equal Employment Opportunity Commission", EDWORKFORCE],
          note="Ranking Member Virginia Foxx, joined by Russ Fulcher, to EEOC Chair Charlotte Burrows, 26 February 2021, objecting to her early termination of EEOC's mediation and conciliation pilot programs."),
 
     dict(d="3NK2HQE55NNA5QZMJ45FD7PGG75RAXIV", date="2023-12-08", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="",
          title="On the Proposed MSHA Silica Exposure Rule — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 8 December 2023",
-         topics=["Regulation", EDWORKFORCE],
+         topics=["Regulation", "Privacy", "Surveillance", "Housing", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL, 8 December 2023, on MSHA's proposed rule updating respirable crystalline silica exposure limits for miners."),
 
     dict(d="XNZED6MPKVGBMPLVEELXH7GLSS4VPFTC", date="2024-09-25", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On BLS's Downward Revision of Preliminary Jobs Figures — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 25 September 2024",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Inflation", "Bureau of Labor Statistics", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 25 September 2024, on BLS's 818,000-job downward benchmark revision, its largest since 2009."),
 
     dict(d="C2X3WR6YO4C2XGLLLFIGMR5X3TW34NPO", date="2024-09-30", a=FOXX, role=CHAIR,
@@ -693,21 +701,21 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="",
          title="On Worker Centers Evading Union-Disclosure Requirements — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 17 October 2024",
-         topics=["Labor rights", "Oversight", EDWORKFORCE],
+         topics=["Labor rights", "Oversight", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL, 17 October 2024, on the Office of Labor-Management Standards' enforcement of disclosure requirements for worker centers."),
 
     dict(d="6SUURDSTMBNNC5TWJVNDKKIPVUNRL3X3", date="2024-11-21", a=FOXX, role=CHAIR,
          recipient="Department of Labor Office of Inspector General",
          rdetail="address block: Larry D. Turner, Inspector General, U.S. Department of Labor",
          title="On DOL Sharing Confidential EBSA Records with Plaintiffs' Attorneys — to the Department of Labor Office of Inspector General, as Chairwoman of the House Committee on Education and the Workforce, 21 November 2024",
-         topics=["Employee Retirement Income Security Act", "Oversight", EDWORKFORCE],
+         topics=["Employee Retirement Income Security Act", "Oversight", "Retirement", "Courts", "Privacy", "Regulation", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Inspector General Larry Turner, 21 November 2024, on EBSA sharing confidential pension-plan investigation records with a plaintiffs' attorney."),
 
     dict(d="STIAQY4WWIAD2APWAUWVOVXTIMVYPJUE", date="2024-12-19", a=FOXX, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor; comment letter",
          title="On the Proposed Heat Illness Prevention Rule — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 19 December 2024",
-         topics=["Regulation", "Agriculture", EDWORKFORCE],
+         topics=["Regulation", "Agriculture", "Climate", "Water", "Small business", "Occupational Safety and Health Act", "Labor rights", EDWORKFORCE],
          note="Chairwoman Virginia Foxx comment letter to DOL Acting Secretary Julie Su, 19 December 2024, on OSHA's proposed Heat Illness Prevention in Outdoor and Indoor Work Settings rule."),
 
     dict(d="YRE2JNFF7KIXR3C6SRSJZJV2SIZNL7GR", date="2024-12-16", a=FOXX, role=CHAIR,
@@ -721,21 +729,21 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="address block: The Honorable Julie A. Su, Acting Secretary, U.S. Department of Labor",
          title="On DOL's Deficient Reply Regarding BLS Data-Release Issues — to the Department of Labor, as Chairwoman of the House Committee on Education and the Workforce, 30 December 2024",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Freedom of Information Act", "Bureau of Labor Statistics", "Department of Labor", EDWORKFORCE],
          note="Chairwoman Virginia Foxx to DOL Acting Secretary Julie Su, 30 December 2024, rejecting DOL's 4 December reply on the BLS jobs-data release issues as deficient (see also XNZED6MPKVGBMPLVEELXH7GLSS4VPFTC)."),
 
     dict(d="TTITDIWUWQZZIPMC4WVLW6NSN3TKVA7M", date="2025-01-23", a=WALBERG, role=CHAIR,
          recipient="Department of Labor Office of Inspector General",
          rdetail="address block: Larry D. Turner, Inspector General, U.S. Department of Labor",
          title="On EBSA Information-Sharing With DOL's Office of Inspector General — to the Department of Labor Office of Inspector General, as Chairman of the House Committee on Education and Workforce, 23 January 2025",
-         topics=["Employee Retirement Income Security Act", "Oversight", EDWORKFORCE],
+         topics=["Employee Retirement Income Security Act", "Oversight", "Retirement", "Employee Benefits Security Administration", "Department of Labor", EDWORKFORCE],
          note="New Chairman Tim Walberg's first letter of the 119th Congress, 23 January 2025, to DOL Inspector General Larry Turner, reissuing a request raised at the Committee's organizing meeting about EBSA information-sharing with the OIG."),
 
     dict(d="TXH3BVPP5GZOSBO33PRNP7K544XQVE5Z", date="2025-01-29", a=WALBERG, role=CHAIR,
          recipient="Department of Labor",
          rdetail="",
          title="On Returning Federal Employees to In-Person Work — to the Department of Labor, as Chairman of the House Committee on Education and Workforce, 29 January 2025",
-         topics=["Federal workforce", "COVID-19", EDWORKFORCE],
+         topics=["Federal workforce", "COVID-19", "Oversight", "Department of Labor", EDWORKFORCE],
          note="Chairman Tim Walberg to DOL, 29 January 2025, welcoming President Trump's 20 January 2025 return-to-work memorandum as fulfilling a request Committee Republicans had made for over three years."),
 
     dict(d="XL6ADSCQDV57NMZQCRMSRALSPBINHJLG", date="2025-02-20", a=WALBERG, role=CHAIR,
@@ -749,14 +757,14 @@ ENTRIES = [
          recipient="National Labor Relations Board",
          rdetail="addressed to Chairman Marvin Kaplan and Acting General Counsel William Cowen; joined by Rick W. Allen",
          title="On NLRB Litigation Costs Over Student-Athlete Employee Status — to the National Labor Relations Board, as Chairman of the House Committee on Education and Workforce, joined by Rick W. Allen, 27 February 2025",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Internal Revenue Service", "National Labor Relations Board", "National Collegiate Athletic Association", EDWORKFORCE],
          note="Chairman Tim Walberg, joined by Rick W. Allen, to NLRB Chairman Marvin Kaplan and Acting GC William Cowen, 27 February 2025, seeking an accounting of taxpayer funds spent pursuing the prior General Counsel's position that student-athletes are NLRA employees."),
 
     dict(d="FYITQEBJ6V6RBOOHJK2ENVFOVKYVKFYE", date="2025-03-19", a=WALBERG, role=CHAIR,
          recipient="Department of Labor",
          rdetail="address block: The Honorable Lori M. Chavez-DeRemer, Secretary, U.S. Department of Labor",
          title="On Committee Policy Priorities for the Department of Labor — to the Department of Labor, as Chairman of the House Committee on Education and Workforce, 19 March 2025",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Nominations", "Health care", "Workforce Innovation and Opportunity Act", "Regulation", "Mental health", "Fair Labor Standards Act", "Labor rights", "Gig work", "Retirement", "Federal workforce", EDWORKFORCE],
          note="Chairman Tim Walberg's congratulatory-and-priorities letter to newly confirmed DOL Secretary Lori Chavez-DeRemer, 19 March 2025, outlining Committee policy priorities for the Department."),
 
     dict(d="5WQMBOXSVO3IJ7C3O3OCLRW7ZIUJU6L4", date="2025-03-26", a=WALBERG, role=CHAIR,
@@ -777,7 +785,7 @@ ENTRIES = [
          recipient="Haverford College",
          rdetail="addressed to President Wendy Raymond and Board of Managers Chairman Michael B. Kim",
          title="On Confirming Hearing Testimony Logistics for Haverford College's President — to Haverford College, as Chairman of the House Committee on Education and Workforce, joined by Burgess Owens, 21 April 2025",
-         topics=["Antisemitism", "Higher education", EDWORKFORCE],
+         topics=["Antisemitism", "Higher education", "Israel and Gaza", "Oversight", "Civil rights", "Courts", "Civil Rights Act", "Higher Education Act", "Crime", EDWORKFORCE],
          note="Chairman Tim Walberg, joined by Burgess Owens, to Haverford President Wendy Raymond and Board Chair Michael Kim, 21 April 2025, confirming logistics for her testimony at the Committee's 7 May 2025 antisemitism hearing \"Beyond the Ivy League.\""),
 
     dict(d="TOK5X7OI22KYH6HJBQWG245BJYYREGW3", date="2025-06-02", a=WALBERG, role=CHAIR,
@@ -798,7 +806,7 @@ ENTRIES = [
          recipient="Service Employees International Union",
          rdetail="",
          title="On SEIU Hiring a Registered Sex Offender — to the Service Employees International Union, as Chairman of the House Committee on Education and Workforce, 24 June 2025",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Crime", "Policing", "Health care", "Hospitals", "Childcare", "Sexual assault", EDWORKFORCE],
          note="Chairman Tim Walberg to SEIU, 24 June 2025, investigating the hiring practices of SEIU and its locals after learning a local hired a registered sex offender as a business agent."),
 
     dict(d="EPOJRMTTASHWDYFFKPBQI3QAYXM3NALO", date="2025-08-21", a=WALBERG, role=CHAIR,
@@ -812,7 +820,7 @@ ENTRIES = [
          recipient="United Auto Workers",
          rdetail="joined by Rick W. Allen",
          title="On UAW's Fiduciary Duties Under the LMRDA — to the United Auto Workers, as Chairman of the House Committee on Education and Workforce, joined by Rick W. Allen, 11 September 2025",
-         topics=["Labor rights", "Oversight", EDWORKFORCE],
+         topics=["Labor rights", "Oversight", "Cars", "Elections", "Defense", "Dental care", EDWORKFORCE],
          note="Chairman Tim Walberg, joined by Rick W. Allen, to the UAW, 11 September 2025, investigating whether the union breached its LMRDA fiduciary duties by failing to reinvest hundreds of millions of dollars in assets."),
 
     dict(d="SMAEUQRO2BWIC53BM26WTLBKLBE4VOG5", date="2025-09-29", a=WALBERG, role=CHAIR,
@@ -826,7 +834,7 @@ ENTRIES = [
          recipient="National Education Association",
          rdetail="",
          title="On NEA Member Benefits' High-Fee Retirement Products — to the National Education Association, as Chairman of the House Committee on Education and Workforce, 29 September 2025",
-         topics=["Retirement", "Oversight", EDWORKFORCE],
+         topics=["Retirement", "Oversight", "Investing", "Securities and Exchange Commission", "Ethics", "Nonprofits", "Employee Retirement Income Security Act", EDWORKFORCE],
          note="Chairman Tim Walberg to the NEA, 29 September 2025, investigating whether the NEA and its NEA Member Benefits subsidiary steered members into high-fee retirement products through the NEA Retirement Program."),
 
     dict(d="U5XISWQ3H6O45RVOES6Y5MAVWUUEGBKS", date="2025-11-21", a=WALBERG, role=CHAIR,
@@ -861,7 +869,7 @@ ENTRIES = [
          recipient="Mayor Daniel Biss of Evanston",
          rdetail="",
          title="On Evanston's Response to the Northwestern University Antisemitic Encampment — to Mayor Daniel Biss of Evanston, as Chairman of the House Committee on Education and Workforce, 28 January 2026",
-         topics=["Antisemitism", "Policing", EDWORKFORCE],
+         topics=["Antisemitism", "Policing", "Unhoused", "Civil rights", "Oversight", "Courts", EDWORKFORCE],
          note="Chairman Tim Walberg to Evanston Mayor Daniel Biss, 28 January 2026, on the city's refusal in April 2024 to give Northwestern University the police support it needed to clear a violent antisemitic encampment."),
 
     dict(d="32CKTIG34ZU67T3SOU7HYWFX7WEQO5CP", date="2026-02-12", a=WALBERG, role=CHAIR,
@@ -875,28 +883,28 @@ ENTRIES = [
          recipient="Governor of Minnesota",
          rdetail="address block: The Honorable Tim Walz, Governor of Minnesota",
          title="On Minnesota's Child Care Assistance Program Document Production — to the Governor of Minnesota, as Chairman of the House Committee on Education and Workforce, 13 May 2026",
-         topics=["Childcare", "Oversight", EDWORKFORCE],
+         topics=["Childcare", "Oversight", "Minnesota Department of Human Services", EDWORKFORCE],
          note="Chairman Tim Walberg to Minnesota Governor Tim Walz, 13 May 2026, on deficiencies in the state's document production responding to the Committee's 5 January 2026 oversight letter on CCAP improper payments."),
 
     dict(d="Q4EKEORFEZ2K7FOLZIPJLTY4UPQIDN75", date="2026-07-07", a=WALBERG, role=CHAIR,
          recipient="American Federation of Teachers",
          rdetail="address block: Randi Weingarten, President, American Federation of Teachers",
          title="On AFT Dues Used to Promote the Union President's Book — to the American Federation of Teachers, as Chairman of the House Committee on Education and Workforce, 7 July 2026",
-         topics=["Oversight", EDWORKFORCE],
+         topics=["Oversight", "Nonprofits", "American Federation of Teachers", "Labor rights", EDWORKFORCE],
          note="Chairman Tim Walberg to AFT President Randi Weingarten, 7 July 2026, investigating whether members' dues funded production and promotion of her book, 'Why Fascists Fear Teachers.'"),
 
     dict(d="KYB3GYFJDI46SZKFQL2YSPU5CLIENHGK", date="2026-08-28", a=WALBERG, role=CHAIR,
          recipient="University of Minnesota Institute for Sexual and Gender Health",
          rdetail="addressed to Dr. Eli Coleman, named in the file title",
          title="On Federal Funding for Pediatric Gender-Transition Therapy Materials — to the University of Minnesota Institute for Sexual and Gender Health, as Chairman of the House Committee on Education and Workforce, 28 August 2026",
-         topics=["LGBTQ people", "Oversight", EDWORKFORCE],
+         topics=["LGBTQ people", "Oversight", "Mental health", "Elementary and Secondary Education Act", "Family Educational Rights and Privacy Act", "Courts", EDWORKFORCE],
          note="Chairman Tim Walberg to Dr. Eli Coleman, University of Minnesota Institute for Sexual and Gender Health, 28 August 2026, on whether federal funds supported developing transgender anatomical dolls used in therapy with children as young as four."),
 
     dict(d="RSVWPP3IUKF7MIFNIBKMNDKOHTWJF66V", date="2026-07-30", a=WALBERG, role=CHAIR,
          recipient="United Steelworkers",
          rdetail="",
          title="On Union Leadership's Stewardship of Members' Dues — to the United Steelworkers, as Chairman of the House Committee on Education and Workforce, 30 July 2026",
-         topics=["Labor rights", "Oversight", EDWORKFORCE],
+         topics=["Labor rights", "Oversight", "Elections", "Immigration", "Trade", "Tariffs", "Campaign financing", "Ethics", EDWORKFORCE],
          note="Chairman Tim Walberg to the United Steelworkers, 30 July 2026, conducting oversight of union leadership's stewardship of members' dues on behalf of rank-and-file workers."),
 
     dict(d="EKGNYISBOTAI5KYLRALLAMJMZARGQRA3", date="2026-08-27", a=WALBERG, role=CHAIR,
