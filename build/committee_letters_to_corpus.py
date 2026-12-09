@@ -1,0 +1,369 @@
+#!/usr/bin/env python3
+"""Turn the filed, QA'd committee letters of issue #23 into a corpus shard.
+
+    python3 build/committee_letters_to_corpus.py
+    python3 build/committee_letters_to_corpus.py --dry-run
+
+Ten batches (PRs #1879, #1884, #1888-#1901) have read and QA'd letters that
+committees -- not individual members -- posted on committee websites (hosts
+like edworkforce.house.gov, banking.senate.gov). Every filed letter already
+has full vocabulary rows: vocabulary/letter-authors.csv (one row per
+co-signer, each with a role), letter-dates.csv, letter-recipients.csv,
+letter-titles.csv, letter-topics.csv (>=4 subjects, >=2 from tag()), and a
+sign-off in letters-reviewed.csv. None of this has ever reached
+build_congress.py: all_letters() only reads data/letters-parsed.jsonl and the
+harvest/letters/letters-parsed-*.jsonl shards, and has never heard of
+data/committee-letters-raw.jsonl or the committee vocabulary. This script is
+the adapter.
+
+The mechanism it uses already exists and is not new: build_congress.py's
+sort_letters() gives a record carrying a truthy "format" field direct
+bioguide credit -- placed in whichever Congress that bioguide actually served
+in on the record's date (falling back to the Congress of its own capture
+date otherwise) -- instead of the normal address-matching logic, which
+committee hosts could never match anyway (address_holders.py maps *member*
+sites to the member who held them, and a committee website is never any one
+member's own address). #1330 built this for the 105th Congress's hand-read
+HTML letters; build/jackson_org_pdf.py is a second, worked example for a
+different one-off (#13). This script is a third user of the same mechanism,
+generalised to a QA'd batch rather than one script's hardcoded list.
+
+Each output record (one per filed, newly-added raw posting -- see "Which
+records are emitted" below) carries exactly the fields build_congress.py's
+format branch and all_letters() need:
+
+    bioguide, host, key, url, timestamp, mimetype, length, digest, slug,
+    date, date_source, first_seen, date_best, date_precision,
+    recipient, recipient_canonical, subject, role, cosigners, qualifiers,
+    format, source
+
+date / date_source / date_best / date_precision / recipient /
+recipient_canonical / subject / role are all left None, deliberately, same
+as jackson_org_pdf.py. build_site.py reads every one of these back by digest,
+unconditionally, from the vocabulary CSVs (letter_text.dates_by_hand(),
+topics_by_hand(), recipients_by_hand(), by_hand() for titles) -- and
+build_congress.sort_letters() applies dates_by_hand() to every record,
+format or not, *before* the format branch runs (see the "read = hand.get(...)"
+line, ahead of "if rec.get('format')"). Since every one of these records
+already has full vocabulary rows, duplicating that data into the record
+itself would just be a second copy to go stale. The two fields the format
+branch itself actually needs when the hand date is missing -- "first_seen" (as
+a fallback capture date) and "digest" (to look the hand date up at all) --
+are populated here from the raw capture record, not left blank.
+
+## Which records are emitted
+
+A record is emitted only when BOTH of the following hold:
+
+1. Its digest has a row in vocabulary/letters-reviewed.csv. The task that
+   commissioned this script took the literal position that every digest in
+   that file "counts as filed", regardless of the "filing" column's value
+   (which also carries "unchanged" and a few "needs_review"). That is what
+   REVIEWED_MEANS_FILED implements.
+
+2. ITS DIGEST IS NOT ALREADY PRESENT ANYWHERE IN THE EXISTING CORPUS
+   (data/letters-parsed.jsonl, data/letters-119-departed-parsed.jsonl,
+   data/letters-nonpdf.jsonl, harvest/letters/letters-parsed-*.jsonl -- the
+   same files build_congress.py's all_letters() reads). THIS CHECK IS NOT
+   IN THE ORIGINAL TASK DESCRIPTION AND WAS ADDED AFTER MEASURING THE REAL
+   DATA (2026-12-09, in the main checkout, read-only -- no build script was
+   run): of the 579 committee-host digests that have a letters-reviewed.csv
+   row, 347 ALREADY have a record elsewhere in the corpus under a different
+   "key" -- almost always the same PDF, already filed as an ordinary member
+   posting, that also happens to have been mirrored onto a committee's own
+   site. Filtering on letters-reviewed.csv membership ALONE -- what the task
+   description's own filed-letters count (226) implied doing, and what
+   "confirmed directly: none of their digests appear anywhere in
+   letters-parsed.jsonl or any harvest shard" was presumably checked against
+   -- gives 232 digests on this corpus's current state, 579 does not. See
+   the PR description for the exact counts and how they were produced.
+   Emitting the 347 already-elsewhere digests as well would not technically
+   break anything (the corpus already contains multiple postings of the
+   same digest at different addresses, deliberately, and all_letters()
+   dedupes by "key" not "digest") -- but it would double-count 347 letters
+   that are not new, inflate the explorer's letter total by that much, and
+   contradict the "+226ish new letters" the issue has been tracking.
+
+   NB: in a fresh worktree (this one) data/letters-parsed.jsonl and the
+   harvest/letters/*.jsonl shards do not exist (gitignored, generated
+   locally) -- see the project CLAUDE.md on why build_congress.py itself
+   must never be run from a worktree. This script tolerates their absence
+   (treats a missing path as contributing no already-known digests), which
+   is correct for running it in the main checkout (where they DO exist and
+   this check does its job) but means a run from anywhere else would wrongly
+   treat everything as new. --dry-run always prints which of these paths it
+   actually found, so this is never silent.
+
+A digest in letters-reviewed.csv with no row at all in
+vocabulary/letter-authors.csv (2 such digests on this corpus's current
+state) is skipped and counted separately: there is no bioguide to credit the
+letter to.
+
+## format
+
+Set to "pdf" or "html" (from the raw record's own mimetype) rather than a
+bare True/"html" constant, so a future, more targeted patch to
+build_site.py's two '"format"' checks (see below) can tell the two apart
+without regenerating this shard. Both values are truthy, so both get the
+sort_letters() placement bypass this script exists for.
+
+**Open design question, not resolved by this script -- flagged for the
+coordinating session (see the PR body):** build_site.py checks
+record.get("format") in two places to decide whether a letter shows an
+excerpt (opening lines of OCR'd text) instead of a thumbnail image. That
+check is on the exact same "format" field sort_letters() needs for Congress
+placement, and both are plain truthiness checks on one field -- there is no
+second field riding along that could tell them apart. 7,144 of the 7,812
+raw committee captures are real application/pdf files (genuinely
+thumbnail-able by build/thumbs.py, which keys purely on digest+url+timestamp
+and has no host restriction -- read in full 2026-12-09, confirmed). Setting
+"format" truthy on those records (required for (1), the Congress-placement
+bypass) ALSO makes them excerpt-only in the explorer (an unwanted
+side-effect of (2)), the same as the 105th Congress's genuinely-not-a-PDF
+hand-read HTML letters. These are NOT cleanly separable without a change to
+build_site.py itself (e.g. excerpt-only only when format is truthy AND
+mimetype isn't application/pdf) -- a change this script deliberately does
+NOT make, to keep this PR to the adapter and its tests, and because
+build_site.py is a shared, actively-edited file this script's author has no
+way to safely validate against the real corpus from a worktree. The call
+made here: accept the downgrade (every committee letter shows as an excerpt
+card, real PDF or not) for this PR, flag it prominently, and let the
+coordinating session decide whether a small, separate, mimetype-aware patch
+to build_site.py is worth making before or after the real shard is
+generated and published.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+RAW = ROOT / "data" / "committee-letters-raw.jsonl"
+REVIEWED = ROOT / "vocabulary" / "letters-reviewed.csv"
+AUTHORS = ROOT / "vocabulary" / "letter-authors.csv"
+OUTPUT = ROOT / "harvest" / "letters" / "letters-parsed-committee.jsonl"
+SOURCE_ISSUE = "#23"
+
+# The same sources build_congress.py's all_letters() reads (PARSED +
+# PARSED_GLOB there), so a digest already filed through the ordinary
+# pipeline is never re-emitted here. Module-level so tests can point them at
+# fixtures; see the docstring on why a missing path is tolerated rather than
+# treated as an error.
+EXISTING_PARSED_FILES = [
+    ROOT / "data" / "letters-parsed.jsonl",
+    ROOT / "data" / "letters-119-departed-parsed.jsonl",
+    ROOT / "data" / "letters-nonpdf.jsonl",
+]
+EXISTING_PARSED_GLOB_DIR = ROOT / "harvest" / "letters"
+EXISTING_PARSED_GLOB_PATTERN = "letters-parsed-*.jsonl"
+
+# Primary-signer rule (documented in the module docstring and the PR): the
+# role that makes someone the committee's own voice on a letter outranks a
+# co-signer's, and a full committee chair outranks a subcommittee chair or a
+# ranking member. Ties (e.g. two full committee chairs on a joint House/
+# Senate letter) are broken by confidence, then by bioguide for a
+# deterministic, reproducible pick. Unknown roles rank last rather than
+# erroring, so a future new role value in letter-authors.csv degrades
+# gracefully instead of crashing the adapter.
+ROLE_RANK = {
+    "chair": 0,
+    "acting_chair": 1,
+    "ranking_member": 2,
+    "acting_ranking_member": 3,
+    "subcommittee_chair": 4,
+    "vice_chairman": 5,
+    "posted": 6,
+    "cosigner": 7,
+}
+CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
+
+
+def _role_sort_key(row: dict) -> tuple:
+    return (
+        ROLE_RANK.get(row["role"], len(ROLE_RANK)),
+        CONFIDENCE_RANK.get(row.get("confidence", ""), len(CONFIDENCE_RANK)),
+        row["bioguide"],
+    )
+
+
+def load_raw(path: Path = RAW) -> list[dict]:
+    if not path.exists():
+        return []
+    out = []
+    with path.open(encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if line:
+                out.append(json.loads(line))
+    return out
+
+
+def filed_digests(path: Path = REVIEWED) -> set[str]:
+    """Every digest in letters-reviewed.csv -- "counts as filed" regardless
+    of the filing column's value (yes / unchanged / needs_review): see the
+    module docstring, point 1."""
+    if not path.exists():
+        return set()
+    with path.open(encoding="utf-8", newline="") as fh:
+        return {row["digest"] for row in csv.DictReader(fh) if row.get("digest")}
+
+
+def authors_by_digest(path: Path = AUTHORS) -> dict[str, list[dict]]:
+    out: dict[str, list[dict]] = defaultdict(list)
+    if not path.exists():
+        return out
+    with path.open(encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh):
+            if row.get("digest") and row.get("bioguide"):
+                out[row["digest"]].append(row)
+    return out
+
+
+def existing_corpus_digests(
+    files: list[Path] = EXISTING_PARSED_FILES,
+    glob_dir: Path = EXISTING_PARSED_GLOB_DIR,
+    glob_pattern: str = EXISTING_PARSED_GLOB_PATTERN,
+) -> set[str]:
+    """Every digest already represented somewhere in the real corpus, read
+    from the same files build_congress.py's all_letters() reads. A missing
+    path (the normal case in a fresh worktree, which has none of these --
+    see the project CLAUDE.md) contributes nothing rather than erroring."""
+    seen: set[str] = set()
+    paths = list(files)
+    if glob_dir.exists():
+        paths += sorted(glob_dir.glob(glob_pattern))
+    for path in paths:
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    rec = json.loads(line)
+                except ValueError:
+                    continue
+                digest = rec.get("digest")
+                if digest:
+                    seen.add(digest)
+    return seen
+
+
+def primary_and_cosigners(rows: list[dict]) -> tuple[str, list[str]]:
+    """The one bioguide this record is credited to, and every other
+    co-signer's bioguide, per ROLE_RANK (see its comment)."""
+    ordered = sorted(rows, key=_role_sort_key)
+    primary = ordered[0]["bioguide"]
+    cosigners = sorted({r["bioguide"] for r in ordered[1:]} - {primary})
+    return primary, cosigners
+
+
+def build_records(
+    raw: list[dict], reviewed: set[str], authors: dict[str, list[dict]],
+    already_in_corpus: set[str],
+) -> tuple[list[dict], dict[str, int]]:
+    """The output rows, plus counts of what was skipped and why (for the
+    --dry-run / stderr report -- idempotency and the exclusion rule above
+    are the two things most worth being able to see at a glance)."""
+    stats = {
+        "raw_total": len(raw), "not_filed": 0, "already_in_corpus": 0,
+        "no_author_row": 0, "emitted": 0,
+    }
+    out = []
+    for rec in raw:
+        digest = rec.get("digest")
+        if not digest or digest not in reviewed:
+            stats["not_filed"] += 1
+            continue
+        if digest in already_in_corpus:
+            stats["already_in_corpus"] += 1
+            continue
+        rows = authors.get(digest)
+        if not rows:
+            stats["no_author_row"] += 1
+            continue
+        primary, cosigners = primary_and_cosigners(rows)
+        timestamp = rec.get("timestamp") or ""
+        first_seen = (f"{timestamp[:4]}-{timestamp[4:6]}-{timestamp[6:8]}"
+                      if len(timestamp) >= 8 else None)
+        mimetype = rec.get("mimetype") or ""
+        fmt = "pdf" if mimetype.startswith("application/pdf") else "html"
+        slug = (rec.get("key") or "").rsplit("/", 1)[-1][:80] or digest
+        out.append({
+            "bioguide": primary,
+            "host": rec.get("host"),
+            "key": rec.get("key"),
+            "url": rec.get("url"),
+            "timestamp": timestamp,
+            "mimetype": mimetype,
+            "length": rec.get("length"),
+            "digest": digest,
+            "slug": slug,
+            "date": None,
+            "date_source": None,
+            "first_seen": first_seen,
+            "date_best": None,
+            "date_precision": None,
+            "recipient": None,
+            "recipient_canonical": None,
+            "subject": None,
+            "role": None,
+            "cosigners": cosigners,
+            "qualifiers": [],
+            "format": fmt,
+            "source": SOURCE_ISSUE,
+        })
+        stats["emitted"] += 1
+    return out, stats
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--dry-run", action="store_true",
+                        help="report counts only; do not write the output shard")
+    args = parser.parse_args()
+
+    # Passed explicitly (rather than relying on the functions' own default
+    # arguments, which are bound once at import time) so a test that patches
+    # the module-level RAW/REVIEWED/AUTHORS/EXISTING_PARSED_* globals is
+    # actually honoured here.
+    raw = load_raw(RAW)
+    reviewed = filed_digests(REVIEWED)
+    authors = authors_by_digest(AUTHORS)
+    already = existing_corpus_digests(
+        EXISTING_PARSED_FILES, EXISTING_PARSED_GLOB_DIR, EXISTING_PARSED_GLOB_PATTERN)
+
+    print(f"raw committee captures: {len(raw):,}", file=sys.stderr)
+    print(f"letters-reviewed.csv digests: {len(reviewed):,}", file=sys.stderr)
+    print(f"digests already elsewhere in the corpus: {len(already):,}", file=sys.stderr)
+    for path in EXISTING_PARSED_FILES:
+        print(f"  {'found' if path.exists() else 'MISSING'}: {path}", file=sys.stderr)
+    glob_matches = (sorted(EXISTING_PARSED_GLOB_DIR.glob(EXISTING_PARSED_GLOB_PATTERN))
+                    if EXISTING_PARSED_GLOB_DIR.exists() else [])
+    print(f"  {len(glob_matches)} harvest shard(s) matched", file=sys.stderr)
+
+    records, stats = build_records(raw, reviewed, authors, already)
+    print(f"not in letters-reviewed.csv: {stats['not_filed']:,}", file=sys.stderr)
+    print(f"already represented elsewhere in the corpus: {stats['already_in_corpus']:,}", file=sys.stderr)
+    print(f"filed but no letter-authors.csv row: {stats['no_author_row']:,}", file=sys.stderr)
+    print(f"emitted: {stats['emitted']:,}", file=sys.stderr)
+
+    if args.dry_run:
+        print("--dry-run: not writing", OUTPUT, file=sys.stderr)
+        return
+
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    with OUTPUT.open("w", encoding="utf-8") as fh:
+        for rec in records:
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    print(f"wrote {len(records):,} records to {OUTPUT}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
