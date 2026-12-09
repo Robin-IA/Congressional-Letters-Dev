@@ -1,0 +1,256 @@
+"""Tests for build/committee_letters_to_corpus.py (#23): the adapter that
+turns filed, QA'd committee letters (data/committee-letters-raw.jsonl +
+vocabulary/letter-authors.csv + vocabulary/letters-reviewed.csv) into a
+harvest/letters/letters-parsed-committee.jsonl shard build_congress.py's
+all_letters() already picks up automatically (PARSED_GLOB).
+
+Covers: a single-author letter produces a correct record; a multi-author
+letter credits the right bioguide as primary and puts the rest in
+cosigners; a digest in the raw file but not in letters-reviewed.csv is
+excluded (not yet filed); a digest that IS filed but already has a record
+somewhere else in the corpus is excluded too (the de-duplication this
+script adds beyond the literal "every reviewed digest is filed" instruction
+-- see the module docstring for why); a filed, new digest with no
+letter-authors.csv row at all is skipped rather than crashing; "format" is
+"pdf" for an application/pdf capture and "html" otherwise, so both are
+truthy (the build_congress.py Congress-placement bypass this script relies
+on only checks truthiness) while still telling the two apart for a future,
+more targeted build_site.py patch (see the docstring's design-question
+section); re-running the adapter does not duplicate anything (idempotency).
+
+    python3 -m unittest discover -s tests
+"""
+
+import csv
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "build"))
+
+import committee_letters_to_corpus as adapter  # noqa: E402
+
+RAW_COLUMNS = ["host", "key", "url", "timestamp", "mimetype", "length", "digest"]
+REVIEWED_COLUMNS = ["digest", "reviewed", "title", "date", "topics", "filing", "note", "date_audited"]
+AUTHORS_COLUMNS = ["digest", "bioguide", "role", "confidence", "evidence"]
+
+
+def raw_record(digest, host="banking.senate.gov", key=None, mimetype="application/pdf",
+               timestamp="20250615120000"):
+    key = key or f"{host}/download/{digest.lower()}"
+    return {
+        "host": host, "key": key, "url": f"https://www.{host}/{key.split('/', 1)[1]}",
+        "timestamp": timestamp, "mimetype": mimetype, "length": "12345", "digest": digest,
+    }
+
+
+def write_jsonl(path: Path, rows):
+    with path.open("w", encoding="utf-8") as fh:
+        for row in rows:
+            fh.write(json.dumps(row) + "\n")
+
+
+def write_csv(path: Path, columns, rows):
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(columns)
+        for row in rows:
+            w.writerow(row)
+
+
+class CommitteeLettersToCorpusTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        (self.tmp / "harvest").mkdir()
+
+    def reviewed_row(self, digest, filing="yes"):
+        return [digest, "2026-12-01", "yes", "yes", "yes", filing, "", "no"]
+
+    def test_single_author_letter_produces_a_correct_record(self):
+        raw = [raw_record("DIGESTONE")]
+        reviewed = {"DIGESTONE"}
+        authors = {"DIGESTONE": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}]}
+        records, stats = adapter.build_records(raw, reviewed, authors, set())
+        self.assertEqual(stats["emitted"], 1)
+        (rec,) = records
+        self.assertEqual(rec["bioguide"], "F000479")
+        self.assertEqual(rec["cosigners"], [])
+        self.assertEqual(rec["digest"], "DIGESTONE")
+        self.assertEqual(rec["host"], "banking.senate.gov")
+        self.assertEqual(rec["first_seen"], "2025-06-15")
+        self.assertEqual(rec["format"], "pdf")
+        self.assertEqual(rec["source"], "#23")
+        # Left to the vocabulary CSVs' own by-digest lookups (see docstring).
+        for field in ("date", "date_best", "date_precision", "recipient",
+                      "recipient_canonical", "subject", "role"):
+            self.assertIsNone(rec[field])
+
+    def test_multi_author_letter_credits_chair_over_cosigners(self):
+        raw = [raw_record("DIGESTTWO")]
+        reviewed = {"DIGESTTWO"}
+        authors = {"DIGESTTWO": [
+            {"bioguide": "W000790", "role": "cosigner", "confidence": "high"},
+            {"bioguide": "F000479", "role": "chair", "confidence": "high"},
+            {"bioguide": "W000817", "role": "cosigner", "confidence": "high"},
+        ]}
+        records, stats = adapter.build_records(raw, reviewed, authors, set())
+        (rec,) = records
+        self.assertEqual(rec["bioguide"], "F000479")
+        self.assertEqual(rec["cosigners"], ["W000790", "W000817"])
+
+    def test_ranking_member_outranks_plain_cosigner_but_not_chair(self):
+        rows = [
+            {"bioguide": "RM01", "role": "ranking_member", "confidence": "high"},
+            {"bioguide": "CS01", "role": "cosigner", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "RM01")
+        self.assertEqual(cosigners, ["CS01"])
+
+        rows = [
+            {"bioguide": "CH01", "role": "chair", "confidence": "high"},
+            {"bioguide": "RM01", "role": "ranking_member", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "CH01")
+        self.assertEqual(cosigners, ["RM01"])
+
+    def test_tied_role_rank_breaks_on_confidence_then_bioguide(self):
+        # Two full-committee chairs on a joint letter (e.g. House + Senate):
+        # same role rank, same confidence here, so bioguide alone decides --
+        # deterministic and reproducible, not "whichever the CSV lists first".
+        rows = [
+            {"bioguide": "Z000002", "role": "chair", "confidence": "high"},
+            {"bioguide": "A000001", "role": "chair", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "A000001")
+        self.assertEqual(cosigners, ["Z000002"])
+
+        rows = [
+            {"bioguide": "A000001", "role": "chair", "confidence": ""},
+            {"bioguide": "B000002", "role": "chair", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "B000002", "higher confidence should win the tie")
+
+    def test_digest_not_in_letters_reviewed_is_excluded(self):
+        raw = [raw_record("UNFILED")]
+        authors = {"UNFILED": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}]}
+        records, stats = adapter.build_records(raw, set(), authors, set())
+        self.assertEqual(records, [])
+        self.assertEqual(stats["not_filed"], 1)
+        self.assertEqual(stats["emitted"], 0)
+
+    def test_every_reviewed_digest_counts_as_filed_regardless_of_filing_value(self):
+        # letters-reviewed.csv's "filing" column also holds "unchanged" and
+        # "needs_review"; the task instruction was explicit that membership
+        # in the file alone is what counts.
+        raw = [raw_record("UNCHANGED1"), raw_record("NEEDSREVIEW1")]
+        reviewed = {"UNCHANGED1", "NEEDSREVIEW1"}
+        authors = {
+            "UNCHANGED1": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}],
+            "NEEDSREVIEW1": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}],
+        }
+        records, stats = adapter.build_records(raw, reviewed, authors, set())
+        self.assertEqual(stats["emitted"], 2)
+
+    def test_digest_already_elsewhere_in_the_corpus_is_excluded(self):
+        # The de-duplication rule this script adds beyond the literal task
+        # instruction (module docstring, "Which records are emitted", point
+        # 2): a digest that is in letters-reviewed.csv but was measured
+        # (2026-12-09) to already have a record under a different key
+        # elsewhere in the real corpus must not be re-emitted, or the same
+        # letter is double-counted.
+        raw = [raw_record("ALREADYFILED")]
+        reviewed = {"ALREADYFILED"}
+        authors = {"ALREADYFILED": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}]}
+        records, stats = adapter.build_records(raw, reviewed, authors, {"ALREADYFILED"})
+        self.assertEqual(records, [])
+        self.assertEqual(stats["already_in_corpus"], 1)
+        self.assertEqual(stats["emitted"], 0)
+
+    def test_filed_digest_with_no_author_row_is_skipped_not_crashed(self):
+        raw = [raw_record("NOAUTHOR")]
+        reviewed = {"NOAUTHOR"}
+        records, stats = adapter.build_records(raw, reviewed, {}, set())
+        self.assertEqual(records, [])
+        self.assertEqual(stats["no_author_row"], 1)
+        self.assertEqual(stats["emitted"], 0)
+
+    def test_format_reflects_mimetype_pdf_vs_html(self):
+        raw = [raw_record("ISPDF", mimetype="application/pdf"),
+               raw_record("ISHTML", mimetype="text/html")]
+        reviewed = {"ISPDF", "ISHTML"}
+        authors = {
+            "ISPDF": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}],
+            "ISHTML": [{"bioguide": "F000479", "role": "chair", "confidence": "high"}],
+        }
+        records, _ = adapter.build_records(raw, reviewed, authors, set())
+        by_digest = {r["digest"]: r for r in records}
+        self.assertEqual(by_digest["ISPDF"]["format"], "pdf")
+        self.assertEqual(by_digest["ISHTML"]["format"], "html")
+        # Both truthy: build_congress.sort_letters()'s "if rec.get('format')"
+        # bypass fires for either.
+        self.assertTrue(by_digest["ISPDF"]["format"])
+        self.assertTrue(by_digest["ISHTML"]["format"])
+
+    def test_existing_corpus_digests_reads_the_real_shard_sources(self):
+        data_dir = self.tmp / "data"
+        data_dir.mkdir()
+        harvest_dir = self.tmp / "harvest" / "letters"
+        harvest_dir.mkdir(parents=True)
+        parsed = data_dir / "letters-parsed.jsonl"
+        write_jsonl(parsed, [{"digest": "IN_MAIN", "key": "a"}])
+        shard = harvest_dir / "letters-parsed-106-110.jsonl"
+        write_jsonl(shard, [{"digest": "IN_SHARD", "key": "b"}])
+        nonpdf = data_dir / "letters-nonpdf.jsonl"
+        write_jsonl(nonpdf, [{"digest": "IN_NONPDF", "key": "c"}])
+        missing = data_dir / "letters-119-departed-parsed.jsonl"  # deliberately absent
+
+        found = adapter.existing_corpus_digests(
+            files=[parsed, missing, nonpdf], glob_dir=harvest_dir,
+            glob_pattern="letters-parsed-*.jsonl")
+        self.assertEqual(found, {"IN_MAIN", "IN_SHARD", "IN_NONPDF"})
+
+    def test_existing_corpus_digests_tolerates_a_fresh_worktree_with_none_of_it(self):
+        # The normal case outside the main checkout (project CLAUDE.md):
+        # none of these files exist. Must not raise.
+        empty_dir = self.tmp / "nothing-here"
+        found = adapter.existing_corpus_digests(
+            files=[self.tmp / "data" / "letters-parsed.jsonl"],
+            glob_dir=empty_dir, glob_pattern="letters-parsed-*.jsonl")
+        self.assertEqual(found, set())
+
+    def test_rerunning_the_adapter_is_idempotent(self):
+        raw_path = self.tmp / "committee-letters-raw.jsonl"
+        reviewed_path = self.tmp / "letters-reviewed.csv"
+        authors_path = self.tmp / "letter-authors.csv"
+        output_path = self.tmp / "harvest" / "letters-parsed-committee.jsonl"
+
+        write_jsonl(raw_path, [raw_record("IDEMPOTENT1")])
+        write_csv(reviewed_path, REVIEWED_COLUMNS, [self.reviewed_row("IDEMPOTENT1")])
+        write_csv(authors_path, AUTHORS_COLUMNS,
+                  [["IDEMPOTENT1", "F000479", "chair", "high", ""]])
+
+        with mock.patch.object(adapter, "RAW", raw_path), \
+             mock.patch.object(adapter, "REVIEWED", reviewed_path), \
+             mock.patch.object(adapter, "AUTHORS", authors_path), \
+             mock.patch.object(adapter, "OUTPUT", output_path), \
+             mock.patch.object(adapter, "EXISTING_PARSED_FILES", []), \
+             mock.patch.object(adapter, "EXISTING_PARSED_GLOB_DIR", self.tmp / "no-such-dir"), \
+             mock.patch.object(sys, "argv", ["committee_letters_to_corpus.py"]):
+            adapter.main()
+            first = output_path.read_text(encoding="utf-8")
+            adapter.main()
+            second = output_path.read_text(encoding="utf-8")
+
+        self.assertEqual(first, second)
+        self.assertEqual(len(first.strip().splitlines()), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
