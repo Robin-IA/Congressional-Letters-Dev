@@ -63,6 +63,35 @@ before writing it, not after. Caught repeatedly across #1787's reading
 batches; still worth checking by hand every time, since nothing currently
 catches it before the test suite does.
 
+## `tag()` can fire on a letter's furniture, not its content (#23, 9 December 2026)
+
+On committee-authored letters, `tag()`'s keyword match does not distinguish a
+letter's own substantive text from material that surrounds every letter from
+that source: the committee's own letterhead and majority/minority member
+roster (a term like "Education" or "Banking" fires from the committee's own
+name; a member surname can collide with an unrelated subject word, e.g. a
+member named Banks), a standard "Definitions and Instructions" appendix many
+oversight letters attach (its boilerplate fires generic matches unrelated to
+the letter's actual request), footnote/citation text, and a subcommittee's
+own title sitting in the signature block (e.g. "...Labor, and Pensions"
+firing "Retirement" though the letter never discusses retirement). A hit from
+one of these is real `tag()` output and a real, already-accepted vocabulary
+term, so it passes `test_vocabulary_by_hand.py` silently -- the mistake is
+invisible to any automated check, and it is easy to read a healthy subject
+count as evidence the letter was actually read.
+
+Before keeping a `tag()` hit, trace it back to the sentence it matched in the
+letter's own substantive text -- the body making its actual request or
+argument, not the masthead, member roster, a standard appendix, a footnote,
+or the signer's own title block. A hit that resolves only to one of those
+is not a subject; drop it and read the body again for what the letter is
+actually about. This matters more for committee-authored letters than member
+letters, since committee letterhead and its standard appendices repeat
+verbatim across hundreds of letters from the same host -- a single
+boilerplate block can quietly inflate the subject count on an entire batch at
+once, which is how #23's committee-letters batch 9 first surfaced it at
+scale.
+
 ## A `hierarchy.csv` category placeholder is not a valid subject either (#1787)
 
 A `kind=category` row in `vocabulary/hierarchy.csv` ("State of South Dakota",
