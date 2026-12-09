@@ -261,6 +261,7 @@ TRANSIENT = {
 TERMINAL = {
     "not-pdf", "too-big", "no-digest", "truncated-by-the-crawl",
     "redirect-unreadable", "http-404", "http-403", "http-410",
+    "override-missing",
 }
 
 
@@ -313,13 +314,66 @@ def record_failure(path: Path, digest: str, why: str) -> None:
 
 def one(record: dict, thumbs: Path, pause: float, retries: int,
         dates_path: Path, text_path: Path | None = None,
-        pdfs: Path | None = None) -> str:
+        pdfs: Path | None = None, override_path: Path | None = None) -> str:
     digest = record.get("digest") or ""
     if not digest:
         return "no-digest"
     out_path = thumbs / f"{digest}{SUFFIX}"
     if out_path.exists():
         return "cached"
+
+    # A LOCALLY SYNTHESIZED PDF, FOR A CAPTURE THAT WAS NEVER A PDF AT ALL.
+    #
+    # An HTML-only committee letter (#23) has no PDF behind it anywhere in
+    # the Wayback Machine -- there is nothing to fetch, retry, or ask for
+    # other captures of. build/committee_html_to_pdf.py renders such a
+    # letter's extracted text into a real PDF with jackson_org_pdf.py's
+    # wrap_pdf() (the same mechanism already used for the 105th Congress's
+    # hand-read letters and #13's jessejacksonjr.org letters) and writes it
+    # to a local override directory keyed by the ORIGINAL HTML capture's own
+    # digest -- not a hash of the synthesized PDF, so this function needs no
+    # second digest namespace and the record's existing "digest" field keeps
+    # working everywhere else (vocabulary lookups, dedup, the explorer's own
+    # card). main() resolves override_path for a job before submitting it
+    # here; every other caller (the whole rest of the corpus) passes None and
+    # this branch never runs for them.
+    if override_path is not None:
+        try:
+            blob = override_path.read_bytes()
+        except OSError:
+            return "override-missing"
+        if not blob.startswith(b"%PDF"):
+            return "not-pdf"
+        staged = out_path.with_suffix(".part")
+        try:
+            render(blob, staged)
+        except ImportError:
+            raise                 # the machine, not the letter
+        except Exception as exc:  # noqa: BLE001
+            return f"unreadable-{type(exc).__name__}"
+        found = creation_date(blob)
+        if found:
+            line = json.dumps({"digest": digest, "date": found})
+            with _dates_lock:
+                dates_path.parent.mkdir(parents=True, exist_ok=True)
+                with dates_path.open("a", encoding="utf-8") as handle:
+                    handle.write(line + chr(10))
+        if text_path is not None:
+            body = extract_text(blob)
+            record_line = json.dumps({
+                "digest": digest,
+                "sha256": hashlib.sha256(blob).hexdigest(),
+                "bytes": len(blob),
+                "captured": "synthetic-pdf",
+                "chars": len(body),
+                "text": body[:60000],
+            }, ensure_ascii=False)
+            with _text_lock:
+                text_path.parent.mkdir(parents=True, exist_ok=True)
+                with text_path.open("a", encoding="utf-8") as handle:
+                    handle.write(record_line + chr(10))
+        staged.replace(out_path)
+        return "rendered-from-synthetic-pdf"
 
     # KEEP THE PDF. Whatever comes after the thumbnail -- OCR at full
     # resolution, a bigger render -- needs the document again, and without a
@@ -471,6 +525,15 @@ def main() -> None:
                         help="do not keep the PDFs")
     parser.add_argument("--retry-failed", action="store_true",
                         help="attempt the ones already given up on")
+    parser.add_argument("--synthetic-pdfs", type=Path,
+                        default=root / "harvest" / "letters" / "committee-html-pdfs",
+                        help="locally-generated PDFs for captures that were "
+                             "never a PDF (e.g. HTML-only committee letters, "
+                             "#23), named <digest>.pdf by the original "
+                             "capture's own digest; see build/"
+                             "committee_html_to_pdf.py. A record whose "
+                             "mimetype isn't application/pdf is included "
+                             "only when a file is found here.")
     parser.add_argument("--max", type=int, default=0,
                         help="stop after this many renders (0 = no limit)")
     parser.add_argument("--per-member", type=int, default=0,
@@ -493,8 +556,12 @@ def main() -> None:
 
     args.thumbs.mkdir(parents=True, exist_ok=True)
 
-    # PDFs only: a press-release page has no first page to render.
+    # PDFs, plus any record a local synthetic PDF stands in for: a press
+    # release or an ordinary announcement page still has no first page to
+    # render, so the mimetype check stays the default gate -- it is only
+    # widened for a digest --synthetic-pdfs actually has a file for.
     jobs: list[dict] = []
+    overrides: dict[str, Path] = {}
     per_member: Counter = Counter()
     seen_digests: set[str] = set()
     if not args.parsed.exists():
@@ -504,10 +571,13 @@ def main() -> None:
     with args.parsed.open(encoding="utf-8") as handle:
         for line in handle:
             record = json.loads(line)
-            if not record["mimetype"].startswith("application/pdf"):
-                continue
             digest = record.get("digest") or ""
             if not digest or digest in seen_digests:
+                continue
+            is_pdf = (record.get("mimetype") or "").startswith("application/pdf")
+            override_path = args.synthetic_pdfs / f"{digest}.pdf"
+            has_override = (not is_pdf) and override_path.exists()
+            if not is_pdf and not has_override:
                 continue
             if args.per_member:
                 if per_member[record["bioguide"]] >= args.per_member:
@@ -515,6 +585,8 @@ def main() -> None:
                 per_member[record["bioguide"]] += 1
             seen_digests.add(digest)
             jobs.append(record)
+            if has_override:
+                overrides[digest] = override_path
 
     failures = read_failures(args.failures)
     hopeless = {d for d, n in failures.items() if n >= GIVE_UP_AFTER}
@@ -583,7 +655,8 @@ def main() -> None:
         text_path = None if args.no_text else args.text
         futures = {pool.submit(one, j, args.thumbs, args.pause,
                                args.retries, args.dates, text_path,
-                               None if args.no_keep_pdfs else args.pdfs): j
+                               None if args.no_keep_pdfs else args.pdfs,
+                               overrides.get(j["digest"])): j
                    for j in pending}
         for future in cf.as_completed(futures):
             try:
