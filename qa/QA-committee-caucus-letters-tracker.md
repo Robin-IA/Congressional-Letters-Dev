@@ -111,7 +111,12 @@ whatever already shipped, not re-verified here).
 
 | Batch | PR | Dedup | Authorship | Date-from-text | Subjects >=4/2 | Mentions | Outcome |
 |---|---|---|---|---|---|---|---|
-| Committee 1-6 | #1879 etc. | -- | -- | -- | -- | -- | Merged before this tracker existed; not re-audited |
+| Committee 1 | #1879 etc. | -- | -- | -- | checked -- fixed (2 of 4 thin digests topped up: 5IPRWXKHDJJ2TPNBBWOWJJUQUYVY6CKO 3->5, 24KJ54M34XVGBMQANV4UNH4RKYXXS2R3 and MQOD7JHOL6LRKKGNZ7S6YZPY4RIT5AJ3 honestly left at 3 and 2 -- their own text supports no more) | -- | Subjects re-audited and fixed/documented 9 Dec 2026 (retroactive, see PR "Fix thin subjects on batches 1 and 6 (#23, retroactive)"); dedup, authorship, date-from-text and mentions NOT re-checked in this pass |
+| Committee 2 | #1879 etc. | -- | -- | -- | checked -- already compliant (no thin digests found in this batch) | -- | Subjects re-audited 9 Dec 2026 (retroactive); dedup, authorship, date-from-text and mentions NOT re-checked in this pass |
+| Committee 3 | #1879 etc. | -- | -- | -- | checked -- already compliant (no thin digests found in this batch) | -- | Subjects re-audited 9 Dec 2026 (retroactive); dedup, authorship, date-from-text and mentions NOT re-checked in this pass |
+| Committee 4 | #1879 etc. | -- | -- | -- | checked -- already compliant (no thin digests found in this batch) | -- | Subjects re-audited 9 Dec 2026 (retroactive); dedup, authorship, date-from-text and mentions NOT re-checked in this pass |
+| Committee 5 | #1879 etc. | -- | -- | -- | -- | -- | Not in scope of the 9 Dec 2026 subjects-only retroactive audit; still not individually re-audited |
+| Committee 6 | #1879 etc. | -- | -- | -- | checked -- fixed (1 of 1 thin digest in scope topped up: 3SB42OMBZRTBIXVXBPTSKT3FZ4QKKVZN 3->4) | -- | Subjects re-audited and fixed 9 Dec 2026 (retroactive, see PR "Fix thin subjects on batches 1 and 6 (#23, retroactive)"); dedup, authorship, date-from-text and mentions NOT re-checked in this pass |
 | Committee 7 | #1896 | checked | checked | assumed | not checked | not checked | Merged; subjects/dates not specifically re-verified at the time |
 | Committee 8 | #1900 | checked | checked | assumed | not checked | not checked | Merged; subjects/dates not specifically re-verified at the time |
 | Committee 9 | #1901 | checked | checked | assumed | **checked -- failed (73/115 under 4)** | not checked | Sent back, fixed (68 of 73 to >=4 real subjects, 5 honestly left at 3 with no vocabulary term to add), re-verified, merged |
