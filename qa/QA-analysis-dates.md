@@ -51,6 +51,22 @@ time on a tier-3/4 letter's date, check
 recovery order first — most of these letters just need their text recovered,
 after which the letterhead settles the date automatically.
 
+**Correcting a digest's date in `letter-dates.csv` does not update a written-
+out date anywhere else.** Several other files carry the same date spelled out
+in prose -- `letter-topics.csv`'s note, `letters-reviewed.csv`'s note, a
+companion/follow-up digest's "see also" note, `letter-titles.csv`'s title
+itself -- and none of them derive from `letter-dates.csv` at build time; each
+is its own hand-written text. #1932/#1933 corrected
+`JAXGOYMHE2M42BBTY63CTAUU5MWENU5T`'s date in `letter-dates.csv` (4 March 2021
+-> 7 August 2024) but initially missed that `letter-topics.csv` and
+`letters-reviewed.csv` both still wrote out the letter's date in prose, and
+got the day wrong there too ("4 August 2024", a transcription slip, not the
+corrected "7 August 2024"). **Whenever a digest's date is corrected, grep
+every vocabulary file for that digest and fix any other place its date
+appears in words, not just the `letter-dates.csv` row** -- and double-check
+the written-out date you substitute against the letter's own text again,
+rather than retyping a figure from memory.
+
 **`date_best`/the parsed record's raw date is not the date to resolve a
 signer or cosigner against.** `build/resolve_cosigners.py`'s `digest_info()`
 uses the same letterhead-promoted date `build_site.py` prefers (hand date,
