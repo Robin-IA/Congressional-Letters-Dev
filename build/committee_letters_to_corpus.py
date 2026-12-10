@@ -169,16 +169,33 @@ EXISTING_PARSED_GLOB_PATTERN = "letters-parsed-*.jsonl"
 # Senate letter) are broken by confidence, then by bioguide for a
 # deterministic, reproducible pick. Unknown roles rank last rather than
 # erroring, so a future new role value in letter-authors.csv degrades
-# gracefully instead of crashing the adapter.
+# gracefully instead of crashing the adapter -- BUT a role falling through to
+# that default silently ranks *below* "cosigner", so a committee's own
+# leadership can lose primary credit to an actual cosigner with an ordinary,
+# already-ranked role (batch 10, appropriations.senate.gov: "vice_chair" and
+# "subcommittee_ranking_member" fell through exactly this way before this
+# fix, reassigning several letters' primary bioguide away from the Senate
+# Appropriations leader who actually signed as the committee's own voice).
+# Every role value actually used anywhere in vocabulary/letter-authors.csv
+# must have an explicit rank here -- check that file before assuming this
+# dict is complete (#23, 9 December 2026).
 ROLE_RANK = {
     "chair": 0,
     "acting_chair": 1,
     "ranking_member": 2,
     "acting_ranking_member": 3,
-    "subcommittee_chair": 4,
-    "vice_chairman": 5,
-    "posted": 6,
-    "cosigner": 7,
+    # A full committee's own "Vice Chair[man]" is that committee's minority
+    # leader under a naming convention some committees use instead of
+    # "Ranking Member" (Senate Appropriations, Senate Select Intelligence,
+    # the CECC) -- ranked with the other full-committee leadership roles,
+    # above any subcommittee-level role, same as ranking_member is.
+    "vice_chair": 4,
+    "vice_chairman": 4,
+    "subcommittee_chair": 5,
+    "subcommittee_ranking_member": 6,
+    "subcommittee_vice_chair": 7,
+    "posted": 8,
+    "cosigner": 9,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
