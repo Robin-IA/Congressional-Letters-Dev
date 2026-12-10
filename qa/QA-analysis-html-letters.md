@@ -150,6 +150,48 @@ Concretely:
   PC-READING.md's "Non-PDF items and any that fail or half meet a
   criterion get an issue" rule, which this doc doesn't relax.
 
+## Display: an HTML letter needs a rendered PDF before it gets a real thumbnail (#23, 9 December 2026)
+
+Filing an HTML letter correctly (the judgment above) is not the end of it --
+it also needs to be *shown* once it's in the corpus, and that's where a
+second, separate problem shows up.
+
+`build/thumbs.py` only rasterizes `application/pdf` captures; it has no
+renderer for a raw HTML page at all. A genuine HTML letter with no PDF behind
+it (the committee-site case this document describes) therefore never gets a
+thumbnail file, full stop -- `build_site.py` falls back to showing an excerpt
+(the opening of the letter's own text) instead, via the `"format"` field on
+its parsed record.
+
+**That field is overloaded, and conflating its two meanings was a real bug,
+now fixed** (`build_site.nonpdf_format_digests`, see its docstring):
+`build_congress.py`'s `sort_letters()` also uses a bare truthy `"format"` for
+an unrelated reason -- to recognise a hand-attributed record (credited
+directly to its author's bioguide rather than placed by address-matching),
+the mechanism `build/committee_letters_to_corpus.py` relies on for every
+committee letter, PDF or not. A record can therefore carry `"format": "pdf"`
+for *that* reason alone, on a letter that is a completely normal, renderable
+PDF. Before the fix, any `"format"`-truthy record fell into excerpt-only
+display, silently downgrading real PDFs to excerpt cards -- caught on the
+first batch that mixed real PDFs into a hand-attributed record set (#23
+batches 1-10's committee letters: 201 of 237 are genuine PDFs). The fix
+distinguishes by the field's actual value: only a format that isn't
+literally `"pdf"` (`"html"`, `"word"`, ...) means there is truly no
+renderable page, and only those digests go into the excerpt set.
+
+**What that fix does NOT solve**: a letter whose format genuinely is `"html"`
+(36 of the 237 committee letters currently) still has no PDF to rasterize,
+so it still shows as an excerpt card -- correctly, this time, since there
+really is no page to thumbnail. If a real thumbnail is wanted for these too,
+the precedent is `build/jackson_org_pdf.py`'s `wrap_pdf()`: it already
+synthesizes a plain-text PDF from a letter's extracted text and byline for
+exactly this situation (#13, and `#1330`'s HTML letters use the same idea).
+Applying that at scale to issue #23's HTML committee letters -- generating a
+wrapped PDF per digest, pointing the corpus record's `key`/`mimetype` at it,
+then letting `thumbs.py` rasterize that like any other PDF -- is tracked as a
+follow-up, not yet built as of this writing. Until it is, an HTML committee
+letter's excerpt card is the correct, intended display, not a bug to chase.
+
 ## See also
 
 - `PC-READING.md` §5a (what is a letter, any format) and §6 (the rules that
