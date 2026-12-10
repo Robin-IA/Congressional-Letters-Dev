@@ -165,24 +165,129 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
         primary, _ = adapter.primary_and_cosigners(rows)
         self.assertEqual(primary, "AAA")
 
-    def test_a_full_committee_ranking_member_outranks_a_host_committees_vice_chair(self):
-        # A known, accepted limitation, not fixed here: ROLE_RANK ranks by
-        # role seniority alone, with no notion of which committee's own site
-        # is hosting the letter. A joint letter naming several full
-        # committees' own Ranking Members alongside the host committee's
-        # Vice Chair (#23 batch 10, OIEYDXHFI3DHSDM3MPUG3RZF4WPOY47E: Murray
-        # vice_chair + Sanders/Scott/DeLauro each a DIFFERENT full
-        # committee's ranking_member) picks a full Ranking Member as primary,
-        # not the host committee's own Vice Chair -- "Ranking Member" is
-        # ranked as more senior than "Vice Chair" wherever it's held. This is
-        # documented, not asserted as obviously correct; a host-aware
-        # primary-selection rule would be a separate, future enhancement.
+    def test_role_rank_alone_still_favors_a_full_ranking_member_with_no_host_context(self):
+        # Without a host_committee argument (the old call shape, still used
+        # when the caller has no host to go on), ROLE_RANK alone decides --
+        # and "Ranking Member" outranks "Vice Chair" wherever either is
+        # held. This is the behavior #1907 documented as a known, accepted
+        # limitation (9 December 2026); see the next two tests for the fix
+        # once a host_committee is actually supplied.
         rows = [
             {"bioguide": "MURRAY", "role": "vice_chair", "confidence": "high"},
             {"bioguide": "SANDERS", "role": "ranking_member", "confidence": "high"},
         ]
         primary, _ = adapter.primary_and_cosigners(rows)
         self.assertEqual(primary, "SANDERS")
+
+    def test_host_committee_overrides_role_rank_for_the_committees_own_voice(self):
+        # The fix (#23, 10 December 2026): the exact same rows as above, but
+        # with the host committee supplied, now correctly pick the host
+        # committee's own signer (Murray, tied to "Senate Committee on
+        # Appropriations" in her own evidence) over a full Ranking Member of
+        # a DIFFERENT committee (Sanders, HELP) -- "the role that makes
+        # someone the committee's own voice on a letter outranks a
+        # co-signer's" means the HOST's own voice, not whichever title
+        # sounds most senior in the abstract. Confirmed on real data: this
+        # was wrong on 9 of committee-letters batch 10's 30 letters before
+        # this fix.
+        rows = [
+            {"bioguide": "MURRAY", "role": "vice_chair", "confidence": "high",
+             "evidence": "signature block: 'Patty Murray, Vice Chair[man], "
+                         "[Senate] Committee on Appropriations'"},
+            {"bioguide": "SANDERS", "role": "ranking_member", "confidence": "high",
+             "evidence": "rdetail: 'Bernard Sanders (Ranking Member, Committee "
+                         "on Health, Education, Labor, and Pensions)'; confirmed "
+                         "S000033, Senate (VT)"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(
+            rows, host_committee="Senate Committee on Appropriations")
+        self.assertEqual(primary, "MURRAY")
+        self.assertEqual(cosigners, ["SANDERS"])
+
+    def test_host_committee_match_requires_the_committee_name_not_just_the_chamber(self):
+        # A same-chamber cosigner of a DIFFERENT committee must not match
+        # just because their own evidence happens to mention the right
+        # chamber word too (Sanders' evidence above says "Senate (VT)" --
+        # a bare chamber-word check would wrongly treat that as a host
+        # match). Only an evidence string containing the host committee's
+        # own name, in full, counts.
+        self.assertFalse(adapter._mentions_committee(
+            "confirmed S000033, Senate (VT), serving 119th Congress",
+            "Senate Committee on Appropriations"))
+        self.assertTrue(adapter._mentions_committee(
+            "Patty Murray, Vice Chair[man], [Senate] Committee on Appropriations",
+            "Senate Committee on Appropriations"))
+
+    def test_host_committee_match_is_signature_restricted_not_whole_evidence(self):
+        # A real defect found and fixed on 10 December 2026
+        # (C6QDHPSOEJFEB6TQM6ML7J4LOHVSDKWN, commerce.senate.gov): a joint
+        # letter's shared "opening:" sentence named BOTH signers' own
+        # committees in one breath ("As Vice Chairman of the Senate
+        # Committee on Indian Affairs and Ranking Member of the Senate
+        # Committee on Commerce..."), and a naive whole-evidence match
+        # credited the letter to the Indian Affairs signer because HIS
+        # evidence happened to quote that shared sentence -- his own
+        # "signature:" portion never mentions Commerce at all. Confirmed
+        # directly against the real archived PDF before fixing.
+        schatz_evidence = (
+            "opening: 'As Vice Chairman of the Senate Committee on Indian "
+            "Affairs and Ranking Member of the Senate Committee on Commerce, "
+            "Science, and Transportation, we write'; signature: 'Brian "
+            "Schatz ... Vice Chairman, Committee on Indian Affairs'"
+        )
+        self.assertFalse(adapter._mentions_committee(
+            schatz_evidence, "Senate Committee on Commerce, Science, and Transportation"),
+            "the shared opening sentence must not count -- only his own "
+            "signature, which never mentions Commerce")
+
+        # Her own signature doesn't print "Senate" either (real data: the
+        # chamber word only appears in the shared opening sentence, same as
+        # Schatz's) -- so this specific pair doesn't actually resolve via a
+        # host-committee match for EITHER signer. It still resolves
+        # correctly, because with neither signer matching, sorting falls
+        # back to plain ROLE_RANK -- and "ranking_member" (2) already
+        # outranks "vice_chairman" (4) with no host-awareness needed at
+        # all. The fix's real job here was narrower than it looks: stop
+        # Schatz's shared-sentence quote from creating a FALSE match that
+        # ROLE_RANK's fallback would otherwise have gotten right on its own.
+        cantwell_evidence = (
+            "signature: 'Maria Cantwell ... Ranking Member, Committee on "
+            "Commerce, Science, and Transportation'"
+        )
+        self.assertFalse(adapter._mentions_committee(
+            cantwell_evidence, "Senate Committee on Commerce, Science, and Transportation"),
+            "her own signature omits the chamber word too, same as Schatz's")
+
+        rows = [
+            {"bioguide": "SCHATZ", "role": "vice_chairman", "confidence": "high",
+             "evidence": schatz_evidence},
+            {"bioguide": "CANTWELL", "role": "ranking_member", "confidence": "high",
+             "evidence": cantwell_evidence},
+        ]
+        primary, _ = adapter.primary_and_cosigners(
+            rows, host_committee="Senate Committee on Commerce, Science, and Transportation")
+        self.assertEqual(primary, "CANTWELL",
+                         "correct result, via the ROLE_RANK fallback -- not "
+                         "a host-committee match for either signer")
+
+    def test_two_host_tied_cosigners_still_break_on_role_rank_then_bioguide(self):
+        # The Senate and House counterparts on a joint subcommittee letter
+        # (Murray/Senate Approps and Kaptur/House Approps, both
+        # subcommittee_ranking_member) are tied on host-match if the host
+        # committee name given is generic enough to match both, OR neither
+        # matches if it's chamber-specific -- either way, ROLE_RANK/
+        # confidence/bioguide still breaks the tie among equally-host-tied
+        # (or equally-untied) signers, unchanged from before this fix.
+        rows = [
+            {"bioguide": "KAPTUR", "role": "subcommittee_ranking_member", "confidence": "high",
+             "evidence": "House Appropriations Subcommittee on Energy and Water Development"},
+            {"bioguide": "MURRAY", "role": "subcommittee_ranking_member", "confidence": "high",
+             "evidence": "Senate Committee on Appropriations"},
+        ]
+        primary, _ = adapter.primary_and_cosigners(
+            rows, host_committee="Senate Committee on Appropriations")
+        self.assertEqual(primary, "MURRAY", "the host-tied signer wins even "
+                         "though 'KAPTUR' sorts first alphabetically")
 
     def test_every_role_actually_used_in_the_real_corpus_has_a_rank(self):
         # The real vocabulary/letter-authors.csv, not a fixture -- catches a
@@ -368,6 +473,42 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
                       "a second run must still contain what the first run "
                       "emitted, not just shrink to the delta since")
         self.assertEqual(len(first.strip().splitlines()), 1)
+
+    def test_host_committee_names_derives_from_the_hosts_own_filed_topics(self):
+        # Ground truth comes from the host's own already-filed letters, not
+        # a separate, unreliable data source -- data/committee-hosts.json
+        # was confirmed to mislabel "appropriations.senate.gov" as "House
+        # Committee on Appropriations" (right chamber nowhere in the
+        # string), so this derives the name from what every one of a
+        # host's own filed topics rows already says, self-consistently.
+        raw_path = self.tmp / "committee-letters-raw.jsonl"
+        topics_path = self.tmp / "letter-topics.csv"
+        write_jsonl(raw_path, [
+            raw_record("D1", host="appropriations.senate.gov"),
+            raw_record("D2", host="appropriations.senate.gov"),
+            raw_record("D3", host="appropriations.senate.gov"),
+            raw_record("D4", host="banking.senate.gov"),
+        ])
+        with topics_path.open("w", newline="", encoding="utf-8") as fh:
+            w = csv.writer(fh, lineterminator="\n")
+            w.writerow(["D1", "Energy;Senate Committee on Appropriations", ""])
+            w.writerow(["D2", "Oversight;Senate Committee on Appropriations", ""])
+            # a stray outlier (a joint letter also naming a different
+            # committee) must not out-vote the dominant, correct name
+            w.writerow(["D3", "Housing;House Committee on Appropriations", ""])
+            w.writerow(["D4", "Banking;Senate Committee on Banking, Housing, "
+                              "and Urban Affairs", ""])
+
+        found = adapter.host_committee_names(raw_path, topics_path)
+        self.assertEqual(found["appropriations.senate.gov"],
+                          "Senate Committee on Appropriations")
+        self.assertEqual(found["banking.senate.gov"],
+                          "Senate Committee on Banking, Housing, and Urban Affairs")
+
+    def test_host_committee_names_tolerates_missing_files(self):
+        found = adapter.host_committee_names(
+            self.tmp / "no-such-raw.jsonl", self.tmp / "no-such-topics.csv")
+        self.assertEqual(found, {})
 
 
 if __name__ == "__main__":
