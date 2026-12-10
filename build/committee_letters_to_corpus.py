@@ -138,7 +138,7 @@ import argparse
 import csv
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -146,6 +146,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "committee-letters-raw.jsonl"
 REVIEWED = ROOT / "vocabulary" / "letters-reviewed.csv"
 AUTHORS = ROOT / "vocabulary" / "letter-authors.csv"
+TOPICS = ROOT / "vocabulary" / "letter-topics.csv"
 OUTPUT = ROOT / "harvest" / "letters" / "letters-parsed-committee.jsonl"
 SOURCE_ISSUE = "#23"
 
@@ -302,10 +303,118 @@ def existing_corpus_digests(
     return seen
 
 
-def primary_and_cosigners(rows: list[dict]) -> tuple[str, list[str]]:
+def host_committee_names(
+    raw_path: Path = RAW, topics_path: Path = TOPICS,
+) -> dict[str, str]:
+    """host -> the committee name that actually hosts it, read off its own
+    filed letters rather than guessed from the hostname or trusted from
+    data/committee-hosts.json (confirmed unreliable: that file's own
+    "committee" field names "appropriations.senate.gov" as "House Committee
+    on Appropriations" -- right chamber nowhere, wrong chamber in the
+    label). Every committee letter's own topics row already carries its
+    host committee's exact name as a subject (build/file_batch*.py's own
+    convention, e.g. SENATE_APPROPS), so the most common "Committee on"/
+    "Select Committee"/caucus-shaped topic among a host's own filed digests
+    IS that host's committee name, self-consistently, with no separate
+    data source to drift out of sync (#23, 10 December 2026).
+    """
+    digest_host: dict[str, str] = {}
+    if raw_path.exists():
+        with raw_path.open(encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                if rec.get("digest") and rec.get("host"):
+                    digest_host[rec["digest"]] = rec["host"]
+
+    host_counts: dict[str, Counter] = defaultdict(Counter)
+    if topics_path.exists():
+        with topics_path.open(encoding="utf-8", newline="") as fh:
+            for row in csv.reader(fh):
+                if not row:
+                    continue
+                digest = row[0]
+                host = digest_host.get(digest)
+                if not host:
+                    continue
+                for topic in (row[1] if len(row) > 1 else "").split(";"):
+                    topic = topic.strip()
+                    if ("Committee on" in topic or "Select Committee" in topic
+                            or topic.endswith(("Caucus", "Coalition"))):
+                        host_counts[host][topic] += 1
+
+    return {host: counts.most_common(1)[0][0]
+            for host, counts in host_counts.items() if counts}
+
+
+def _mentions_committee(evidence: str, committee: str | None) -> bool:
+    """True when ``evidence`` names ``committee`` as the signer's OWN,
+    individually-attributed title -- not just somewhere in the evidence
+    text.
+
+    Two things make this precise rather than a bare substring check:
+
+    1. **Signature-restricted.** A joint letter's evidence sometimes quotes
+       a shared "opening:" sentence naming every co-signer's committee in
+       one breath ("As Vice Chairman of the Senate Committee on Indian
+       Affairs and Ranking Member of the Senate Committee on Commerce...")
+       before the "signature:"/"signature block:" portion that actually
+       names what THIS signer individually signed as. Matching against the
+       whole evidence credited a Commerce letter to its Indian Affairs
+       Vice Chairman because his own evidence happened to quote that
+       shared sentence (confirmed directly against the real letter,
+       C6QDHPSOEJFEB6TQM6ML7J4LOHVSDKWN, 10 December 2026) -- his own
+       signature line never mentions Commerce at all. When a signature
+       marker is present, only the text from its last occurrence onward is
+       searched; a row with no such marker (e.g. "rdetail:"-only evidence)
+       searches the whole text, same as before.
+    2. **Bracket-tolerant.** "[Senate] Committee on X" (the convention for
+       an inferred, not printed, chamber word) has its brackets stripped
+       before matching, so it still counts as a clean "Senate Committee
+       on X" substring.
+    """
+    if not committee:
+        return False
+    text = evidence or ""
+    marker = max(text.lower().rfind("signature block"), text.lower().rfind("signature"))
+    if marker != -1:
+        text = text[marker:]
+    normalized = text.replace("[", "").replace("]", "")
+    return committee in normalized
+
+
+def primary_and_cosigners(
+    rows: list[dict], host_committee: str | None = None,
+) -> tuple[str, list[str]]:
     """The one bioguide this record is credited to, and every other
-    co-signer's bioguide, per ROLE_RANK (see its comment)."""
-    ordered = sorted(rows, key=_role_sort_key)
+    co-signer's bioguide.
+
+    Primary selection is host-aware, not just role-ranked: a signer whose
+    own evidence ties them to the committee that is actually hosting this
+    letter outranks every signer who isn't, regardless of ROLE_RANK --
+    "the role that makes someone the committee's own voice on a letter
+    outranks a co-signer's" (this module's own docstring) means the HOST
+    committee's own voice, not whichever signer's role title sounds most
+    senior in the abstract. Without this, a joint letter naming several
+    full committees' own Ranking Members alongside the host committee's own
+    Vice Chair picked a Ranking Member of a DIFFERENT committee as primary
+    -- confirmed on 9 of committee-letters batch 10's 30 letters, with
+    another ~10-12 where two host-tied cosigners (the Senate and House
+    counterparts on a joint subcommittee letter) broke the tie on bioguide
+    alone rather than preferring the chamber that actually hosts the
+    letter (#23, 10 December 2026). ROLE_RANK (and bioguide, for a tie
+    between two equally host-tied or equally non-host-tied signers) still
+    decides among signers who are equally host-tied or equally not.
+    """
+    ordered = sorted(
+        rows,
+        key=lambda r: (
+            0 if _mentions_committee(r.get("evidence", ""), host_committee) else 1,
+            *_role_sort_key(r),
+        ),
+    )
     primary = ordered[0]["bioguide"]
     cosigners = sorted({r["bioguide"] for r in ordered[1:]} - {primary})
     return primary, cosigners
@@ -313,11 +422,12 @@ def primary_and_cosigners(rows: list[dict]) -> tuple[str, list[str]]:
 
 def build_records(
     raw: list[dict], reviewed: set[str], authors: dict[str, list[dict]],
-    already_in_corpus: set[str],
+    already_in_corpus: set[str], host_committees: dict[str, str] | None = None,
 ) -> tuple[list[dict], dict[str, int]]:
     """The output rows, plus counts of what was skipped and why (for the
     --dry-run / stderr report -- idempotency and the exclusion rule above
     are the two things most worth being able to see at a glance)."""
+    host_committees = host_committees or {}
     stats = {
         "raw_total": len(raw), "not_filed": 0, "already_in_corpus": 0,
         "no_author_row": 0, "emitted": 0,
@@ -335,7 +445,8 @@ def build_records(
         if not rows:
             stats["no_author_row"] += 1
             continue
-        primary, cosigners = primary_and_cosigners(rows)
+        primary, cosigners = primary_and_cosigners(
+            rows, host_committees.get(rec.get("host") or ""))
         timestamp = rec.get("timestamp") or ""
         first_seen = (f"{timestamp[:4]}-{timestamp[4:6]}-{timestamp[6:8]}"
                       if len(timestamp) >= 8 else None)
@@ -386,6 +497,7 @@ def main() -> None:
     already = existing_corpus_digests(
         EXISTING_PARSED_FILES, EXISTING_PARSED_GLOB_DIR, EXISTING_PARSED_GLOB_PATTERN,
         OUTPUT)
+    host_committees = host_committee_names(RAW, TOPICS)
 
     print(f"raw committee captures: {len(raw):,}", file=sys.stderr)
     print(f"letters-reviewed.csv digests: {len(reviewed):,}", file=sys.stderr)
@@ -396,7 +508,7 @@ def main() -> None:
                     if EXISTING_PARSED_GLOB_DIR.exists() else [])
     print(f"  {len(glob_matches)} harvest shard(s) matched", file=sys.stderr)
 
-    records, stats = build_records(raw, reviewed, authors, already)
+    records, stats = build_records(raw, reviewed, authors, already, host_committees)
     print(f"not in letters-reviewed.csv: {stats['not_filed']:,}", file=sys.stderr)
     print(f"already represented elsewhere in the corpus: {stats['already_in_corpus']:,}", file=sys.stderr)
     print(f"filed but no letter-authors.csv row: {stats['no_author_row']:,}", file=sys.stderr)
