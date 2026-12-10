@@ -155,7 +155,23 @@ letter is due a read, not a feature.
    that truly falls short (a one-line acknowledgment) says so in its note and
    is marked **Needs Review**.
 4. **Check every label** against the vocabulary (`terms.csv` preferred rows,
-   `reviews.csv` accepted rows, the subject list).
+   `reviews.csv` accepted rows, the subject list) -- but a mechanical,
+   batch-scale pass (checking hundreds or thousands of digests at once, not
+   reading one letter at a time) must check against the same **validated**
+   label sets the build and test suite actually enforce --
+   `build/letter_text.py`'s `organizations_to_file_under()` and
+   `members_to_file_under()`, `build/topics.py`'s `SUBJECTS` -- not a raw
+   read of `terms.csv`'s "preferred" column. `terms.csv` itself can carry a
+   stale renamed term ("Facebook" left in place after the project's own
+   rename to "Meta (Facebook)"), a person miscategorized as if they were an
+   office ("Pope Francis" filed as a person-kind term rather than the office
+   he held), or an unreviewed "candidate" row that is really a raw,
+   malformed recipient string ("and James P. McGovern") rather than a usable
+   label -- a batch script trusting the raw column would file every one of
+   these as if they were good labels (caught during issue #1688 category 3's
+   mechanical fix, 10 December 2026). **Run the full test suite before
+   considering a mechanical batch done** -- it is what actually catches a
+   label the validated functions would reject.
 5. **Missing term or subject**:
    - **Mac**: add it. A topic goes in `build/topics.py` with its place in the
      hierarchy; a name goes in `reviews.csv` (merge, kind, broader) and
