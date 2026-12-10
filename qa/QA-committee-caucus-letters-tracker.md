@@ -100,23 +100,44 @@ points 1, 2 (beyond digest collisions), 4, 7's "is this label actually
 usable" question, or 8 -- those are human-judgment checks a reviewer has to
 actually do, every time, not infer from a clean test run.
 
+## Full re-verification, in progress (10 December 2026)
+
+Robin's point, stated plainly and more than once: every filed letter needs
+the complete process -- OCR, a full read of the text, the letter-
+determination test, a date read from the letter's own text (which decides
+its Congress), and author/recipient/subjects/title -- re-derived
+independently, not inferred from whichever single dimension happened to get
+checked that day. Everything in the tracker below this point, and every row
+above marked "checked" on only some columns, was a partial check against
+specific dimensions someone happened to look at (mostly subjects, sometimes
+dates or dedup) -- not the full six-step process. That is being corrected
+now: a dedicated full re-verification pass has been dispatched for every
+batch, 1 through 10 plus caucus batch 1, each one independently re-fetching
+and re-reading every letter's own text from scratch rather than trusting any
+existing note. Until each batch's row below says so explicitly, **no batch
+in this project has had the full six-step process independently verified --
+only fragments of it.**
+
 ## Tracker
 
 One row per batch. "Checked" means a reviewer independently verified that
 dimension against the real data (not the filing script's own claim);
 "assumed" means it was taken on the batch's own say-so; "--" means this
-tracker has no record either way (batches 1-6 predate this document and were
-not individually re-audited against it retroactively -- their outcomes are
-whatever already shipped, not re-verified here).
+tracker has no record either way; "full re-verification dispatched" means a
+from-scratch, all-six-steps pass is running and this row will be replaced
+with its actual findings once that PR lands -- do not read "merged" or
+"ready to merge" in the Outcome column below as meaning the full process has
+been done; it means only the specific dimensions listed were checked.
 
 | Batch | PR | Dedup | Authorship | Date-from-text | Subjects >=4/2 | Mentions | Outcome |
 |---|---|---|---|---|---|---|---|
-| Committee 1-6 | #1879 etc. | -- | -- | -- | -- | -- | Merged before this tracker existed; not re-audited |
-| Committee 7 | #1896 | checked | checked | assumed | not checked | not checked | Merged; subjects/dates not specifically re-verified at the time |
-| Committee 8 | #1900 | checked | checked | assumed | not checked | not checked | Merged; subjects/dates not specifically re-verified at the time |
-| Committee 9 | #1901 | checked | checked | assumed | **checked -- failed (73/115 under 4)** | not checked | Sent back, fixed (68 of 73 to >=4 real subjects, 5 honestly left at 3 with no vocabulary term to add), re-verified, merged |
-| Committee 10 | #1905 | checked | checked | assumed | checked -- passed (30/30, agent self-verified + independently re-confirmed) | not checked | Merged; a separate `ROLE_RANK` primary-author bug found and fixed in review (#1907), unrelated to this checklist |
-| Caucus 1 | #1916 | checked (19/37 already elsewhere, caught by the review) | checked | checked -- fixed (all 16 entries now state the letter's own letterhead/dateline date explicitly in their note) | checked -- fixed (all 16 now carry >=4 real subjects; "Blue Dog Coalition" retyped to `kind=organization` so it's usable; two new vocabulary terms added for genuine gaps, not padding) | checked -- fixed (the stray member name moved to `letter-mentions.csv`) | All four fixes re-verified independently on re-review, 10 December 2026; ready to merge |
+| Committee 1-4 | #1879 etc. | -- | -- | -- | partial fix in flight (#1918) | -- | **Full re-verification dispatched 10 Dec 2026** (1 of 2 pending PRs on this batch range) |
+| Committee 5 | #1894 | -- | -- | -- | -- | -- | **Full re-verification dispatched 10 Dec 2026** |
+| Committee 6-7 | #1895, #1896 | checked (7 only) | checked (7 only) | assumed | partial fix in flight for batch 6 (#1918); batch 7 not checked | not checked | **Full re-verification dispatched 10 Dec 2026** |
+| Committee 8 | #1900 | checked | checked | assumed | not checked | not checked | **Full re-verification dispatched 10 Dec 2026** |
+| Committee 9 | #1901 | checked | checked | assumed | checked -- failed (73/115 under 4), fixed, re-verified | not checked | **Full re-verification dispatched 10 Dec 2026** (large batch, partial completion possible) |
+| Committee 10 | #1905 | checked | checked | assumed | checked -- passed (30/30) | not checked | **Full re-verification dispatched 10 Dec 2026**, including a fresh check that the `ROLE_RANK` fix (#1907) didn't leave any primary-author misattribution in this batch specifically |
+| Caucus 1 | #1916 | checked (19/37 already elsewhere) | checked | checked -- fixed | checked -- fixed | checked -- fixed | **Full re-verification dispatched 10 Dec 2026** anyway, as a genuinely independent second read, not a re-read of the existing notes |
 
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
