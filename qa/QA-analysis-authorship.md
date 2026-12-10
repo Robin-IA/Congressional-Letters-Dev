@@ -14,9 +14,18 @@ wrote the letter, and file it under its congressional authors.
    - **Not among the signers**: title the letter with its real senders and say
      so in the note. Example: Bobby Scott's Dear Colleague endorsing Barbara
      Lee, posted by Lee.
-3. **Several members signed**: every legible member signer is an author. A
+3. **Several members signed**: every legible member signer is an author,
+   each their own `letter-authors.csv` row -- no officer title is required
+   for a cosigner to be filed; a plain member who signed alongside a chair
+   is filed exactly the same way the chair is, just without a role. A
    letter on a committee's or caucus's behalf files under the committee or
-   caucus too, with its members listed when the letter lists them.
+   caucus too -- **additively, as a `letter-topics.csv` subject, never in
+   place of filing the individual signers**: see
+   [READING-SOP.md section 2](../READING-SOP.md#2-author-and-direction) for
+   the full mechanism (the automatic `committees.py`/`caucuses.py` signal
+   most of the time; a hand-filed topic row only where that signal has a
+   known gap), #1620, and the worked example in
+   [QA-analysis-committees-and-caucuses](QA-analysis-committees-and-caucuses.md#authorship-every-signer-plus-the-body-itself).
 4. **Not by a member** (an agency reply, an organization, a constituent): the
    author is the sender, named in the title ("— Secretary Chao to Senator
    Rounds"); the letter is kept only through letter determination test 2.
