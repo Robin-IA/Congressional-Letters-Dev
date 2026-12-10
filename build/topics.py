@@ -949,6 +949,12 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     "Restoring the Patient's Voice Act": (),
     "For the People Act": (),
     "Full-Year Continuing Appropriations Act, 2011": (),
+    # Named for former Rep. John Tanner; the redistricting-reform bill the
+    # Blue Dog Coalition's 17 December 2018 H.R. 1 letter is substantively
+    # about (caucus-letters batch 1). No match words: too close to the
+    # person's own name to tag reliably without false-firing on every
+    # letter that merely names John Tanner.
+    "John Tanner Fairness in Redistricting Act": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
