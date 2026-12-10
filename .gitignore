@@ -66,3 +66,14 @@ data/congress-bills-119.jsonl
 # resumable, not the deliverable. data/committee-letters-raw.jsonl and
 # data/committee-hosts.json ARE committed; this directory is not.
 data/cdx-cache-committees/
+
+# Same as data/cdx-cache-committees/ above, for the caucus-letters project's
+# build/harvest_caucuses.py. data/caucus-letters-raw.jsonl,
+# data/caucus-hosts.json and data/caucus-harvest-batches.json ARE committed;
+# this directory is not. OCR output for caucus-letters candidates is
+# content-addressed by digest same as everywhere else in this project, so it
+# belongs in the shared data/letter-ocr.jsonl cache (already gitignored
+# above) once merged in, not a separate tracked file.
+data/cdx-cache-caucuses/
+data/caucus-letter-ocr.jsonl
+data/caucus-letter-ocr-extra.jsonl

@@ -196,6 +196,25 @@ ROLE_RANK = {
     "subcommittee_vice_chair": 7,
     "posted": 8,
     "cosigner": 9,
+    # Caucus-letters roles (build/file_caucus_batch1.py and its successors):
+    # a different source file (data/caucus-letters-raw.jsonl) with its own
+    # adapter still to be written, but letter-authors.csv is one shared
+    # vocabulary file, and this module's test_every_role_actually_used_in_
+    # the_real_corpus_has_a_rank check scans it whole, regardless of source
+    # -- so every role value any adapter writes needs a rank here, not just
+    # this module's own committee roles. Ranked internally consistent with
+    # the caucus-letters project's own primary-author rule (Administration
+    # > Communications > Policy > Whip > a plain Co-Chair > a task-force
+    # Chair/Vice-Chair > a cosigner titled only "Member") -- see that
+    # script's module docstring for why.
+    "coalition_chair_administration": 10,
+    "coalition_chair_communications": 11,
+    "coalition_chair_policy": 12,
+    "coalition_chair_whip": 13,
+    "coalition_co_chair": 14,
+    "task_force_chair": 15,
+    "task_force_vice_chair": 16,
+    "member": 17,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
