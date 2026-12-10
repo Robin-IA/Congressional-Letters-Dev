@@ -118,6 +118,91 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
         self.assertEqual(primary, "CH01")
         self.assertEqual(cosigners, ["RM01"])
 
+    def test_vice_chair_and_subcommittee_roles_outrank_posted_and_cosigner(self):
+        # Regression for #23 batch 10 (appropriations.senate.gov, 9 December
+        # 2026): "vice_chair" and "subcommittee_ranking_member" previously had
+        # no entry in ROLE_RANK, so they fell through to the "unknown role"
+        # default -- which ranks *below even "cosigner"* -- and a letter's
+        # actual Senate Appropriations leader (role vice_chair) lost primary
+        # credit to a plain cosigner. Real shape, from the batch's own data
+        # (QIXFRRP5NV7CO3OLHF5BY74CFEPCRW27): Murray signs as the host
+        # committee's own Vice Chair; Baldwin co-signs as a *subcommittee*
+        # ranking member of a different subcommittee -- full-committee
+        # leadership still outranks subcommittee leadership.
+        rows = [
+            {"bioguide": "MURRAY", "role": "vice_chair", "confidence": "high"},
+            {"bioguide": "BALDWIN", "role": "subcommittee_ranking_member", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "MURRAY")
+        self.assertEqual(cosigners, ["BALDWIN"])
+
+        rows = [
+            {"bioguide": "DURBIN", "role": "subcommittee_vice_chair", "confidence": "high"},
+            {"bioguide": "COSIGNER", "role": "cosigner", "confidence": "high"},
+        ]
+        primary, cosigners = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "DURBIN")
+
+    def test_vice_chair_is_a_peer_of_vice_chairman_not_subcommittee_chair(self):
+        # vice_chairman already existed (Senate Select Intelligence, the
+        # CECC); vice_chair is #23 batch 10's spelling for the same kind of
+        # role (Senate Appropriations). Both outrank a subcommittee chair --
+        # full-committee leadership outranks subcommittee leadership.
+        rows = [
+            {"bioguide": "VC", "role": "vice_chair", "confidence": "high"},
+            {"bioguide": "SC", "role": "subcommittee_chair", "confidence": "high"},
+        ]
+        primary, _ = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "VC")
+
+        # A tie between the two spellings breaks on bioguide, same as any
+        # other tie -- not a claim that one spelling outranks the other.
+        rows = [
+            {"bioguide": "AAA", "role": "vice_chairman", "confidence": "high"},
+            {"bioguide": "ZZZ", "role": "vice_chair", "confidence": "high"},
+        ]
+        primary, _ = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "AAA")
+
+    def test_a_full_committee_ranking_member_outranks_a_host_committees_vice_chair(self):
+        # A known, accepted limitation, not fixed here: ROLE_RANK ranks by
+        # role seniority alone, with no notion of which committee's own site
+        # is hosting the letter. A joint letter naming several full
+        # committees' own Ranking Members alongside the host committee's
+        # Vice Chair (#23 batch 10, OIEYDXHFI3DHSDM3MPUG3RZF4WPOY47E: Murray
+        # vice_chair + Sanders/Scott/DeLauro each a DIFFERENT full
+        # committee's ranking_member) picks a full Ranking Member as primary,
+        # not the host committee's own Vice Chair -- "Ranking Member" is
+        # ranked as more senior than "Vice Chair" wherever it's held. This is
+        # documented, not asserted as obviously correct; a host-aware
+        # primary-selection rule would be a separate, future enhancement.
+        rows = [
+            {"bioguide": "MURRAY", "role": "vice_chair", "confidence": "high"},
+            {"bioguide": "SANDERS", "role": "ranking_member", "confidence": "high"},
+        ]
+        primary, _ = adapter.primary_and_cosigners(rows)
+        self.assertEqual(primary, "SANDERS")
+
+    def test_every_role_actually_used_in_the_real_corpus_has_a_rank(self):
+        # The real vocabulary/letter-authors.csv, not a fixture -- catches a
+        # future batch introducing a new role value without updating
+        # ROLE_RANK, the same gap that caused this file's other two new
+        # tests above to be written.
+        import csv as _csv
+        roles = set()
+        authors_path = Path(__file__).resolve().parents[1] / "vocabulary" / "letter-authors.csv"
+        with authors_path.open(encoding="utf-8", newline="") as fh:
+            for row in _csv.DictReader(fh):
+                if row.get("role"):
+                    roles.add(row["role"])
+        missing = roles - set(adapter.ROLE_RANK)
+        self.assertEqual(missing, set(),
+                          f"vocabulary/letter-authors.csv uses role(s) {missing} "
+                          "with no entry in ROLE_RANK -- they will rank below "
+                          "\"cosigner\", which can misattribute a letter's "
+                          "primary author")
+
     def test_tied_role_rank_breaks_on_confidence_then_bioguide(self):
         # Two full-committee chairs on a joint letter (e.g. House + Senate):
         # same role rank, same confidence here, so bioguide alone decides --
