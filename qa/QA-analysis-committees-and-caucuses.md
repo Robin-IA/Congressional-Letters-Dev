@@ -19,6 +19,48 @@ written them down in one place.
 
 ## 1. Authorship: whose letter is it, really?
 
+### Authorship: every signer, plus the body itself
+
+Stated plainly, because two parallel fix passes on #1862 category 2
+(10 December 2026) diverged without it: filing a committee- or
+caucus-authored letter is **two separate, additive requirements**, neither
+a substitute for the other, both required on every digest:
+
+1. **Every legible signer gets their own `letter-authors.csv` row** --
+   same rule as any other multi-signer letter
+   ([QA-analysis-authorship](QA-analysis-authorship.md) step 3). A signer
+   who identifies themselves with an officer title (chair, ranking member,
+   vice chair, co-chair...) gets that role recorded; a plain member who
+   signed alongside them, with no title of their own, still gets filed --
+   as a plain `cosigner` row, no title required, exactly as any other
+   cosigner is. **A letter is never "unfileable" for authorship just
+   because only one signer (or none) has an identifiable officer title** --
+   every legible signer is filed regardless.
+2. **The committee/caucus itself gets filed too, in `letter-topics.csv` as
+   a subject** -- never in `letter-authors.csv`, which has never once
+   carried an institutional entry across the whole corpus; every row there
+   is a real member bioguide. Most of the time this is already automatic:
+   `build/committees.py`/`build/caucuses.py` run the opening-sentence/
+   letterhead/signature-block signal over every letter with text, and
+   `build_site.py` merges a match into the live topics column at build
+   time with **no CSV row written by hand at all** (READING-SOP.md section
+   2, #1620). A hand-filed `letter-topics.csv` row is only needed where
+   that automatic signal has a known gap (e.g. `caucuses.py` does not yet
+   check the signature block) -- check which case you're in before writing
+   a row that build time would have added for free.
+
+**Worked example** (Robin, 10 December 2026): John Smith, Chair of the
+Committee on Small Acts, writes to Elon about electric vehicles and Tesla
+during the 119th Congress; committee members Tess Johnson and Bradina
+Jones sign it too. Filed as: John Smith (`letter-authors.csv`, role "As
+Chair of the Committee on Small Acts"), Tess Johnson and Bradina Jones
+(`letter-authors.csv`, plain `cosigner` rows, no title), **plus** "Committee
+on Small Acts" (`letter-topics.csv`, a name subject, filed whether or not
+the automatic signal already caught it), **plus** Electric vehicles and
+Tesla as ordinary subjects (Tesla covers Elon as the letter's recipient --
+he does not also need filing as a person, same as any other recipient),
+plus whatever else the letter substantively discusses.
+
 ### The host site is not an address, so the normal holder logic doesn't apply
 
 A member's own letter is credited to whoever's website posted it
