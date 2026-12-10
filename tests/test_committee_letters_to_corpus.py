@@ -301,6 +301,29 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
             glob_pattern="letters-parsed-*.jsonl")
         self.assertEqual(found, {"IN_MAIN", "IN_SHARD", "IN_NONPDF"})
 
+    def test_existing_corpus_digests_excludes_its_own_prior_output(self):
+        # Regression (#23, 10 December 2026): on a SECOND real run in the
+        # main checkout, OUTPUT already exists from the first run and sits
+        # in the same harvest/letters/ directory EXISTING_PARSED_GLOB_PATTERN
+        # globs -- so without excluding it, the adapter reads its own prior
+        # output as "already in the corpus" and silently drops everything it
+        # emitted last time from this run's output. A real second run hit
+        # this exactly: 237 records on run 1, only 32 on run 2.
+        harvest_dir = self.tmp / "harvest" / "letters"
+        harvest_dir.mkdir(parents=True)
+        own_output = harvest_dir / "letters-parsed-committee.jsonl"
+        write_jsonl(own_output, [{"digest": "FILED_LAST_RUN", "key": "x"}])
+        other_shard = harvest_dir / "letters-parsed-106-110.jsonl"
+        write_jsonl(other_shard, [{"digest": "IN_OTHER_SHARD", "key": "y"}])
+
+        found = adapter.existing_corpus_digests(
+            files=[], glob_dir=harvest_dir, glob_pattern="letters-parsed-*.jsonl",
+            exclude=own_output)
+        self.assertEqual(found, {"IN_OTHER_SHARD"},
+                          "a digest only in the adapter's own prior output "
+                          "must not count as already-in-corpus, or a second "
+                          "run would never re-emit it")
+
     def test_existing_corpus_digests_tolerates_a_fresh_worktree_with_none_of_it(self):
         # The normal case outside the main checkout (project CLAUDE.md):
         # none of these files exist. Must not raise.
@@ -311,10 +334,17 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
         self.assertEqual(found, set())
 
     def test_rerunning_the_adapter_is_idempotent(self):
+        # OUTPUT lives INSIDE the globbed directory here, same as the real
+        # main checkout (both are harvest/letters/) -- the realistic second-
+        # run scenario, not the no-such-dir shortcut that let the self-
+        # exclusion bug through undetected the first time (#23, 10 December
+        # 2026): a run must re-emit everything it emitted last time, not
+        # just the delta.
         raw_path = self.tmp / "committee-letters-raw.jsonl"
         reviewed_path = self.tmp / "letters-reviewed.csv"
         authors_path = self.tmp / "letter-authors.csv"
-        output_path = self.tmp / "harvest" / "letters-parsed-committee.jsonl"
+        glob_dir = self.tmp / "harvest" / "letters"
+        output_path = glob_dir / "letters-parsed-committee.jsonl"
 
         write_jsonl(raw_path, [raw_record("IDEMPOTENT1")])
         write_csv(reviewed_path, REVIEWED_COLUMNS, [self.reviewed_row("IDEMPOTENT1")])
@@ -326,7 +356,7 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
              mock.patch.object(adapter, "AUTHORS", authors_path), \
              mock.patch.object(adapter, "OUTPUT", output_path), \
              mock.patch.object(adapter, "EXISTING_PARSED_FILES", []), \
-             mock.patch.object(adapter, "EXISTING_PARSED_GLOB_DIR", self.tmp / "no-such-dir"), \
+             mock.patch.object(adapter, "EXISTING_PARSED_GLOB_DIR", glob_dir), \
              mock.patch.object(sys, "argv", ["committee_letters_to_corpus.py"]):
             adapter.main()
             first = output_path.read_text(encoding="utf-8")
@@ -334,6 +364,9 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
             second = output_path.read_text(encoding="utf-8")
 
         self.assertEqual(first, second)
+        self.assertIn("IDEMPOTENT1", second,
+                      "a second run must still contain what the first run "
+                      "emitted, not just shrink to the delta since")
         self.assertEqual(len(first.strip().splitlines()), 1)
 
 

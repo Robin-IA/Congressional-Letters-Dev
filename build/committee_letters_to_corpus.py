@@ -245,15 +245,26 @@ def existing_corpus_digests(
     files: list[Path] = EXISTING_PARSED_FILES,
     glob_dir: Path = EXISTING_PARSED_GLOB_DIR,
     glob_pattern: str = EXISTING_PARSED_GLOB_PATTERN,
+    exclude: Path | None = OUTPUT,
 ) -> set[str]:
     """Every digest already represented somewhere in the real corpus, read
     from the same files build_congress.py's all_letters() reads. A missing
     path (the normal case in a fresh worktree, which has none of these --
-    see the project CLAUDE.md) contributes nothing rather than erroring."""
+    see the project CLAUDE.md) contributes nothing rather than erroring.
+
+    ``exclude`` (OUTPUT by default) is dropped from the glob match. Without
+    this, a second run in the main checkout -- where OUTPUT already exists
+    from the first run, and itself matches EXISTING_PARSED_GLOB_PATTERN --
+    reads its own prior output as "already in the corpus" and silently
+    shrinks the shard to just the digests newly added since the last run.
+    Confirmed directly: a second real run with this bug emitted 32 records
+    instead of the full ~256; publishing from it would have dropped 200+
+    already-live committee letters with no error (#23, 10 December 2026).
+    """
     seen: set[str] = set()
     paths = list(files)
     if glob_dir.exists():
-        paths += sorted(glob_dir.glob(glob_pattern))
+        paths += [p for p in sorted(glob_dir.glob(glob_pattern)) if p != exclude]
     for path in paths:
         if not path.exists():
             continue
@@ -354,7 +365,8 @@ def main() -> None:
     reviewed = filed_digests(REVIEWED)
     authors = authors_by_digest(AUTHORS)
     already = existing_corpus_digests(
-        EXISTING_PARSED_FILES, EXISTING_PARSED_GLOB_DIR, EXISTING_PARSED_GLOB_PATTERN)
+        EXISTING_PARSED_FILES, EXISTING_PARSED_GLOB_DIR, EXISTING_PARSED_GLOB_PATTERN,
+        OUTPUT)
 
     print(f"raw committee captures: {len(raw):,}", file=sys.stderr)
     print(f"letters-reviewed.csv digests: {len(reviewed):,}", file=sys.stderr)
