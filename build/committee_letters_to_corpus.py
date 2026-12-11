@@ -192,6 +192,18 @@ ROLE_RANK = {
     # above any subcommittee-level role, same as ranking_member is.
     "vice_chair": 4,
     "vice_chairman": 4,
+    # The Congressional Western Caucus's own Chairman (build/file_caucus_
+    # westerncaucus_batch1.py, westerncaucus.house.gov, 11 December 2026):
+    # held by Paul Gosar through the 115th-116th Congresses and Dan Newhouse
+    # from the 116th/118th Congress on, per that batch's own letters. Ranked
+    # with the other full-body-leadership roles above (same tier as
+    # vice_chair) so it outranks a cosigner's unrelated committee-level
+    # title such as "subcommittee_chair" when a Natural Resources
+    # Subcommittee Chairman cosigns a Caucus-hosted letter the Caucus
+    # Chairman also signed -- the same "host body's own leadership
+    # outranks a cosigner's title from elsewhere" rule the NDC roles above
+    # already state for a narrower sub-body's chair.
+    "westerncaucus_chair": 4,
     "subcommittee_chair": 5,
     "subcommittee_ranking_member": 6,
     "subcommittee_vice_chair": 7,
