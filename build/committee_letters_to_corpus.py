@@ -213,9 +213,31 @@ ROLE_RANK = {
     "coalition_chair_policy": 12,
     "coalition_chair_whip": 13,
     "coalition_co_chair": 14,
-    "task_force_chair": 15,
-    "task_force_vice_chair": 16,
-    "member": 17,
+    # New Democrat Coalition roles (build/file_caucus_ndc_batch1.py,
+    # newdemocratcoalition.house.gov, 11 December 2026): read directly off
+    # that caucus's own signature blocks across many Congresses. The NDC's
+    # own Coalition-wide officers (Chair, Vice Chair(s), Whip, Freshman
+    # Whip, Freshman Leadership Representative, Leadership Member) rank
+    # above the shared, narrower-portfolio "task_force_chair"/
+    # "task_force_vice_chair" below -- the same "host body's own general
+    # leadership outranks a narrower sub-body's chair" rule
+    # qa/QA-analysis-committees-and-caucuses.md states for a host committee
+    # vs. a subcommittee. "Chair Emeritus" names a past chair with no
+    # current office, so it ranks below a current task-force chair but
+    # above a portfolio-less "member". Several signers can share "Vice
+    # Chair" on one letter (the NDC elects more than one); ties break on
+    # signature-block order, same as the Blue Dog Coalition's own
+    # same-title ties.
+    "ndc_chair": 15,
+    "ndc_vice_chair": 16,
+    "ndc_whip": 17,
+    "ndc_freshman_whip": 18,
+    "ndc_freshman_leadership_representative": 19,
+    "ndc_leadership_member": 20,
+    "task_force_chair": 21,
+    "task_force_vice_chair": 22,
+    "ndc_chair_emeritus": 23,
+    "member": 24,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
