@@ -77,3 +77,9 @@ data/cdx-cache-committees/
 data/cdx-cache-caucuses/
 data/caucus-letter-ocr.jsonl
 data/caucus-letter-ocr-extra.jsonl
+
+# Per-digest fetched text + meta.json for the congressionalsportsmen.org
+# candidate batch (build/fetch_sportsmen_text.py, qa/QA-analysis-sportsmen-
+# batch1.md) -- a resumable cache, not the deliverable.
+# data/sportsmen-candidates.jsonl IS committed; this directory is not.
+data/sportsmen-texts/
