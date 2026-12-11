@@ -17,6 +17,52 @@ batch, and a full retroactive re-verification of all of them surfaced the
 same handful of traps independently, more than once, because nothing had
 written them down in one place.
 
+## 0. Before any of that: is this host actually the committee/caucus's own site?
+
+Every section below assumes the harvest already pointed at a real committee
+or caucus's own site. That assumption is itself a thing to check, not a
+given the harvest's own host list guarantees -- a hostname that *sounds*
+like a caucus can belong to an outside organization that merely advocates
+for the same cause, and a harvest's allowlist logic can be fooled by the
+name alone.
+
+**Worked example** (caucus re-harvest #1915/#1963, 10 December 2026):
+`congressionalsportsmen.org` was the single largest host in the re-harvest,
+277 candidate rows -- more than the next two hosts combined. Read in full
+(every candidate, not a sample), none qualified as a letter from Congress:
+
+- The large majority were the **Congressional Sportsmen's Foundation**'s
+  own advocacy correspondence. CSF is a 501(c)(3) nonprofit that lobbies
+  *for* the Congressional Sportsmen's Caucus's agenda -- it is not the
+  caucus, and nothing it signs is Congress's own voice, however closely its
+  name echoes the caucus's.
+- A second share were **state legislative** sportsmen's caucuses
+  (Massachusetts, New York, Georgia, Maryland, North Carolina, South
+  Carolina, and others) -- state legislators, not U.S. Congress, the same
+  "whose letter is it, really" question as Section 1 below asks of a
+  signer, just asked of the host first.
+- Exactly one letter was genuinely attributable to "leaders and members of
+  the Congressional Sportsmen's Caucus" itself -- and its signature block
+  was blank on both pages, no printed name recoverable. Held rather than
+  guessed at (same principle as `build/file_caucus_batch1.py`'s illegible-
+  signature hold), not filed and not discarded.
+
+Full analysis: `qa/QA-analysis-sportsmen-batch1.md`
+(Robin-IA/Congressional-Letters-Dev#1972, not merged). The host's sheer size
+in the harvest -- the biggest single signal in the whole re-harvest -- is
+exactly why it is worth checking first, not last: a wrong host-classification
+costs proportionally more the bigger the host is.
+
+**Check this before spending real reading time on a host, not after:**
+skim a handful of candidates' own letterhead/signature for the actual
+signing entity before committing to read the whole batch. A `.gov` host
+(`*.house.gov`, `*.senate.gov`) is itself strong evidence the site belongs
+to Congress; a `.org` host earns no such presumption and needs the skim
+regardless of how caucus-like its name reads. If the skim turns up the
+host's real nature early, that is a finding worth its own PR (recommending
+the harvest's host-allowlist be corrected), not a reason to keep reading
+candidates that will all discard the same way.
+
 ## 1. Authorship: whose letter is it, really?
 
 ### Authorship: every signer, plus the body itself
