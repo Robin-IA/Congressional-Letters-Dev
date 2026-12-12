@@ -350,3 +350,8 @@ further members, 6 December 2017"`.
 - `letters-discarded/README.md` test 2 -- "to a member or congressional
   group" is why an incoming letter is kept, not discarded, even though it
   has no author.
+- `letters-held/README.md` -- a posting a batch reads but deliberately does
+  not file (an HTML redirect stub, an unresolved signer, a draft superseded
+  by a finalized capture, insufficient subjects after tracing `tag()`) gets
+  a row here, not just a line in the filing script's own `HELD` dict; see
+  the tracker's checklist item 11 for why.
