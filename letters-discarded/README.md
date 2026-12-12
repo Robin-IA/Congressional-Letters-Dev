@@ -53,7 +53,16 @@ posting that is not a letter, whoever posted it:
 - an **exhibit**: a bank statement, a check, a wire record, e-mail printouts,
   interview notes, a deposition, interrogatory answers, database printouts
   (the Government Reform files on #515);
-- a "**Dear Employer**" reference (#498).
+- a "**Dear Employer**" reference (#498);
+- a **formulaic compliance filing**: a member's own financial-disclosure
+  certification, or a congressionally directed spending (CDS) /
+  pecuniary-interest certification required before an earmark request —
+  these are addressed to a committee chair and signed by a member, so they
+  read as a letter on the surface, but they are the member's own routine
+  compliance filing, not correspondence (#2020, 12 December 2026: 2,136 of
+  these on `appropriations.senate.gov` alone, a committee-site harvest
+  pattern rather than a member-site one, since both genres are posted on
+  the committee's own site by rule).
 
 **A true duplicate is the one exception**: it names the primary copy it
 repeats (that copy is, by definition, already held), so it is simply
