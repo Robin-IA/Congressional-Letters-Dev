@@ -88,3 +88,11 @@ data/sportsmen-texts/
 # batch (build/fetch_cbc_text.py, build/ocr_cbc.py) -- a resumable cache, not
 # the deliverable; the filing script's own ENTRIES carry the evidence.
 data/cbc-texts/
+
+# Per-digest fetched text + meta.json for the equality.house.gov caucus
+# batch (build/fetch_equality_text.py) -- a resumable cache, not the
+# deliverable; the filing script's own ENTRIES carry the evidence. This
+# sandbox had no outbound network access for urllib, so most of the batch
+# was read through the Browser pane instead; the script is left for a
+# session that does have direct network access.
+data/equality-texts/
