@@ -433,6 +433,24 @@ ROLE_RANK = {
     # SEEC's own task forces already have a generic key for.
     "psc_vice_chair": 14.5,
     "psc_whip": 14.7,
+    # Diabetes Caucus roles (build/file_caucus_small_batch_b.py,
+    # diabetescaucus-degette.house.gov, 12 December 2026): read directly
+    # off the Caucus's own signature block (Reed/DeGette, "Co-Chair of the
+    # Diabetes Caucus"; Brooks/Ruiz/Jenkins/DelBene, "Vice-Chair of the
+    # Diabetes Caucus"). The Co-Chairs reuse the shared "coalition_co_chair"
+    # tier (14) other caucuses' own Co-Chairs already use; "Vice-Chair" is
+    # the Caucus's own next full-body officer tier below that, the same
+    # place "seec_vice_chair"/"psc_vice_chair" sit for their own caucuses.
+    "diabetes_caucus_vice_chair": 14.5,
+    # Main Street Caucus roles (build/file_caucus_small_batch_b.py,
+    # mainstreetcaucus.house.gov, 12 December 2026): read directly off one
+    # letter's own signature block ("Dusty Johnson, Chair"; "Stephanie
+    # Bice, Vice-Chair"). "Chair" reuses the existing full-body "chair"
+    # rank (0), the same generic key CAPAC/DWC already reuse for a caucus
+    # officer who signs literally "Chair" with no modifier; "Vice-Chair"
+    # is this Caucus's own next tier below that, same place as
+    # diabetes_caucus_vice_chair above.
+    "mainstreetcaucus_vice_chair": 14.5,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
