@@ -313017,6 +313017,32 @@ RGCMGF6SDC5PNOP22VO467E3PS5DLP6J,T000468,cosigner,high,plain 'Member of Congress
 637HIJZV4M6A32OTFVN53GZKIBXQISCL,M001223,cosigner,high,
 ABBQQQODTQWRZ7VRE45OLWWW3JRM5PE7,M001241,task_force_chair,high,"signature block: 'Rep. Dave Min / Co-Chair, SEEC Building Resilient Housing Task Force'; confirmed M001241"
 ABBQQQODTQWRZ7VRE45OLWWW3JRM5PE7,O000176,task_force_chair,high,"signature block: 'Rep. Johnny Olszewski, Jr. / Co-Chair, SEEC Building Resilient Housing Task Force'; confirmed O000176"
+Q2LDNLWXCENJQFKHZHVJ65SDGM5HVI2Z,J000299,chair,high,"printed '(LA-04) / Chairman, Republican Study Committee'"
+Q2LDNLWXCENJQFKHZHVJ65SDGM5HVI2Z,B001282,task_force_chair,high,"printed '(KY-06) / Chairman, RSC American Worker Task Force'"
+N7T67TKV6YENKZ7VRKL36TAABFRWTQWF,J000299,chair,high,"printed '(LA-04) / Chairman, Republican Study Committee'"
+N7T67TKV6YENKZ7VRKL36TAABFRWTQWF,B001299,task_force_chair,high,"printed '(IN-03) / Chairman, RSC Budget and Spending Task Force'"
+4GCERPYR3JQKAPXZHH5PZVLK7W2CYPXA,J000299,chair,high,"printed '(LA-04) / Chairman, Republican Study Committee'"
+4GCERPYR3JQKAPXZHH5PZVLK7W2CYPXA,G000584,task_force_chair,high,"printed '(MT-AL) / Chairman, RSC GEAR Task Force'"
+KROT4Z2AMJFGSC2V4UIYB54LLV3Z7SLO,J000299,chair,high,"printed '(LA-04) / Chairman, Republican Study Committee'"
+KROT4Z2AMJFGSC2V4UIYB54LLV3Z7SLO,M001198,task_force_chair,high,"printed '(KS-01) / Chairman, RSC Health Care Task Force'"
+5KNNYXJYIJGYISEWSVWNNNMFYBUHUMAX,J000299,chair,high,"printed '(LA-04) / Chairman, Republican Study Committee'"
+5KNNYXJYIJGYISEWSVWNNNMFYBUHUMAX,W000795,task_force_chair,high,"printed '(SC-02) / Chairman, RSC National Security & Foreign Affairs Task Force'"
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,B001299,task_force_chair,high,"printed '(IN-03) / Chairman, RSC Budget and Spending Task Force'; no RSC-wide Chairman co-signs this letter, so Banks is primary by the existing ROLE_RANK scheme"
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,E000298,cosigner,high,printed '(KS-04) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,A000375,cosigner,high,printed '(TX-19) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,K000388,cosigner,high,printed '(MS-01) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,L000564,cosigner,high,printed '(CO-05) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,W000815,cosigner,high,printed '(OH-02) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,S001214,cosigner,high,printed '(FL-17) / Member of Congress'
+HQNAAOY3JVRNF5AZ5ZFUITYMCB4CRAUC,Y000065,cosigner,high,printed '(FL-03) / Member of Congress'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,J000299,chair,high,printed 'RSC Chairman Mike Johnson'; no separate RSC-wide chair/task-force-chair distinction stated on this letter beyond the task force's own collective signature
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,G000560,cosigner,high,printed 'Rep. Tom Graves'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,L000564,cosigner,high,printed 'Rep. Doug Lamborn'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,W000816,cosigner,high,printed 'Rep. Roger Williams'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,D000626,cosigner,high,printed 'Rep. Warren Davidson'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,K000388,cosigner,high,printed 'Rep. Trent Kelly'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,W000815,cosigner,high,printed 'Rep. Brad Wenstrup'
+FVMM66ORIA74YD6BPR5GC6NWRSOLMZYJ,Y000065,cosigner,high,"printed 'Rep. Ted S Yoho, D.V.M.'; rendered/OCR'd signature block, printed names legible even where signatures are cursive-garbled"
 4WUW3UFUD4WWTXPSKDSYQSRNY6QLB3Z4,P000591,chair,high,sole signer; closing text identifies him as 'Chairman of the Republican Study Committee'
 RATASTQTWKYYNIIA7EUJDBWK7CUMT7XA,P000591,chair,high,"signature line reads only 'RSC Chairman' (signature itself illegible); Price was the Republican Study Committee's own chairman throughout the 111th Congress per data/caucus-officers.csv, the only person who could sign under that title on this date"
 RATASTQTWKYYNIIA7EUJDBWK7CUMT7XA,D000604,cosigner,high,"printed 'Tuesday Group Co-Chairman' -- the bipartisan Tuesday Group, not an RSC title"
