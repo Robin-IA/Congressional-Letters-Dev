@@ -83,3 +83,8 @@ data/caucus-letter-ocr-extra.jsonl
 # batch1.md) -- a resumable cache, not the deliverable.
 # data/sportsmen-candidates.jsonl IS committed; this directory is not.
 data/sportsmen-texts/
+
+# Per-digest fetched/OCR'd text + meta.json for the cbc.house.gov caucus
+# batch (build/fetch_cbc_text.py, build/ocr_cbc.py) -- a resumable cache, not
+# the deliverable; the filing script's own ENTRIES carry the evidence.
+data/cbc-texts/

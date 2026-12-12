@@ -260,6 +260,40 @@ ROLE_RANK = {
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
     "member": 24,
+    # Congressional Black Caucus roles (build/file_caucus_cbc_batch1.py,
+    # cbc.house.gov, 11 December 2026): read directly off the CBC's own
+    # signature blocks across the 114th-119th Congresses. "cbc_chair" is
+    # the cross-caucus guest-cosigner tier defined below (with chc_chair/
+    # capac_chair) -- NOT a CBC-specific high tier: on CBC's own letters the
+    # host-aware tie-break (primary_and_cosigners()'s host_committee
+    # parameter) already makes CBC's own chair primary whenever their
+    # evidence actually names the Congressional Black Caucus, regardless of
+    # ROLE_RANK. An earlier version of this entry gave cbc_chair/chc_chair/
+    # capac_chair a high rank (4) for use on CBC's own hosted letters, but
+    # that silently broke the one letter here where no signer claims a CBC
+    # title at all (NZWKAKHMNQ52U2BGDX7IOK6DKCDXLXNJ, "On Restoring
+    # Multilingual Weather Alerts"): at rank 4, chc_chair/capac_chair would
+    # outrank a plain cosigner (9) and make Espaillat or Meng primary,
+    # contradicting this very batch's own note that the letter is "led by
+    # Barragán, with CHC Chair Espaillat and CAPAC Chair Meng among the
+    # signers." The guest tier (31, below a plain cosigner) correctly keeps
+    # Barragán primary there, so the three keys are left at the shared
+    # value below rather than redefined here.
+    # The CBC's First Vice Chair and Member-At-Large are its own next-ranking
+    # Executive Committee officers, below the Chair but above its narrower
+    # task-force/working-group chairs.
+    "cbc_first_vice_chair": 4.5,
+    "cbc_member_at_large": 4.8,
+    # The CBC's own task forces and working groups (Voting Rights, Diversity,
+    # Immigration, Judicial Nominations, Census 2020, Health Braintrust...)
+    # are narrower sub-bodies, ranked above a plain cosigner (9) -- a task
+    # force/working group chair's own letter should outrank an unlabeled
+    # cosigner as primary, the same reasoning subcommittee_chair (5) through
+    # subcommittee_vice_chair (7) already apply one tier up -- but below the
+    # CBC's full-body officers above.
+    "cbc_task_force_chair": 7.5,
+    "cbc_task_force_co_chair": 7.6,
+    "cbc_working_group_chair": 7.7,
     # Democratic Women's Caucus roles (build/file_caucus_dwc_batch1.py,
     # democraticwomenscaucus.house.gov, 11 December 2026): read directly off
     # the Caucus's own signature blocks across the 117th-119th Congresses.
