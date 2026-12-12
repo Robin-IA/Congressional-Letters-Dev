@@ -24,7 +24,18 @@ preferred, not required. The addressee is where the recipient comes from
 - a ceremonial greeting with no addressee; a web page;
 - a blank form or template with blank fields;
 - vendor quotes, schedules or forms sent with a funding request;
-- an exhibit (bank statement, check, e-mail printout, interview notes).
+- an exhibit (bank statement, check, e-mail printout, interview notes);
+- a **formulaic compliance filing**: a member's own financial-disclosure
+  certification, or a congressionally directed spending (CDS) /
+  pecuniary-interest certification required before an earmark request (Senate
+  Rule XLIV para. 9) -- these read as addressed to a committee chair and
+  signed by a member, so they pass test 1's surface check, but they are a
+  member's own routine compliance filing, not committee- or member-authored
+  correspondence (#2020, 12 December 2026: 2,136 of these found filed as
+  "letters" on `appropriations.senate.gov` alone -- 710 disclosure
+  certifications, 1,426 CDS certifications -- a committee site's own
+  harvest is where this pattern shows up, since both genres are posted on
+  the committee's site by rule, not the member's own).
 
 **A bundle** (several letters in one file) is decided as a whole: kept if any
 letter in it passes test 2, and filed as one record (QA-analysis-text step 4;

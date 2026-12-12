@@ -1,0 +1,8 @@
+url,timestamp,ip,error,verified_wb_issue,work_stop_timestamp,note
+https://web.archive.org/cdx/search/cdx?url=energycommerce.house.gov&matchType=domain&showNumPages=true&pageSize=100,~2026-12-12T13:05-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 503 on showNumPages,N,,first try only; requeued
+https://web.archive.org/cdx/search/cdx?url=foreign.senate.gov&matchType=domain&showNumPages=true&pageSize=100,~2026-12-12T13:05-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 503 on showNumPages,N,,first try only; requeued
+https://web.archive.org/cdx/search/cdx?url=help.senate.gov&matchType=domain&page=3&pageSize=100,~2026-12-12T13:15-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 504 x2 then OK,N,,cleared on third attempt
+https://web.archive.org/cdx/search/cdx?url=finance.senate.gov&matchType=domain&page=0&pageSize=100,~2026-12-12T13:25-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 504 x3,N,,host failed at 4/8 pages; retry queued keeping kept pages
+https://web.archive.org/cdx/search/cdx?url=finance.senate.gov&matchType=domain&page=5&pageSize=100,~2026-12-12T13:25-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 504 x2 then 502,N,,host failed at 4/8 pages; retry queued keeping kept pages
+https://web.archive.org/cdx/search/cdx?url=finance.senate.gov&matchType=domain&page=6&pageSize=100,~2026-12-12T13:25-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 504 x3,N,,host failed at 4/8 pages; retry queued keeping kept pages
+https://web.archive.org/cdx/search/cdx?url=judiciary.senate.gov&matchType=domain&page=0&pageSize=100,~2026-12-12T13:30-05:00 (approx.),Robin's Chrome (IP not captured),HTTP 504 x2 then 503,N,,run continuing to later pages
