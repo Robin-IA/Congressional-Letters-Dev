@@ -314126,3 +314126,38 @@ OPXUADEPC6EOXZWC75VP5WZFATTF4UHM,B001288,cosigner,high,signature: 'Cory A. Booke
 PTSGKNX27GMLFI7O7QGRHDUL3NV43B2R,W000817,ranking_member,high,"signature: 'Elizabeth Warren Ranking Member Committee on Banking, Housing, and Urban Affairs'"
 PTSGKNX27GMLFI7O7QGRHDUL3NV43B2R,B001277,cosigner,high,signature: 'Richard Blumenthal United States Senator'
 PTSGKNX27GMLFI7O7QGRHDUL3NV43B2R,B001288,cosigner,high,signature: 'Cory A. Booker United States Senator'
+QW3WWEZN5KJCNMKNUTPKHZ74YJRHPM7B,B000944,cosigner,high,"signature: 'Sherrod Brown Ranking Member' -- committee not restated, but Brown was Senate Banking's Ranking Member throughout the 116th Congress per committee-chairs.csv"
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,B000944,cosigner,high,signature: '/s/ Sherrod Brown United States Senator' -- no committee title stated
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,T000464,cosigner,high,signature: '/s/ Jon Tester United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,S001194,cosigner,high,signature: '/s/ Brian Schatz United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,J000300,cosigner,high,signature: '/s/ Doug Jones United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,R000122,cosigner,high,signature: '/s/ Jack Reed United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,W000805,cosigner,high,signature: '/s/ Mark R. Warner United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,V000128,cosigner,high,signature: '/s/ Chris Van Hollen United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,S001203,cosigner,high,signature: '/s/ Tina Smith United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,M000639,cosigner,high,signature: '/s/ Robert Menendez United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,W000817,cosigner,high,signature: '/s/ Elizabeth Warren United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,C001113,cosigner,high,signature: '/s/ Catherine Cortez Masto United States Senator'
+OX7KV4NVMIITJGDP52JWBGV5T7FTTR24,S001191,cosigner,high,signature: '/s/ Kyrsten Sinema United States Senator'
+5MVOKGTSDRHEMTTFK3EYAAE5WBQYD3TC,B000944,cosigner,high,signature: '/s/ Sherrod Brown United States Senator' -- no committee title stated
+5MVOKGTSDRHEMTTFK3EYAAE5WBQYD3TC,D000563,cosigner,high,signature: '/s/ Richard J. Durbin United States Senator'
+5MVOKGTSDRHEMTTFK3EYAAE5WBQYD3TC,S001194,cosigner,high,signature: '/s/ Brian Schatz United States Senator'
+5MVOKGTSDRHEMTTFK3EYAAE5WBQYD3TC,S001203,cosigner,high,signature: '/s/ Tina Smith United States Senator'
+5MVOKGTSDRHEMTTFK3EYAAE5WBQYD3TC,W000817,cosigner,high,signature: '/s/ Elizabeth Warren United States Senator'
+UDSMH3HLVADAO6437DOIVOMNVAV2M4CA,B000944,cosigner,high,signature: 'Sherrod Brown U.S. Senator' -- no committee title stated
+UDSMH3HLVADAO6437DOIVOMNVAV2M4CA,M000639,cosigner,high,signature: 'Robert Menendez U.S. Senator'
+UDSMH3HLVADAO6437DOIVOMNVAV2M4CA,S001203,cosigner,high,signature: 'Tina Smith U.S. Senator'
+HXS3NG2ZCECREX2ZV63FQLECFAEIL37A,T000461,ranking_member,high,"signature: 'Pat Toomey Ranking Member' -- committee not restated in the signature, but Toomey was Senate Banking's Ranking Member throughout the 117th Congress per committee-chairs.csv"
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,S001184,chair,high,"signature: 'Tim Scott Chairman' -- committee not restated in the signature, but the host site and committee-chairs.csv/committee-rosters.csv confirm Scott as Senate Banking's Chairman in the 119th Congress"
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,C000880,cosigner,high,signature: 'Mike Crapo United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,R000605,cosigner,high,signature: 'M. Michael Rounds United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,T000476,cosigner,high,signature: 'Thom Tillis United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,K000393,cosigner,high,signature: 'John Kennedy United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,H000601,cosigner,high,signature: 'Bill Hagerty United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,L000571,cosigner,high,signature: 'Cynthia Lummis United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,B001319,cosigner,high,signature: 'Katie Boyd Britt United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,R000618,cosigner,high,signature: 'Pete Ricketts United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,B001299,cosigner,high,signature: 'Jim Banks United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,C001096,cosigner,high,signature: 'Kevin Cramer United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,M001242,cosigner,high,signature: 'Bernie Moreno United States Senator'
+462KVKHMCIJ23SO2MAFPQHBT4GHRGBKR,M001243,cosigner,high,signature: 'Dave McCormick United States Senator'
