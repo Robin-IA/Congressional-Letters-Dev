@@ -235,6 +235,19 @@ ROLE_RANK = {
     "coalition_chair_policy": 12,
     "coalition_chair_whip": 13,
     "coalition_co_chair": 14,
+    # Sustainable Energy and Environment Coalition roles (build/
+    # file_caucus_seec_batch1.py, seec.house.gov, 11 December 2026): read
+    # directly off SEEC's own signature blocks across the 116th-119th
+    # Congresses. "SEEC Vice Chair" ranks just below the shared "Co-Chair"
+    # tier above (several SEEC letters are signed by all three Co-Chairs
+    # together, with no stated seniority among them, same as the Blue Dog
+    # Coalition's own same-title ties); "SEEC Chair Emeritus" (Gerald E.
+    # Connolly, on SEEC's own letters until his death in May 2025) names a
+    # past Chair with no current office, so it ranks below a current task-
+    # force chair but above a portfolio-less cosigner, the same place
+    # "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "seec_vice_chair": 14.5,
+    "seec_chair_emeritus": 23.5,
     # New Democrat Coalition roles (build/file_caucus_ndc_batch1.py,
     # newdemocratcoalition.house.gov, 11 December 2026): read directly off
     # that caucus's own signature blocks across many Congresses. The NDC's
@@ -377,6 +390,29 @@ ROLE_RANK = {
     # committee's subcommittee-level roles.
     "chc_task_force_chair": 11,
     "immigration_task_force_chair": 11,
+    # Congressional Asian Pacific American Caucus roles (build/file_caucus_
+    # capac_batch1.py, capac.house.gov, 11 December 2026): read directly off
+    # CAPAC's own signature blocks across the 112th-119th Congresses. CAPAC's
+    # Chair (the existing full-body "chair" rank, 0), First/Second Vice
+    # Chair, Whip, Freshman Representative, Deputy Chair and Immigration
+    # Task Force Chair/Co-Chair all reuse the identical generic entries the
+    # CHC batch already added above, since CAPAC's own letters use the same
+    # title wording. Only the titles the generic entries do not already
+    # cover get a new key here:
+    # - "Vice Chair" alone (no "First"/"Second"): CAPAC's single pre-2017
+    #   title, before the office split in two -- ranked with the First Vice
+    #   Chair tier (6), the same office under an earlier name.
+    "capac_vice_chair": 6,
+    # - The Appropriations, Civil Rights and Housing Task Force chairs:
+    #   narrower sub-bodies, same tier as the CHC/NDC task-force entries
+    #   above (11).
+    "capac_appropriations_task_force_chair": 11,
+    "capac_civil_rights_task_force_chair": 11,
+    "capac_housing_task_force_chair": 11,
+    # - Chair Emeritus: a past Chair with no current office, ranked below a
+    #   current task-force chair but above a portfolio-less cosigner, the
+    #   same place "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "capac_chair_emeritus": 23,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
