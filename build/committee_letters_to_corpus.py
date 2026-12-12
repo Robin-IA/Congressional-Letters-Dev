@@ -260,6 +260,53 @@ ROLE_RANK = {
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
     "member": 24,
+    # Democratic Women's Caucus roles (build/file_caucus_dwc_batch1.py,
+    # democraticwomenscaucus.house.gov, 11 December 2026): read directly off
+    # the Caucus's own signature blocks across the 117th-119th Congresses.
+    # Chair (the existing full-body "chair" rank, 0) outranks everything
+    # here, same as the host-body rule states for every other caucus. Vice
+    # Chair and the chamber-whip roles rank just below Chair; every
+    # Task-Force or portfolio Co-Chair/Chair (Policy, Communications,
+    # Caregiving, Member Services, Reproductive Health Care, Global Women's
+    # Issues, Servicewomen/Women Veterans/Military Families, Diversity and
+    # Inclusion) shares one tier below that, since the Caucus's own letters
+    # show no consistent seniority among these portfolios; a plain Liaison
+    # (to another caucus, to the Senate, or a constituency outreach role)
+    # ranks below the Task Force tier but above a bare cosigner; Chair
+    # Emerita names a past Chair with no current office, ranking below a
+    # current Task Force Co-Chair but above a portfolio-less cosigner, the
+    # same place "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "dwc_vice_chair": 25,
+    "dwc_chief_whip": 26,
+    "dwc_whip": 27,
+    "dwc_co_chair": 28,
+    "dwc_tf_chair": 28,
+    "dwc_tf_cochair": 28,
+    "dwc_policy_co_chair": 28,
+    "dwc_diversity_chair": 28,
+    "cosigner_liaison": 29,
+    "dwc_chair_emerita": 30,
+    # Other caucuses' own leadership, cosigning a DWC-hosted letter in their
+    # own capacity (not a DWC role at all; ranked here only so the role
+    # value has a rank, per test_every_role_actually_used... below). The
+    # host-body rule means these never outrank a DWC officer on a
+    # DWC-hosted letter, but they must still out-rank a plain "cosigner" --
+    # a Member of Congress who identifies no title at all -- the same way
+    # any officer title does elsewhere in this dict.
+    "pro_choice_caucus_co_chair": 31,
+    "equality_caucus_co_chair": 31,
+    "equality_caucus_chair": 31,
+    "capac_chair": 31,
+    "chc_chair": 31,
+    "cbc_chair": 31,
+    "rwc_chair": 31,
+    "hac_chair": 31,
+    "house_majority_leader": 31,
+    "speaker_emerita": 31,
+    # A bicameral cosigner with no committee- or caucus-specific role at all
+    # (e.g. a Senator cosigning a House caucus's letter): ranks with a plain
+    # House "cosigner" (tie-break by signature-block order), not above it.
+    "senate_cosigner": 32,
     # Congressional Hispanic Caucus roles (build/file_caucus_chc_batch1.py,
     # chc.house.gov, 11 December 2026): read directly off the CHC's own
     # signature blocks ("Chair", "First Vice Chair", "Second Vice Chair",
@@ -268,8 +315,10 @@ ROLE_RANK = {
     # outside committee's chair/ranking member who also co-signs a
     # CHC-hosted letter but is filed as a plain cosigner here (this batch
     # does not attempt cross-committee host-tie-break for those outside
-    # titles; see that script's module docstring).
-    "chc_chair": 4,
+    # titles; see that script's module docstring). The CHC's own Chair is
+    # filed under the full-body "chair" role (0), not "chc_chair" --
+    # that key is reserved for the CHC's chair cosigning someone else's
+    # hosted letter (see the Democratic Women's Caucus roles above).
     "deputy_chair": 5,
     "chc_first_vice_chair": 6,
     "first_vice_chair": 6,
@@ -280,7 +329,6 @@ ROLE_RANK = {
     # Second Vice Chair, but no tie-break case in this batch required
     # ranking them against each other, so they share one tier, just above
     # the Whip.
-    "vice_chair": 4,
     "vice_chair_policy": 7,
     "vice_chair_communications": 7,
     "vice_chair_diversity_inclusion": 7,
