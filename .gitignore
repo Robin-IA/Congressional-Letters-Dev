@@ -83,3 +83,29 @@ data/caucus-letter-ocr-extra.jsonl
 # batch1.md) -- a resumable cache, not the deliverable.
 # data/sportsmen-candidates.jsonl IS committed; this directory is not.
 data/sportsmen-texts/
+
+# Per-digest fetched/OCR'd text + meta.json for the cbc.house.gov caucus
+# batch (build/fetch_cbc_text.py, build/ocr_cbc.py) -- a resumable cache, not
+# the deliverable; the filing script's own ENTRIES carry the evidence.
+data/cbc-texts/
+
+# Per-digest fetched text + meta.json for the equality.house.gov caucus
+# batch (build/fetch_equality_text.py) -- a resumable cache, not the
+# deliverable; the filing script's own ENTRIES carry the evidence. This
+# sandbox had no outbound network access for urllib, so most of the batch
+# was read through the Browser pane instead; the script is left for a
+# session that does have direct network access.
+data/equality-texts/
+
+# Per-digest fetched/OCR'd text + meta.json, and raw PDFs rendered for OCR,
+# for the seec.house.gov caucus batch (build/fetch_seec_text.py) -- a
+# resumable cache, not the deliverable; data/seec-candidates.jsonl IS
+# committed, these are not.
+data/seec-texts/
+data/seec-ocr/
+
+# Per-digest fetched text + meta.json for the laborcaucus.house.gov caucus
+# batch (build/fetch_laborcaucus_text.py) -- a resumable cache, not the
+# deliverable; data/laborcaucus-candidates.jsonl IS committed, this is not.
+data/laborcaucus-texts/
+data/pc/

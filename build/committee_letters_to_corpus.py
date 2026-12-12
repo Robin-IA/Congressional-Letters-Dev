@@ -235,6 +235,19 @@ ROLE_RANK = {
     "coalition_chair_policy": 12,
     "coalition_chair_whip": 13,
     "coalition_co_chair": 14,
+    # Sustainable Energy and Environment Coalition roles (build/
+    # file_caucus_seec_batch1.py, seec.house.gov, 11 December 2026): read
+    # directly off SEEC's own signature blocks across the 116th-119th
+    # Congresses. "SEEC Vice Chair" ranks just below the shared "Co-Chair"
+    # tier above (several SEEC letters are signed by all three Co-Chairs
+    # together, with no stated seniority among them, same as the Blue Dog
+    # Coalition's own same-title ties); "SEEC Chair Emeritus" (Gerald E.
+    # Connolly, on SEEC's own letters until his death in May 2025) names a
+    # past Chair with no current office, so it ranks below a current task-
+    # force chair but above a portfolio-less cosigner, the same place
+    # "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "seec_vice_chair": 14.5,
+    "seec_chair_emeritus": 23.5,
     # New Democrat Coalition roles (build/file_caucus_ndc_batch1.py,
     # newdemocratcoalition.house.gov, 11 December 2026): read directly off
     # that caucus's own signature blocks across many Congresses. The NDC's
@@ -260,6 +273,166 @@ ROLE_RANK = {
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
     "member": 24,
+    # Congressional Black Caucus roles (build/file_caucus_cbc_batch1.py,
+    # cbc.house.gov, 11 December 2026): read directly off the CBC's own
+    # signature blocks across the 114th-119th Congresses. "cbc_chair" is
+    # the cross-caucus guest-cosigner tier defined below (with chc_chair/
+    # capac_chair) -- NOT a CBC-specific high tier: on CBC's own letters the
+    # host-aware tie-break (primary_and_cosigners()'s host_committee
+    # parameter) already makes CBC's own chair primary whenever their
+    # evidence actually names the Congressional Black Caucus, regardless of
+    # ROLE_RANK. An earlier version of this entry gave cbc_chair/chc_chair/
+    # capac_chair a high rank (4) for use on CBC's own hosted letters, but
+    # that silently broke the one letter here where no signer claims a CBC
+    # title at all (NZWKAKHMNQ52U2BGDX7IOK6DKCDXLXNJ, "On Restoring
+    # Multilingual Weather Alerts"): at rank 4, chc_chair/capac_chair would
+    # outrank a plain cosigner (9) and make Espaillat or Meng primary,
+    # contradicting this very batch's own note that the letter is "led by
+    # Barragán, with CHC Chair Espaillat and CAPAC Chair Meng among the
+    # signers." The guest tier (31, below a plain cosigner) correctly keeps
+    # Barragán primary there, so the three keys are left at the shared
+    # value below rather than redefined here.
+    # The CBC's First Vice Chair and Member-At-Large are its own next-ranking
+    # Executive Committee officers, below the Chair but above its narrower
+    # task-force/working-group chairs.
+    "cbc_first_vice_chair": 4.5,
+    "cbc_member_at_large": 4.8,
+    # The CBC's own task forces and working groups (Voting Rights, Diversity,
+    # Immigration, Judicial Nominations, Census 2020, Health Braintrust...)
+    # are narrower sub-bodies, ranked above a plain cosigner (9) -- a task
+    # force/working group chair's own letter should outrank an unlabeled
+    # cosigner as primary, the same reasoning subcommittee_chair (5) through
+    # subcommittee_vice_chair (7) already apply one tier up -- but below the
+    # CBC's full-body officers above.
+    "cbc_task_force_chair": 7.5,
+    "cbc_task_force_co_chair": 7.6,
+    "cbc_working_group_chair": 7.7,
+    # Democratic Women's Caucus roles (build/file_caucus_dwc_batch1.py,
+    # democraticwomenscaucus.house.gov, 11 December 2026): read directly off
+    # the Caucus's own signature blocks across the 117th-119th Congresses.
+    # Chair (the existing full-body "chair" rank, 0) outranks everything
+    # here, same as the host-body rule states for every other caucus. Vice
+    # Chair and the chamber-whip roles rank just below Chair; every
+    # Task-Force or portfolio Co-Chair/Chair (Policy, Communications,
+    # Caregiving, Member Services, Reproductive Health Care, Global Women's
+    # Issues, Servicewomen/Women Veterans/Military Families, Diversity and
+    # Inclusion) shares one tier below that, since the Caucus's own letters
+    # show no consistent seniority among these portfolios; a plain Liaison
+    # (to another caucus, to the Senate, or a constituency outreach role)
+    # ranks below the Task Force tier but above a bare cosigner; Chair
+    # Emerita names a past Chair with no current office, ranking below a
+    # current Task Force Co-Chair but above a portfolio-less cosigner, the
+    # same place "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "dwc_vice_chair": 25,
+    "dwc_chief_whip": 26,
+    "dwc_whip": 27,
+    "dwc_co_chair": 28,
+    "dwc_tf_chair": 28,
+    "dwc_tf_cochair": 28,
+    "dwc_policy_co_chair": 28,
+    "dwc_diversity_chair": 28,
+    "cosigner_liaison": 29,
+    "dwc_chair_emerita": 30,
+    # Other caucuses' own leadership, cosigning a DWC-hosted letter in their
+    # own capacity (not a DWC role at all; ranked here only so the role
+    # value has a rank, per test_every_role_actually_used... below). The
+    # host-body rule means these never outrank a DWC officer on a
+    # DWC-hosted letter, but they must still out-rank a plain "cosigner" --
+    # a Member of Congress who identifies no title at all -- the same way
+    # any officer title does elsewhere in this dict.
+    "pro_choice_caucus_co_chair": 31,
+    "equality_caucus_co_chair": 31,
+    "equality_caucus_chair": 31,
+    "capac_chair": 31,
+    "chc_chair": 31,
+    "cbc_chair": 31,
+    "rwc_chair": 31,
+    "hac_chair": 31,
+    "house_majority_leader": 31,
+    "speaker_emerita": 31,
+    # A bicameral cosigner with no committee- or caucus-specific role at all
+    # (e.g. a Senator cosigning a House caucus's letter): ranks with a plain
+    # House "cosigner" (tie-break by signature-block order), not above it.
+    "senate_cosigner": 32,
+    # Congressional Hispanic Caucus roles (build/file_caucus_chc_batch1.py,
+    # chc.house.gov, 11 December 2026): read directly off the CHC's own
+    # signature blocks ("Chair", "First Vice Chair", "Second Vice Chair",
+    # "Whip, Congressional Hispanic Caucus"). All rank above a plain
+    # "cosigner" (9) so the CHC's own officer is picked as primary over an
+    # outside committee's chair/ranking member who also co-signs a
+    # CHC-hosted letter but is filed as a plain cosigner here (this batch
+    # does not attempt cross-committee host-tie-break for those outside
+    # titles; see that script's module docstring). The CHC's own Chair is
+    # filed under the full-body "chair" role (0), not "chc_chair" --
+    # that key is reserved for the CHC's chair cosigning someone else's
+    # hosted letter (see the Democratic Women's Caucus roles above).
+    "deputy_chair": 5,
+    "chc_first_vice_chair": 6,
+    "first_vice_chair": 6,
+    "chc_second_vice_chair": 7,
+    "second_vice_chair": 7,
+    # The CHC's portfolio vice chairs (Policy, Communications, Diversity and
+    # Inclusion, Member Engagement) are distinct officers from the First/
+    # Second Vice Chair, but no tie-break case in this batch required
+    # ranking them against each other, so they share one tier, just above
+    # the Whip.
+    "vice_chair_policy": 7,
+    "vice_chair_communications": 7,
+    "vice_chair_diversity_inclusion": 7,
+    "vice_chair_member_engagement": 7,
+    "chc_vice_chair_portfolio": 7,
+    "chc_whip": 8,
+    "whip": 8,
+    "chc_freshman_representative": 10,
+    "freshman_representative": 10,
+    # The CHC's own internal task forces (e.g. the Immigration Task Force)
+    # are narrower than the Caucus's general officers, same tier as a
+    # committee's subcommittee-level roles.
+    "chc_task_force_chair": 11,
+    "immigration_task_force_chair": 11,
+    # Congressional Asian Pacific American Caucus roles (build/file_caucus_
+    # capac_batch1.py, capac.house.gov, 11 December 2026): read directly off
+    # CAPAC's own signature blocks across the 112th-119th Congresses. CAPAC's
+    # Chair (the existing full-body "chair" rank, 0), First/Second Vice
+    # Chair, Whip, Freshman Representative, Deputy Chair and Immigration
+    # Task Force Chair/Co-Chair all reuse the identical generic entries the
+    # CHC batch already added above, since CAPAC's own letters use the same
+    # title wording. Only the titles the generic entries do not already
+    # cover get a new key here:
+    # - "Vice Chair" alone (no "First"/"Second"): CAPAC's single pre-2017
+    #   title, before the office split in two -- ranked with the First Vice
+    #   Chair tier (6), the same office under an earlier name.
+    "capac_vice_chair": 6,
+    # - The Appropriations, Civil Rights and Housing Task Force chairs:
+    #   narrower sub-bodies, same tier as the CHC/NDC task-force entries
+    #   above (11).
+    "capac_appropriations_task_force_chair": 11,
+    "capac_civil_rights_task_force_chair": 11,
+    "capac_housing_task_force_chair": 11,
+    # - Chair Emeritus: a past Chair with no current office, ranked below a
+    #   current task-force chair but above a portfolio-less cosigner, the
+    #   same place "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "capac_chair_emeritus": 23,
+    # Problem Solvers Caucus roles (build/file_caucus_pc_batch1.py,
+    # problemsolverscaucus.house.gov, 12 December 2026): read directly off
+    # the Caucus's own signature blocks across the 116th-119th Congresses.
+    # Its own bipartisan Co-Chairs (always a Republican and Democrat pair,
+    # e.g. "Josh Gottheimer / Problem Solvers Caucus Co-Chair") reuse the
+    # shared "coalition_co_chair" tier (14) other caucuses' own Co-Chairs
+    # already use. "Vice-Chair" and "Whip" are the Caucus's own next two
+    # full-body officer tiers below that, the same place "seec_vice_chair"
+    # sits for SEEC's Vice Chairs -- no existing generic key covers them
+    # (the shared "vice_chair"/"whip" keys above are reserved for a
+    # committee's own Vice Chairman and the CHC's own Whip respectively, a
+    # different, unrelated tier). The Caucus's narrower, named portfolios
+    # (Infrastructure Co-Chair, China & Foreign Affairs Co-Chair, the AI and
+    # Evolving Technologies Working Group's Co-Lead/Vice-Lead/plain Member)
+    # reuse the shared "task_force_chair"/"task_force_vice_chair"/"cosigner"
+    # tiers already defined above -- a working group "Co-Lead" or "Vice-Lead"
+    # is the same shape of narrower, portfolio-specific leadership NDC's and
+    # SEEC's own task forces already have a generic key for.
+    "psc_vice_chair": 14.5,
+    "psc_whip": 14.7,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
