@@ -88,3 +88,10 @@ data/sportsmen-texts/
 # batch (build/fetch_cbc_text.py, build/ocr_cbc.py) -- a resumable cache, not
 # the deliverable; the filing script's own ENTRIES carry the evidence.
 data/cbc-texts/
+
+# Per-digest fetched/OCR'd text + meta.json, and raw PDFs rendered for OCR,
+# for the seec.house.gov caucus batch (build/fetch_seec_text.py) -- a
+# resumable cache, not the deliverable; data/seec-candidates.jsonl IS
+# committed, these are not.
+data/seec-texts/
+data/seec-ocr/
