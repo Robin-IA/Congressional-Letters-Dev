@@ -260,6 +260,41 @@ ROLE_RANK = {
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
     "member": 24,
+    # Congressional Hispanic Caucus roles (build/file_caucus_chc_batch1.py,
+    # chc.house.gov, 11 December 2026): read directly off the CHC's own
+    # signature blocks ("Chair", "First Vice Chair", "Second Vice Chair",
+    # "Whip, Congressional Hispanic Caucus"). All rank above a plain
+    # "cosigner" (9) so the CHC's own officer is picked as primary over an
+    # outside committee's chair/ranking member who also co-signs a
+    # CHC-hosted letter but is filed as a plain cosigner here (this batch
+    # does not attempt cross-committee host-tie-break for those outside
+    # titles; see that script's module docstring).
+    "chc_chair": 4,
+    "deputy_chair": 5,
+    "chc_first_vice_chair": 6,
+    "first_vice_chair": 6,
+    "chc_second_vice_chair": 7,
+    "second_vice_chair": 7,
+    # The CHC's portfolio vice chairs (Policy, Communications, Diversity and
+    # Inclusion, Member Engagement) are distinct officers from the First/
+    # Second Vice Chair, but no tie-break case in this batch required
+    # ranking them against each other, so they share one tier, just above
+    # the Whip.
+    "vice_chair": 4,
+    "vice_chair_policy": 7,
+    "vice_chair_communications": 7,
+    "vice_chair_diversity_inclusion": 7,
+    "vice_chair_member_engagement": 7,
+    "chc_vice_chair_portfolio": 7,
+    "chc_whip": 8,
+    "whip": 8,
+    "chc_freshman_representative": 10,
+    "freshman_representative": 10,
+    # The CHC's own internal task forces (e.g. the Immigration Task Force)
+    # are narrower than the Caucus's general officers, same tier as a
+    # committee's subcommittee-level roles.
+    "chc_task_force_chair": 11,
+    "immigration_task_force_chair": 11,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
