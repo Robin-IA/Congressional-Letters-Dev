@@ -411,6 +411,21 @@ held the same way, with the discards issue's number, so the pick list does not
 choose it again; the Mac decides it and moves it to `letters-discarded/` or
 files it.
 
+**A committee/caucus-letters batch's own reading-session holds go to
+`letters-held/letters.csv`, not just a filing script's own `HELD` dict**
+(found 11 December 2026: a hold recorded only inside
+`build/file_caucus_*.py`'s own `HELD` dict was invisible to every later
+dedup check against `vocabulary/letters-reviewed.csv` and
+`letters-discarded/letters.csv`, so it looked like open, unread work
+forever). This is a different kind of hold from the two above: it is
+decided inline by the reading session itself (an HTML redirect stub, an
+unresolved signer, a text-extraction gap, insufficient subjects after
+tracing `tag()` -- see `letters-held/README.md`'s categories), not escalated
+to an issue, unless the hold itself needs one (a missing vocabulary term or
+Robin's own judgment call), in which case it is filed the normal way above
+**and** still gets a `letters-held/letters.csv` row, so the dedup checks see
+it either way.
+
 ### C. Finish the batch
 
 1. Run both checks; both must pass:
