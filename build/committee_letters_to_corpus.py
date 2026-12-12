@@ -413,6 +413,26 @@ ROLE_RANK = {
     #   current task-force chair but above a portfolio-less cosigner, the
     #   same place "ndc_chair_emeritus" sits for the New Democrat Coalition.
     "capac_chair_emeritus": 23,
+    # Problem Solvers Caucus roles (build/file_caucus_pc_batch1.py,
+    # problemsolverscaucus.house.gov, 12 December 2026): read directly off
+    # the Caucus's own signature blocks across the 116th-119th Congresses.
+    # Its own bipartisan Co-Chairs (always a Republican and Democrat pair,
+    # e.g. "Josh Gottheimer / Problem Solvers Caucus Co-Chair") reuse the
+    # shared "coalition_co_chair" tier (14) other caucuses' own Co-Chairs
+    # already use. "Vice-Chair" and "Whip" are the Caucus's own next two
+    # full-body officer tiers below that, the same place "seec_vice_chair"
+    # sits for SEEC's Vice Chairs -- no existing generic key covers them
+    # (the shared "vice_chair"/"whip" keys above are reserved for a
+    # committee's own Vice Chairman and the CHC's own Whip respectively, a
+    # different, unrelated tier). The Caucus's narrower, named portfolios
+    # (Infrastructure Co-Chair, China & Foreign Affairs Co-Chair, the AI and
+    # Evolving Technologies Working Group's Co-Lead/Vice-Lead/plain Member)
+    # reuse the shared "task_force_chair"/"task_force_vice_chair"/"cosigner"
+    # tiers already defined above -- a working group "Co-Lead" or "Vice-Lead"
+    # is the same shape of narrower, portfolio-specific leadership NDC's and
+    # SEEC's own task forces already have a generic key for.
+    "psc_vice_chair": 14.5,
+    "psc_whip": 14.7,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 

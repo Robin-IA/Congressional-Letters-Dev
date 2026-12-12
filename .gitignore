@@ -108,3 +108,4 @@ data/seec-ocr/
 # batch (build/fetch_laborcaucus_text.py) -- a resumable cache, not the
 # deliverable; data/laborcaucus-candidates.jsonl IS committed, this is not.
 data/laborcaucus-texts/
+data/pc/
