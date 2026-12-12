@@ -314272,3 +314272,35 @@ CGTIZ7DW4OHAKRKLMDD7DESOAUUFFZOR,M000702,posted,high,"addressee: 'The Honorable 
 6RAK7WL5GGYT56DW6MUD5AGTE3LVRBS2,R000122,cosigner,high,"signature: 'Jack Reed, United States Senator'"
 S3CXK5JK6ST5BKQRZI5EKLQQ2MFEYLID,L000174,vice_chair,high,"signature: 'Patrick Leahy ... United States Senator' -- opening text: 'As the Vice Chairman of the Appropriations Committee and the Ranking Member of the Commerce, Justice, Science, and Related Agencies Subcommittee'"
 S3CXK5JK6ST5BKQRZI5EKLQQ2MFEYLID,S001181,cosigner,high,"signature: 'Jeanne Shaheen ... United States Senator' -- the letter's opening paragraph cites one Vice Chairman/Ranking Member title combination not clearly attributed to a specific co-signer in the signature block itself, so Shaheen is filed as a plain cosigner rather than assuming she held the CJS subcommittee ranking-member title at this date"
+G73QV4EIU5BSYKJ4FRZQ7HKP25TTYHSI,T000162,cosigner,high,"signature: 'Craig Thomas, United States Senator'"
+G73QV4EIU5BSYKJ4FRZQ7HKP25TTYHSI,E000285,cosigner,high,"signature: 'Michael B. Enzi, United States Senator'"
+G73QV4EIU5BSYKJ4FRZQ7HKP25TTYHSI,C000962,cosigner,high,"signature: 'Barbara Cubin, Member of Congress'"
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,D000388,chair,high,"letterhead: 'CHRISTOPHER J. DODD, CONNECTICUT, CHAIRMAN'; signature: 'Senator Christopher J. Dodd'"
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,R000122,cosigner,high,signature: 'Senator Jack Reed'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,S000148,cosigner,high,signature: 'Senator Charles E. Schumer'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,B001233,cosigner,high,signature: 'Senator Evan Bayh'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,C000174,cosigner,high,signature: 'Senator Thomas R. Carper'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,M000639,cosigner,high,signature: 'Senator Robert Menendez'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,A000069,cosigner,high,signature: 'Senator Daniel Akaka'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,B000944,cosigner,high,signature: 'Senator Sherrod Brown'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,C001070,cosigner,high,signature: 'Senator Robert P. Casey'
+YF7XI6S7M6NVS6IAKY4HT5FBMX2EXBQA,T000464,cosigner,high,signature: 'Senator Jon Tester'
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,D000388,chair,high,"signature: 'Christopher J. Dodd, Chairman'"
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,J000177,cosigner,high,signature: 'Tim Johnson'
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,C000174,cosigner,high,signature: 'Thomas R. Carper'
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,M000639,cosigner,high,signature: 'Robert Menendez'
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,A000069,cosigner,high,signature: 'Daniel K. Akaka'
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,C001070,cosigner,high,"signature: 'Robert P. Casey, Jr.'"
+7XYNBDTIJ4BGHUV7CMQHZAXRKE3AYP2H,T000464,cosigner,high,signature (page 3): 'Jon Tester'
+7RYRENOWHNBFY2SMK6ZAHNKAEZ4UA53Y,J000177,chair,high,"letterhead: 'TIM JOHNSON, SOUTH DAKOTA, CHAIRMAN'; body: 'As Chairman and Ranking Member of the U.S. Senate Committee on Banking, Housing, and Urban Affairs'; signature: 'Tim Johnson'"
+7RYRENOWHNBFY2SMK6ZAHNKAEZ4UA53Y,C000880,ranking_member,high,"body: 'As Chairman and Ranking Member of the U.S. Senate Committee on Banking, Housing, and Urban Affairs'; signature: 'Mike Crapo'"
+R2642TMFB6WLGWBLF22NN5OPBCBUC33B,J000177,chair,high,"signature: 'Tim Johnson, Chairman, Committee on Banking, Housing, and Urban Affairs'"
+R2642TMFB6WLGWBLF22NN5OPBCBUC33B,C000880,ranking_member,high,"signature: 'Mike Crapo, Ranking Member, Committee on Banking, Housing, and Urban Affairs'"
+NORITT4DSR4QXHCN6KWTAA66RLTZLU7F,J000177,chair,high,"body: 'As Chairman of the Senate Committee on Banking, Housing and Urban Affairs, I have held a number of hearings on student loans'; letterhead: 'TIM JOHNSON, SOUTH DAKOTA, CHAIRMAN'; signature: Tim Johnson"
+CU2ETDZSJAU6VJXMEOVTL55GK5PBOMLS,S000320,chair,high,"letterhead: 'RICHARD C. SHELBY, ALABAMA, CHAIRMAN'; signature: 'Richard Shelby, Chairman'"
+5HL6AGSCVENO4OSHHGABUWS2XAWAFYLW,S000320,chair,high,"letterhead: 'RICHARD C. SHELBY, ALABAMA, CHAIRMAN'; signature: 'Richard Shelby, Chairman'"
+7REKALBC44FMR5DAL2EGRDZYNYKOX7WQ,S000320,chair,high,"signature: 'Richard Shelby, Chairman, Committee on Banking, Housing and Urban Affairs, United States Senate'"
+7REKALBC44FMR5DAL2EGRDZYNYKOX7WQ,E000285,chair,high,"signature: 'Michael B. Enzi, Chairman, Committee on the Budget, United States Senate'"
+J5LWD65GA45WMGHZUB7I5W3Y4ORVKB5E,C000880,chair,high,"letterhead: 'MIKE CRAPO, IDAHO, CHAIRMAN'; signature: 'Mike Crapo, Chairman'"
+UAY4VYEKTDWCEJOKKGCRUAK52YTETOMP,P000612,cosigner,high,"letterhead: 'DAVID PERDUE, GEORGIA'; signature: 'David A. Perdue, United States Senator'"
+UAY4VYEKTDWCEJOKKGCRUAK52YTETOMP,C000880,cosigner,high,"signature: 'Mike Crapo, United States Senator'"
