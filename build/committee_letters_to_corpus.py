@@ -451,6 +451,17 @@ ROLE_RANK = {
     # is this Caucus's own next tier below that, same place as
     # diabetes_caucus_vice_chair above.
     "mainstreetcaucus_vice_chair": 14.5,
+    # Whistleblower Protection Caucus roles (build/file_caucus_smallhosts_
+    # 2003_2010.py, whistleblower.house.gov, 12 December 2026): read
+    # directly off the Caucus's own signature blocks (Speier, Meadows and
+    # Rice each sign "Whistleblower Protection Caucus / Co-Chair" on both of
+    # this batch's letters, with no further seniority stated among the
+    # three). Shares the generic "coalition_co_chair" tier (14) rather than
+    # getting its own value, since no existing cross-caucus role collision
+    # was found at that tier and all three co-chairs are equally ranked on
+    # both of this host's own letters anyway (tie-break by signature-block
+    # order, same as any other same-title tie elsewhere in this dict).
+    "whistleblower_caucus_co_chair": 14,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
