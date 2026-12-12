@@ -181,6 +181,16 @@ EXISTING_PARSED_GLOB_PATTERN = "letters-parsed-*.jsonl"
 # must have an explicit rank here -- check that file before assuming this
 # dict is complete (#23, 9 December 2026).
 ROLE_RANK = {
+    # A chamber's own party floor leader (Speaker/Minority Leader-level
+    # office, not a committee seat at all): outranks every committee-level
+    # role below. A chamber leader who co-signs a committee-hosted letter
+    # alongside that committee's own chair or ranking member is still filed
+    # as their own row, just never picked as a tie-break "primary" over the
+    # host committee's own officer (caucus-letters democrats-budget.house.
+    # gov batch 1, H6CTONQAJ7IE..., 11 December 2026: Senate/House
+    # Democratic Leaders Schumer and Pelosi co-signing alongside five
+    # committees' own Ranking Members).
+    "democratic_leader": -1,
     "chair": 0,
     "acting_chair": 1,
     "ranking_member": 2,

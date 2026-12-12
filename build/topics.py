@@ -955,6 +955,12 @@ SUBJECTS: dict[str, tuple[str, ...]] = {
     # person's own name to tag reliably without false-firing on every
     # letter that merely names John Tanner.
     "John Tanner Fairness in Redistricting Act": (),
+    # H.R. 5220 (119th Congress), named in the House Budget Committee
+    # Democrats' 1 December 2025 letter to OMB Director Vought (caucus-
+    # letters democrats-budget.house.gov batch 1). No match words: the
+    # phrase "power of the purse" already appears informally, unattached to
+    # this specific bill, in several other letters in this same corpus.
+    "Congressional Power of the Purse Act": (),
 }
 
 # A named law's phrase also tags its parent topic (and any topic its words
