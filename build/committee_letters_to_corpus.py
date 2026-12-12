@@ -260,6 +260,39 @@ ROLE_RANK = {
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
     "member": 24,
+    # Congressional Black Caucus roles (build/file_caucus_cbc_batch1.py,
+    # cbc.house.gov, 11 December 2026): read directly off the CBC's own
+    # signature blocks across the 114th-119th Congresses. "cbc_chair" is
+    # ranked with the other full-body-leadership roles above (same tier as
+    # vice_chair/westerncaucus_chair) so it outranks a cosigner's unrelated
+    # committee-level title, the same "host body's own leadership outranks a
+    # cosigner's title from elsewhere" rule the NDC/western-caucus roles
+    # above already state. "chc_chair" and "capac_chair" are the equivalent
+    # officer roles for the Congressional Hispanic Caucus and the
+    # Congressional Asian Pacific American Caucus, which appear as
+    # co-signers on several Tri-Caucus letters hosted here -- ranked at the
+    # same nominal tier as cbc_chair (not the host caucus on this site), so
+    # the host-aware tie-break (primary_and_cosigners()'s "host_name"
+    # parameter, matching whose own evidence names the Congressional Black
+    # Caucus) decides primary authorship, not the raw rank number alone.
+    "cbc_chair": 4,
+    "chc_chair": 4,
+    "capac_chair": 4,
+    # The CBC's First Vice Chair and Member-At-Large are its own next-ranking
+    # Executive Committee officers, below the Chair but above its narrower
+    # task-force/working-group chairs.
+    "cbc_first_vice_chair": 4.5,
+    "cbc_member_at_large": 4.8,
+    # The CBC's own task forces and working groups (Voting Rights, Diversity,
+    # Immigration, Judicial Nominations, Census 2020, Health Braintrust...)
+    # are narrower sub-bodies, ranked above a plain cosigner (9) -- a task
+    # force/working group chair's own letter should outrank an unlabeled
+    # cosigner as primary, the same reasoning subcommittee_chair (5) through
+    # subcommittee_vice_chair (7) already apply one tier up -- but below the
+    # CBC's full-body officers above.
+    "cbc_task_force_chair": 7.5,
+    "cbc_task_force_co_chair": 7.6,
+    "cbc_working_group_chair": 7.7,
 }
 CONFIDENCE_RANK = {"high": 0, "medium": 1, "": 2}
 
