@@ -103,6 +103,14 @@ docstring, independently verified by whoever reviews the PR:
     (`/Users/robinfay/ia/congressional-member-letters/.venv/bin/python`) --
     a worktree's own Python lacks `reportlab` and gives a spurious
     `ModuleNotFoundError`.
+11. **Every held posting gets a `letters-held/letters.csv` row, not just a
+    line in the filing script's own `HELD` dict** (found 11 December 2026,
+    after the exact gap it causes was traced on `newdemocratcoalition.house
+    .gov`: a hold recorded only in `build/file_caucus_*.py`'s `HELD` dict is
+    invisible to every dedup check against `vocabulary/letters-reviewed.csv`
+    and `letters-discarded/letters.csv`, so it looks like open, unread work
+    forever, batch after batch). See `letters-held/README.md` for the
+    category list and the file's columns.
 
 Passing the test suite is necessary, never sufficient: nothing in it checks
 points 1, 2 (beyond digest collisions), 4, 7's "is this label actually
