@@ -103,4 +103,9 @@ data/equality-texts/
 # committed, these are not.
 data/seec-texts/
 data/seec-ocr/
+
+# Per-digest fetched text + meta.json for the laborcaucus.house.gov caucus
+# batch (build/fetch_laborcaucus_text.py) -- a resumable cache, not the
+# deliverable; data/laborcaucus-candidates.jsonl IS committed, this is not.
+data/laborcaucus-texts/
 data/pc/
