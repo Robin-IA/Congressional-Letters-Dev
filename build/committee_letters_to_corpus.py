@@ -235,6 +235,19 @@ ROLE_RANK = {
     "coalition_chair_policy": 12,
     "coalition_chair_whip": 13,
     "coalition_co_chair": 14,
+    # Sustainable Energy and Environment Coalition roles (build/
+    # file_caucus_seec_batch1.py, seec.house.gov, 11 December 2026): read
+    # directly off SEEC's own signature blocks across the 116th-119th
+    # Congresses. "SEEC Vice Chair" ranks just below the shared "Co-Chair"
+    # tier above (several SEEC letters are signed by all three Co-Chairs
+    # together, with no stated seniority among them, same as the Blue Dog
+    # Coalition's own same-title ties); "SEEC Chair Emeritus" (Gerald E.
+    # Connolly, on SEEC's own letters until his death in May 2025) names a
+    # past Chair with no current office, so it ranks below a current task-
+    # force chair but above a portfolio-less cosigner, the same place
+    # "ndc_chair_emeritus" sits for the New Democrat Coalition.
+    "seec_vice_chair": 14.5,
+    "seec_chair_emeritus": 23.5,
     # New Democrat Coalition roles (build/file_caucus_ndc_batch1.py,
     # newdemocratcoalition.house.gov, 11 December 2026): read directly off
     # that caucus's own signature blocks across many Congresses. The NDC's
