@@ -313017,3 +313017,86 @@ RGCMGF6SDC5PNOP22VO467E3PS5DLP6J,T000468,cosigner,high,plain 'Member of Congress
 637HIJZV4M6A32OTFVN53GZKIBXQISCL,M001223,cosigner,high,
 ABBQQQODTQWRZ7VRE45OLWWW3JRM5PE7,M001241,task_force_chair,high,"signature block: 'Rep. Dave Min / Co-Chair, SEEC Building Resilient Housing Task Force'; confirmed M001241"
 ABBQQQODTQWRZ7VRE45OLWWW3JRM5PE7,O000176,task_force_chair,high,"signature block: 'Rep. Johnny Olszewski, Jr. / Co-Chair, SEEC Building Resilient Housing Task Force'; confirmed O000176"
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,S001200,chair,high,"not printed in the letter's own image (cropped before the signature); FFC's own 5 August 2021 press release: 'led by Chairman Darren Soto (FL-09)', describing this exact letter"
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,A000376,vice_chair,high,press release: 'Vice Chair Colin Allred (TX-32)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,S001215,vice_chair,high,press release: 'Vice Chair Haley Stevens (MI-11)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,J000305,vice_chair,high,press release: 'Vice Chair Sara Jacobs (CA-53)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,M001202,cosigner,high,"press release: 'Chair Emeritus Stephanie Murphy (FL-07)'; no dedicated ROLE_RANK entry for Chair Emeritus exists yet (see module docstring), filed as cosigner"
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,C001091,cosigner,high,"press release: 'signed by 13 Future Forum members, including ... Joaquin Castro (TX-20)'"
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,D000629,cosigner,high,press release: '... Sharice L. Davids (KS-03)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,F000468,cosigner,high,press release: '... Lizzie Fletcher (TX-07)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,G000574,cosigner,high,press release: '... Ruben Gallego (AZ-07)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,G000585,cosigner,high,press release: '... Jimmy Gomez (CA-34)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,M001196,cosigner,high,press release: '... Seth Moulton (MA-06)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,P000618,cosigner,high,press release: '... Katie Porter (CA-45)'
+7X6VR4TVOTBDQNPO23TCJWM55EDBZFEN,S001193,cosigner,high,press release: 'and Eric Swalwell (CA-15)'
+XD5YVUAJ6JJMY33EJ73QPEHTITNWXTT3,S001200,chair,high,"'Member of Congress' printed under the signature; no title printed in this letter's own text, carried forward as FFC's own Chairman (confirmed 1 July 2021, VLCRJMSR..., and FFC's 5 August 2021 press release) through the same 117th Congress"
+XD5YVUAJ6JJMY33EJ73QPEHTITNWXTT3,A000376,vice_chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Vice Chair (confirmed 1 July 2021 and by FFC's 5 August 2021 press release) through the same 117th Congress"
+CAM4V6YRPT6QEGBC7TDUURZRKQVLGFY7,S001200,chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Chairman through the same 117th Congress (see entry 2's evidence)"
+CAM4V6YRPT6QEGBC7TDUURZRKQVLGFY7,A000376,vice_chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Vice Chair through the same 117th Congress (see entry 2's evidence)"
+2UEE3IXBXHCQ2XHTLHIGXCHXG4YCRGAM,S001200,chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Chairman through the same 117th Congress (see entry 2's evidence)"
+2UEE3IXBXHCQ2XHTLHIGXCHXG4YCRGAM,U000040,cosigner,high,"'Member of Congress' printed, no title claimed"
+BKNTS6RAIC3EZX2GM5UZPHWLSUFWIZPC,S001200,coalition_chair_policy,high,"signature block: 'Darren Soto, Co-Chair of Policy'"
+BKNTS6RAIC3EZX2GM5UZPHWLSUFWIZPC,S001215,coalition_chair_administration,high,"signature block: 'Haley Stevens, Co-Chair of Administration'"
+BKNTS6RAIC3EZX2GM5UZPHWLSUFWIZPC,A000376,coalition_chair_communications,high,"signature block: 'Colin Allred, Co-Chair of Communications'"
+BKNTS6RAIC3EZX2GM5UZPHWLSUFWIZPC,P000620,freshman_representative,high,"signature block: 'Brittany Pettersen, Freshman Representative'"
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,M001202,cosigner,high,"'Member of Congress', no title printed; signs first"
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,S001193,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,F000467,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,G000585,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,C001122,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,G000574,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,M001188,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,M001196,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,M001207,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,P000618,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,R000613,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,S001200,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Chairman confirmation elsewhere in this batch, so not carried forward"
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,S001208,cosigner,high,'Member of Congress'
+ZADTI6XTYQUDVEJOOUG4NQVQU4T3O5RT,H001083,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,S001200,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Chairman confirmation elsewhere in this batch, so not carried forward"
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,C001119,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,M001202,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,S001193,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,A000376,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Vice Chair confirmation elsewhere in this batch, so not carried forward"
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,S001215,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Vice Chair confirmation elsewhere in this batch, so not carried forward"
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,G000574,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,P000618,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,K000381,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,U000040,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,M001188,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,G000585,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,S001204,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,D000629,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,T000482,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,K000394,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,B001296,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,B001300,cosigner,high,'Member of Congress'
+QMAI6SDWTH32362V6E5SZRWBHUJMLRCU,K000391,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,S001200,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Chairman confirmation elsewhere in this batch, so not carried forward"
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,S001215,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Vice Chair confirmation elsewhere in this batch, so not carried forward"
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,A000376,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Vice Chair confirmation elsewhere in this batch, so not carried forward"
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,J000305,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Vice Chair confirmation elsewhere in this batch, so not carried forward"
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,M001202,cosigner,high,"'Member of Congress', no title printed; this letter predates the 29 April 2021 Chair Emeritus confirmation elsewhere in this batch, so not carried forward"
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,S001193,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,G000574,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,B001300,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,T000482,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,K000381,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,C001121,cosigner,high,'Member of Congress'
+2XT7VXXMTZWUCKFMT5XDOGEA2JDOGJ2Z,T000486,cosigner,high,'Member of Congress'
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,S001200,chair,high,"signature block: 'Darren Soto, Chairman'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,P000614,cosigner,high,"signature block: 'Chris Pappas, Member of Congress'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,A000376,vice_chair,high,"signature block: 'Colin Allred, Vice Chair'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,M001202,cosigner,high,"signature block: 'Stephanie Murphy, Chair Emeritus'; no dedicated ROLE_RANK entry for Chair Emeritus exists yet (see module docstring), filed as cosigner"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,J000305,vice_chair,high,"signature block: 'Sara Jacobs, Vice Chair'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,S001193,cosigner,high,"signature block: 'Eric Swalwell, Member of Congress'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,M001188,cosigner,high,"signature block: 'Grace Meng, Member of Congress'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,M001196,cosigner,high,"signature block: 'Seth Moulton, Member of Congress'"
+VLCRJMSR4DC2D6STT3F375PO5FDEQTDF,T000486,cosigner,high,"signature block: 'Richie Torres, Member of Congress'"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,S001200,chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Chairman through the same 117th Congress (see entry 2's evidence)"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,S001215,vice_chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Vice Chair through the same 117th Congress (confirmed 29 April 2021 press release)"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,A000376,vice_chair,high,"'Member of Congress' printed; no title printed in this letter's own text, carried forward as FFC's own Vice Chair through the same 117th Congress (see entry 2's evidence)"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,K000381,cosigner,high,"'Member of Congress', no title claimed"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,D000629,cosigner,high,"'Member of Congress', no title claimed"
+Q4PTJRILR6J4VD63PH5OZ5XNQXF65JJV,T000486,cosigner,high,"'Member of Congress', no title claimed"
