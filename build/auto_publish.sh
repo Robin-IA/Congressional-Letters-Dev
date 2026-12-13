@@ -1,42 +1,54 @@
 #!/bin/bash
-# Merge the PC's returns and republish the explorers, every so often, until stopped.
+# Merge the PC's returns, every so often, and republish the explorers on a
+# fixed daily schedule, until stopped.
 #
-#   build/auto_publish.sh                 # every 15 minutes
-#   EVERY=1800 MIN_NEW=500 MAX_AGE=3600 build/auto_publish.sh
+#   build/auto_publish.sh                 # merge-check every 15 minutes
+#   EVERY=1800 PUBLISH_SLOTS="13:00 23:00" CONDITIONAL_SLOT=06:00 build/auto_publish.sh
 #
 # Each round:
 #   1. fetches the PC's return branches from the dev remote, and merges any
 #      that moved since the last round (merge_render.py --apply, which adds
-#      only what the Mac lacks);
-#   2. if anything was merged, or the Mac's own renderer has made MIN_NEW more
-#      thumbnails since the last publish, or MAX_AGE seconds (2 hours) have
-#      passed and any letter, text, OCR, thumbnail or vocabulary file changed
-#      since the last publish, rebuilds every explorer
+#      only what the Mac lacks) -- unchanged, and still every EVERY seconds,
+#      so data stays current between scheduled publishes even though
+#      publishing itself no longer happens on this timer;
+#   2. if the clock (America/New_York) has reached a time in PUBLISH_SLOTS
+#      that hasn't been done yet today, rebuilds every explorer
 #      (build_congress.py --copy-thumbs), the Download data CSVs, the
 #      vocabulary and the home page, writes the progress report
 #      (build/progress.py -> PROGRESS.md and progress.csv in the
 #      letters-from-congress-OCR checkout, from the explorers just built,
 #      so it describes what is about to go live), and runs
 #      publish_explorers.sh. A failed report does not stop a publish.
+#      CONDITIONAL_SLOT is the same, except it only runs if
+#      vocabulary/letters-reviewed.csv has more rows than at the last
+#      publish -- new letters, not just new vocabulary or thumbnails.
+#
+# Robin asked for this on 13 December 2026: at most one publish between
+# 11:15 PM and 6:30 AM EST (the 06:00 slot, conditional on new letters), and
+# PUBLISH_SLOTS="13:00 23:00" otherwise. Replaces the earlier trigger
+# (a PC merge, MIN_NEW new thumbnails, or MAX_AGE seconds elapsed with
+# anything changed) with fixed clock times, so the publish cadence doesn't
+# depend on how much happened to change recently.
+#
+# Each slot is decided once: the first round whose America/New_York clock is
+# at or past the slot time, for a calendar date not already recorded against
+# that slot in auto-publish-state, marks it done for today -- whether it
+# published, skipped (CONDITIONAL_SLOT, no new letters), or failed. A failed
+# attempt is NOT marked done, so the next round (EVERY seconds later, same
+# day) retries it, the same way a plain publish failure always could before;
+# the failure-issue safeguard below still applies either way.
 #
 # The vocabulary is rebuilt because its counts come from the explorers just
 # built: new OCR can give a committee or caucus its first letter
 # (committees.py, caucuses.py), and without this the letter is tagged but the
 # term is missing from By topic until the next manual rebuild.
 #
-# Robin asked for this on 12 November 2026: share the explorers as complete as
-# possible while rendering and OCR continue, accepting repeat uploads. GitHub
-# Pages allows 10 builds an hour per repository; at most one publish a round
-# keeps every repository well inside that.
+# GitHub Pages allows 10 builds an hour per repository; three publishes a day
+# is well inside that regardless.
 #
-# The 2-hour rebuild (Robin, 14 November 2026): the Mac's OCR and its PDF
-# fetch add text all day, which changes topics, search and the pages'
-# numbers, but neither triggers a merge or new thumbnails. Nothing changed,
-# nothing is published: an idle pipeline makes no empty commits.
-#
-# Remembers which commit of each branch it merged in harvest/letters/
-# auto-publish-state, so a restart does not merge twice (and a second merge
-# would add nothing anyway). Logs to harvest/letters/auto-publish.log.
+# Remembers which commit of each branch it merged, and which slot/date it
+# last handled, in harvest/letters/auto-publish-state, so a restart does not
+# merge or publish twice. Logs to harvest/letters/auto-publish.log.
 #
 # A publish failure files an issue instead of just retrying silently forever
 # (Robin, 13 December 2026, #2041 -- a vocabulary gap failed every publish
@@ -50,39 +62,50 @@
 set -u
 cd "$(dirname "$0")/.." || exit 1
 EVERY="${EVERY:-900}"
-MIN_NEW="${MIN_NEW:-300}"
-MAX_AGE="${MAX_AGE:-7200}"
 REMOTE="${REMOTE:-dev}"
 ISSUE_REPO="${ISSUE_REPO:-Robin-IA/Congressional-Letters-Dev}"
+# HH:MM in America/New_York, space-separated: always publish once the clock
+# reaches one of these and today's date isn't already recorded for it.
+PUBLISH_SLOTS="${PUBLISH_SLOTS:-13:00 23:00}"
+# Same, but only if vocabulary/letters-reviewed.csv has grown since the last
+# publish (any slot) -- no new letters, no publish, even past this time.
+CONDITIONAL_SLOT="${CONDITIONAL_SLOT:-06:00}"
 # The PC's return branches, by name: a branch not listed here is never merged.
 # PC_BRANCHES (space-separated) replaces the list without editing this file.
 read -r -a BRANCHES <<< "${PC_BRANCHES:-pc-render-return-2 pc-render-return-3 pc-ocr-return-106-115 pc-ocr-return-116-119}"
 STATE=harvest/letters/auto-publish-state
 LOG=harvest/letters/auto-publish.log
-# Touched as each publish starts: a file newer than this changed since then.
-SINCE=harvest/letters/auto-publish-since
-# What a rebuild reads. A change to any of them is worth a timed rebuild.
-# Not what a rebuild writes (vocabulary/terms, relations and sources.csv,
-# from build_vocabulary.py), or every rebuild would schedule the next.
-INPUTS=(data/letter-text.jsonl data/letter-ocr.jsonl data/letters-parsed.jsonl
-        data/letters-119-departed-parsed.jsonl data/address-holders.csv data/rosters
-        harvest/letters vocabulary thumbs)
 mkdir -p "$(dirname "$STATE")"; touch "$STATE"
 
 say() { echo "$(date '+%Y-%m-%d %H:%M:%S')  $*" | tee -a "$LOG"; }
-changed_since() {   # any input newer than the last publish (or no record of one)
-  [ -f "$SINCE" ] || return 0
-  [ -n "$(find "${INPUTS[@]}" -newer "$SINCE" \( -name '*.jsonl' -o -name '*.csv' -o -name '*.webp' \) \
-          ! -name 'auto-publish*' ! -name 'fetch-pdfs-failures.jsonl' \
-          ! -path 'vocabulary/terms.csv' ! -path 'vocabulary/relations.csv' \
-          ! -path 'vocabulary/sources.csv' -print -quit 2>/dev/null)" ]
-}
-age() { [ -f "$SINCE" ] && echo $(( $(date +%s) - $(stat -f %m "$SINCE") )) || echo 999999; }
+now_hm() { TZ=America/New_York date +%H:%M; }
+today() { TZ=America/New_York date +%Y-%m-%d; }
 count_thumbs() { find thumbs -name '*.webp' | wc -l | tr -d ' '; }
+count_letters() { tail -n +2 vocabulary/letters-reviewed.csv 2>/dev/null | wc -l | tr -d ' '; }
 last_of() { grep "^$1 " "$STATE" | tail -1 | cut -d' ' -f2; }
 remember() { grep -v "^$1 " "$STATE" > "$STATE.tmp"; echo "$1 $2" >> "$STATE.tmp"; mv "$STATE.tmp" "$STATE"; }
 
-say "=== auto publish: every ${EVERY}s; republish on a PC merge, ${MIN_NEW} new thumbnails, or every ${MAX_AGE}s if anything changed ==="
+# The slot due right now, if any: the latest PUBLISH_SLOTS or CONDITIONAL_SLOT
+# entry that is <= the current America/New_York HH:MM and not yet recorded
+# for today. Prefers an unconditional slot over the conditional one if both
+# are somehow due at once (e.g. after a long outage).
+due_slot() {
+  local hm; hm=$(now_hm); local d; d=$(today)
+  local best="" conditional=0
+  for slot in $PUBLISH_SLOTS; do
+    if [[ "$hm" > "$slot" || "$hm" == "$slot" ]] && [ "$(last_of "slot-$slot")" != "$d" ] \
+       && { [ -z "$best" ] || [[ "$slot" > "$best" ]]; }; then
+      best="$slot"; conditional=0
+    fi
+  done
+  if [ -z "$best" ] && [[ "$hm" > "$CONDITIONAL_SLOT" || "$hm" == "$CONDITIONAL_SLOT" ]] \
+     && [ "$(last_of "slot-$CONDITIONAL_SLOT")" != "$d" ]; then
+    best="$CONDITIONAL_SLOT"; conditional=1
+  fi
+  echo "$best $conditional"
+}
+
+say "=== auto publish: merge-check every ${EVERY}s; publish at ${PUBLISH_SLOTS} EST, and at ${CONDITIONAL_SLOT} EST only if new letters were filed ==="
 while true; do
   merged=0
   git fetch -q "$REMOTE" 2>>"$LOG" || say "fetch failed; trying again next round"
@@ -100,16 +123,19 @@ while true; do
     rm -rf "$tmp"
   done
 
-  now=$(count_thumbs)
-  last=$(last_of thumbs-at-publish); last=${last:-0}
-  why=""
-  if [ "$merged" = 1 ]; then why="a PC merge"
-  elif [ $((now - last)) -ge "$MIN_NEW" ]; then why="$((now - last)) new thumbnails"
-  elif [ "$(age)" -ge "$MAX_AGE" ] && changed_since; then why="$(( $(age) / 60 )) minutes since the last publish, and the data changed"
+  read -r slot conditional <<< "$(due_slot)"
+  if [ -n "$slot" ] && [ "$conditional" = 1 ]; then
+    letters_now=$(count_letters)
+    letters_last=$(last_of letters-at-publish); letters_last=${letters_last:-0}
+    if [ "$letters_now" -le "$letters_last" ]; then
+      say "${slot} EST slot: no new letters since the last publish ($letters_now, was $letters_last); not publishing"
+      remember "slot-$slot" "$(today)"
+      slot=""
+    fi
   fi
-  if [ -n "$why" ]; then
-    touch "$SINCE"
-    say "publishing ($why): $now thumbnails ($((now - last)) since the last publish)"
+  if [ -n "$slot" ]; then
+    now=$(count_thumbs)
+    say "publishing (${slot} EST slot): $now thumbnails"
     round_log=$(mktemp)
     if { python3 build/build_congress.py 105-119 --copy-thumbs \
          && python3 build/export_csv.py \
@@ -119,6 +145,8 @@ while true; do
          && bash build/publish_explorers.sh; } >>"$round_log" 2>&1; then
       cat "$round_log" >> "$LOG"
       remember thumbs-at-publish "$now"
+      remember letters-at-publish "$(count_letters)"
+      remember "slot-$slot" "$(today)"
       failed=$(grep -c "PUSH FAILED\|not pushing" <(tail -40 "$LOG"))
       say "published$( [ "$failed" -gt 0 ] && echo "; $failed push problem(s), see the log")"
       prev_issue=$(last_of publish-failure-issue)
@@ -133,7 +161,7 @@ while true; do
       fi
     else
       cat "$round_log" >> "$LOG"
-      say "publish FAILED; see $LOG"
+      say "publish FAILED; see $LOG (the ${slot} EST slot is not marked done, so the next round retries it)"
       # Fingerprinted from the round's own build output only (not this
       # script's timestamped "say" lines, which would make every round's
       # signature unique even for the identical underlying failure).
