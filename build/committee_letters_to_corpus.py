@@ -272,6 +272,15 @@ ROLE_RANK = {
     "task_force_chair": 21,
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
+    # The Congressional Progressive Caucus's own role (build/file_caucus_
+    # progressives_batch1.py, progressives.house.gov, 13 December 2026): the
+    # CPC elects two Co-Chairs at a time rather than a single Chair (Grijalva
+    # & Ellison, then Grijalva & Pocan, then Pocan & Jayapal, before Jayapal
+    # became sole Chair in January 2021 -- all read directly off this
+    # batch's own letters, not assumed). Ranked level with "chair" (0): both
+    # are a host body's own single top office, just filled by one person in
+    # one caucus's structure and two in another.
+    "co_chair": 0,
     "member": 24,
     # Congressional Black Caucus roles (build/file_caucus_cbc_batch1.py,
     # cbc.house.gov, 11 December 2026): read directly off the CBC's own
