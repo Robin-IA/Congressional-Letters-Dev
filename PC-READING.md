@@ -40,6 +40,49 @@ Everything in the next section holds; only the size changes.
 4. **Commit and push about every 500 letters**, as for batch 68. Open the PR
    once, at the end: "Reading batch 69: X of 6,000 letters filed, Y held".
 
+## What changed on 13 December 2026 (committee letters: batch by Congress, #23)
+
+Robin, 13 December 2026. This is specific to **committee letters** (#23,
+issue #2019), not the member-letters batches above.
+
+**The committee-letters backlog is a one-time backfill, not a steady
+process.** It spans the 105th through 119th Congresses (about 30 years)
+across roughly 27 committee hosts. Once a host's backfill is read, the
+ongoing work for that host is just its 120th Congress — one Congress'
+worth of new letters, posted and read as they come, the same incremental
+scale the member-letters pipeline already runs at. Don't plan for or build
+tooling that assumes the backfill's own scale (thousands of candidates
+per host) is the normal case going forward; it isn't.
+
+**Split a host's unfiled backlog by Congress before batching it, not by
+arbitrary fetch/digest order.** A batch built from whatever order the
+candidates happened to be fetched in mixes letters from a decade or more
+of different chairs and ranking members into one pile. Splitting by
+Congress instead:
+
+1. Matches this project's own per-Congress structure (`data/rosters/
+   committee-directory-<N>.tsv`, one explorer per Congress) rather than an
+   arbitrary split.
+2. Keeps exactly one chair/ranking-member pairing fixed within a batch.
+   This is not a theoretical concern: on the judiciary.senate.gov backfill,
+   two separate batches each independently produced a real defect where a
+   chair/ranking-member-by-date lookup table, too narrow in range, silently
+   defaulted every undated or out-of-range letter to the batch's most recent
+   pairing instead of whoever actually held the seat on the letter's own
+   date -- misattributing the recipient on letters as old as 2013. A batch
+   that never straddles a chair transition makes this class of bug much
+   harder to introduce in the first place.
+3. Gives natural, independently reviewable checkpoints, and lets a very
+   large host (energycommerce.house.gov, the biggest at over 5,000
+   candidates) be worked across several Congresses in parallel without two
+   batches' date ranges overlapping.
+
+This doesn't reduce the total reading work for a host -- finance.senate.gov
+is still about 1,978 letters to read regardless of how it's sliced -- but it
+is the scoping unit to use for the two outstanding giant hosts
+(finance.senate.gov, energycommerce.house.gov) and any other host whose
+backlog is too large for one batch.
+
 ## What changed on 22 November 2026 (lessons from batch 68, #1406)
 
 Robin, 22 November 2026. Batch 68 (PR #1405, 3,000 letters) ran into the
