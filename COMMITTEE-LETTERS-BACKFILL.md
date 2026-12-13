@@ -169,6 +169,19 @@ a separate session as of 13 December 2026. Check this file's host status
 table (and re-derive the live unfiled count) before starting on anything
 not explicitly listed above, in case another host has since been claimed.
 
+**OCR for these two hosts' scanned PDFs: flagged by the PC, 13 December
+2026** -- `committee_letters_ocr.py` needs Apple Vision, which only runs on
+a Mac, so a PC session working #2073 cannot run it directly. Apple Vision
+has consistently scored >=0.97 confidence on committee-letter OCR this
+project; the PC's planned fallback (Tesseract) is known to drop signers
+from a two-column signature block (seen on #2029). Rather than accept that
+quality loss, the session with Apple Vision available should OCR
+`edlabor.house.gov`'s and `judiciary.house.gov`'s zero-text PDFs and hand
+the resulting text over (as a JSONL file in the durable OCR cache,
+`~/ia/caches/congressional-member-letters/ocr-committee/<host>.jsonl`, per
+above) for the PC to read and file. Coordinate in #2073 before starting
+either half, so the fetch/OCR split doesn't happen twice.
+
 ## The host list keeps growing -- harvesting is a separate, ongoing effort (#2022)
 
 **This file's host count is not fixed.** Issue #2019 (12 December 2026)
@@ -240,14 +253,17 @@ verified, not necessarily merged yet; a fresh dedup check against
 
 **Not yet in this measurement**: `veterans.house.gov` (371) and
 `smallbusiness.house.gov` (327), harvested overnight (PR #2070, open, not
-yet merged) -- will appear once that PR lands. Issue #2022's own body also
-names several large committees not yet harvested at all as of 13 December:
-`oversight.house.gov`, `financialservices.house.gov`,
-`foreignaffairs.house.gov`, `foreign.senate.gov`, `intelligence.house.gov`,
-`rules.house.gov`, `transportation.house.gov`, `hsgac.senate.gov`,
-`epw.senate.gov`, `energy.senate.gov`, `naturalresources.house.gov`,
-`science.house.gov` -- several of these are plausibly as large as the
-biggest hosts already in the table above.
+yet merged) -- will appear once that PR lands. `science.house.gov` is also
+now harvested (2,047 candidates, same PR #2070) and will appear once it
+lands. Issue #2022's own body names several large committees not yet
+harvested at all as of 13 December: `oversight.house.gov`,
+`financialservices.house.gov`, `foreignaffairs.house.gov`,
+`foreign.senate.gov`, `intelligence.house.gov`, `rules.house.gov`,
+`transportation.house.gov`, `hsgac.senate.gov`, `epw.senate.gov`,
+`energy.senate.gov`, `naturalresources.house.gov`, and
+`waysandmeans.house.gov` (misspelled `aysandmeans.house.gov` in #2022's own
+body -- confirmed by the PC, 13 December 2026) -- several of these are
+plausibly as large as the biggest hosts already in the table above.
 
 Update this table as hosts finish or the harvest grows it; the row
 disappears once a host's backfill is done and only its 120th-Congress

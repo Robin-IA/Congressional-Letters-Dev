@@ -40,9 +40,30 @@ class AlreadyDoneTest(unittest.TestCase):
         path.write_text(
             json.dumps({"digest": "AAA", "url": "u", "text": "t", "confidence": 1.0,
                         "pages_ocrd": 1}) + "\n"
-            + json.dumps({"digest": "BBB", "url": "u", "ocr_error": "render_failed"}) + "\n"
         )
-        self.assertEqual(ocr_mod.already_done(str(path)), {"AAA", "BBB"})
+        self.assertEqual(ocr_mod.already_done(str(path)), {"AAA"})
+
+    def test_error_rows_do_not_count_as_done(self):
+        # The documented retry workflow re-runs the same --in/--out and
+        # expects error rows to be retried, not silently skipped. This is
+        # a regression test for a real bug: a retry pass printed "1 already
+        # done, 0 to process" and made no fetches at all, because this used
+        # to add every digest in --out regardless of whether it had an
+        # ocr_error.
+        path = Path(tempfile.mkdtemp()) / "out.jsonl"
+        path.write_text(
+            json.dumps({"digest": "BBB", "url": "u", "ocr_error": "render_failed"}) + "\n"
+        )
+        self.assertEqual(ocr_mod.already_done(str(path)), set())
+
+    def test_retried_digest_counts_once_its_last_row_succeeds(self):
+        path = Path(tempfile.mkdtemp()) / "out.jsonl"
+        path.write_text(
+            json.dumps({"digest": "BBB", "url": "u", "ocr_error": "render_failed"}) + "\n"
+            + json.dumps({"digest": "BBB", "url": "u", "text": "t", "confidence": 0.9,
+                           "pages_ocrd": 1}) + "\n"
+        )
+        self.assertEqual(ocr_mod.already_done(str(path)), {"BBB"})
 
 
 class FetchBlobTest(unittest.TestCase):
@@ -98,6 +119,47 @@ class OcrPdfTest(unittest.TestCase):
                                       max_pages=2, scale="3",
                                       render_timeout=5, ocr_timeout=5)
         self.assertEqual(result, {"ocr_error": "render_failed"})
+
+    def _fake_run(self, real_page_count):
+        """A render_bin that 'succeeds' for pages <= real_page_count (writing
+        the PNG the caller expects at the given path) and fails past it, plus
+        an ocr_bin that returns one made-up OCR line per input PNG path."""
+        def run(cmd, capture_output=None, timeout=None, text=None):
+            if cmd[0] == "render_bin":
+                _, pdf_path, png_path, scale, page = cmd
+                if int(page) <= real_page_count:
+                    Path(png_path).write_bytes(b"fake png")
+                    return mock.Mock(returncode=0)
+                return mock.Mock(returncode=1)
+            # ocr_bin: one PNG path per positional arg after the binary name
+            png_paths = cmd[1:]
+            lines = [json.dumps({"text": f"page {i}", "confidence": 0.99})
+                      for i in range(len(png_paths))]
+            return mock.Mock(returncode=0, stdout="\n".join(lines))
+        return run
+
+    def test_document_shorter_than_max_pages_is_not_truncated(self):
+        # A 2-page document with max_pages=4: the loop breaks on page 3's
+        # render failure, so the probe for page 5 never runs.
+        with mock.patch.object(ocr_mod.subprocess, "run", self._fake_run(real_page_count=2)):
+            result = ocr_mod.ocr_pdf(b"pdf bytes", "render_bin", "ocr_bin",
+                                      max_pages=4, scale="3",
+                                      render_timeout=5, ocr_timeout=5)
+        self.assertEqual(result["pages_ocrd"], 2)
+        self.assertNotIn("truncated", result)
+
+    def test_document_longer_than_max_pages_is_flagged_truncated(self):
+        # A 9-page document with max_pages=4: all 4 pages render, and the
+        # probe for page 5 succeeds too, so the result is marked truncated --
+        # this is the real bug the PC found (pages after the 4th silently
+        # dropped with no sign of it; signature blocks are usually on the
+        # last page).
+        with mock.patch.object(ocr_mod.subprocess, "run", self._fake_run(real_page_count=9)):
+            result = ocr_mod.ocr_pdf(b"pdf bytes", "render_bin", "ocr_bin",
+                                      max_pages=4, scale="3",
+                                      render_timeout=5, ocr_timeout=5)
+        self.assertEqual(result["pages_ocrd"], 4)
+        self.assertTrue(result["truncated"])
 
 
 if __name__ == "__main__":

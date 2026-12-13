@@ -14,19 +14,27 @@ Input: a JSONL file of records with at least `digest`, `url`, `timestamp`
 filter to zero-text PDF records before passing them in).
 
 Output: one JSON line per digest, appended to --out, either
-`{"digest", "url", "text", "confidence", "pages_ocrd"}` or
-`{"digest", "url", "ocr_error": "..."}`. Resumable: digests already present
-in --out are skipped, so re-running after an interruption or a retry pass
-only processes what's left.
+`{"digest", "url", "text", "confidence", "pages_ocrd"}` (plus `"truncated":
+true` if the document has more pages than `--max-pages` covered -- a
+committee letter's signature block is usually on the last page, so a
+truncated result should not be trusted for who signed it) or
+`{"digest", "url", "ocr_error": "..."}`. Resumable: a digest with a
+non-error row already in --out is skipped; a digest whose only row is an
+`ocr_error` is NOT counted as done, so re-running the same --in/--out
+retries it. A retried digest ends up with two rows in --out (the old
+error, then the new result) -- take the LAST row for each digest when
+reading the file.
 
 Usage:
     python3 build/committee_letters_ocr.py --in zerotext.jsonl --out ocr.jsonl
-    python3 build/committee_letters_ocr.py --in errors.jsonl --out ocr.jsonl --pause 6 --timeout 90
+    python3 build/committee_letters_ocr.py --in zerotext.jsonl --out ocr.jsonl --pause 6 --fetch-timeout 90
 
-A record whose OCR attempt fails is not retried automatically -- extract
-the `ocr_error` rows from --out, fix whatever's recoverable (usually just a
-longer --pause against transient Wayback connection-refused errors), and
-run again with those as --in and the same --out.
+A failed digest is retried just by running the same command again with the
+same --in and --out -- `already_done()` only skips digests that already
+have a real result, not error rows, so this picks up every still-failing
+digest automatically. Pass a narrower --in (just the error digests) if you
+want to retry with different settings (e.g. a longer --pause) without
+re-attempting everything already in --in.
 """
 
 import argparse
@@ -70,6 +78,7 @@ def ocr_pdf(blob: bytes, render_bin: str, ocr_bin: str, max_pages: int, scale: s
         with open(pdf_path, "wb") as f:
             f.write(blob)
         png_paths = []
+        hit_page_cap = False
         for page in range(1, max_pages + 1):
             png_path = os.path.join(td, f"page{page}.png")
             res = subprocess.run([render_bin, pdf_path, png_path, scale, str(page)],
@@ -77,6 +86,16 @@ def ocr_pdf(blob: bytes, render_bin: str, ocr_bin: str, max_pages: int, scale: s
             if res.returncode != 0 or not os.path.exists(png_path):
                 break
             png_paths.append(png_path)
+        else:
+            # The loop ran to max_pages without a render failure -- there may
+            # be more pages past the cap. A render failure on page N+1 means
+            # the document genuinely has N pages (not truncated); render
+            # succeeding means it doesn't.
+            probe_path = os.path.join(td, "probe.png")
+            probe = subprocess.run(
+                [render_bin, pdf_path, probe_path, scale, str(max_pages + 1)],
+                capture_output=True, timeout=render_timeout)
+            hit_page_cap = probe.returncode == 0 and os.path.exists(probe_path)
         if not png_paths:
             return {"ocr_error": "render_failed"}
         res = subprocess.run([ocr_bin, *png_paths], capture_output=True,
@@ -89,15 +108,35 @@ def ocr_pdf(blob: bytes, render_bin: str, ocr_bin: str, max_pages: int, scale: s
             d = json.loads(line)
             texts.append(d.get("text", ""))
             min_conf = min(min_conf, d.get("confidence", 0.0))
-        return {"text": "\n".join(texts), "confidence": min_conf, "pages_ocrd": len(png_paths)}
+        result = {"text": "\n".join(texts), "confidence": min_conf, "pages_ocrd": len(png_paths)}
+        if hit_page_cap:
+            # Signature blocks are usually on the last page -- a longer
+            # letter that gets cut off here silently loses its signers.
+            # Flag it so a reader knows to go back to the PDF rather than
+            # trust this result as the whole document.
+            result["truncated"] = True
+        return result
 
 
 def already_done(out_path: str) -> set:
+    """Digests with a usable result already in --out.
+
+    A row with `ocr_error` does NOT count as done -- the documented retry
+    workflow (see this script's own docstring) re-runs just the error rows
+    against the same --out, and counting them as done here would make that
+    retry a silent no-op (it did, once, before this was fixed: a retry
+    printed "N already done, 0 to process" and made no fetches at all).
+    `--out` ends up holding both the old error row and the new result for a
+    retried digest, so a reader of the file should take the LAST row for
+    each digest, not the first.
+    """
     done = set()
     if os.path.exists(out_path):
         with open(out_path, encoding="utf-8") as f:
             for line in f:
-                done.add(json.loads(line)["digest"])
+                row = json.loads(line)
+                if "ocr_error" not in row:
+                    done.add(row["digest"])
     return done
 
 
@@ -108,7 +147,10 @@ def main() -> None:
     ap.add_argument("--out", dest="out_path", required=True)
     ap.add_argument("--render-bin", default="build/render_pdf")
     ap.add_argument("--ocr-bin", default="build/ocr")
-    ap.add_argument("--max-pages", type=int, default=4)
+    ap.add_argument("--max-pages", type=int, default=20,
+                     help="a committee letter with a signature block past this many pages "
+                          "loses its signers silently -- raise it for a host known to carry "
+                          "long documents rather than lowering it for speed")
     ap.add_argument("--scale", default="3")
     ap.add_argument("--pause", type=float, default=1.5, help="seconds between fetches")
     ap.add_argument("--fetch-timeout", type=int, default=60)
@@ -147,6 +189,8 @@ def main() -> None:
                 status = result["ocr_error"]
             else:
                 status = f"conf={result['confidence']:.2f} pages={result['pages_ocrd']}"
+                if result.get("truncated"):
+                    status += " TRUNCATED -- more pages past --max-pages"
             print(f"{i + 1}/{len(records)} {rec['digest']} {status}", flush=True)
 
 
