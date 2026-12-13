@@ -37,12 +37,23 @@
 # Remembers which commit of each branch it merged in harvest/letters/
 # auto-publish-state, so a restart does not merge twice (and a second merge
 # would add nothing anyway). Logs to harvest/letters/auto-publish.log.
+#
+# A publish failure files an issue instead of just retrying silently forever
+# (Robin, 13 December 2026, #2041 -- a vocabulary gap failed every publish
+# for over a day with nothing surfacing it until someone happened to read
+# this log by hand). The failure is fingerprinted from the round's own build
+# output (not this script's own timestamped log lines, which would make every
+# round look like a new failure), stored in auto-publish-state, so a
+# recurring identical failure is only filed once -- later rounds just note
+# "still failing, see issue #N" -- and a publish that succeeds again closes
+# the issue it filed, with a comment.
 set -u
 cd "$(dirname "$0")/.." || exit 1
 EVERY="${EVERY:-900}"
 MIN_NEW="${MIN_NEW:-300}"
 MAX_AGE="${MAX_AGE:-7200}"
 REMOTE="${REMOTE:-dev}"
+ISSUE_REPO="${ISSUE_REPO:-Robin-IA/Congressional-Letters-Dev}"
 # The PC's return branches, by name: a branch not listed here is never merged.
 # PC_BRANCHES (space-separated) replaces the list without editing this file.
 read -r -a BRANCHES <<< "${PC_BRANCHES:-pc-render-return-2 pc-render-return-3 pc-ocr-return-106-115 pc-ocr-return-116-119}"
@@ -99,18 +110,58 @@ while true; do
   if [ -n "$why" ]; then
     touch "$SINCE"
     say "publishing ($why): $now thumbnails ($((now - last)) since the last publish)"
-    if python3 build/build_congress.py 105-119 --copy-thumbs >>"$LOG" 2>&1 \
-       && python3 build/export_csv.py >>"$LOG" 2>&1 \
-       && python3 build/build_vocabulary.py >>"$LOG" 2>&1 \
-       && python3 build/build_hub.py >>"$LOG" 2>&1 \
-       && { python3 build/progress.py >>"$LOG" 2>&1 || say "progress report FAILED; publishing anyway"; } \
-       && bash build/publish_explorers.sh >>"$LOG" 2>&1; then
+    round_log=$(mktemp)
+    if { python3 build/build_congress.py 105-119 --copy-thumbs \
+         && python3 build/export_csv.py \
+         && python3 build/build_vocabulary.py \
+         && python3 build/build_hub.py \
+         && { python3 build/progress.py || echo "progress report FAILED; publishing anyway"; } \
+         && bash build/publish_explorers.sh; } >>"$round_log" 2>&1; then
+      cat "$round_log" >> "$LOG"
       remember thumbs-at-publish "$now"
       failed=$(grep -c "PUSH FAILED\|not pushing" <(tail -40 "$LOG"))
       say "published$( [ "$failed" -gt 0 ] && echo "; $failed push problem(s), see the log")"
+      prev_issue=$(last_of publish-failure-issue)
+      if [ -n "$prev_issue" ]; then
+        gh issue comment "$prev_issue" --repo "$ISSUE_REPO" \
+          --body "Resolved: the next publish after this started failing succeeded, $(date '+%Y-%m-%d %H:%M:%S')." \
+          >>"$LOG" 2>&1 \
+          && gh issue close "$prev_issue" --repo "$ISSUE_REPO" >>"$LOG" 2>&1 \
+          && say "closed publish-failure issue #$prev_issue"
+        remember publish-failure-issue ""
+        remember publish-failure-signature ""
+      fi
     else
+      cat "$round_log" >> "$LOG"
       say "publish FAILED; see $LOG"
+      # Fingerprinted from the round's own build output only (not this
+      # script's timestamped "say" lines, which would make every round's
+      # signature unique even for the identical underlying failure).
+      sig=$(grep -v '^[[:space:]]*$' "$round_log" | tail -5 | shasum -a 256 | cut -c1-12)
+      prev_sig=$(last_of publish-failure-signature)
+      prev_issue=$(last_of publish-failure-issue)
+      if [ -n "$prev_issue" ] && [ "$sig" = "$prev_sig" ]; then
+        say "publish still failing the same way as issue #$prev_issue; not filing again"
+      else
+        body=$(mktemp)
+        { echo "Auto-publish started failing. Last 40 lines of this round's build output:"
+          echo; echo '```'; tail -40 "$round_log"; echo '```'
+          echo; echo "Logged in \`$LOG\` on the machine running \`build/auto_publish.sh\`."
+        } > "$body"
+        title="auto_publish.sh failing: $(grep -v '^[[:space:]]*$' "$round_log" | tail -1 | cut -c1-80)"
+        if created=$(gh issue create --repo "$ISSUE_REPO" --title "$title" \
+                     --body-file "$body" 2>>"$LOG"); then
+          issue_num=${created##*/}
+          remember publish-failure-signature "$sig"
+          remember publish-failure-issue "$issue_num"
+          say "filed $created for this failure"
+        else
+          say "could not file an issue for this failure; see $LOG"
+        fi
+        rm -f "$body"
+      fi
     fi
+    rm -f "$round_log"
   fi
   sleep "$EVERY"
 done
