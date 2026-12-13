@@ -71,6 +71,20 @@ better render, resolves the missing vocabulary term, or gets Robin's
 judgment call, files the letter the normal way, and takes the row out of
 this file (it is not left behind once filed).
 
+**A vocabulary hold clears in two separate steps, not one** (Robin, 13
+December 2026, #2049/#2050): Robin deciding what the term should be is step
+1, not the whole thing. The hold stays until step 2 -- the term is actually,
+durably added, as a `vocabulary/reviews.csv` row (`decision=merge`, the
+right `kind`, `status=accepted`), the one path that survives every future
+`build/build_vocabulary.py` regen -- same as `letters-vocabulary-needs/
+README.md` already says ("when a subject is **accepted and added** to
+`SUBJECTS`"). Writing the decided term straight into `vocabulary/terms.csv`
+by hand, instead of through `reviews.csv`, looks done immediately and then
+silently reverts the next time anything regenerates the vocabulary -- which
+is exactly what broke the Blue Dog Coalition caucus topic for over a day
+(#2041, #2042). **Never clear a hold, or file the letter, on the strength of
+a decision alone** -- wait for the `reviews.csv` row to actually land.
+
 ## The file
 
 `letters.csv`, one row per held posting:
