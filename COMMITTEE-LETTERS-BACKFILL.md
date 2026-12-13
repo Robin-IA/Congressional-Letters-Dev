@@ -104,22 +104,44 @@ passing its own self-reported digest accounting. Diff `letter-dates.csv`
 from the overall count -- see the project's auto-memory feedback note
 `feedback_check_dates_after_bulk_filing_batches` for the full writeup.
 
+## The host list keeps growing -- harvesting is a separate, ongoing effort (#2022)
+
+**This file's host count is not fixed.** Issue #2019 (12 December 2026)
+measured 17 hosts. By 13 December, issue #2022's own harvest-expansion
+effort (checking roster hosts that had never been harvested at all, not
+just recounting known ones) had found candidates at 39 hosts and counting
+-- including large, previously entirely-missing committees like
+`judiciary.house.gov`, `edlabor.house.gov`, and several of the mid-size
+hosts in the table below. A harvest PR can land at any time and either add
+a brand-new host or substantially grow an existing one's candidate count
+(`commerce.senate.gov` went from 481 candidates at #2019's original
+measurement to 513 after a fuller re-harvest, for one example). **Re-derive
+the host list and counts from `data/committee-letters-raw.jsonl` before
+trusting the table below for anything more than a rough sense of scale** --
+don't assume a host absent from it has nothing, and don't assume a host's
+count here is still current.
+
 ## Host status
 
 Measured 13 December 2026 against `dev/harvest-member-letters`
-(`e2266feab`). Re-derive before relying on these numbers -- they change as
-batches merge.
+(`e2266feab`) -- 39 hosts, 18,956 unfiled, 22,673 total candidates. A host
+marked "done" below means its reading PRs are open and independently
+verified, not necessarily merged yet; a fresh dedup check against
+`e2266feab` alone will still show it as unfiled until those PRs land.
+**Re-derive before relying on these numbers.**
 
 | Host | Unfiled | Status |
 | --- | --- | --- |
 | `energycommerce.house.gov` | 5,204 | Not started -- largest host, needs Congress split |
-| `finance.senate.gov` | 1,978 | Starting now -- needs Congress split |
+| `judiciary.senate.gov` | 2,646 | **Done**, pending merge -- 7 reading PRs open, #2062-#2068 |
+| `finance.senate.gov` | 1,978 | In progress -- Congress split underway |
 | `help.senate.gov` | 1,224 | One batch landed (#2031); large remainder |
 | `edworkforce.house.gov` | 1,171 | Two batches landed (#2021, #2034); large remainder |
 | `banking.senate.gov` | 1,125 | In progress |
 | `judiciary.house.gov` | 898 | Not started |
 | `edlabor.house.gov` | 818 | Not started |
 | `sbc.senate.gov` | 566 | Not started |
+| `commerce.senate.gov` | 380 | Files 1-4 landed against #2019's original, smaller measurement (481); re-harvested larger since (513 total) -- remeasure before the next batch |
 | `aging.senate.gov` | 330 | One batch landed (#2032); remainder |
 | `budget.senate.gov` | 310 | Not started |
 | `veterans.senate.gov` | 291 | Not started |
@@ -135,13 +157,33 @@ batches merge.
 | `reform.house.gov` | 67 | Not started |
 | `globalwarming.house.gov` | 63 | Not started |
 | `govt-aff.senate.gov` | 56 | Not started |
+| `jec.senate.gov` | 44 | Not started |
 | `armed-services.senate.gov` | 31 | Not started |
 | `ethics.house.gov` | 25 | Not started |
+| `jcp.senate.gov` | 24 | Not started |
+| `sitc.senate.gov` | 21 | Not started |
+| `rules.senate.gov` | 20 | Not started |
 | `benghazi.house.gov` | 15 | Not started |
 | `drugcaucus.senate.gov` | 12 | Not started |
-| `commerce.senate.gov` | 27 | Nearly done (files 1-4 landed); small straggler tail |
+| `taskforce.house.gov` | 12 | Not started |
+| `intelligence.senate.gov` | 8 | Not started |
+| `sciencedems.house.gov` | 8 | Not started |
+| `inaugural.senate.gov` | 2 | Not started |
+| `katrina.house.gov` | 2 | Not started |
+| `modernizecongress.house.gov` | 2 | Not started |
 | `appropriations.senate.gov` | 0 | **Done** (#2025) |
-| `judiciary.senate.gov` | 0 | **Done** (13 December 2026, 7 PRs, #2062-#2068) |
 
-Update this table as hosts finish; the row disappears once a host's
-backfill is done and only its 120th-Congress incremental work remains.
+**Not yet in this measurement**: `veterans.house.gov` (371) and
+`smallbusiness.house.gov` (327), harvested overnight (PR #2070, open, not
+yet merged) -- will appear once that PR lands. Issue #2022's own body also
+names several large committees not yet harvested at all as of 13 December:
+`oversight.house.gov`, `financialservices.house.gov`,
+`foreignaffairs.house.gov`, `foreign.senate.gov`, `intelligence.house.gov`,
+`rules.house.gov`, `transportation.house.gov`, `hsgac.senate.gov`,
+`epw.senate.gov`, `energy.senate.gov`, `naturalresources.house.gov`,
+`science.house.gov` -- several of these are plausibly as large as the
+biggest hosts already in the table above.
+
+Update this table as hosts finish or the harvest grows it; the row
+disappears once a host's backfill is done and only its 120th-Congress
+incremental work remains.
