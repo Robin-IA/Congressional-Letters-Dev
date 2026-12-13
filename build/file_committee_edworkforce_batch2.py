@@ -35,7 +35,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="salutation: 'The Honorable Elaine Chao, Secretary, US Department of Labor'",
          title="On Diesel Particulate Matter Exposure Limits — to the Department of Labor, as Ranking Member of the House Committee on Education and the Workforce, 18 January 2006",
-         topics=["Mining", "Public health", "Regulation", "EPA", "Mine Safety and Health Administration",
+         topics=["Mining", "Public health", "Regulation", "Environmental Protection Agency", "Mine Safety and Health Administration",
                  "Department of Labor", EDWORKFORCE],
          note="Ranking Member George Miller to Secretary of Labor Elaine Chao, 18 January 2006, urging MSHA not to further delay the January 2006 diesel particulate matter (dpm) exposure rule protecting underground metal/nonmetal miners from lung cancer and other health risks. 'Inflation'/'Education'/'Jobs'/'Climate' tag() hits dropped as furniture (committee letterhead and unrelated keyword collisions)."),
 
@@ -64,7 +64,7 @@ ENTRIES = [
          recipient="Department of Labor",
          rdetail="salutation: 'The Honorable Elaine L. Chao, Secretary of Labor, U.S. Department of Labor'",
          title="On the D.C. Circuit's Ruling Upholding the Diesel Particulate Matter Rule — to the Department of Labor, as Chairman of the House Committee on Education and the Workforce, 7 March 2007",
-         topics=["Mining", "Public health", "Regulation", "Courts", "EPA", "Mine Safety and Health Administration",
+         topics=["Mining", "Public health", "Regulation", "Courts", "Environmental Protection Agency", "Mine Safety and Health Administration",
                  "Department of Labor", EDWORKFORCE],
          note="Chairman George Miller to Secretary Chao, 7 March 2007, welcoming the U.S. Court of Appeals for the D.C. Circuit's rejection of industry challenges to MSHA's diesel particulate matter rule, and requesting ongoing reporting on compliance-extension requests. 'Inflation'/'Education'/'Jobs'/'Climate'/'Railroads' tag() hits dropped as furniture ('Railroads' a false match on a chart's 'Railroad Workers' data-series label, not content about rail policy)."),
 
