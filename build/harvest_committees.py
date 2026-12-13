@@ -202,6 +202,51 @@ def harvest_committee_host(host: str, cache_dir: Path) -> dict:
     return result
 
 
+def partial_rows_for(
+        cache_dir: Path, host: str
+) -> tuple[list[dict], int, int, list[int]] | None:
+    """Candidate rows recoverable from a host ``cdx_rows_paged`` hasn't finished.
+
+    ``cdx_rows_paged`` saves each page it completes to ``h.partial_path_for``
+    as it goes (see that module), independent of whether the host's own
+    ``{host}.json`` ends up holding a failure -- a host that fails page 3 of 11
+    still has pages 0-2 and 4-10 sitting there. Issue #2037: a plain export
+    only ever reads ``{host}.json``, so those pages were invisible to it --
+    the exact "silently short is wrong for ever" risk ``cdx_rows_paged``'s own
+    docstring was written to avoid, just moved one step downstream, into the
+    export instead of the fetch. This is what lets the export recover them,
+    marked, instead of waiting for every last page to land (Robin, 13 December
+    2026: "I don't want to hold letters for completion, and I do want to
+    document what is missing so that we can retry it").
+
+    Returns ``(rows, pages_done, pages_total, missing_pages)``, or ``None`` if
+    there is nothing usable: no partial file, or one stale/mismatched by the
+    same rule ``h.load_partial`` applies (wrong host, wrong method, or older
+    than ``h.PARTIAL_MAX_AGE``). ``missing_pages`` is which page numbers
+    still haven't landed, not just how many -- what a retry needs, and later,
+    what tells a page worth a WB-stability issue (recovers on its own) from
+    one that is this project's own reach, not Wayback's (never does, however
+    long it's retried).
+    """
+    saved = h.read_cache(h.partial_path_for(cache_dir, host))
+    if (not saved or saved.get("host") != host
+            or saved.get("method") != h.CACHE_METHOD):
+        return None
+    if time.time() - saved.get("started", 0) > h.PARTIAL_MAX_AGE:
+        return None
+    done = {int(k): v for k, v in saved.get("done", {}).items()
+            if k.isdigit() and isinstance(v, list)}
+    if not done:
+        return None
+    pages_total = saved.get("pages", 0)
+    missing = sorted(set(range(pages_total)) - set(done))
+    seen: dict[str, dict] = {}
+    for page in sorted(done):
+        for row in done[page]:
+            seen.setdefault(row["url"], row)
+    return list(seen.values()), len(done), pages_total, missing
+
+
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
@@ -277,32 +322,57 @@ def main() -> None:
                   f"{(time.time() - started) / 60:.0f}m",
                   file=sys.stderr, flush=True)
 
-    total = raw_total = hosts_with_cache = 0
+    total = raw_total = hosts_with_cache = hosts_partial = 0
+    partial_summary: list[str] = []
     with args.out.open("w", encoding="utf-8") as sink:
         for host in host_list:
             path = args.cache / f"{host}.json"
-            if not path.exists():
-                continue
-            cached = h.read_cache(path) or {}
-            if "error" in cached:
-                continue
-            hosts_with_cache += 1
-            rows = cached.get("rows", [])
+            cached = h.read_cache(path) if path.exists() else None
+            partial_info = None
+            if cached and "error" not in cached:
+                hosts_with_cache += 1
+                rows = cached.get("rows", [])
+            else:
+                # No finished cache (never queried, or the host's own
+                # {host}.json ends in "error") -- but cdx_rows_paged may
+                # still have saved some of the host's pages before the page
+                # that failed it (h.partial_path_for). Issue #2037: export
+                # those now, marked, rather than silently waiting for every
+                # last page -- the gap this was closing is that a plain
+                # export had no way to tell a partial host from an
+                # untouched one, so a host like judiciary.house.gov
+                # (10 of 11 pages) contributed nothing until its one
+                # stubborn page finally came in.
+                partial_info = partial_rows_for(args.cache, host)
+                if partial_info is None:
+                    continue
+                rows, pages_done, pages_total, missing_pages = partial_info
+                hosts_partial += 1
+                partial_summary.append(
+                    f"{host} ({pages_done}/{pages_total}, "
+                    f"missing page(s) {missing_pages})")
             raw_total += len(rows)
             candidates = clean_committee(rows)
             entry = hosts[host]
             for candidate in candidates:
-                sink.write(json.dumps(
-                    {"host": host,
-                     "congresses": sorted(entry["congresses"]),
-                     "committees": entry["committees"],
-                     **candidate}, ensure_ascii=False) + "\n")
+                record = {"host": host,
+                          "congresses": sorted(entry["congresses"]),
+                          "committees": entry["committees"],
+                          **candidate}
+                if partial_info is not None:
+                    record["partial"] = True
+                    record["pages"] = f"{pages_done}/{pages_total}"
+                    record["missing_pages"] = missing_pages
+                sink.write(json.dumps(record, ensure_ascii=False) + "\n")
                 total += 1
 
     print(f"\nwrote {total:,} candidates to {args.out} "
-          f"(from {raw_total:,} raw rows across {hosts_with_cache} of "
-          f"{len(host_list)} hosts -- the rest are not yet queried or failed)",
+          f"(from {raw_total:,} raw rows across {hosts_with_cache} finished "
+          f"and {hosts_partial} partial of {len(host_list)} hosts -- the "
+          f"rest are not yet queried or failed outright)",
           file=sys.stderr)
+    for line in partial_summary:
+        print(f"  partial: {line}", file=sys.stderr)
     if failed:
         print(f"{failed} hosts failed; re-run to retry only those",
               file=sys.stderr)
