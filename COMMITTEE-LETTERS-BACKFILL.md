@@ -84,7 +84,8 @@ sections 1-9, the `qa/QA-analysis-*.md` rules, `letters-held/README.md`,
    batch.
 4. Fetch text for each candidate (`build/committee_letters_fetch_adhoc.py`);
    render + OCR (Apple Vision, `build/render_pdf.swift` / `build/ocr.swift`)
-   whatever comes back with zero extractable text.
+   whatever comes back with zero extractable text -- see "OCR pipeline and
+   where its output lives" below.
 5. Hand each batch to a reading/filing pass, one PR per batch, referencing
    #23 and this file.
 6. Independently verify every batch before treating it as done: re-run
@@ -103,6 +104,70 @@ passing its own self-reported digest accounting. Diff `letter-dates.csv`
 (and the other per-letter files) against the filed-digest set separately
 from the overall count -- see the project's auto-memory feedback note
 `feedback_check_dates_after_bulk_filing_batches` for the full writeup.
+
+## OCR pipeline, and where its output lives
+
+Use `build/committee_letters_ocr.py` (added 13 December 2026) rather than
+writing a one-off script from scratch -- an earlier ad hoc version of this
+same pipeline shipped with a real bug (it wrote `fetch()`'s `bytes` field,
+which is a byte *count*, not the actual blob, into the PDF it tried to
+render) that silently corrupted close to a tenth of one host's OCR batch
+before it was caught. The checked-in script fetches the real bytes itself
+and has tests (`tests/test_committee_letters_ocr.py`) covering the gzip
+trap and the fetch-error path.
+
+```bash
+# once per worktree
+swiftc -O build/render_pdf.swift -o build/render_pdf
+swiftc -O build/ocr.swift -o build/ocr
+
+# filter a host's fetched candidates down to the zero-text PDFs first,
+# then:
+python3 build/committee_letters_ocr.py \
+    --in  <host>-zerotext.jsonl \
+    --out ~/ia/caches/congressional-member-letters/ocr-committee/<host>.jsonl
+```
+
+**OCR output is durable, cross-worktree state -- it does not live in any
+one worktree.** Write it straight to
+`~/ia/caches/congressional-member-letters/ocr-committee/<host>.jsonl` (one
+file per host; the directory already exists, created 13 December 2026).
+This matters because OCR is the slow, expensive step of the pipeline --
+rendering and reading a scanned PDF page by page -- and a worktree gets
+cleaned up or discarded far more often than that work should have to be
+redone. This project has already lost a batch's worth of OCR output once
+this way (a PR's own commit message referenced "~365 more OCR'd candidates"
+whose cache lived only in a worktree that was later cleaned up, and the
+text could not be recovered -- it had to be re-rendered and re-read from
+scratch). The script is resumable (`already_done()` skips digests already
+in `--out`), so writing straight to the durable path also means an
+interrupted run, or a later retry pass on just the error rows, picks up
+exactly where it left off.
+
+Fetched-but-not-OCR'd text (the output of
+`committee_letters_fetch_adhoc.py`) is comparatively cheap to re-derive --
+a plain HTTP fetch, not a render-and-read -- so it's fine to keep that in
+a worktree or even `/tmp` and not worry about losing it.
+
+## Assigned hosts (#2073)
+
+**`edlabor.house.gov` (818 unfiled) and `judiciary.house.gov` (898
+unfiled)** are assigned to whoever picks up #2073 -- read and file these
+two hosts following the process above. Both are plain size-only batches
+(each under 1,000 -- split by size if a batch still comes out too large to
+read in one pass, no Congress split needed at this scale). Work in
+`~/ia/congressional-member-letters-edlabor-house` and
+`~/ia/congressional-member-letters-judiciary-house` respectively, one
+branch and PR per host (or per batch, if a host needs splitting), same
+`dev` remote and push/PR conventions as every other committee-letters
+batch (never `origin`, which is a different, unrelated repository -- see
+`PC-READING.md`'s git remote warning for the exact trap).
+
+**Do not touch** `banking.senate.gov`, `finance.senate.gov`, or
+`judiciary.senate.gov` -- all three are already in progress or complete in
+a separate session as of 13 December 2026. Check this file's host status
+table (and re-derive the live unfiled count) before starting on anything
+not explicitly listed above, in case another host has since been claimed.
 
 ## The host list keeps growing -- harvesting is a separate, ongoing effort (#2022)
 
