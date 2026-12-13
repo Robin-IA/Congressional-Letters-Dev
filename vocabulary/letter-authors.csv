@@ -314571,3 +314571,62 @@ B5I57IX22CLYWQZ3UCHY5YQGW4Q72L2U,C000127,cosigner,high,body: 'Maria Cantwell (D-
 B5I57IX22CLYWQZ3UCHY5YQGW4Q72L2U,F000463,subcommittee_vice_chair,high,body: 'Deb Fischer (R-Neb.)'
 QWUIXIGTVKLS6GZ4AZLWKP6KUF54CVQX,T000250,chair,high,"body: 'U.S. Sens. John Thune (R-S.D.) ... the chairman ... of the Senate Committee on Commerce, Science, and Transportation'"
 QWUIXIGTVKLS6GZ4AZLWKP6KUF54CVQX,N000032,ranking_member,high,body: 'Bill Nelson (D-Fla.) ... ranking member'
+SO7CUKYAONEGRZM26DW727Y2IMEXQRNU,I000025,chair,high,"signature: 'DANIEL K. INOUYE, Chairman, Senate Committee on Commerce, Science, and Transportation'"
+SO7CUKYAONEGRZM26DW727Y2IMEXQRNU,D000355,cosigner,high,"signature: 'JOHN D. DINGELL, Chairman, House Committee on Energy and Commerce' -- a different chamber/committee, filed as a cosigner"
+6VUSRLCWAPKTWNJJ2TKYPG2KS6UXB2TR,R000361,chair,high,"letterhead/signature: 'United States Senate, Committee on Commerce, Science, and Transportation' ... 'John D. Rockefeller IV, Chairman'"
+LBGAT2C7C3FZ3AJYESNCWHRD2SKCO6UE,R000361,chair,high,"letterhead/signature: 'U.S. Senator John D. Rockefeller IV, Committee Chairman'"
+LBGAT2C7C3FZ3AJYESNCWHRD2SKCO6UE,H001016,ranking_member,high,"signature: 'U.S. Senator Kay Bailey Hutchison, Committee Ranking Member'"
+LBGAT2C7C3FZ3AJYESNCWHRD2SKCO6UE,D000432,subcommittee_chair,high,"signature: 'U.S. Senator Byron L. Dorgan, Subcommittee Chairman'"
+LBGAT2C7C3FZ3AJYESNCWHRD2SKCO6UE,D000595,subcommittee_ranking_member,high,"signature: 'U.S. Senator Jim DeMint, Subcommittee Ranking Member'"
+7LBOH7TD4RERLMRUWBFWEI67PPMUWZ3F,R000361,chair,medium,"signature states only 'Chairman', no printed name, with 'cc: Kay Bailey Hutchison, Ranking Member' below it -- Rockefeller chaired Commerce through this 2009 date per data/committee-chairs.csv, and the letterhead is the Committee's own"
+RJGULYIYYDIC2O5HIPA5W2EMFGIQWMWQ,R000361,chair,high,"signature: 'SENATOR JOHN D. ROCKEFELLER IV'; letter body references his own DTV Delay Act, consistent with Chairman Rockefeller"
+JCRX7PIC2DG4ZZZN3DNQLOPA2MTOWSQM,R000361,chair,high,signature: 'SENATOR JOHN D. ROCKEFELLER IV'
+2SZISLVCRNAOAMOZQBNI33S3SYU5QDYT,R000361,chair,high,signature: 'SENATOR JOHN D. ROCKEFELLER IV'
+3AWIGBXPSO3LFH2UQDQZ7VA3NC5SQBBO,R000361,chair,high,"signature: 'John D. Rockefeller, IV, Chairman'"
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,R000361,chair,high,signature (rendered page 2): 'Jay Rockefeller'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,H001016,ranking_member,high,signature (rendered page 2): 'Kay Bailey Hutchison'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,I000025,cosigner,high,signature (rendered page 2): 'Daniel K. Inouye'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,S000663,cosigner,high,signature (rendered page 2): 'Olympia Snowe'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,K000148,cosigner,high,signature (rendered page 2): 'John F. Kerry'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,E000194,cosigner,high,"signature (rendered page 2): illegible first name, 'John [Ensign]' -- matches the committee's own roster for this Congress"
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,D000432,cosigner,high,signature (rendered page 2): 'Byron L. Dorgan'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,W000437,cosigner,high,signature (rendered page 2): 'Roger Wicker'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,N000032,cosigner,high,signature (rendered page 3): 'Bill Nelson'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,B000953,cosigner,high,signature (rendered page 3): 'Sam Brownback'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,C000127,cosigner,high,signature (rendered page 3): 'Maria Cantwell'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,J000291,cosigner,high,signature (rendered page 3): 'Mike Johanns'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,P000590,cosigner,high,signature (rendered page 3): 'Mark Pryor'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,L000123,cosigner,high,signature (rendered page 3): 'Frank R. Lautenberg'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,K000367,cosigner,high,signature (rendered page 3): 'Amy Klobuchar'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,M001170,cosigner,high,signature (rendered page 3): 'Claire McCaskill'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,W000805,cosigner,high,signature (rendered page 3): 'Mark R. Warner'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,B001265,cosigner,high,signature (rendered page 3): 'Mark Begich'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,B000711,cosigner,high,signature (rendered page 3): 'Barbara Boxer'
+V36KXQ64HZPUKNBFNZUWJK4XS6W3BBNK,U000039,cosigner,high,signature (rendered page 3): 'Tom Udall'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,R000361,chair,high,signature (rendered page 2): 'Jay Rockefeller'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,H001016,ranking_member,high,signature (rendered page 2): 'Kay Bailey Hutchison'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,I000025,cosigner,high,signature (rendered page 2): 'Daniel K. Inouye'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,S000663,cosigner,high,signature (rendered page 2): 'Olympia Snowe'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,K000148,cosigner,high,signature (rendered page 2): 'John F. Kerry'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,E000194,cosigner,high,"signature (rendered page 2): illegible first name, 'John [Ensign]' -- matches the committee's own roster for this Congress"
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,D000432,cosigner,high,signature (rendered page 2): 'Byron L. Dorgan'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,W000437,cosigner,high,signature (rendered page 2): 'Roger Wicker'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,N000032,cosigner,high,signature (rendered page 3): 'Bill Nelson'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,B000953,cosigner,high,signature (rendered page 3): 'Sam Brownback'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,C000127,cosigner,high,signature (rendered page 3): 'Maria Cantwell'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,J000291,cosigner,high,signature (rendered page 3): 'Mike Johanns'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,P000590,cosigner,high,signature (rendered page 3): 'Mark Pryor'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,L000123,cosigner,high,signature (rendered page 3): 'Frank R. Lautenberg'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,K000367,cosigner,high,signature (rendered page 3): 'Amy Klobuchar'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,M001170,cosigner,high,signature (rendered page 3): 'Claire McCaskill'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,W000805,cosigner,high,signature (rendered page 3): 'Mark R. Warner'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,B001265,cosigner,high,signature (rendered page 3): 'Mark Begich'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,B000711,cosigner,high,signature (rendered page 3): 'Barbara Boxer'
+7JDOFHICX5JE5573K2ZIWOMDNYVYPPJJ,U000039,cosigner,high,signature (rendered page 3): 'Tom Udall'
+NXVPRX5X2J4GFTBJG464OHFU6UBAQDLK,R000361,chair,high,"signature: 'John D. Rockefeller IV, Chairman, Committee on Commerce, Science, and Transportation'"
+NXVPRX5X2J4GFTBJG464OHFU6UBAQDLK,K000305,cosigner,high,"signature: 'Herb Kohl, Chairman, Antitrust Subcommittee, Judiciary Committee' -- a different committee, filed as a cosigner"
+3LC5FK23HXMOPY742AWDW3ZGZIP56IPX,R000361,chair,high,"letterhead: 'United States Senate, Committee on Commerce, Science, and Transportation'; signed 'Sincerely,' with no further author line in the extracted text, but the body is written in the first person by the Committee's chairman ('I am writing...', 'my staff') and the era/letterhead match Rockefeller"
+KVUSNNJC6AGMECVWBJFOR2QHYGAGE7AR,R000361,chair,medium,"letterhead: 'United States Senate, Committee on Commerce, Science, and Transportation'; signed 'Jay [Rockefeller]' (partial OCR of the signature), first-person body matching the companion NCBA letter of the same date"
+ZQUA3ASWCKFKAF7WXOIHMBFBRYD5G6LQ,R000361,chair,high,"letterhead lists Rockefeller as Chairman; signature: 'John D. Rockefeller IV, Chairman'"
+LKCYCB7677JSSGUKDTCHL3UWC4L5Y2GD,H001016,ranking_member,high,"letterhead: 'KAY BAILEY HUTCHISON, TEXAS'; body: 'As Ranking Member of the Senate Committee on Commerce, Science, and Transportation'"
+7TLKJLJQSWJNVOT6OM2VN4XUGRZF4NYJ,R000361,chair,high,"letterhead: 'JOHN D. ROCKEFELLER IV, WEST VIRGINIA'; signature: 'John D. Rockefeller IV'; body: 'I chaired a hearing on this issue ... before the Senate Committee on Commerce, Science, and Transportation'"
