@@ -1,0 +1,147 @@
+# Committee letters backfill (#23)
+
+**This file is temporary.** It documents the one-time catch-up of committee
+letters across the 105th through 119th Congresses (1997-2026, about 30
+years) -- not the ongoing process. Once every host below is read down to
+its 120th Congress, archive or delete this file; `PC-READING.md`'s normal
+steady-state process (sections 1-9) is all that's needed from then on, the
+same as it already is for member letters.
+
+Background: [issue #23](https://github.com/Robin-IA/Congressional-Letters-Dev/issues/23)
+(the original "harvest committee letters" request) and
+[issue #2019](https://github.com/Robin-IA/Congressional-Letters-Dev/issues/2019)
+(the first full measurement, 12 December 2026). This file is the backfill's
+own runbook, separated out on 13 December 2026 so the two don't blur
+together -- see `PC-READING.md`'s "What changed on 13 December 2026" entry.
+
+## Why this is a backfill, not a process
+
+A committee's own site accumulates letters for as long as the committee has
+existed -- decades, for most of these hosts. The harvest found the whole
+accumulated backlog at once, which is why a single host can carry
+thousands of unfiled candidates. That is a one-time condition of catching
+up on history, not a sign that committee-letters reading will always run
+at this scale. Starting with the 120th Congress (January 2027), a host
+that has already been backfilled only ever has one Congress' worth of new
+letters to read at a time -- comparable to how member letters are read as
+they're posted, not in multi-thousand-letter piles.
+
+**Don't build tooling, batch sizes, or process around the backfill's own
+scale as if it were permanent.** The Congress-split approach below exists
+because the backfill is unusually large, not because committee letters are
+inherently large.
+
+## Batch by Congress, not by arbitrary fetch order
+
+When a host's unfiled backlog is too large for one reading batch, split it
+by Congress before batching, rather than by whatever order the candidates
+happened to be fetched in. This doesn't reduce the total reading work for a
+host -- finance.senate.gov is still about 1,978 letters to read regardless
+of how it's sliced -- but it does three things a size-only split doesn't:
+
+1. **Matches this project's own per-Congress structure** (`data/rosters/
+   committee-directory-<N>.tsv`, one explorer per Congress), rather than an
+   arbitrary split that has no other meaning in the project.
+2. **Keeps exactly one chair/ranking-member pairing fixed within a batch.**
+   This is not a theoretical concern: on the judiciary.senate.gov backfill
+   (13 December 2026), two separate reading batches each independently
+   produced the same real defect -- a chair/ranking-member-by-date lookup
+   table, too narrow in range, silently defaulted every undated or
+   out-of-range letter to the batch's most recent pairing instead of
+   whoever actually held the seat on the letter's own date, misattributing
+   the recipient on letters as old as 2013. A batch that never straddles a
+   chair transition makes this class of bug much harder to introduce.
+3. **Gives natural, independently reviewable checkpoints**, and lets a very
+   large host (energycommerce.house.gov, the biggest at over 5,000
+   candidates) be worked across several Congresses in parallel without two
+   batches' date ranges overlapping.
+
+**How to derive the Congress for a candidate.** The harvest's own
+`congresses` field on each candidate record is *not* per-letter -- it's the
+full list of Congresses the host was ever associated with, the same on
+every row for that host. The actual Congress has to be derived from the
+candidate's own Wayback capture `timestamp` against the host's committee
+directory date ranges (`data/rosters/committee-directory-<N>.tsv`, grep for
+the host's `thomas_id`). This is a scoping heuristic for *batching* only --
+a capture's timestamp can postdate the letter itself (an archived page from
+2019 listing an older letter), so the reading step still determines the
+letter's real date and author from its own text, per `PC-READING.md`
+section 5/6, never from the capture date or the batch it landed in.
+
+## Process, per host
+
+Same pipeline as every other committee-letters batch (`PC-READING.md`
+sections 1-9, the `qa/QA-analysis-*.md` rules, `letters-held/README.md`,
+`letters-discarded/README.md`), with this host-scale addition:
+
+1. Derive the host's unfiled candidates (dedup against `vocabulary/
+   letters-reviewed.csv` / `letters-discarded/letters.csv` /
+   `letters-held/letters.csv`, same script as issue #2019's body).
+2. If the host's unfiled count is small enough for one batch (roughly
+   under 500), read it as one batch, no Congress split needed.
+3. If not, bucket by capture-timestamp-derived Congress (above), then split
+   each Congress-bucket further by size if it's still too large for one
+   batch.
+4. Fetch text for each candidate (`build/committee_letters_fetch_adhoc.py`);
+   render + OCR (Apple Vision, `build/render_pdf.swift` / `build/ocr.swift`)
+   whatever comes back with zero extractable text.
+5. Hand each batch to a reading/filing pass, one PR per batch, referencing
+   #23 and this file.
+6. Independently verify every batch before treating it as done: re-run
+   `python3 -m unittest discover -s tests`, and diff
+   `letters-reviewed.csv` / `letters-discarded/letters.csv` /
+   `letters-held/letters.csv` (and `letter-dates.csv`, `letter-titles.csv`,
+   `letter-recipients.csv`, `letter-topics.csv` for every filed digest --
+   see the next section) against the batch's base commit to confirm
+   filed + discarded + held = the batch's candidate count exactly, with no
+   duplicates and nothing missing a required row.
+
+**Known defect class to check for.** A batch large enough to need a
+scripted/semi-automated pass (rather than hand-composing each letter) has
+twice produced filed letters with no `letter-dates.csv` row at all, despite
+passing its own self-reported digest accounting. Diff `letter-dates.csv`
+(and the other per-letter files) against the filed-digest set separately
+from the overall count -- see the project's auto-memory feedback note
+`feedback_check_dates_after_bulk_filing_batches` for the full writeup.
+
+## Host status
+
+Measured 13 December 2026 against `dev/harvest-member-letters`
+(`e2266feab`). Re-derive before relying on these numbers -- they change as
+batches merge.
+
+| Host | Unfiled | Status |
+| --- | --- | --- |
+| `energycommerce.house.gov` | 5,204 | Not started -- largest host, needs Congress split |
+| `finance.senate.gov` | 1,978 | Starting now -- needs Congress split |
+| `help.senate.gov` | 1,224 | One batch landed (#2031); large remainder |
+| `edworkforce.house.gov` | 1,171 | Two batches landed (#2021, #2034); large remainder |
+| `banking.senate.gov` | 1,125 | In progress |
+| `judiciary.house.gov` | 898 | Not started |
+| `edlabor.house.gov` | 818 | Not started |
+| `sbc.senate.gov` | 566 | Not started |
+| `aging.senate.gov` | 330 | One batch landed (#2032); remainder |
+| `budget.senate.gov` | 310 | Not started |
+| `veterans.senate.gov` | 291 | Not started |
+| `chinaselectcommittee.house.gov` | 282 | Not started |
+| `budget.house.gov` | 267 | Not started |
+| `selectcommitteeontheccp.house.gov` | 208 | Not started |
+| `agriculture.senate.gov` | 192 | Not started |
+| `agriculture.house.gov` | 188 | Not started |
+| `armedservices.house.gov` | 136 | Not started |
+| `ethics.senate.gov` | 129 | Not started |
+| `appropriations.house.gov` | 102 | Not started |
+| `january6th.house.gov` | 99 | Not started |
+| `reform.house.gov` | 67 | Not started |
+| `globalwarming.house.gov` | 63 | Not started |
+| `govt-aff.senate.gov` | 56 | Not started |
+| `armed-services.senate.gov` | 31 | Not started |
+| `ethics.house.gov` | 25 | Not started |
+| `benghazi.house.gov` | 15 | Not started |
+| `drugcaucus.senate.gov` | 12 | Not started |
+| `commerce.senate.gov` | 27 | Nearly done (files 1-4 landed); small straggler tail |
+| `appropriations.senate.gov` | 0 | **Done** (#2025) |
+| `judiciary.senate.gov` | 0 | **Done** (13 December 2026, 7 PRs, #2062-#2068) |
+
+Update this table as hosts finish; the row disappears once a host's
+backfill is done and only its 120th-Congress incremental work remains.
