@@ -314272,3 +314272,56 @@ CGTIZ7DW4OHAKRKLMDD7DESOAUUFFZOR,M000702,posted,high,"addressee: 'The Honorable 
 6RAK7WL5GGYT56DW6MUD5AGTE3LVRBS2,R000122,cosigner,high,"signature: 'Jack Reed, United States Senator'"
 S3CXK5JK6ST5BKQRZI5EKLQQ2MFEYLID,L000174,vice_chair,high,"signature: 'Patrick Leahy ... United States Senator' -- opening text: 'As the Vice Chairman of the Appropriations Committee and the Ranking Member of the Commerce, Justice, Science, and Related Agencies Subcommittee'"
 S3CXK5JK6ST5BKQRZI5EKLQQ2MFEYLID,S001181,cosigner,high,"signature: 'Jeanne Shaheen ... United States Senator' -- the letter's opening paragraph cites one Vice Chairman/Ranking Member title combination not clearly attributed to a specific co-signer in the signature block itself, so Shaheen is filed as a plain cosigner rather than assuming she held the CJS subcommittee ranking-member title at this date"
+DWWJXEJXCOBBV5A34ISLX4GAANYMJSNU,W000779,ranking_member,high,signature block: 'Ron Wyden ... Ranking Member ... Senate Committee on Finance'
+DWWJXEJXCOBBV5A34ISLX4GAANYMJSNU,C001070,ranking_member,high,"signature block: 'Robert P. Casey, Jr. ... Ranking Member ... Special Committee on Aging'"
+SYR4HA6L3Z7R4Y56E7QXB2AOJDUGNRJ6,C001070,chair,high,"signature block: 'Robert P. Casey, Jr. Chairman Special Committee on Aging'"
+EK63N6QQUDNVYKNL45POWZC2WUCAT23Z,C001070,chair,high,"signature block: 'Robert P. Casey, Jr. Chairman Senate Special Committee on Aging'"
+OZ7EENGPFZOXFY3Y77QGCS3SFQ2QHJDE,S001217,chair,high,"signature block: 'A Rick Scott Chairman Senate Special Committee on Aging' -- host committee, primary"
+OZ7EENGPFZOXFY3Y77QGCS3SFQ2QHJDE,J000293,chair,high,"signature block: 'Ron Johnson Chairman Permanent Subcommittee on Investigations' -- a different body's chair, filed as cosigner per the host-aware primary-author rule"
+JFARW6M3JX4KSLDS76EVCYCZRJEBDFKH,S001217,chair,high,signature block: 'Rick Scott Chairman Senate Special Committee on Aging'
+265CNVVLJRFO2HR5BFCDP6OESZTIQIXV,P000595,ranking_member,high,signature block: 'Gary C. Peters ... Ranking Member ... Committee on Homeland Security and Governmental Affairs'
+265CNVVLJRFO2HR5BFCDP6OESZTIQIXV,C001070,ranking_member,high,"signature block: 'Robert P. Casey, Jr. ... Ranking Member ... Special Committee on Aging' -- host committee, primary"
+265CNVVLJRFO2HR5BFCDP6OESZTIQIXV,W000779,ranking_member,high,signature block: 'Ron Wyden ... Ranking Member ... Committee on Finance'
+SRSMHRV36DKG2C72NYW4ZJQP52VMI3YQ,C001070,ranking_member,high,"signature block: 'Robert P. Casey, Jr. ... Ranking Member ... U.S. Senate Special Committee on Aging' -- host committee, primary"
+SRSMHRV36DKG2C72NYW4ZJQP52VMI3YQ,S001205,vice_chair,high,signature block: 'Mary Gay Scanlon ... Vice Chair ... U.S. House Committee on the Judiciary'
+SRSMHRV36DKG2C72NYW4ZJQP52VMI3YQ,K000367,ranking_member,high,signature block: 'Amy Klobuchar ... Ranking Member ... U.S. Senate Committee on Rules'
+SRSMHRV36DKG2C72NYW4ZJQP52VMI3YQ,R000606,vice_chair,high,signature block: 'Jamie Raskin ... Vice Chair ... U.S. House Committee on House & Administration'
+7VGJDWXWSNH7IHUPA3GWOWIKAYNN4DOQ,C001070,cosigner,high,"signature block: 'Robert P. Casey, Jr. ... United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+7VGJDWXWSNH7IHUPA3GWOWIKAYNN4DOQ,W000779,cosigner,high,"signature block: 'Ron Wyden ... United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+DGTEYOYJCQKIMLBK3MTOBQULFBXQJL3R,C001070,cosigner,high,"signature block: 'Robert P. Casey, Jr. United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+XBRWGZFHKQE6LT4BCZ3CRTALKVZHH63I,C001070,cosigner,high,"signature block: 'Robert P. Casey, Jr. United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+7JEA3O3QWH7XU4URPP3KU36ULCRYHL5Q,K000377,cosigner,high,"signature block: 'Mark Kelly United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+7JEA3O3QWH7XU4URPP3KU36ULCRYHL5Q,S001217,cosigner,high,"signature block: 'Rick Scott United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+7JEA3O3QWH7XU4URPP3KU36ULCRYHL5Q,G000555,cosigner,high,"signature block: 'Kirsten Gillibrand United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+7JEA3O3QWH7XU4URPP3KU36ULCRYHL5Q,M001244,cosigner,high,"signature block: 'Ashley Moody United States Senator'; no officer title stated in the signature and no letterhead committee-identification text was extracted; per the project's established rule (qa/QA-analysis-committees-and-caucuses.md section 0/1; banking.senate.gov batch precedent), filed with no committee-topic credit, not inferred from who held the office on this date"
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,K000367,cosigner,high,signature block: Amy Klobuchar
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,M000934,cosigner,high,signature block: Jerry Moran
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,B001277,cosigner,high,signature block: Richard Blumenthal
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,C001047,cosigner,high,signature block: Shelley Moore Capito
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,Y000064,cosigner,high,signature block: Todd Young
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,D000622,cosigner,high,signature block: Tammy Duckworth
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,V000128,cosigner,high,signature block: Chris Van Hollen
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,T000250,cosigner,high,signature block: John Thune
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,B001230,cosigner,high,signature block: Tammy Baldwin
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,F000463,cosigner,high,signature block: Deb Fischer
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,C001113,cosigner,high,signature block: Catherine Cortez Masto
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,C001035,cosigner,high,signature block: Susan M. Collins
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,D000563,cosigner,high,signature block: Richard J. Durbin
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,M001197,cosigner,high,signature block: Martha McSally
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,W000779,cosigner,high,signature block: Ron Wyden
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,B001261,cosigner,high,signature block: John Barrasso
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,C001070,cosigner,high,signature block: Robert P. Casey
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,D000618,cosigner,high,signature block: Steve Daines
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,P000595,cosigner,high,signature block: Gary C. Peters
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,S001181,cosigner,high,signature block: Jeanne Shaheen
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,B001267,cosigner,high,signature block: Michael F. Bennet
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,S000033,cosigner,high,signature block: Bernard Sanders
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,H001042,cosigner,high,signature block: Mazie K. Hirono
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,S001203,cosigner,high,signature block: Tina Smith
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,H001076,cosigner,high,signature block: Margaret Wood Hassan
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,R000122,cosigner,high,signature block: Jack Reed
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,C000174,cosigner,high,signature block: Thomas R. Carper
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,R000608,cosigner,high,signature block: Jacky Rosen
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,B000944,cosigner,high,signature block: Sherrod Brown
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,M000639,cosigner,high,signature block: Robert Menendez
+XBZRTWWVE6R6S4LKFFOGQTUAZRXBDE7E,S001191,cosigner,high,signature block: Kyrsten Sinema
