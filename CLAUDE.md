@@ -164,6 +164,20 @@ than typing it.
 
 ## Traps that have cost real time
 
+**A stuck PDF-to-text/OCR derive on an archive.org item is often fixable with
+item metadata, not a re-upload** (Robin, 12 December 2026). Two specific
+failure modes, both seen on committee-letter PDFs:
+- **Timed out**: the derive process allows 180 seconds per image by default.
+  Set `pdfconvert-timeout` in the item's own metadata to a larger number of
+  seconds to override it.
+- **Failed on image size** (one page much larger than the rest): the default
+  derive pathway picks a single "best" resolution for the whole document and
+  applies it to every page, which handles a document with wildly different
+  page sizes badly. A newer pathway chooses a resolution per page instead,
+  but it isn't rolled out to all collections yet. Force it for one item by
+  temporarily adding `tesseract_test` to that item's collection list before
+  re-running the derive, then removing it once the derive finishes.
+
 **Caching, four times in one afternoon.** The Pages CDN served a stale `app.js`;
 the browser served a stale `index.json`; archive.org's CDN served stale
 per-member files; and the CDN served a stale `index.html`, so the `?v=` on the
