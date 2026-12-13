@@ -86,16 +86,16 @@ sys.path.insert(0, str(ROOT / "build"))
 import harvest as h  # noqa: E402  (reuses fetch(), CDX, caching helpers, filters)
 
 # A dedicated cache method tag, distinct from harvest.py's own "paged-v2", so
-# load_partial/save_partial (borrowed below) never mistake a partial walk
-# done under one pattern for a partial walk done under the other, even though
-# in practice they never share a path.
+# load_partial/save_partial (borrowed below, passed this explicitly) never
+# mistake a partial walk done under one pattern for a partial walk done under
+# the other, even though in practice they never share a path. Issue #2039:
+# this used to be done by overwriting harvest.CACHE_METHOD itself, which is a
+# process-wide module global -- safe only as long as this script always runs
+# in its own separate interpreter. It doesn't when a test process imports
+# both harvest and harvest_ltr_supplement, so the override leaked into every
+# other caller sharing that process. Passing the tag as an explicit argument
+# instead means nothing here ever touches another module's state.
 LTR_CACHE_METHOD = "ltr-supplement-v1"
-# harvest.load_partial/save_partial validate against the module-level
-# CACHE_METHOD by name, not a parameter -- overriding it here (this process
-# only; the separately-running build/harvest.py process has its own
-# interpreter and is unaffected) is what makes them usable against a
-# different pattern and a different cache directory.
-h.CACHE_METHOD = LTR_CACHE_METHOD
 
 CACHE_DIR = ROOT / "harvest" / "letters" / "ltr-cache"
 STATE_FILE = ROOT / "harvest" / "letters" / "ltr-supplement-state.json"
@@ -193,7 +193,8 @@ def cdx_rows_paged_ltr(host: str, page_size: int = h.PAGE_SIZE,
     except ValueError:
         raise RuntimeError(f"showNumPages answered {text[:40]!r}") from None
 
-    done, started = h.load_partial(partial_path, host, pages, page_size)
+    done, started = h.load_partial(partial_path, host, pages, page_size,
+                                   LTR_CACHE_METHOD)
     failed: list[int] = []
     first_failure: Exception | None = None
     in_a_row = 0
@@ -218,7 +219,8 @@ def cdx_rows_paged_ltr(host: str, page_size: int = h.PAGE_SIZE,
             continue
         in_a_row = 0
         done[page] = rows
-        h.save_partial(partial_path, host, pages, page_size, started, done)
+        h.save_partial(partial_path, host, pages, page_size, started, done,
+                      LTR_CACHE_METHOD)
         if pause:
             time.sleep(pause)
     if failed:
