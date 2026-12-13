@@ -169,18 +169,22 @@ a separate session as of 13 December 2026. Check this file's host status
 table (and re-derive the live unfiled count) before starting on anything
 not explicitly listed above, in case another host has since been claimed.
 
-**OCR for these two hosts' scanned PDFs: flagged by the PC, 13 December
-2026** -- `committee_letters_ocr.py` needs Apple Vision, which only runs on
-a Mac, so a PC session working #2073 cannot run it directly. Apple Vision
-has consistently scored >=0.97 confidence on committee-letter OCR this
-project; the PC's planned fallback (Tesseract) is known to drop signers
-from a two-column signature block (seen on #2029). Rather than accept that
-quality loss, the session with Apple Vision available should OCR
-`edlabor.house.gov`'s and `judiciary.house.gov`'s zero-text PDFs and hand
-the resulting text over (as a JSONL file in the durable OCR cache,
-`~/ia/caches/congressional-member-letters/ocr-committee/<host>.jsonl`, per
-above) for the PC to read and file. Coordinate in #2073 before starting
-either half, so the fetch/OCR split doesn't happen twice.
+**OCR for these two hosts' scanned PDFs: the PC does it, with Tesseract**
+(Robin's call, 13 December 2026 -- overriding this file's own earlier
+suggestion that the Mac do it with Apple Vision instead, which only
+confused matters). `committee_letters_ocr.py` needs Apple Vision and only
+runs on a Mac, so it is not the tool for this -- the PC OCRs with whatever
+Tesseract-based pipeline it already has available, for both
+`edlabor.house.gov` and `judiciary.house.gov`.
+
+**One thing worth carrying over regardless of OCR engine**: Tesseract is
+known to drop signers from a two-column signature block (seen on #2029).
+The PC's own plan -- read every signature block directly from the
+rendered page rather than trusting Tesseract's text blind, especially on
+multi-column layouts -- is the right mitigation, in the same spirit as
+this project's established "below 0.97 confidence, use judgment" rule for
+OCR generally (see "Known defect class to check for" above), just applied
+to a different engine with a known specific weak spot.
 
 ## The host list keeps growing -- harvesting is a separate, ongoing effort (#2022)
 
