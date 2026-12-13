@@ -348,7 +348,8 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                    pause: float = 0.4,
                    partial_path: Path | None = None,
                    page_retry_pause: float | None = None,
-                   method: str = CACHE_METHOD) -> list[dict]:
+                   method: str = CACHE_METHOD,
+                   end_of_host_retry_pause: float = 120.0) -> list[dict]:
     """Enumerate a host by walking CDX's own index pages.
 
     This is the right axis, and date ranges were the wrong one. CDX is sorted
@@ -391,6 +392,20 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     passes its own tag here instead of overwriting the module-level
     ``CACHE_METHOD`` global, which would leak into every other caller in the
     same process (#2039).
+
+    ``end_of_host_retry_pause``: after every page has had its normal 3
+    attempts, any page still failed gets one more try, following a pause
+    this long (seconds). A page failing 3 (or 9, or 15) times in a row is
+    not proof it can never be served -- evidence from two real hosts (PC,
+    13 December 2026, #2022): ``rules.senate.gov``'s only page failed 9
+    times running, a 60-second HTTP 504 each time, then answered clean 39
+    seconds into a 10th try two minutes later; ``finance.senate.gov``'s
+    page 2 took 15 attempts over 37 minutes the same way. A 60-second 504
+    reads as "CDX didn't finish filtering in time on THIS request", not
+    "this page can never come back" -- a few minutes' real rest, not
+    another few seconds of exponential backoff, is what let both of those
+    through. Set to 0 to disable (every normal caller leaves this at its
+    default).
     """
     count_query = urllib.parse.urlencode(
         [("url", host), ("matchType", "domain"), ("collapse", "urlkey"),
@@ -454,6 +469,38 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                     method)
         if pause:
             time.sleep(pause)
+
+    # One more try at the pages still failed, after a real rest, before
+    # giving up on the host -- see end_of_host_retry_pause's docstring.
+    # Cheap when it changes nothing: everything else is already saved, and
+    # this only touches the pages that didn't come in on their own 3
+    # attempts.
+    if failed and end_of_host_retry_pause:
+        time.sleep(end_of_host_retry_pause)
+        still_failed: list[int] = []
+        first_retry_failure: Exception | None = None
+        for page in failed:
+            last = None
+            for attempt in range(3):
+                try:
+                    rows = cdx_rows(host, page=page, page_size=page_size)
+                    break
+                except Exception as exc:  # noqa: BLE001
+                    last = exc
+                    time.sleep(page_retry_pause if page_retry_pause is not None
+                              else min(45, 5 * (2 ** attempt)))
+            else:
+                still_failed.append(page)
+                if first_retry_failure is None:
+                    first_retry_failure = last
+                continue
+            done[page] = rows
+            save_partial(partial_path, host, pages, page_size, started, done,
+                        method)
+        if still_failed:
+            first_failure = first_retry_failure
+        failed = still_failed
+
     if failed:
         raise RuntimeError(
             f"page {failed[0]} of {pages} failed after 3 attempts "

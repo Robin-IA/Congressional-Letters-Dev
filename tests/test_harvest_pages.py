@@ -53,11 +53,16 @@ class PagedWalkTest(unittest.TestCase):
         patcher.start()
         self.addCleanup(patcher.stop)
 
-    def walk(self, cdx):
+    def walk(self, cdx, end_of_host_retry_pause=0):
+        # Disabled by default: these tests are about page-keeping and
+        # resuming, not the end-of-host retry pass (its own tests are in
+        # EndOfHostRetryTest below) -- enabled here it would add its own
+        # extra attempts on top of every exact asked-call-count assertion.
         with mock.patch.object(harvest, "fetch", cdx.fetch), \
              mock.patch.object(harvest, "cdx_rows", cdx.cdx_rows):
-            return harvest.cdx_rows_paged(HOST, pause=0,
-                                          partial_path=self.partial)
+            return harvest.cdx_rows_paged(
+                HOST, pause=0, partial_path=self.partial,
+                end_of_host_retry_pause=end_of_host_retry_pause)
 
     def test_a_retry_asks_only_for_the_page_that_failed(self):
         first = FakeCDX(bad={3})
@@ -135,6 +140,82 @@ class PagedWalkTest(unittest.TestCase):
         cdx = FakeCDX()
         self.walk(cdx)
         self.assertEqual(cdx.asked, [0, 1, 2, 3, 4])
+
+
+class FlakyCDX(FakeCDX):
+    """Like FakeCDX, but a bad page stops being bad after it's been asked
+    ``recovers_after`` times in total (3 normal attempts, then more on the
+    end-of-host retry pass) -- simulating a page that genuinely comes back
+    after a real pause, as rules.senate.gov and finance.senate.gov did
+    (#2022)."""
+
+    def __init__(self, pages=5, bad=(), recovers_after=4):
+        super().__init__(pages=pages, bad=set(bad))
+        self.recovers_after = recovers_after
+        self.tries: dict[int, int] = {}
+
+    def cdx_rows(self, host, page=None, page_size=None, **_):
+        self.asked.append(page)
+        if page in self.bad:
+            self.tries[page] = self.tries.get(page, 0) + 1
+            if self.tries[page] < self.recovers_after:
+                raise ConnectionResetError("reset by peer")
+        return [row(f"{host}/p{page}-a-letter.pdf"),
+                row(f"{host}/p{page}-b-letter.pdf")]
+
+
+class EndOfHostRetryTest(unittest.TestCase):
+    """A page still failed after its normal 3 attempts gets one more try,
+    after a pause, before the host fails (#2022)."""
+
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        self.partial = harvest.partial_path_for(self.dir, HOST)
+        patcher = mock.patch.object(harvest.time, "sleep", lambda s: None)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def walk(self, cdx, end_of_host_retry_pause=120.0):
+        with mock.patch.object(harvest, "fetch", cdx.fetch), \
+             mock.patch.object(harvest, "cdx_rows", cdx.cdx_rows):
+            return harvest.cdx_rows_paged(
+                HOST, pause=0, partial_path=self.partial,
+                end_of_host_retry_pause=end_of_host_retry_pause)
+
+    def test_a_page_that_recovers_on_the_extra_try_saves_the_host(self):
+        # 3 normal attempts (all fail) + up to 3 more on the retry pass:
+        # recovering on the 4th try overall means the 1st of the retry
+        # pass's own 3 attempts.
+        cdx = FlakyCDX(bad={2}, recovers_after=4)
+        rows = self.walk(cdx)
+        self.assertEqual(len(rows), 10)  # every page's rows, nothing lost
+        # 3 normal attempts, then the 1st of the retry pass's own 3 recovers it.
+        self.assertEqual(cdx.asked.count(2), 4)
+
+    def test_still_failed_after_the_retry_pass_still_fails_the_host(self):
+        # recovers_after beyond every attempt in both passes (3 + 3 = 6):
+        # never actually recovers within this walk.
+        cdx = FlakyCDX(bad={2}, recovers_after=99)
+        with self.assertRaises(RuntimeError) as caught:
+            self.walk(cdx)
+        self.assertIn("page 2 of 5", str(caught.exception))
+        # 3 normal attempts, then 3 more on the retry pass: 6 total for page 2.
+        self.assertEqual(cdx.asked.count(2), 6)
+
+    def test_disabled_by_a_falsy_pause_does_not_retry(self):
+        cdx = FlakyCDX(bad={2}, recovers_after=4)
+        with self.assertRaises(RuntimeError):
+            self.walk(cdx, end_of_host_retry_pause=0)
+        # Only the normal 3 attempts -- the retry pass never ran.
+        self.assertEqual(cdx.asked.count(2), 3)
+
+    def test_only_the_still_failed_pages_are_retried(self):
+        # Page 1 fails all 6 tries; page 3 is never touched again once it
+        # succeeds on its first normal attempt.
+        cdx = FlakyCDX(bad={1}, recovers_after=99)
+        with self.assertRaises(RuntimeError):
+            self.walk(cdx)
+        self.assertEqual(cdx.asked.count(3), 1)
 
 
 class HarvestHostTest(unittest.TestCase):
