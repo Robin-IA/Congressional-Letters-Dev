@@ -347,7 +347,8 @@ def cdx_rows(host: str, *, extra_filters: list[str] | None = None,
 def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
                    pause: float = 0.4,
                    partial_path: Path | None = None,
-                   page_retry_pause: float | None = None) -> list[dict]:
+                   page_retry_pause: float | None = None,
+                   method: str = CACHE_METHOD) -> list[dict]:
     """Enumerate a host by walking CDX's own index pages.
 
     This is the right axis, and date ranges were the wrong one. CDX is sorted
@@ -383,6 +384,13 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     Wayback's CDX index several minutes between tries, rather than seconds,
     gives it more room to recover instead of adding to the load that is
     already throttling it.
+
+    ``method`` tags the saved partial/cache entries, defaulting to this
+    module's own ``CACHE_METHOD``. A caller enumerating a different pattern
+    against a different cache directory (``build/harvest_ltr_supplement.py``)
+    passes its own tag here instead of overwriting the module-level
+    ``CACHE_METHOD`` global, which would leak into every other caller in the
+    same process (#2039).
     """
     count_query = urllib.parse.urlencode(
         [("url", host), ("matchType", "domain"), ("collapse", "urlkey"),
@@ -401,7 +409,7 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     # get every page in one go, and the biggest sites, which have the most
     # pages, were the least likely to be. Each page that answers is saved to
     # ``partial_path`` and is not asked for again.
-    done, started = load_partial(partial_path, host, pages, page_size)
+    done, started = load_partial(partial_path, host, pages, page_size, method)
     failed: list[int] = []
     first_failure: Exception | None = None
     in_a_row = 0
@@ -442,7 +450,8 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
             continue
         in_a_row = 0
         done[page] = rows
-        save_partial(partial_path, host, pages, page_size, started, done)
+        save_partial(partial_path, host, pages, page_size, started, done,
+                    method)
         if pause:
             time.sleep(pause)
     if failed:
@@ -471,14 +480,21 @@ def partial_path_for(cache_dir: Path, host: str) -> Path:
     return cache_dir / f"{host}.partial.json"
 
 
-def load_partial(path: Path | None, host: str, pages: int,
-                 page_size: int) -> tuple[dict[int, list[dict]], float]:
+def load_partial(path: Path | None, host: str, pages: int, page_size: int,
+                 method: str = CACHE_METHOD
+                 ) -> tuple[dict[int, list[dict]], float]:
     """Pages saved by an earlier, unfinished walk of the same host.
 
     Empty unless the saved walk was of the same host, the same page count and
     page size, and the same cache method, and is recent. Anything else is
     discarded rather than mixed in. Returns the pages and when that walk
     began, which is now when there is nothing to carry on from.
+
+    ``method`` defaults to this module's own ``CACHE_METHOD``; a caller
+    enumerating under a different pattern (``build/harvest_ltr_supplement.py``)
+    passes its own tag explicitly instead of overwriting the module global,
+    which would otherwise leak into every other caller sharing the same
+    process (#2039).
     """
     now = time.time()
     if path is None:
@@ -487,7 +503,7 @@ def load_partial(path: Path | None, host: str, pages: int,
     if (not saved or saved.get("host") != host
             or saved.get("pages") != pages
             or saved.get("page_size") != page_size
-            or saved.get("method") != CACHE_METHOD
+            or saved.get("method") != method
             or now - saved.get("started", 0) > PARTIAL_MAX_AGE):
         return {}, now
     done = {int(k): v for k, v in saved.get("done", {}).items()
@@ -496,11 +512,12 @@ def load_partial(path: Path | None, host: str, pages: int,
 
 
 def save_partial(path: Path | None, host: str, pages: int, page_size: int,
-                 started: float, done: dict[int, list[dict]]) -> None:
+                 started: float, done: dict[int, list[dict]],
+                 method: str = CACHE_METHOD) -> None:
     if path is None:
         return
     write_cache(path, {"host": host, "pages": pages, "page_size": page_size,
-                       "method": CACHE_METHOD, "started": started,
+                       "method": method, "started": started,
                        "done": {str(k): v for k, v in sorted(done.items())}})
 
 
