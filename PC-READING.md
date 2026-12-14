@@ -40,6 +40,24 @@ Everything in the next section holds; only the size changes.
 4. **Commit and push about every 500 letters**, as for batch 68. Open the PR
    once, at the end: "Reading batch 69: X of 6,000 letters filed, Y held".
 
+## What changed on 13 December 2026 (committee letters split into their own doc, #23)
+
+Robin, 13 December 2026. **Committee letters (#23) are a one-time backfill,
+not a steady process** -- the 105th through 119th Congresses, across roughly
+27 committee hosts, read once and done. Once a host's backfill is read, its
+ongoing work is just its 120th Congress onward: the same small,
+incremental scale the member-letters pipeline above already runs at, read
+the normal way (sections 1-9 of this file apply to a current-Congress
+committee letter the same as a member letter).
+
+**The backfill's own process -- batching by Congress, not by arbitrary
+fetch order, and why -- is documented separately in
+[`COMMITTEE-LETTERS-BACKFILL.md`](COMMITTEE-LETTERS-BACKFILL.md), not
+here.** That file is temporary: once every host's backfill is read, it gets
+archived or deleted, and this file's steady-state process is all that's
+left. Keep backfill-specific process notes out of this file going forward,
+so the split doesn't quietly erode the next time something changes.
+
 ## What changed on 22 November 2026 (lessons from batch 68, #1406)
 
 Robin, 22 November 2026. Batch 68 (PR #1405, 3,000 letters) ran into the
