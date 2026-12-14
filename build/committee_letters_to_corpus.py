@@ -13,7 +13,7 @@ letter-titles.csv, letter-topics.csv (>=4 subjects, >=2 from tag()), and a
 sign-off in letters-reviewed.csv. None of this has ever reached
 build_congress.py: all_letters() only reads data/letters-parsed.jsonl and the
 harvest/letters/letters-parsed-*.jsonl shards, and has never heard of
-data/committee-letters-raw.jsonl or the committee vocabulary. This script is
+data/committee-letters-raw/ or the committee vocabulary. This script is
 the adapter.
 
 The mechanism it uses already exists and is not new: build_congress.py's
@@ -143,7 +143,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-RAW = ROOT / "data" / "committee-letters-raw.jsonl"
+RAW = ROOT / "data" / "committee-letters-raw"  # one <host>.jsonl per host
 REVIEWED = ROOT / "vocabulary" / "letters-reviewed.csv"
 AUTHORS = ROOT / "vocabulary" / "letter-authors.csv"
 TOPICS = ROOT / "vocabulary" / "letter-topics.csv"
@@ -272,6 +272,15 @@ ROLE_RANK = {
     "task_force_chair": 21,
     "task_force_vice_chair": 22,
     "ndc_chair_emeritus": 23,
+    # The Congressional Progressive Caucus's own role (build/file_caucus_
+    # progressives_batch1.py, progressives.house.gov, 13 December 2026): the
+    # CPC elects two Co-Chairs at a time rather than a single Chair (Grijalva
+    # & Ellison, then Grijalva & Pocan, then Pocan & Jayapal, before Jayapal
+    # became sole Chair in January 2021 -- all read directly off this
+    # batch's own letters, not assumed). Ranked level with "chair" (0): both
+    # are a host body's own single top office, just filled by one person in
+    # one caucus's structure and two in another.
+    "co_chair": 0,
     "member": 24,
     # Congressional Black Caucus roles (build/file_caucus_cbc_batch1.py,
     # cbc.house.gov, 11 December 2026): read directly off the CBC's own
@@ -474,15 +483,23 @@ def _role_sort_key(row: dict) -> tuple:
     )
 
 
+def raw_files(path: Path = RAW) -> list[Path]:
+    """The harvest files at ``path``: every <host>.jsonl in the directory, or
+    ``path`` itself when it is a single file. One file held every host until
+    it came within a few MB of GitHub's 100 MB limit (#2022)."""
+    if path.is_dir():
+        return sorted(path.glob("*.jsonl"))
+    return [path] if path.exists() else []
+
+
 def load_raw(path: Path = RAW) -> list[dict]:
-    if not path.exists():
-        return []
     out = []
-    with path.open(encoding="utf-8") as fh:
-        for line in fh:
-            line = line.strip()
-            if line:
-                out.append(json.loads(line))
+    for file in raw_files(path):
+        with file.open(encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if line:
+                    out.append(json.loads(line))
     return out
 
 
@@ -565,15 +582,9 @@ def host_committee_names(
     data source to drift out of sync (#23, 10 December 2026).
     """
     digest_host: dict[str, str] = {}
-    if raw_path.exists():
-        with raw_path.open(encoding="utf-8") as fh:
-            for line in fh:
-                line = line.strip()
-                if not line:
-                    continue
-                rec = json.loads(line)
-                if rec.get("digest") and rec.get("host"):
-                    digest_host[rec["digest"]] = rec["host"]
+    for rec in load_raw(raw_path):
+        if rec.get("digest") and rec.get("host"):
+            digest_host[rec["digest"]] = rec["host"]
 
     host_counts: dict[str, Counter] = defaultdict(Counter)
     if topics_path.exists():
