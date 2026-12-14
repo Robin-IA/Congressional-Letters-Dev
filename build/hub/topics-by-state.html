@@ -123,8 +123,8 @@ footer p + p { margin-top: 1em; }
 <main class="wrap">
   <h1 class="title">Topics by state</h1>
   <p class="lede">A view of which members of Congress have written about a topic sorted by the state they
-    represent. For example, concerns raised by members in a small state that write often about one subject is
-    on even footing with larger states. A letter signed by multiple members are counted under each signer's own
+    represent. For example, concerns raised by members in a small state that write often about one subject are
+    on even footing with larger states. A letter signed by multiple members is counted under each signer's own
     state. Choose the topics below to adjust the view, then choose a state to see its members and their letters.</p>
 
   <div class="controls">
@@ -456,7 +456,7 @@ footer p + p { margin-top: 1em; }
 
     var withData = values.filter(function (v) { return v.total; }).length;
     mapStatus.textContent = topic + ", " + (when === "all" ? "all Congresses" : ordinal(Number(when)) + " Congress")
-      + " — " + withData + " of " + values.length + " states have letters recorded for this period.";
+      + " — " + withData + " of " + values.length + " places (50 states and DC) have letters recorded for this period.";
 
     ramp.innerHTML = "";
     for (var i = 0; i < 8; i++) {
