@@ -23,6 +23,11 @@ enough sample that a long tail of one-off topics would be noise on a map,
 and storing every one of the ~600 corpus-wide topics at state granularity
 would be 50x topics-over-time.json's size for no real benefit here.
 
+Choosing a state on the map lists the members behind its number (#1897), so
+each member's own counts are written too, to ``topics-by-state-members.json``:
+a separate file, because the page only needs it once a state is chosen. A
+state's count is the sum of its members' counts, in both files.
+
 Writes ``topics-by-state.json`` (the data) and copies ``topics-by-state.html``
 from ``build/hub/`` (the page) into the home page's output directory.
 """
@@ -86,7 +91,8 @@ def topic_labels() -> set[str]:
 
 
 def state_topic_counts(explorers: Path, labels: set[str]) -> tuple[dict, Counter]:
-    """(state -> congress -> {"letters": N, "topics": Counter}), overall topic ranking."""
+    """(state -> congress -> {"letters": N, "topics": Counter, "members": [...]}),
+    overall topic ranking. Each member is {"id", "name", "letters", "topics"}."""
     out: dict[str, dict[int, dict]] = {}
     overall: Counter = Counter()
     for d in sorted(explorers.glob("Explorer-Congressional-Letters-*")):
@@ -106,7 +112,9 @@ def state_topic_counts(explorers: Path, labels: set[str]) -> tuple[dict, Counter
             if not path.exists():
                 continue
             bucket = out.setdefault(state, {}).setdefault(
-                n, {"letters": 0, "topics": Counter()})
+                n, {"letters": 0, "topics": Counter(), "members": []})
+            own = {"id": mem["id"], "name": mem["name"], "letters": 0, "topics": Counter()}
+            bucket["members"].append(own)
             seen_keys: set[str] = set()
             for r in json.loads(path.read_text(encoding="utf-8")):
                 if r[col["direction"]] == "received":
@@ -116,11 +124,25 @@ def state_topic_counts(explorers: Path, labels: set[str]) -> tuple[dict, Counter
                     continue
                 seen_keys.add(key)
                 bucket["letters"] += 1
+                own["letters"] += 1
                 for t in split_list(r[col["topics"]]):
                     if t in labels:
                         bucket["topics"][t] += 1
+                        own["topics"][t] += 1
                         overall[t] += 1
     return out, overall
+
+
+def member_rows(by_state: dict, top: list[str]) -> dict:
+    """state -> congress -> [[id, name, letters, [count per topic, in top's order]]],
+    leaving out a member whose letters carry none of the topics."""
+    out: dict[str, dict[str, list]] = {}
+    for state, congs in by_state.items():
+        for n, b in congs.items():
+            rows = [[m["id"], m["name"], m["letters"], [m["topics"][t] for t in top]]
+                    for m in b["members"] if any(m["topics"][t] for t in top)]
+            out.setdefault(state, {})[str(n)] = rows
+    return out
 
 
 def main() -> int:
@@ -158,6 +180,12 @@ def main() -> int:
     }
     (out / "topics-by-state.json").write_text(
         json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
+
+    # "topics" is repeated here so the page can tell that the two files came
+    # from the same build before it reads counts by position.
+    (out / "topics-by-state-members.json").write_text(
+        json.dumps({"topics": top, "members": member_rows(by_state, top)},
+                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     src = ROOT / "build" / "hub" / "topics-by-state.html"
     shutil.copy2(src, out / "topics-by-state.html")
