@@ -52,8 +52,9 @@ header.bar form button { height: 3.4rem; padding: 0 1.5rem; background: var(--ac
 
 nav.views { background: var(--panel); border-bottom: 1px solid var(--hair); position: sticky; top: 0; z-index: 30; }
 nav.views .wrap { display: flex; gap: .3rem; overflow-x: auto; }
-nav.views button { padding: 1.2rem 1.5rem; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; color: var(--muted); }
-nav.views button:hover { color: var(--ink); }
+nav.views #tabs { display: contents; }
+nav.views button, nav.views a.resources { padding: 1.2rem 1.5rem; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; color: var(--muted); }
+nav.views button:hover, nav.views a.resources:hover { text-decoration: none; color: var(--ink); }
 nav.views button[aria-current="page"] { border-color: var(--active); color: var(--active); }
 main { flex: 1; width: 100%; padding: 2.4rem; max-width: 126rem; margin: 0 auto; }
 footer { border-top: 1px solid var(--hair); color: var(--muted); font-size: 1.2rem; padding: 1.8rem 2.4rem; }
@@ -245,7 +246,7 @@ table.letters td:last-child, table.letters th:last-child { width: 1%; white-spac
       </form>
     </div>
   </header>
-  <nav class="views" aria-label="Views"><div class="wrap" id="tabs"></div></nav>
+  <nav class="views" aria-label="Views"><div class="wrap"><div id="tabs"></div><a class="resources" href="../resources.html">Resources</a></div></nav>
   <main id="main"><div id="boot">Loading the letters…</div></main>
   <footer><div class="wrap">
     <p class="scope">This explorer holds only the letters dated within this Congress; a
@@ -258,7 +259,7 @@ table.letters td:last-child, table.letters th:last-child { width: 1%; white-spac
     Congress members' websites and preserved by the <a href="https://web.archive.org/">Wayback Machine</a>.
     An experiment from Democracy's Library at the Internet Archive; this is not an official U.S.
     government publication. Want more information?
-    <a href="?view=about" data-view="about">About these letters</a>.</p>
+    <a href="?view=about" data-view="about">About these letters, and how to download the data</a>.</p>
     <p>Feedback? <a href="mailto:info@archive.org?subject=Democracy%27s%20Library%20Explorer">Email us</a>, or <a href="https://github.com/Robin-IA/Congressional-Letters-Dev/blob/harvest-member-letters/CONTRIBUTING.md">suggest a correction</a>.</p>
   </div><!-- explorer-checks:note -->
 <p class="explorer-checks-note" style="font-size:clamp(1.3333rem, 0.875em, 1.6rem);margin:1em 0 0">
@@ -275,6 +276,6 @@ table.letters td:last-child, table.letters th:last-child { width: 1%; white-spac
      therefore showed figures the data no longer supported — 36% where
      index.json said 46%, and a "Press releases" row for a thing this
      collection had stopped containing. Bump this whenever app.js changes. -->
-<script type="module" src="../app.js?v=2026-12-07b"></script>
+<script type="module" src="../app.js?v=2026-12-14b"></script>
 </body>
 </html>
