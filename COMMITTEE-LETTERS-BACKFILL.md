@@ -132,6 +132,16 @@ nothing rather than assuming the title means no PR was needed -- a batch
 that discarded letters or only updated the QA tracker still has rows to
 commit.
 
+**The issue must say when the host is done, not just what it still
+needs.** The batch that reads the host's last unfiled candidate says so
+in the issue, in words, for example "All of `<host>`'s letters have now
+been reviewed" -- naming the host and stating plainly that nothing is
+left to read, separately from whatever names or subjects are still
+outstanding. Without that line, an issue sitting with the same unresolved
+names on it is indistinguishable from one that is simply still being
+read; Robin should never have to re-derive "is this host finished?" from
+the batch PRs or the candidate count himself.
+
 ## OCR pipeline, and where its output lives
 
 Use `build/committee_letters_ocr.py` (added 13 December 2026) rather than
