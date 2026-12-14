@@ -132,6 +132,8 @@ def main() -> int:
     # they each carry a data file the explorers alone don't have.
     if (src / "patterns.html").exists():
         shutil.copy2(src / "patterns.html", out / "patterns.html")
+    # The Resources page (#1741): links to the teaching and research documents.
+    shutil.copy2(src / "resources.html", out / "resources.html")
     # The vocabulary's tree, for the "By topic" view (build_vocabulary.py).
     tree = ROOT / "vocabulary" / "tree.json"
     if tree.exists():
