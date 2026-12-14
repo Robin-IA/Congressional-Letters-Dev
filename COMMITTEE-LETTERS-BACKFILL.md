@@ -105,6 +105,33 @@ passing its own self-reported digest accounting. Diff `letter-dates.csv`
 from the overall count -- see the project's auto-memory feedback note
 `feedback_check_dates_after_bulk_filing_batches` for the full writeup.
 
+## Vocabulary issues and batch PRs are not alternatives (Robin, 14 December 2026)
+
+**One running "vocabulary needed" issue per host, and a PR for every batch
+regardless of whether it files anything.** These answer two different
+questions and neither substitutes for the other:
+
+- **The issue** (titled "`<host>` committee letters (#23): vocabulary
+  needed") is the human-readable, running request for every name or
+  subject that host's batches have needed so far. Add to the existing
+  issue as reading continues rather than opening a new one per batch --
+  step B7 of `PC-READING.md` already says this. It never carries a PR of
+  its own, and the Mac resolves it by adding the term and filing the held
+  letters, as section 6 of `PC-READING.md` describes.
+- **The PR** commits the batch's own rows -- `letters-held/letters.csv`,
+  `letters-vocabulary-needs/letters.csv`, `letters-discarded/letters.csv`,
+  and the `vocabulary/letter-*.csv` files for anything actually filed.
+  These are tracked files and trunk never takes a direct commit, so a PR
+  is the only way their rows reach it. **This holds even for a batch that
+  files nothing and only holds letters**: the hold rows still need
+  committing. Only skip the PR if a batch genuinely writes no row to any
+  tracked file at all.
+
+If a batch's PR title says "0 filed, 0 held," check it actually wrote
+nothing rather than assuming the title means no PR was needed -- a batch
+that discarded letters or only updated the QA tracker still has rows to
+commit.
+
 ## OCR pipeline, and where its output lives
 
 Use `build/committee_letters_ocr.py` (added 13 December 2026) rather than
