@@ -383,6 +383,20 @@ function topicTags(row) {
 // supports. Each names the other letter and opens its PDF.
 const relatedNotes = row => (INDEX.related || {})[get(row, 'digest')] || [];
 
+// The years to give as this Congress's own (#2047). INDEX.span runs from the
+// oldest letter to the newest, and a letter written years earlier but posted
+// during this Congress is kept here, so one 1986 letter made the 113th read
+// "1986 to 2015". Count only years inside the Congress's own dates.
+function letterYears() {
+  const k = INDEX.congress || {};
+  const [lo, hi] = k.start && k.end
+    ? [+k.start.slice(0, 4), +k.end.slice(0, 4)] : INDEX.span || [];
+  const years = Object.keys(INDEX.years || {}).map(Number)
+    .filter(y => y >= lo && y <= hi).sort((a, b) => a - b);
+  const first = years[0] ?? lo, last = years[years.length - 1] ?? hi;
+  return first === last ? `${first}` : `${first} to ${last}`;
+}
+
 // A letter dated before the posting member held the address it was found at:
 // another member's, or an older one, posted later (#239, #1284). It keeps its
 // own date and is placed by the file's first capture.
@@ -653,7 +667,7 @@ function viewMembers() {
       el('b', {}, num(INDEX.letters)), ' letters published on ',
       el('b', {}, num(INDEX.members_with_letters)),
       ' members of Congress, archived from their own websites by the Wayback Machine, ',
-      `${(INDEX.span || [])[0]} to ${(INDEX.span || [])[1]}. `,
+      `${letterYears()}. `,
       'Select a Congressperson to see who they wrote to and about what.'),
     el('p', { class: 'note' },
       'This is what the Wayback Machine has archived — not every letter '
@@ -862,9 +876,11 @@ function viewRecipients() {
     el('h1', { class: 'hero' }, 'Who gets these letters'),
     el('p', { class: 'sub' },
       el('b', {}, num(INDEX.recipients_total || all.length)),
-      ' agencies, officials and companies have been written to',
+      // Robin's wording, #1914.
+      ' agencies, officials and companies have been written to by this Congress ',
+      'and have been archived in the Wayback Machine. ',
       INDEX.recipients_total && INDEX.recipients_total > all.length
-        ? `. The ${num(all.length)} most written-to are below. ` : '. ',
+        ? `Below are the ${num(all.length)} most written-to recipients. ` : '',
       'We group an agency with the people who ran it, so letters to the EPA and ',
       'letters to its administrator show up together.'),
     el('div', { class: 'controls' },
@@ -2062,12 +2078,12 @@ function viewAbout() {
 
 // -------------------------------------------------------------------- shell
 
+// About is reached from the footer, not from here (#1741).
 const TABS = [
   ['members', 'Members'],
   ['recipients', 'Recipients'],
   ['timeline', 'Timeline'],
   ['search', 'Search'],
-  ['about', 'About'],
 ];
 
 function currentView(p) {
