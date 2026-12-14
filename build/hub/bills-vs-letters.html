@@ -51,7 +51,8 @@ header.bar nav a:hover { opacity: 1; }
   header.bar a.dl img { height: 2.6rem; }
 }
 
-main { flex: 1; padding: 3.2rem 0 6.4rem; }
+/* main.wrap, not main: .wrap's own padding would win over a plain main (#2138). */
+main.wrap { flex: 1; width: 100%; padding: 3.2rem 2.4rem 6.4rem; }
 h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-deep); margin-bottom: .6rem; }
 .lede { max-width: 72ch; color: var(--muted); margin-bottom: 1.2rem; }
 /* As wide as the topic cards below it (#1898). */
