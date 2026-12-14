@@ -106,6 +106,36 @@ due_slot() {
 }
 
 say "=== auto publish: merge-check every ${EVERY}s; publish at ${PUBLISH_SLOTS} EST, and at ${CONDITIONAL_SLOT} EST only if new letters were filed ==="
+
+# A slot whose time passed more than GRACE_MINUTES ago, the moment this
+# process starts, is marked done for today WITHOUT publishing -- not
+# caught up. A slot that passed only recently (within the grace window)
+# is left alone, so a normal start shortly after its time still fires it
+# once, the first time the main loop checks.
+#
+# Found the hard way (13 December 2026): starting mid-evening, after
+# PUBLISH_SLOTS' 13:00 and CONDITIONAL_SLOT's 06:00 had both already
+# passed hours earlier in the day, fired all three slots back-to-back
+# within under an hour (23:16, 23:37, 23:59) -- three full
+# rebuild-and-publish cycles in one evening, the opposite of what a
+# fixed daily schedule is for, and one of them raced a concurrent manual
+# publish on the same explorer repos (benign here, since both were
+# publishing identical content, but not something to rely on).
+GRACE_MINUTES="${GRACE_MINUTES:-30}"
+to_minutes() {  # "HH:MM" -> minutes since midnight (10# guards leading zeros)
+  local h="${1%%:*}" m="${1##*:}"
+  echo $((10#$h * 60 + 10#$m))
+}
+hm0=$(now_hm); d0=$(today); now0_min=$(to_minutes "$hm0")
+for slot in $PUBLISH_SLOTS $CONDITIONAL_SLOT; do
+  if [[ "$hm0" > "$slot" || "$hm0" == "$slot" ]] && [ "$(last_of "slot-$slot")" != "$d0" ]; then
+    if [ $((now0_min - $(to_minutes "$slot"))) -gt "$GRACE_MINUTES" ]; then
+      remember "slot-$slot" "$d0"
+      say "${slot} EST passed more than ${GRACE_MINUTES} minutes before this process started; skipping today, not catching up"
+    fi
+  fi
+done
+
 while true; do
   merged=0
   git fetch -q "$REMOTE" 2>>"$LOG" || say "fetch failed; trying again next round"
