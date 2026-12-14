@@ -505,6 +505,21 @@ class CommitteeLettersToCorpusTest(unittest.TestCase):
         self.assertEqual(found["banking.senate.gov"],
                           "Senate Committee on Banking, Housing, and Urban Affairs")
 
+    def test_load_raw_reads_every_host_file_in_a_directory(self):
+        raw_dir = self.tmp / "committee-letters-raw"
+        raw_dir.mkdir()
+        write_jsonl(raw_dir / "b.house.gov.jsonl", [raw_record("B1")])
+        write_jsonl(raw_dir / "a.house.gov.jsonl",
+                    [raw_record("A1"), raw_record("A2")])
+        self.assertEqual([r["digest"] for r in adapter.load_raw(raw_dir)],
+                         ["A1", "A2", "B1"])
+
+    def test_the_raw_harvest_files_stay_under_githubs_limit(self):
+        files = adapter.raw_files()
+        self.assertTrue(files, "no harvest files found")
+        for path in files:
+            self.assertLess(path.stat().st_size, 50_000_000, path.name)
+
     def test_host_committee_names_tolerates_missing_files(self):
         found = adapter.host_committee_names(
             self.tmp / "no-such-raw.jsonl", self.tmp / "no-such-topics.csv")
