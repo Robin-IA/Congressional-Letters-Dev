@@ -163,6 +163,49 @@ class ExportIncludesPartialHosts(unittest.TestCase):
             self.assertEqual(len(records), 1)
             self.assertNotIn("partial", records[0])
 
+    ROSTER = [{"url": f"https://{HOST}/", "chamber": "house",
+               "thomas_id": "HSJU", "committee": "Judiciary",
+               "name": "Committee on the Judiciary"}]
+
+    def test_a_directory_gets_one_file_per_host(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp)
+            out_dir = cache_dir / "committee-letters-raw"
+            out_dir.mkdir()
+            untouched = out_dir / "not-in-this-cache.house.gov.jsonl"
+            untouched.write_text("{}\n", encoding="utf-8")
+            harvest.write_cache(
+                cache_dir / f"{HOST}.json",
+                {"host": HOST, "method": harvest.CACHE_METHOD,
+                 "page_size": 100,
+                 "rows": [row(f"https://{HOST}/letters/a.pdf")]})
+
+            self._run_export(cache_dir, out_dir, self.ROSTER)
+
+            records = [json.loads(line) for line in
+                       (out_dir / f"{HOST}.jsonl").read_text(
+                           encoding="utf-8").splitlines()]
+            self.assertEqual([rec["host"] for rec in records], [HOST])
+            self.assertEqual(untouched.read_text(encoding="utf-8"), "{}\n")
+
+    def test_a_partial_host_does_not_replace_a_finished_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_dir = Path(tmp)
+            out_dir = cache_dir / "committee-letters-raw"
+            out_dir.mkdir()
+            finished = out_dir / f"{HOST}.jsonl"
+            finished.write_text('{"host": "x", "url": "y"}\n', encoding="utf-8")
+            harvest.save_partial(
+                harvest.partial_path_for(cache_dir, HOST), HOST, 2, 100,
+                time.time(), {0: [row(f"https://{HOST}/letters/a.pdf")]})
+            harvest.write_cache(cache_dir / f"{HOST}.json",
+                                {"host": HOST, "error": "page 1 of 2 failed"})
+
+            self._run_export(cache_dir, out_dir, self.ROSTER)
+
+            self.assertEqual(finished.read_text(encoding="utf-8"),
+                             '{"host": "x", "url": "y"}\n')
+
 
 if __name__ == "__main__":
     unittest.main()
