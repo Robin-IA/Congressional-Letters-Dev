@@ -18,7 +18,7 @@ What this script does
 For each of the 30 digests in build/file_batch10.ENTRIES:
 
 1. Fetches the letter's own PDF live from the Wayback Machine (timestamp and
-   URL come from data/committee-letters-raw.jsonl, keyed by digest), since
+   URL come from data/committee-letters-raw/, keyed by digest), since
    this repository carries no local OCR/text cache for committee letters
    (data/letter-text.jsonl / data/letter-ocr.jsonl do not exist here --
    checked directly, see the PR body).
@@ -109,7 +109,7 @@ sys.path.insert(0, str(ROOT / "build"))
 from file_batch10 import ENTRIES  # noqa: E402
 import topics  # noqa: E402
 
-RAW = ROOT / "data" / "committee-letters-raw.jsonl"
+RAW = ROOT / "data" / "committee-letters-raw"
 TERMS = ROOT / "vocabulary" / "terms.csv"
 
 # Nothing needed correcting on re-derivation (see module docstring). Kept
@@ -137,11 +137,12 @@ def append_csv(name, rows):
 def load_raw():
     digests = {e["d"] for e in ENTRIES}
     out = {}
-    with open(RAW, encoding="utf-8") as f:
-        for line in f:
-            r = json.loads(line)
-            if r.get("digest") in digests:
-                out[r["digest"]] = r
+    for path in sorted(RAW.glob("*.jsonl")):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                r = json.loads(line)
+                if r.get("digest") in digests:
+                    out[r["digest"]] = r
     return out
 
 
