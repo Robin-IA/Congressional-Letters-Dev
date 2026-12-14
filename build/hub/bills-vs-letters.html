@@ -54,7 +54,8 @@ header.bar nav a:hover { opacity: 1; }
 main { flex: 1; padding: 3.2rem 0 6.4rem; }
 h1.title { font: 2.8rem/1.2 var(--serif); font-weight: 700; color: var(--red-deep); margin-bottom: .6rem; }
 .lede { max-width: 72ch; color: var(--muted); margin-bottom: 1.2rem; }
-.caveat { max-width: 72ch; background: var(--red-tint); border: 1px solid var(--hair); border-left: 4px solid var(--red); border-radius: 4px; padding: 1.2rem 1.6rem; font-size: 1.35rem; color: var(--ink); margin-bottom: 3.2rem; }
+/* As wide as the topic cards below it (#1898). */
+.caveat { background: var(--red-tint); border: 1px solid var(--hair); border-left: 4px solid var(--red); border-radius: 4px; padding: 1.2rem 1.6rem; font-size: 1.35rem; color: var(--ink); margin-bottom: 3.2rem; }
 .caveat strong { color: var(--red-deep); }
 
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(21rem, 1fr)); gap: 1.6rem; margin-bottom: 3.2rem; }
@@ -99,10 +100,8 @@ footer p + p { margin-top: 1em; }
   <h1 class="title">Year in Review: Top 10 Topic Tracker</h1>
   <p class="lede">Ten topics from members' own letters, followed through to their own bills in the
     119th Congress (2025&ndash;26).</p>
-  <p class="caveat"><strong>A letter and a bill here are not cause and effect.</strong> This only shows that
-    the same member, in the same Congress, wrote a letter about a topic <em>and</em> put their name on a bill
-    Congress itself filed under that same subject. It doesn't say the bill answers the letter, or came from it.
-    Every bill links to its real page on congress.gov so you can check for yourself.</p>
+  <p class="caveat"><strong>A letter and a bill here are not necessarily cause and effect</strong>, but this
+    visualization explores the relationship. Every bill links to its real page on congress.gov.</p>
 
   <div class="grid" id="grid" role="list"></div>
 
