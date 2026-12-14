@@ -57,7 +57,7 @@ committee identity FROM a letter already in the corpus rather than assuming
 one). That attribution step is a reading pass, not a harvest, and is
 explicitly out of scope here (see the PR description).
 
-So this script writes a parallel file, ``data/committee-letters-raw.jsonl``,
+So this script writes one file per host, ``data/committee-letters-raw/<host>.jsonl``,
 one row per surfaced candidate, carrying the committee identity (chamber,
 thomas_id, name) and the Congress(es) the roster listed that host under,
 rather than a bioguide. Nothing here is merged into letters-raw.jsonl or
@@ -74,6 +74,7 @@ import re
 import sys
 import time
 import urllib.parse
+from contextlib import nullcontext
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -247,6 +248,15 @@ def partial_rows_for(
     return list(seen.values()), len(done), pages_total, missing
 
 
+def is_finished_export(path: Path) -> bool:
+    """True when ``path`` holds a host's rows and none is marked partial."""
+    if not path.exists():
+        return False
+    with path.open(encoding="utf-8") as fh:
+        rows = [json.loads(line) for line in fh if line.strip()]
+    return bool(rows) and not any(row.get("partial") for row in rows)
+
+
 def main() -> None:
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
@@ -255,7 +265,10 @@ def main() -> None:
     parser.add_argument("--cache", type=Path,
                         default=root / "data" / "cdx-cache-committees")
     parser.add_argument("--out", type=Path,
-                        default=root / "data" / "committee-letters-raw.jsonl")
+                        default=root / "data" / "committee-letters-raw",
+                        help="a directory, written as one <host>.jsonl per "
+                             "host; or a .jsonl file, to write every host "
+                             "into one file")
     parser.add_argument("--hosts-out", type=Path,
                         default=root / "data" / "committee-hosts.json",
                         help="the deduplicated host->committee map this run "
@@ -324,7 +337,14 @@ def main() -> None:
 
     total = raw_total = hosts_with_cache = hosts_partial = 0
     partial_summary: list[str] = []
-    with args.out.open("w", encoding="utf-8") as sink:
+    # One file per host keeps each well under GitHub's 100 MB limit, lets two
+    # harvests be merged without touching the same file, and leaves a host this
+    # run has no cache for exactly as it was.
+    per_host = args.out.suffix != ".jsonl"
+    if per_host:
+        args.out.mkdir(parents=True, exist_ok=True)
+    with (nullcontext() if per_host
+          else args.out.open("w", encoding="utf-8")) as one_file:
         for host in host_list:
             path = args.cache / f"{host}.json"
             cached = h.read_cache(path) if path.exists() else None
@@ -354,6 +374,13 @@ def main() -> None:
             raw_total += len(rows)
             candidates = clean_committee(rows)
             entry = hosts[host]
+            if per_host:
+                host_path = args.out / f"{host}.jsonl"
+                if partial_info is not None and is_finished_export(host_path):
+                    print(f"  {host}: keeping the finished export already "
+                          f"there, not this partial one", file=sys.stderr)
+                    continue
+            lines = []
             for candidate in candidates:
                 record = {"host": host,
                           "congresses": sorted(entry["congresses"]),
@@ -363,8 +390,13 @@ def main() -> None:
                     record["partial"] = True
                     record["pages"] = f"{pages_done}/{pages_total}"
                     record["missing_pages"] = missing_pages
-                sink.write(json.dumps(record, ensure_ascii=False) + "\n")
-                total += 1
+                lines.append(json.dumps(record, ensure_ascii=False) + "\n")
+            total += len(lines)
+            if not per_host:
+                one_file.writelines(lines)
+            elif lines:
+                with host_path.open("w", encoding="utf-8", newline="\n") as sink:
+                    sink.writelines(lines)
 
     print(f"\nwrote {total:,} candidates to {args.out} "
           f"(from {raw_total:,} raw rows across {hosts_with_cache} finished "
