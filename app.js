@@ -387,10 +387,14 @@ const relatedNotes = row => (INDEX.related || {})[get(row, 'digest')] || [];
 // oldest letter to the newest, and a letter written years earlier but posted
 // during this Congress is kept here, so one 1986 letter made the 113th read
 // "1986 to 2015". Count only years inside the Congress's own dates.
-function letterYears() {
+const congressYears = () => {
   const k = INDEX.congress || {};
-  const [lo, hi] = k.start && k.end
+  return k.start && k.end
     ? [+k.start.slice(0, 4), +k.end.slice(0, 4)] : INDEX.span || [];
+};
+
+function letterYears() {
+  const [lo, hi] = congressYears();
   const years = Object.keys(INDEX.years || {}).map(Number)
     .filter(y => y >= lo && y <= hi).sort((a, b) => a - b);
   const first = years[0] ?? lo, last = years[years.length - 1] ?? hi;
@@ -991,8 +995,16 @@ function viewTimeline() {
   const entries = Object.entries(years).map(([y, n]) => [Number(y), n])
     .sort((a, b) => a[0] - b[0]);
   if (!entries.length) return el('div', { class: 'empty' }, 'No dated letters.');
-  const from = entries[0][0], to = entries[entries.length - 1][0];
-  const max = Math.max(...entries.map(e => e[1]));
+  // Draw this Congress's own years (#2152). Older letters posted later are kept
+  // here too, and eight of them stretched the 113th's chart back to 1986. They
+  // are listed under the chart instead, so they can still be opened.
+  const [lo, hi] = congressYears();
+  const own = entries.filter(([y]) => y >= lo && y <= hi);
+  const drawn = own.length ? own : entries;
+  const others = entries.filter(e => !drawn.includes(e));
+  const from = drawn[0][0], to = drawn[drawn.length - 1][0];
+  const max = Math.max(...drawn.map(e => e[1]));
+  const count = to - from + 1, step = Math.ceil(count / 8);
 
   const bars = el('div', { class: 'bars' });
   for (let y = from; y <= to; y++) {
@@ -1022,10 +1034,18 @@ function viewTimeline() {
         ', not everything Congress sent.')),
     el('div', { class: 'panel' }, bars,
       el('div', { class: 'axis' },
-        ...[from, Math.round((from + to) / 2), to].map((y, i) => el('span', {
-          style: `position:absolute;left:${((y - from) / Math.max(1, to - from)) * 100}%;`
-            + `transform:translateX(${i === 0 ? 0 : i === 2 ? -100 : -50}%)`,
-        }, y)))),
+        // Each label sits under the middle of its own bar.
+        ...Array.from({ length: Math.ceil(count / step) }, (_, i) => el('span', {
+          style: `position:absolute;left:${((i * step + 0.5) / count) * 100}%;`
+            + 'transform:translateX(-50%)',
+        }, from + i * step))),
+      others.length
+        ? el('p', { class: 'small' },
+          'Letters from other years, found on websites during this Congress: ',
+          ...others.flatMap(([y, n], i) => [i ? ', ' : '',
+            link({ year: y }, null, `${y} (${num(n)} ${n === 1 ? 'letter' : 'letters'})`)]),
+          '.')
+        : null),
     el('div', { class: 'panel' },
       el('h3', {}, 'How we know when a letter was sent'),
       el('p', { class: 'small' },

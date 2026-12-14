@@ -17,11 +17,43 @@ NODE = shutil.which("node")
 
 
 @unittest.skipUnless(NODE, "node is not installed")
+class TimelineYears(unittest.TestCase):
+    """The chart draws the Congress's own years and lists the rest (#2152)."""
+
+    def text(self, index):
+        src = (ROOT / "app.js").read_text(encoding="utf-8")
+        a = src.index("const congressYears = ")
+        years = src[a:src.index("\n};\n", a) + 4]
+        b = src.index("function viewTimeline()")
+        view = src[b:src.index("\n}\n", b) + 3]
+        js = (f"const INDEX = {json.dumps(index)}; const num = String;"
+              "const el = (tag, a, ...k) => { const s = [(a||{})['aria-label'], ...k].flat()"
+              ".filter(Boolean); return { append: x => s.push(x), toString: () => s.join('') }; };"
+              "const link = (p, c, t) => `[${p.year}:${t}]`;"
+              f"{years}{view}\nprocess.stdout.write(String(viewTimeline()));")
+        return subprocess.run([NODE, "-e", js], capture_output=True, check=True).stdout.decode()
+
+    def test_older_letters_are_listed_not_drawn(self):
+        got = self.text({"congress": {"start": "2013-01-03", "end": "2015-01-03"},
+                         "years": {"1986": 1, "1994": 5, "2013": 8, "2014": 9}})
+        self.assertIn("[1986:1986 (1 letter)], [1994:1994 (5 letters)].", got)
+        self.assertNotIn("1990, 0 letters", got)
+        self.assertNotIn("1986, 1 letters", got)
+        self.assertIn("2013, 8 letters", got)
+
+    def test_no_list_when_every_letter_is_in_range(self):
+        got = self.text({"congress": {"start": "2003-01-03", "end": "2005-01-03"},
+                         "years": {"2003": 8, "2004": 9}})
+        self.assertNotIn("Letters from other years", got)
+
+
+@unittest.skipUnless(NODE, "node is not installed")
 class LetterYears(unittest.TestCase):
     def years(self, index):
         src = (ROOT / "app.js").read_text(encoding="utf-8")
-        a = src.index("function letterYears()")
-        fn = src[a:src.index("\n}\n", a) + 3]
+        a = src.index("const congressYears = ")
+        self.assertLess(a, src.index("function letterYears()"))
+        fn = src[a:src.index("\n}\n", src.index("function letterYears()")) + 3]
         js = f"const INDEX = {json.dumps(index)};\n{fn}\nprocess.stdout.write(letterYears());"
         return subprocess.run([NODE, "-e", js], capture_output=True, check=True).stdout.decode()
 
