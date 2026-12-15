@@ -218,6 +218,68 @@ class EndOfHostRetryTest(unittest.TestCase):
         self.assertEqual(cdx.asked.count(3), 1)
 
 
+class FlakyCountCDX(FakeCDX):
+    """``fetch()`` -- the showNumPages count query, asked once before any
+    page -- fails the first ``count_failures`` calls, then succeeds.
+    Simulates hsgac.senate.gov's ``Connection refused`` on this exact
+    request (#2022, 15 December 2026)."""
+
+    def __init__(self, pages=5, bad=(), count_failures=0, bad_response=None):
+        super().__init__(pages=pages, bad=set(bad))
+        self.count_failures = count_failures
+        self.bad_response = bad_response
+        self.count_calls = 0
+
+    def fetch(self, url, timeout=None):
+        self.count_calls += 1
+        if self.count_calls <= self.count_failures:
+            if self.bad_response is not None:
+                return self.bad_response
+            raise ConnectionRefusedError("connection refused")
+        return str(self.pages)
+
+
+class CountQueryRetryTest(unittest.TestCase):
+    """The page-count query gets the same retry as a page (#2022)."""
+
+    def setUp(self):
+        self.dir = Path(tempfile.mkdtemp())
+        self.partial = harvest.partial_path_for(self.dir, HOST)
+        patcher = mock.patch.object(harvest.time, "sleep", lambda s: None)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def walk(self, cdx):
+        with mock.patch.object(harvest, "fetch", cdx.fetch), \
+             mock.patch.object(harvest, "cdx_rows", cdx.cdx_rows):
+            return harvest.cdx_rows_paged(HOST, pause=0, partial_path=self.partial)
+
+    def test_a_count_query_that_recovers_saves_the_host(self):
+        cdx = FlakyCountCDX(count_failures=2)
+        rows = self.walk(cdx)
+        self.assertEqual(len(rows), 10)
+        self.assertEqual(cdx.count_calls, 3)
+        self.assertEqual(cdx.asked, [0, 1, 2, 3, 4])  # every page still asked
+
+    def test_a_count_query_still_failing_after_3_attempts_fails_the_host(self):
+        cdx = FlakyCountCDX(count_failures=3)
+        with self.assertRaises(RuntimeError) as caught:
+            self.walk(cdx)
+        self.assertIn("showNumPages failed after 3 attempts", str(caught.exception))
+        self.assertEqual(cdx.count_calls, 3)
+        self.assertEqual(cdx.asked, [])  # no page was ever reached
+
+    def test_a_malformed_response_is_retried_the_same_way(self):
+        # Wayback's own "Temporarily Offline" page answers 200 with text,
+        # not a page count -- the same kind of transient answer a page
+        # would get retried for, not an immediate, unretried failure.
+        cdx = FlakyCountCDX(count_failures=3, bad_response="Internet Archive: Temporarily Offline")
+        with self.assertRaises(RuntimeError) as caught:
+            self.walk(cdx)
+        self.assertIn("showNumPages answered", str(caught.exception))
+        self.assertEqual(cdx.count_calls, 3)
+
+
 class HarvestHostTest(unittest.TestCase):
     def setUp(self):
         self.dir = Path(tempfile.mkdtemp())
