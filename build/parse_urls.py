@@ -299,6 +299,7 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
     "United Nations Office for Project Services": ('unops',),
     "Chief Rabbinate of Israel": (),
     "Nuclear Suppliers Group": ('nsg',),
+    "Presidential Transition Teams": (),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient

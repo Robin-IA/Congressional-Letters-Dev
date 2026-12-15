@@ -149,7 +149,7 @@ Thompson,7,reject,,,,,"#97: address blocks and dates read; every letter already 
 Usdot,11,merge,Department of Transportation,,,,USDOT,accepted
 Ambassador Tai,10,officeholder,Office of the US Trade Representative,,,,"Katherine Tai, USTR 2021-2025",accepted
 Benson,10,officeholder,Michigan Secretary of State,,organization,,"checked: ""The Honorable Jocelyn Benson, Michigan Secretary of State""",accepted
-Michigan Secretary of State,1,merge,Michigan Secretary of State,,office,Michigan state officials,"referenced by an officeholder row (Benson) but never itself filed as an office; bare-category collision fixed the same way as other states (#1502 merge)",accepted
+Michigan Secretary of State,1,merge,Michigan Secretary of State,,office,Michigan state officials,referenced by an officeholder row (Benson) but never itself filed as an office; bare-category collision fixed the same way as other states (#1502 merge),accepted
 Clapper,10,officeholder,Office of the Director of National Intelligence,,organization,Independent agencies and commissions,"James Clapper, DNI 2010-2017",accepted
 Eeoc,10,merge,Equal Employment Opportunity Commission,EEOC,organization,Independent agencies and commissions,EEOC,accepted
 Ercot,10,merge,ERCOT,,organization,Associations and other organizations,"Electric Reliability Council of Texas, the Texas grid operator",accepted
@@ -2044,7 +2044,7 @@ Dr. Chan,8,merge,World Health Organization,,,,"salutation (#97): Margaret Chan, 
 Chairman Kearns,8,officeholder,United States International Trade Commission,,,,"salutation (#97): Jason Kearns, 2020-2022",accepted
 Administrator Ducheneaux,8,officeholder,Department of Agriculture,,,,"salutation (#97): Zach Ducheneaux, FSA 2021-2025",accepted
 Judge Mauskopf,8,officeholder,Administrative Office of the United States Courts,,organization,,"salutation (#97): Roslynn Mauskopf, Director 2021-",accepted
-Administrative Office of the United States Courts,1,merge,Administrative Office of the United States Courts,,organization,Judicial branch,"referenced by officeholder/joint rows (Mauskopf) but never itself filed; bare-category collision fixed the same way as the state governors (#1502 merge)",accepted
+Administrative Office of the United States Courts,1,merge,Administrative Office of the United States Courts,,organization,Judicial branch,referenced by officeholder/joint rows (Mauskopf) but never itself filed; bare-category collision fixed the same way as the state governors (#1502 merge),accepted
 Director Deese,8,officeholder,National Economic Council,,,,"salutation (#97): Brian Deese, 2021-2023",accepted
 Director V ought,8,officeholder,Office of Management and Budget,,,,salutation (#97): Russell Vought (OCR spacing),accepted
 Chairman Ferguson,8,officeholder,Federal Trade Commission,,,,"salutation (#97): Andrew Ferguson, 2025-",accepted
@@ -3967,7 +3967,7 @@ Superintendent,4,reject,,,,,"a greeting, a first name or a group with no one nam
 Chairman Martin,45,officeholder,Federal Communications Commission,,,,"#349, address blocks read: every letter 2006-2008 is to Kevin J. Martin, FCC Chairman 2005-2009",accepted
 Governor Scott,41,officeholder,Governor of Florida,,organization,,"#349, address blocks read: 2011-2018, all to Rick Scott, Governor of Florida (The Capitol, Tallahassee); governors are filed under the office, the name kept as an office holder's (Robin, 16 November 2026)",accepted
 Governor Brown,47,split,Governor of California@2012-2018;Governor of Oregon@2020-2021,,organization,,"#349, address blocks read: Edmund G. (Jerry) Brown Jr., Governor of California, 2012-2018; Kate Brown, Governor of Oregon, 2020-2021",accepted
-Governor of Oregon,1,merge,Governor of Oregon,,office,Oregon state officials,"referenced by split/joint rows (Brown) but never itself filed as an office; bare-category collision fixed the same way as other states (#1502 merge)",accepted
+Governor of Oregon,1,merge,Governor of Oregon,,office,Oregon state officials,referenced by split/joint rows (Brown) but never itself filed as an office; bare-category collision fixed the same way as other states (#1502 merge),accepted
 Director Mulvaney,38,officeholder,Office of Management and Budget,,,,"#349, address blocks read: 2017-2020 to Mick Mulvaney, OMB Director; one, 23 May 2018, is to him as acting CFPB Director",accepted
 Chairman Alexander,26,split,"Senate Committee on Health, Education, Labor, and Pensions@2015-2019;Senate Committee on Appropriations@2020-2020",,organization,,"#349, address blocks read: Lamar Alexander as HELP chair 2015-2019 (some jointly with House Education and the Workforce); as Energy and Water appropriations chair 2020",accepted
 Chairman Rogers,27,split,House Committee on Appropriations@2011-2016;House Committee on Armed Services@2024-2026,,organization,,"#349, address blocks read: Hal Rogers, Appropriations chair, 2011-2016; Mike Rogers, Armed Services chair, 2024-2026",accepted
@@ -4731,7 +4731,7 @@ National Association of Independent Schools,1,merge,National Association of Inde
 International Boundary and Water Commission,1,merge,International Boundary and Water Commission,,organization,Independent agencies and commissions,"new term requested by the PC (#551); placed by the Mac, 16 November 2026",accepted
 East Carolina University Police Department,1,merge,East Carolina University Police Department,,organization,North Carolina state government agencies,"new term requested by the PC (#554); placed by the Mac, 16 November 2026",accepted
 House Committee on Small Business,1,merge,House Committee on Small Business,,organization,House committees,"new term requested by the PC (#550); placed by the Mac, 16 November 2026",accepted
-"House Committee on Science, Space, and Technology",1,merge,"House Committee on Science, Space, and Technology",,office,House committees,"used as a hand topic (letter-topics.csv) and referenced by a split row (Chairman Smith) but never itself filed as a committee; bare-category collision fixed the same way as the state governors (#1502 merge)",accepted
+"House Committee on Science, Space, and Technology",1,merge,"House Committee on Science, Space, and Technology",,office,House committees,used as a hand topic (letter-topics.csv) and referenced by a split row (Chairman Smith) but never itself filed as a committee; bare-category collision fixed the same way as the state governors (#1502 merge),accepted
 METRO Regional Transit Authority (Ohio),1,merge,METRO Regional Transit Authority (Ohio),,organization,Ohio local government and agencies,"new term requested by the PC (#536); placed by the Mac, 16 November 2026",accepted
 Mayor of San Marcos (Texas),1,merge,Mayor of San Marcos (Texas),,organization,Texas local government and agencies,"new term requested by the PC (#535); placed by the Mac, 16 November 2026",accepted
 Hughson,1,officeholder,Mayor of San Marcos (Texas),,organization,,recipient named in the held letter (#535),accepted
@@ -4890,7 +4890,7 @@ BMW of North America,1,merge,BMW of North America,,organization,Companies,"new t
 Mayor of Picayune (Mississippi),1,merge,Mayor of Picayune (Mississippi),,organization,Mississippi local government and agencies,"new term requested by the PC (#627); placed by the Mac, 16 November 2026",accepted
 Greystar Real Estate Partners,1,merge,Greystar Real Estate Partners,,organization,Companies,"new term requested by the PC (#625); placed by the Mac, 16 November 2026",accepted
 New York City Department of Correction,1,merge,New York City Department of Correction,,organization,New York local government and agencies,"new term requested by the PC (#623); placed by the Mac, 16 November 2026",accepted
-House Democratic Steering and Policy Committee,1,merge,House Democratic Steering and Policy Committee,,organization,Legislative branch,"new term requested by the PC (#628); placed by the Mac, 16 November 2026",accepted
+House Democratic Steering and Policy Committee,1,merge,House Democratic Steering and Policy Committee,,organization,House committees,"new term requested by the PC (#628); placed by the Mac, 16 November 2026",accepted
 Wisconsin Housing and Economic Development Authority,1,merge,Wisconsin Housing and Economic Development Authority,,organization,Wisconsin state government agencies,"new term requested by the PC (#626); placed by the Mac, 16 November 2026",accepted
 Lac du Flambeau Band of Lake Superior Chippewa Indians,1,merge,Lac du Flambeau Band of Lake Superior Chippewa Indians,,organization,Wisconsin organizations,"new term requested by the PC (#622); placed by the Mac, 16 November 2026",accepted
 Commissioner Molina,1,officeholder,New York City Department of Correction,,,,Commissioner Molina of the New York City Department of Correction (#623),accepted
@@ -6084,8 +6084,8 @@ House Financial Services Committee,1,merge,House Committee on Financial Services
 House Committee on Education and Workforce,1,merge,House Committee on Education and the Workforce,,,,"requested by the PC as a new term (#1140); it is House Committee on Education and the Workforce, already in the vocabulary (the Mac, 16 November 2026)",accepted
 Judge Brasher,1,merge,Eleventh Circuit,,,,"requested by the PC as a new term (#1006); it is Eleventh Circuit, already in the vocabulary (the Mac, 16 November 2026)",accepted
 Judge Lagoa,1,merge,Eleventh Circuit,,,,"requested by the PC as a new term (#1008); it is Eleventh Circuit, already in the vocabulary (the Mac, 16 November 2026)",accepted
-Massachusetts Congressional Delegation,1,merge,Massachusetts Congressional Delegation,,organization,Legislative branch,"new term requested by the PC (#1019), placed by the Mac (Robin, 16 November 2026)",accepted
-Utah Congressional Delegation,1,merge,Utah Congressional Delegation,,organization,Legislative branch,"new term requested by the PC (#1049), placed by the Mac (Robin, 16 November 2026)",accepted
+Massachusetts Congressional Delegation,1,merge,Massachusetts Congressional Delegation,,organization,State of Massachusetts,"new term requested by the PC (#1019), placed by the Mac (Robin, 16 November 2026)",accepted
+Utah Congressional Delegation,1,merge,Utah Congressional Delegation,,organization,State of Utah,"new term requested by the PC (#1049), placed by the Mac (Robin, 16 November 2026)",accepted
 House Committee on the Judiciary and House Committee on Financial Services,1,joint,House Committee on the Judiciary;House Committee on Financial Services,,,,"checked: one letter to all of them, read by the PC from its address block",accepted
 Governor of the U.S. Virgin Islands,1,merge,Governor of the U.S. Virgin Islands,,office,State and local government,"new term requested by the PC (#997), placed by the Mac (Robin, 16 November 2026)",accepted
 Indiana Attorney General,1,merge,Indiana Attorney General,,office,Indiana state officials,"new term requested by the PC (#1000), placed by the Mac (Robin, 16 November 2026)",accepted
@@ -6378,7 +6378,7 @@ Department of the Treasury and Department of Education,1,joint,Department of the
 Department of the Treasury Inspector General,1,merge,Department of the Treasury Inspector General,,office,Department of the Treasury,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Boy Scouts of America,1,merge,Boy Scouts of America,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Homeland Security and Office of Management and Budget,1,joint,Department of Homeland Security;Office of Management and Budget,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-California Congressional Delegation,1,merge,California Congressional Delegation,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Congressional Delegation,1,merge,California Congressional Delegation,,office,State of California,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Office of Management and Budget and Department of Veterans Affairs,1,joint,Office of Management and Budget;Department of Veterans Affairs,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Commission on Evidence-Based Policymaking,1,merge,Commission on Evidence-Based Policymaking,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Gerald E. Connolly, Peter T. King and James R. Langevin",1,joint,C001078;K000210;L000559,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -6558,7 +6558,7 @@ Mayor of Denver,1,merge,Mayor of Denver,,office,Colorado local government and ag
 Embassy of Vietnam,1,merge,Embassy of Vietnam,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Embassy of Thailand,1,merge,Embassy of Thailand,,organization,Foreign governments,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Government National Mortgage Association,1,merge,Government National Mortgage Association,,organization,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-New York Congressional Delegation,1,merge,New York Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+New York Congressional Delegation,1,merge,New York Congressional Delegation,,organization,State of New York,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Trump for America,1,merge,Trump for America,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Energy and Department of Homeland Security,1,joint,Department of Energy;Department of Homeland Security,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 "Mitch McConnell, Paul D. Ryan, Senate Committee on Finance and House Committee on Ways and Means",1,joint,M000355;R000570;Senate Committee on Finance;House Committee on Ways and Means,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -6783,7 +6783,7 @@ Public International Law and Policy Group,1,merge,Public International Law and P
 Congressional Art Competition,1,merge,Congressional Art Competition,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Democratic Women's Working Group,1,merge,Democratic Women's Working Group,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Advanced Bioscience Resources,1,merge,Advanced Bioscience Resources,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Illinois Congressional Delegation,1,merge,Illinois Congressional Delegation,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Illinois Congressional Delegation,1,merge,Illinois Congressional Delegation,,organization,State of Illinois,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 RT (Russia Today),1,merge,RT (Russia Today),,organization,Foreign and international,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Agricultural Research Service,1,merge,Agricultural Research Service,,organization,Department of Agriculture,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Rose Acre Farms,1,merge,Rose Acre Farms,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -7581,7 +7581,7 @@ Naval Hospital Beaufort,1,merge,Naval Hospital Beaufort,,organization,Department
 City of Chicago,1,merge,City of Chicago,,organization,Illinois local government and agencies,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Chicago Park District,1,merge,Chicago Park District,,organization,Illinois local government and agencies,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Jackson VA Medical Center,1,merge,Jackson VA Medical Center,,organization,Veterans Health Administration,"a name read from the letter (#1266 re-check, the Mac)",accepted
-Obama-Biden Presidential Transition Team,1,merge,Obama-Biden Presidential Transition Team,,organization,Executive branch,"a name read from the letter (#1266 re-check, the Mac)",accepted
+Obama-Biden Presidential Transition Team,1,merge,Obama-Biden Presidential Transition Team,,organization,Presidential Transition Teams,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Orange County Sheriff's Department,1,merge,Orange County Sheriff's Department,,organization,California local government and agencies,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Toledo Metropolitan Area Council of Governments,1,merge,Toledo Metropolitan Area Council of Governments,,organization,Ohio local government and agencies,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Ukraine Oversight Interagency Working Group,1,merge,Ukraine Oversight Interagency Working Group,,organization,Executive branch,"a name read from the letter (#1266 re-check, the Mac)",accepted
@@ -7710,7 +7710,7 @@ Chesterfield County,1,merge,Chesterfield County,,office,Virginia local governmen
 "American Federation of State, County, and Municipal Employees",1,merge,"American Federation of State, County, and Municipal Employees",,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 International Brotherhood of Teamsters,1,merge,International Brotherhood of Teamsters,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Service Employees International Union,1,merge,Service Employees International Union,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Florida Congressional Delegation,1,merge,Florida Congressional Delegation,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Florida Congressional Delegation,1,merge,Florida Congressional Delegation,,office,State of Florida,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Presidential Advisory Committee on Gulf War Veterans' Illnesses,1,merge,Presidential Advisory Committee on Gulf War Veterans' Illnesses,,organization,Executive Office of the President,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 National Cable Television Association,1,merge,National Cable Television Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "National Cable Television Association, National Association of Broadcasters and Motion Picture Association of America",1,joint,National Cable Television Association;National Association of Broadcasters;Motion Picture Association of America,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -9701,7 +9701,7 @@ Office of Professional Responsibility,1,merge,Office of Professional Responsibil
 Navy Bureau of Medicine and Surgery,1,merge,Navy Bureau of Medicine and Surgery,,organization,Department of the Navy,"asked for by the PC (1356), added by the Mac",accepted
 Navy Personnel Command,1,merge,Navy Personnel Command,,organization,Department of the Navy,"asked for by the PC (1356), added by the Mac",accepted
 Amtrak Police Department,1,merge,Amtrak Police Department,,organization,Government corporations,"asked for by the PC (1356), added by the Mac",accepted
-Biden-Harris Presidential Transition Team,1,merge,Biden-Harris Presidential Transition Team,,organization,Executive branch,"asked for by the PC (1356), added by the Mac",accepted
+Biden-Harris Presidential Transition Team,1,merge,Biden-Harris Presidential Transition Team,,organization,Presidential Transition Teams,"asked for by the PC (1356), added by the Mac",accepted
 Togus VA Medical Center,1,merge,Togus VA Medical Center,,organization,Department of Veterans Affairs,"asked for by the PC (1356), added by the Mac",accepted
 Hunter Holmes McGuire VA Medical Center,1,merge,Hunter Holmes McGuire VA Medical Center,,organization,Department of Veterans Affairs,"asked for by the PC (1356), added by the Mac",accepted
 Washington DC VA Medical Center,1,merge,Washington DC VA Medical Center,,organization,Department of Veterans Affairs,"asked for by the PC (1356), added by the Mac",accepted
@@ -11854,7 +11854,7 @@ Physician Hospitals of America,1,merge,Physician Hospitals of America,,organizat
 Louisiana Department of Public Safety and Corrections,1,merge,Louisiana Department of Public Safety and Corrections,,organization,Louisiana state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Shaw's and Star Market,1,merge,Shaw's and Star Market,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Susan M. Collins and Jack Reed,1,joint,C001035;R000122,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-Georgia Congressional Delegation,1,merge,Georgia Congressional Delegation,,office,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Georgia Congressional Delegation,1,merge,Georgia Congressional Delegation,,office,State of Georgia,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Georgia Chamber of Commerce,1,merge,Georgia Chamber of Commerce,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Principal Financial Group,1,merge,Principal Financial Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Vern Buchanan and Ron Kind,1,joint,B001260;K000188,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -12124,7 +12124,7 @@ Federal Open Market Committee,1,merge,Federal Open Market Committee,,organizatio
 Neiman Enterprises,1,merge,Neiman Enterprises,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Nippon Steel Corporation,1,merge,Nippon Steel Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Oregon Department of Transportation,1,merge,Oregon Department of Transportation,,organization,Oregon state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Texas Congressional Delegation,1,merge,Texas Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Texas Congressional Delegation,1,merge,Texas Congressional Delegation,,organization,State of Texas,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Kay Granger, Rosa L. DeLauro, Patty Murray and Susan M. Collins",1,joint,G000377;D000216;M001111;C001035,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Department of the Treasury and National Security Advisor,1,joint,Department of the Treasury;National Security Advisor,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 "Patty Murray, Susan M. Collins, Tom Cole, Rosa L. DeLauro, Jeff Merkley, Lisa Murkowski, Michael K. Simpson and Chellie Pingree",1,joint,M001111;C001035;C001053;D000216;M001176;M001153;S001148;P000597,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -14705,7 +14705,7 @@ Oakland Volunteer Fire Department,1,merge,Oakland Volunteer Fire Department,,org
 Downtown Shenandoah Inc.,1,merge,Downtown Shenandoah Inc.,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Office of Energy Justice and Equity,1,merge,Office of Energy Justice and Equity,,office,Department of Energy,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Erie County Water Authority,1,merge,Erie County Water Authority,,organization,New York local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Connecticut Congressional Delegation,1,merge,Connecticut Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Connecticut Congressional Delegation,1,merge,Connecticut Congressional Delegation,,organization,State of Connecticut,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 City of Mission Viejo,1,merge,City of Mission Viejo,,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Engaged Learning Strategies,1,merge,Engaged Learning Strategies,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Town of Blackstone,1,merge,Town of Blackstone,,organization,Massachusetts local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -15656,7 +15656,7 @@ Department of Justice Office of Inspector General and Office of Professional Res
 TP-Link,1,merge,TP-Link,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 City of Jeannette,1,merge,City of Jeannette,,organization,Pennsylvania local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Compact for America Educational Foundation,1,merge,Compact for America Educational Foundation,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-House Republican Policy Committee,1,merge,House Republican Policy Committee,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+House Republican Policy Committee,1,merge,House Republican Policy Committee,,organization,House committees,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Veterans Affairs and Federal Bureau of Investigation,1,joint,Department of Veterans Affairs;Federal Bureau of Investigation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Weyerhaeuser Company,1,merge,Weyerhaeuser Company,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 United States Northern Command,1,merge,United States Northern Command,,organization,Department of Defense,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -16346,7 +16346,7 @@ Jeb Hensarling and Maxine Waters,1,joint,H001036;W000187,,member,,"checked: the 
 Salt Lake City VA Health Care System,1,merge,Salt Lake City VA Health Care System,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Office of Personnel Management, Federal Bureau of Investigation and Office of the Director of National Intelligence",1,joint,Office of Personnel Management;Federal Bureau of Investigation;Office of the Director of National Intelligence,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Cuba Working Group,1,merge,Cuba Working Group,,organization,Caucuses,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-California Democratic Congressional Delegation,1,merge,California Democratic Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+California Democratic Congressional Delegation,1,merge,California Democratic Congressional Delegation,,organization,State of California,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 National Association of Federal Credit Unions,1,merge,National Association of Federal Credit Unions,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Lynn A. Westmoreland and Carolyn B. Maloney,1,joint,W000796;M000087,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 VTech,1,merge,VTech,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -16361,7 +16361,7 @@ True Alaska Bottling,1,merge,True Alaska Bottling,,organization,Companies,"a rec
 National Marine Fisheries Service,1,merge,National Marine Fisheries Service,,organization,National Oceanic and Atmospheric Administration,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Justice and Immigration and Customs Enforcement,1,joint,Department of Justice;Immigration and Customs Enforcement,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 VA Heartland Network,1,merge,VA Heartland Network,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Trump-Pence Presidential Transition Team,1,merge,Trump-Pence Presidential Transition Team,,organization,Executive branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Trump-Pence Presidential Transition Team,1,merge,Trump-Pence Presidential Transition Team,,organization,Presidential Transition Teams,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 OneVoice,1,merge,OneVoice,,organization,Nonprofits,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Paul D. Ryan, Mitch McConnell, Kevin McCarthy, Thad Cochran and Harold Rogers",1,joint,R000570;M000355;M001165;C000567;R000395,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Chipotle Mexican Grill,1,merge,Chipotle Mexican Grill,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -17636,7 +17636,7 @@ Los Angeles Times,1,merge,Los Angeles Times,,organization,Companies,"a recipient
 Mercari,1,merge,Mercari,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 City of Greenville (Kentucky),1,merge,City of Greenville (Kentucky),,organization,Kentucky local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Charles E. Schumer, Kevin McCarthy, Mitch McConnell and Hakeem S. Jeffries",1,joint,S000148;M001165;M000355;J000294,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Executive branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Presidential Transition Teams,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Charter Township of Independence (Michigan),1,merge,Charter Township of Independence (Michigan),,organization,Michigan local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Baltimore County Government (Maryland),1,merge,Baltimore County Government (Maryland),,organization,Maryland local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 City of Carlsbad (California),1,merge,City of Carlsbad (California),,organization,California local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -17736,7 +17736,7 @@ Reading Area Community College,1,merge,Reading Area Community College,,organizat
 Oregon-Idaho High Intensity Drug Trafficking Area,1,merge,Oregon-Idaho High Intensity Drug Trafficking Area,,organization,High Intensity Drug Trafficking Area program,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Borough of Eatontown,1,merge,Borough of Eatontown,,organization,New Jersey local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Labor and Employee Benefits Security Administration,1,joint,Department of Labor;Employee Benefits Security Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Executive branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Presidential Transition Teams,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Kevin McCarthy and Jim Jordan,1,joint,M001165;J000289,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Wyoming Valley Sanitary Authority,1,merge,Wyoming Valley Sanitary Authority,,organization,Pennsylvania local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Intrinsic Exchange Group,1,merge,Intrinsic Exchange Group,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -18774,7 +18774,7 @@ Upper Mississippi River Basin Association,1,merge,Upper Mississippi River Basin 
 Department of Labor and Employee Benefits Security Administration,1,joint,Department of Labor;Employee Benefits Security Administration,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Bernard Sanders and Bill Cassidy,1,joint,S000033;C001075,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 "David P. Joyce, Steve Daines, Earl Blumenauer and Jeff Merkley",1,joint,J000295;D000618;B000574;M001176,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Executive branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Trump-Vance Presidential Transition Team,1,merge,Trump-Vance Presidential Transition Team,,organization,Presidential Transition Teams,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Aziyo Biologics,1,merge,Aziyo Biologics,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 DTE Electric,1,merge,DTE Electric,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 McKesson Corporation,1,merge,McKesson Corporation,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -19701,7 +19701,7 @@ LEAD Coalition,1,merge,LEAD Coalition,,organization,Associations and other organ
 NFL Players Association,1,merge,NFL Players Association,,organization,Associations and other organizations,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 National Football League and NFL Players Association,1,joint,National Football League;NFL Players Association,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 "Centers for Disease Control, Department of Homeland Security and Department of Transportation",1,joint,Centers for Disease Control;Department of Homeland Security;Department of Transportation,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
-Indiana Congressional Delegation,1,merge,Indiana Congressional Delegation,,organization,Legislative branch,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
+Indiana Congressional Delegation,1,merge,Indiana Congressional Delegation,,organization,State of Indiana,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Waco VA Regional Office,1,merge,Waco VA Regional Office,,organization,Department of Veterans Affairs,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "John A. Boehner, Eric Cantor and Kevin McCarthy",1,joint,B000589;C001046;M001165,,member,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 American Midstream,1,merge,American Midstream,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
@@ -22756,12 +22756,12 @@ Columbus City Schools,1,merge,Columbus City Schools,,organization,Ohio local gov
 Office of Attorney Recruitment and Management,1,merge,Office of Attorney Recruitment and Management,,organization,Department of Justice,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Next Generation Manufacturing Council,1,merge,Next Generation Manufacturing Council,,organization,Associations and other organizations,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Deb Fischer and Tammy Duckworth and Richard J. Durbin and Cheri Bustos,1,joint,F000463;D000622;D000563;B001286,,member,,"checked: the addressees of the GAO 'Move Over' letter bundle, read by the Mac (#1266 re-check)",accepted
-Delta Air Lines and American Airlines and United Airlines and Southwest Airlines,1,joint,Delta Air Lines;American Airlines;United Airlines;Southwest Airlines,,,,"checked: one letter to all four (#164)",accepted
-Governor of Arkansas and Governor of Mississippi,1,joint,Governor of Arkansas;Governor of Mississippi,,,,"checked: one letter to both (#164)",accepted
+Delta Air Lines and American Airlines and United Airlines and Southwest Airlines,1,joint,Delta Air Lines;American Airlines;United Airlines;Southwest Airlines,,,,checked: one letter to all four (#164),accepted
+Governor of Arkansas and Governor of Mississippi,1,joint,Governor of Arkansas;Governor of Mississippi,,,,checked: one letter to both (#164),accepted
 OpenAI and Google and Microsoft and Anthropic and Meta Platforms and Perplexity and X Corp,1,joint,OpenAI;Google;Microsoft;Anthropic;Meta Platforms;organization:Perplexity;X Corp,,,,"checked: one letter to all seven, on AI and election integrity (#164)",accepted
 Tennessee Valley Authority,1,merge,Tennessee Valley Authority,,organization,Government corporations,"a name read from the letter, promoted to preferred (#164)",accepted
 Safe Climate Caucus,1,merge,Safe Climate Caucus,,organization,Caucuses,"a name read from the letter, the authoring caucus named as the subject of its own request (#164)",accepted
-Perplexity,1,merge,Perplexity,,organization,Companies,"a name read from the letter: one of seven AI companies addressed on election-integrity risk (#164)",accepted
+Perplexity,1,merge,Perplexity,,organization,Companies,a name read from the letter: one of seven AI companies addressed on election-integrity risk (#164),accepted
 National Oceanic and Atmospheric Administration and Bureau of Ocean Energy Management,1,joint,National Oceanic and Atmospheric Administration;Bureau of Ocean Energy Management,,organization,,"checked: the addressees named in the letter (the Mac, #1266 re-check batch 16)",accepted
 Metropolitan Council on Jewish Poverty,1,merge,Metropolitan Council on Jewish Poverty,,organization,Nonprofits,"a name read from the letter (#1266 re-check, the Mac)",accepted
 Koch Industries,1,merge,Koch Industries,,organization,Companies,"a name read from the letter (#1266 re-check, the Mac)",accepted
@@ -22812,7 +22812,7 @@ CICIG,1,merge,CICIG,,organization,International organizations,"International Com
 Azar And Verma,1,joint,Department of Health and Human Services;Centers for Medicare and Medicaid Services,,,,"Secretary Azar and Administrator Verma, Part B drug letter (#559), 2026-12-04",accepted
 PacifiCorp,1,merge,PacifiCorp,,organization,Companies,"a company named repeatedly as the subject of the letter about removing its Klamath River dams (Claude Code, 2026-12-03, wrapper-resolution catchup batch (catchup-119/2016 harvests, resolve_wrappers.py recovery))",accepted
 Peter J. Visclosky and Ken Calvert,1,joint,V000108;C000059,,member,,"checked: the addressees named in the letter (OCR recovery, #252)",accepted
-U.S. Embassy in Bogotá,1,merge,U.S. Embassy in Bogotá,,organization,Department of State,"new term added for the Ros-Lehtinen/Diaz-Balart/Sires/Curbelo letter on Cuban medical professionals stranded in Colombia (#204 agency letters pass)",accepted
+U.S. Embassy in Bogotá,1,merge,U.S. Embassy in Bogotá,,organization,Department of State,new term added for the Ros-Lehtinen/Diaz-Balart/Sires/Curbelo letter on Cuban medical professionals stranded in Colombia (#204 agency letters pass),accepted
 San Antonio International Airport,1,merge,San Antonio International Airport,,organization,Texas local government and agencies,"named as the funding recipient in Castro's FY2023 eBus community-project-funding request (wrapper batch 2, 2026-12-04)",accepted
 Chairwoman DeLauro and Ranking Member Granger,1,joint,D000216;G000377,,member,,"checked: the addressees named in the letter (wrapper batch 2, 2026-12-04)",accepted
 "Chairman Roberts, Ranking Member Stabenow, Chairman Conaway, and Ranking Member Peterson",1,joint,R000307;S000770;C001062;P000258,,member,,"checked: the addressees named in the letter (wrapper batch 2, 2026-12-04); same four as the already-accepted 'Pat Roberts, K. Michael Conaway, Debbie Stabenow and Collin C. Peterson' row, different salutation order",accepted
@@ -22842,7 +22842,7 @@ Defense Health Agency,50,merge,Defense Health Agency,,organization,Department of
 Federal Highway Administration,45,merge,Federal Highway Administration,,organization,Department of Transportation,"checked: letters addressed to FHWA officials by title (e.g. Administrator Mary E. Peters, 2004) (#97 unreviewed-candidate triage)",accepted
 Health Resources and Services Administration,45,merge,Health Resources and Services Administration,,organization,Department of Health and Human Services,"checked: letters addressed to the HRSA Administrator by title (e.g. Carole Johnson, 2023) (#97 unreviewed-candidate triage)",accepted
 National Security Agency,36,merge,National Security Agency,,organization,Department of Defense,"checked: letters addressed to the NSA Director by title (e.g. Adm. Michael S. Rogers, 2015, also the target of the Rogers bare-surname split above); #97, 12 November 2026 settled a separate ""NSA"" abbreviation candidate as the same agency",accepted
-National Economic Council,36,merge,National Economic Council,,organization,Executive Office of the President,"checked: letters addressed to the NEC Director by title (#97 unreviewed-candidate triage)",accepted
+National Economic Council,36,merge,National Economic Council,,organization,Executive Office of the President,checked: letters addressed to the NEC Director by title (#97 unreviewed-candidate triage),accepted
 Surgery Center of Oklahoma,1,merge,Surgery Center of Oklahoma,,organization,Companies,"G. Keith Smith, M.D.'s surgical center, posting a letter to RSC Chairman Jim Jordan re H.R. 4160, the State Health Flexibility Act, 2012 (#1643, #1677)",accepted
 Montana Association of Land Trusts,1,merge,Montana Association of Land Trusts,,organization,Nonprofits,"Endorsed naming Alex Diekmann Peak, filed under Senator Daines (#1643, #1677)",accepted
 Action for Children North Carolina,1,merge,Action for Children North Carolina,,organization,Nonprofits,"One of 20+ coalition signers of a letter to Rep. Stark on the Foster Children Opportunity Act, 11 October 2011 (#1643, #1677)",accepted
@@ -23051,7 +23051,7 @@ US Cluster Munition Coalition,1,merge,US Cluster Munition Coalition,,organizatio
 National Beer Wholesalers Association,1,merge,National Beer Wholesalers Association,,organization,Associations and other organizations,"migrated from a hand-added terms.csv row (#1731): letter author (title sweep #1657, 6 December 2026)",accepted
 Club for Growth,1,merge,Club for Growth,,organization,Associations and other organizations,"migrated from a hand-added terms.csv row (#1731): letter author (title sweep #1657, 6 December 2026)",accepted
 Ms. Jackson,1,officeholder,Nuclear Regulatory Commission,,,,"Shirley Ann Jackson, NRC Chairman 1995-1999; addressee of Markey's 10 March 1999 letter (#1711)",accepted
-Louisiana Congressional Delegation,1,merge,Louisiana Congressional Delegation,,organization,Legislative branch,"new term, same form as Massachusetts/Colorado/Ohio Congressional Delegation (#97); the letter's own title is ""On Coordination with the Louisiana Congressional Delegation"" (Claude, #1408)",accepted
+Louisiana Congressional Delegation,1,merge,Louisiana Congressional Delegation,,organization,State of Louisiana,"new term, same form as Massachusetts/Colorado/Ohio Congressional Delegation (#97); the letter's own title is ""On Coordination with the Louisiana Congressional Delegation"" (Claude, #1408)",accepted
 Democratic Women's Caucus,4,merge,Democratic Women's Caucus,,organization,Caucuses,"caucus naming itself in the closing/signature block, no opening-sentence or letterhead match (#1620 sweep, groups 3 and 4)",accepted
 Congressional Progressive Caucus,3,merge,Congressional Progressive Caucus,CPC,organization,Caucuses,"caucus naming itself in the closing/signature block, no opening-sentence or letterhead match (#1620 sweep, group 3)",accepted
 New Democrat Coalition,2,merge,New Democrat Coalition,NDC,organization,Caucuses,"caucus naming itself in the closing/signature block, no opening-sentence or letterhead match (#1620 sweep, group 3)",accepted
@@ -23623,3 +23623,4 @@ The President and Office of Management and Budget,1,joint,The President;Office o
 "Bureau of Democracy, Human Rights, and Labor and Office of International Religious Freedom",1,joint,"Bureau of Democracy, Human Rights, and Labor;Office of International Religious Freedom",,organization,,checked: the two officials named in the letter (#2119),accepted
 The Lancet and Nature Medicine and The New York Times and Time Magazine,1,joint,The Lancet;Nature Medicine;The New York Times;Time Magazine,,organization,,checked: the four publications named in the letter (#2119),accepted
 Prime Minister of Bangladesh and Bangladesh Nationalist Party,1,joint,Prime Minister of Bangladesh;Bangladesh Nationalist Party,,organization,,"checked: bundle of two same-day letters, one to each leader (#2119)",accepted
+Presidential Transition Teams,1,merge,Presidential Transition Teams,,organization,Executive branch,"umbrella grouping for the named transition teams, see hierarchy.csv (#1952)",accepted
