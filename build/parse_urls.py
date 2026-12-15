@@ -265,6 +265,15 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
                       "president trump", "president biden", "president obama",
                       "white house", "wh", "the white house",
                       "pres biden", "pres trump", "pres obama"),
+    "National Women's Business Council": ('nwbc',),
+    "National Small Business Development Center Advisory Board": (),
+    "United States Commercial Service": ('commercial service',),
+    "Securities and Exchange Commission Advisory Committee on Smaller Public Companies": (),
+    "President's Advisory Commission on Asian Americans and Pacific Islanders": (),
+    "White House Initiative on Asian Americans and Pacific Islanders": (),
+    "Delta Regional Authority": ('dra',),
+    "National Finance Center": ('nfc',),
+    "Massachusetts State Legislature": (),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient
