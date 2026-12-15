@@ -137,7 +137,7 @@ def main() -> int:
     # The lesson, assignments and research guide (#1741): real pages, not
     # Google Docs, each with its own locally-hosted "Download as a PDF" copy
     # under downloads/ so the PDF link never points off-site.
-    for page in ("lesson.html", "assignments.html", "research-guide.html"):
+    for page in ("lesson.html", "assignments.html", "research-guide.html", "more-resources.html"):
         shutil.copy2(src / page, out / page)
     if (src / "downloads").exists():
         shutil.copytree(src / "downloads", out / "downloads", dirs_exist_ok=True)
