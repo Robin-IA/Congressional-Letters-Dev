@@ -287,6 +287,18 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
     "Air and Marine Interdiction Coordination Center": ('amicc',),
     "Goddard Institute for Space Studies": ('giss', 'the giss'),
     "National Energy Policy Development Group": ('nepdg',),
+    "Government of Tuvalu": (),
+    "International Security Advisory Board": ('isab',),
+    "Bureau for Cyberspace and the Digital Economy": ('cde',),
+    "Lebanese Armed Forces": ('laf',),
+    "Rapid Support Forces": ('rsf',),
+    "Bureau of South and Central Asian Affairs": ('sca',),
+    "Integrity Committee of the Council of the Inspectors General on Integrity and Efficiency": ('integrity committee',),
+    "China Task Force": (),
+    "Global Engagement Center": ('gec',),
+    "United Nations Office for Project Services": ('unops',),
+    "Chief Rabbinate of Israel": (),
+    "Nuclear Suppliers Group": ('nsg',),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient
