@@ -214,6 +214,54 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
                                         "the inspector general"),
     "Government Publishing Office": ("gpo", "the gpo"),
     "Election Assistance Commission": ("eac", "the eac"),
+    "Election Assistance Commission Standards Board": (
+        "eac standards board", "the eac standards board", "standards board"),
+    "Washington Secretary of State": (
+        "washington secretary of state", "washington sos", "wa secretary of state"),
+    # One entry for the office; the shorter names are cross-references to it
+    # (Robin, 14 December 2026).
+    "Washington State Attorney General": (
+        "Washington Attorney General", "Attorney General of Washington"),
+    "State survey agencies": (
+        "state survey agencies", "state survey agency"),
+    # One entry for the agency; the "&" spelling is a cross-reference to it
+    # (Robin, 14 December 2026).
+    'California Labor and Workforce Development Agency': (
+        'California Labor & Workforce Development Agency',),
+    'House Select Committee on Homeland Security': (),
+    'Aviation Security Advisory Committee': ('asac',),
+    'Coast Guard Training Center Cape May': (),
+    'National Risk Management Center': ('nrmc',),
+    'Federal Acquisition Security Council': ('fasc',),
+    'Energy Threat Analysis Center': ('etac',),
+    'Joint Cyber Defense Collaborative': ('jcdc',),
+    'Cyber Incident Reporting Council': ('circ',),
+    'Coast Guard Patrol Forces Southwest Asia': ('patforswa',),
+    'Salt Typhoon': (),
+    'National Security Commission on Emerging Biotechnology': ('nsceb',),
+    'China Scholarship Council': ('csc', 'the csc'),
+    'Alabama Department of Public Health': (),
+    'Alaska Department of Health': (),
+    'Arkansas Department of Health': (),
+    'Connecticut Department of Public Health': (),
+    'Delaware Department of Health and Social Services': (),
+    'Idaho Department of Health and Welfare': (),
+    'Iowa Department of Inspections and Appeals': (),
+    'Kansas Department for Aging and Disability Services': (),
+    'Kentucky Department for Public Health': (),
+    'Maine Department of Health and Human Services': (),
+    'Michigan Department of Licensing and Regulatory Affairs': (),
+    'Mississippi State Department of Health': (),
+    'Nebraska Department of Health and Human Services': (),
+    'Nevada Department of Health and Human Services': (),
+    'North Dakota Department of Health': (),
+    'Oregon Department of Human Services': (),
+    'Rhode Island Department of Health': (),
+    'South Dakota Department of Health': (),
+    'Tennessee Health Facilities Commission': (),
+    'Utah Department of Health and Human Services': (),
+    'Vermont Department of Health': (),
+    'Wyoming Department of Health': (),
     "Federal Energy Regulatory Commission": ("ferc", "the ferc"),
     "Office of Personnel Management": ("opm", "the opm"),
     "Small Business Administration": ("sba", "the sba"),
@@ -225,6 +273,15 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
                       "president trump", "president biden", "president obama",
                       "white house", "wh", "the white house",
                       "pres biden", "pres trump", "pres obama"),
+    "National Women's Business Council": ('nwbc',),
+    "National Small Business Development Center Advisory Board": (),
+    "United States Commercial Service": ('commercial service',),
+    "Securities and Exchange Commission Advisory Committee on Smaller Public Companies": (),
+    "President's Advisory Commission on Asian Americans and Pacific Islanders": (),
+    "White House Initiative on Asian Americans and Pacific Islanders": (),
+    "Delta Regional Authority": ('dra',),
+    "National Finance Center": ('nfc',),
+    "Massachusetts State Legislature": (),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient

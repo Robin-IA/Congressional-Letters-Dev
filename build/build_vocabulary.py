@@ -87,6 +87,10 @@ PERSON_TITLES = re.compile(
     r"ceo|attorney general|ag)\b\.?\s+\S", re.I)
 
 
+# related.csv's "relation": what each of the two terms is to the other.
+RELATED_AS = {"": ("related", "related"), "formerly": ("formerly", "later")}
+
+
 def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:60]
 
@@ -659,7 +663,9 @@ def main() -> int:
         elif row["term"] not in roots:
             roots.append(row["term"])
     # See also: vocabulary/related.csv, made by hand, one row per pair of
-    # related terms (Citibank and Citigroup), recorded both ways.
+    # related terms (Citibank and Citigroup), recorded both ways. A row whose
+    # "relation" is "formerly" says the first body used to be the second: the
+    # later body shows "Formerly:" and the earlier one "Later:".
     if related_rows:
         for row in related_rows:
             a, b = by_label.get(row["term"]), by_label.get(row["related"])
@@ -667,8 +673,9 @@ def main() -> int:
                 print(f"  related.csv: no term for {row['term']!r} or {row['related']!r}",
                       file=sys.stderr)
                 continue
-            rel(a, "related", b, "preferred", "reviewed")
-            rel(b, "related", a, "preferred", "reviewed")
+            forth, back = RELATED_AS[(row.get("relation") or "").strip()]
+            rel(a, forth, b, "preferred", "reviewed")
+            rel(b, back, a, "preferred", "reviewed")
     placed = {r["term_id"] for r in relations if r["relation"] == "broader"}
     unplaced = [t_["label"] for t_ in terms if t_["kind"] in ("topic", "organization")
                 and t_["status"] == "preferred" and t_["term_id"] not in placed]
@@ -725,8 +732,8 @@ def main() -> int:
 
     related_of = defaultdict(set)
     for r in relations:
-        if r["relation"] == "related" and r["value"] in term_by_id:
-            related_of[r["term_id"]].add(r["value"])
+        if r["relation"] in ("related", "formerly", "later") and r["value"] in term_by_id:
+            related_of[r["term_id"]].add((r["relation"], r["value"]))
     recipient_names = defaultdict(set)
     for r in relations:
         if r["relation"] == "recipientName" and r["term_id"].startswith("M-"):
@@ -763,7 +770,9 @@ def main() -> int:
         if int(t_["letters"] or 0):
             n["letters"] = int(t_["letters"])
         if related_of.get(tid):
-            n["see"] = [{"id": r, "label": term_by_id[r]["label"]} for r in sorted(related_of[tid])]
+            n["see"] = [{"id": r, "label": term_by_id[r]["label"],
+                         **({} if how == "related" else {"as": how})}
+                        for how, r in sorted(related_of[tid])]
         if kids:
             n["children"] = kids
         return n
