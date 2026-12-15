@@ -95,7 +95,7 @@ class PageSuggestions(unittest.TestCase):
                 "acronyms": build_site.search_acronyms(rows, [])}
         res = subprocess.run(
             [NODE, "-e", HARNESS, str(ROOT / "app.js"), json.dumps(data), json.dumps(queries)],
-            capture_output=True, text=True, check=True)
+            capture_output=True, text=True, encoding="utf-8", check=True)
         return json.loads(res.stdout)
 
     def test_typos(self):
@@ -217,7 +217,7 @@ class TopicsAreWholeWords(unittest.TestCase):
         res = subprocess.run(
             [NODE, "-e", TOPIC_HARNESS, str(ROOT / "app.js"), str(ROOT / "build/hub/hub.js"),
              json.dumps([[n, q] for n, q, _ in self.CASES])],
-            capture_output=True, text=True, check=True)
+            capture_output=True, text=True, encoding="utf-8", check=True)
         got = json.loads(res.stdout)
         for page in [k for k in got if k.endswith("#heading")]:
             self.assertEqual(got.pop(page), [
