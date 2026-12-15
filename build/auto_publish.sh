@@ -12,9 +12,12 @@
 #      so data stays current between scheduled publishes even though
 #      publishing itself no longer happens on this timer;
 #   2. if the clock (America/New_York) has reached a time in PUBLISH_SLOTS
-#      that hasn't been done yet today, rebuilds every explorer
-#      (build_congress.py --copy-thumbs), the Download data CSVs, the
-#      vocabulary and the home page, writes the progress report
+#      that hasn't been done yet today, refreshes the committee-letters
+#      corpus shard (committee_letters_to_corpus.py -- filed committee
+#      letters never reach a build without this; see the project's
+#      auto-memory note project_committee_letters_corpus_adapter), rebuilds
+#      every explorer (build_congress.py --copy-thumbs), the Download data
+#      CSVs, the vocabulary and the home page, writes the progress report
 #      (build/progress.py -> PROGRESS.md and progress.csv in the
 #      letters-from-congress-OCR checkout, from the explorers just built,
 #      so it describes what is about to go live), and runs
@@ -167,7 +170,8 @@ while true; do
     now=$(count_thumbs)
     say "publishing (${slot} EST slot): $now thumbnails"
     round_log=$(mktemp)
-    if { python3 build/build_congress.py 105-119 --copy-thumbs \
+    if { python3 build/committee_letters_to_corpus.py \
+         && python3 build/build_congress.py 105-119 --copy-thumbs \
          && python3 build/export_csv.py \
          && python3 build/build_vocabulary.py \
          && python3 build/build_hub.py \
