@@ -220,6 +220,10 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
         "washington secretary of state", "washington sos", "wa secretary of state"),
     "State survey agencies": (
         "state survey agencies", "state survey agency"),
+    # One entry for the agency; the "&" spelling is a cross-reference to it
+    # (Robin, 14 December 2026).
+    'California Labor and Workforce Development Agency': (
+        'California Labor & Workforce Development Agency',),
     'House Select Committee on Homeland Security': (),
     'Aviation Security Advisory Committee': ('asac',),
     'Coast Guard Training Center Cape May': (),
