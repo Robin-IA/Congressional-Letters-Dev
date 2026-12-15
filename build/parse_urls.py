@@ -220,6 +220,8 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
         "washington secretary of state", "washington sos", "wa secretary of state"),
     "State survey agencies": (
         "state survey agencies", "state survey agency"),
+    'National Security Commission on Emerging Biotechnology': ('nsceb',),
+    'China Scholarship Council': ('csc', 'the csc'),
     'Alabama Department of Public Health': (),
     'Alaska Department of Health': (),
     'Arkansas Department of Health': (),
