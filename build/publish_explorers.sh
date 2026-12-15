@@ -11,6 +11,11 @@
 #   python3 build/build_bills_viz.py        # after build_hub.py and fetch_congress_bills.py
 #   build/publish_explorers.sh
 #
+# auto_publish.sh runs the topics/topics-by-state/knowledge-graph/bills-viz
+# builds itself as part of its own chain (added 14 December 2026, #2271 --
+# these four were going stale with no automatic path to a publish at all).
+# This manual order is for a one-off run outside that loop.
+#
 # Creates a repository only if it does not exist (creating one is Robin's call:
 # run this only when asked). CONGRESSES="105" publishes only those explorers
 # (and the home page), leaving the others as they are. Refuses to push to a name that forwards to another

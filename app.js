@@ -695,12 +695,24 @@ async function viewMember(id) {
   const m = byId.get(id);
   if (!m) return el('div', { class: 'empty' }, 'No such member.');
   // No member file is written for a member with no letters; don't ask for it.
-  const all = (m.letters || m.received || m.posted || m.cosigned) ? await lettersOf(id) : [];
+  let all = (m.letters || m.received || m.posted || m.cosigned) ? await lettersOf(id) : [];
+  // A &topic= param (from the Patterns/Topics by state page, #2271) narrows
+  // this member's whole page to just the letters tagged with that one topic,
+  // the same tag topicTags() reads and links from.
+  const topicFilter = params().get('topic');
+  if (topicFilter) {
+    all = all.filter(r => (get(r, 'topics') || '').split(',').filter(Boolean).includes(topicFilter));
+  }
   // A short caveat under the member's name (#13), from data/member-notes.csv
   // via build_congress.py's member_notes(): so far only Jesse Jackson Jr.,
   // whose two websites overlapped and one of which also carried campaign
   // material that is deliberately left out of this corpus.
   const noteBox = m.note ? el('p', { class: 'note' }, m.note) : null;
+  const topicNotice = topicFilter
+    ? el('p', { class: 'note' },
+        `Showing only letters about ${topicFilter}. `,
+        link({ member: id }, null, 'Clear filter'))
+    : null;
   // Four lists (Robin, 17 November 2026, #175, #352; cosigned added #41):
   // letters this member's office wrote; letters written to them (posted on
   // their site, or found on another site and addressed to them, "As
@@ -731,8 +743,10 @@ async function viewMember(id) {
         wikidataLine(m),
         noteBox),
       el('div', { class: 'empty' },
-        el('p', {}, 'No letters were found on this member’s website from this Congress.'),
-        archivedSite(m)));
+        el('p', {}, topicFilter
+          ? `No letters from ${m.name} about ${topicFilter} were found in this Congress. `
+          : 'No letters were found on this member’s website from this Congress.'),
+        topicFilter ? link({ member: id }, null, 'Clear filter') : archivedSite(m)));
   }
 
   const p = params();
@@ -764,6 +778,7 @@ async function viewMember(id) {
         }, siteName(m))),
       wikidataLine(m),
       noteBox,
+      topicNotice,
       el('div', { class: 'stats' },
         el('div', {},
           el('span', { class: 'v tab' }, num(groups.written.length)),
