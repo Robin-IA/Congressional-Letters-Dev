@@ -218,6 +218,10 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
         "eac standards board", "the eac standards board", "standards board"),
     "Washington Secretary of State": (
         "washington secretary of state", "washington sos", "wa secretary of state"),
+    # One entry for the office; the shorter names are cross-references to it
+    # (Robin, 14 December 2026).
+    "Washington State Attorney General": (
+        "Washington Attorney General", "Attorney General of Washington"),
     "State survey agencies": (
         "state survey agencies", "state survey agency"),
     # One entry for the agency; the "&" spelling is a cross-reference to it
