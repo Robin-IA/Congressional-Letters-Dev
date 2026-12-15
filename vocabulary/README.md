@@ -89,6 +89,7 @@ so. `tree.json` is the hierarchy nested and sorted, for the home page.
 | `relations.csv` | relationship: `term_id`, `relation`, `value`, `status`, `source` |
 | `sources.csv` | vocabulary or dataset a term or relation comes from, with its license |
 | `hierarchy.csv` | term placed by hand: `term`, `broader` |
+| `related.csv` | pair of terms linked by hand: `term`, `related`, `kind` (what to make of `related` if no letter names it yet), `note`, `relation`. Blank `relation` shows "See also" on both; `formerly` says `term` used to be `related`, and shows "Formerly:" on the first and "Later:" on the second |
 | `acronyms.csv` | acronym given a meaning by hand, for the search page (#1448): `acronym`, `meaning`, `tag` (a topic or agency, or blank), `forms` (other words for it, separated by vertical bars). Read by `build_site.py` before the organizations' own abbreviations, which it takes precedence over. AI is artificial intelligence and SI superintelligence; a search for AI also finds superintelligence (Robin, #1461). Both acronyms' `tag` is `Artificial intelligence`, and `superintelligence`/`super intelligence`/`superintelligent`/`artificial superintelligence` are `matchWord`s of that topic in `topics.py`, so the cross-reference also holds in the vocabulary itself, not just in search ranking. |
 | `tree.json` | the hierarchy, nested and sorted alphabetically |
 | `vocabulary.json` | everything above, each term with its relations, plus the tree, for programs |
@@ -112,6 +113,8 @@ its ID changes; references should go through `vocabulary.json`.
 | `altLabel` | another name or spelling for the term |
 | `abbreviation` | the abbreviation the letters use (FEMA) |
 | `exactMatch` | the same thing in another vocabulary: Wikidata, Bioguide |
+| `related` | another term worth seeing (See also) |
+| `formerly`, `later` | the body this one replaced, and the body that replaced it |
 | `servedIn` | a Congress a member served in |
 | `officeHolderName` | a surname by which letters name an office ("Garland" for the Department of Justice) |
 | `matchWord` | a word that tags a letter with a topic |
