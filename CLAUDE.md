@@ -164,6 +164,24 @@ than typing it.
 
 ## Traps that have cost real time
 
+**`build/build_vocabulary.py` in a fresh worktree silently skips every
+congress-legislators enrichment** (15 December 2026, while testing #2475's
+fix). `data/legislators/` is gitignored (large `unitedstates/congress-
+legislators` JSON, not tracked), so a fresh worktree has none of it;
+`legislators()` just returns `{}` with no error, and every member's
+`altLabel`/`exactMatch` relations (nicknames like "Bernie Sanders",
+Wikidata IDs) are silently missing from the rebuilt `vocabulary/relations
+.csv` -- caught only because `test_search_suggestions.py`'s nickname
+lookup failed against a worktree rebuild but passed against the live
+checkout's own committed data. Unlike `data/letters-parsed.jsonl` (a
+large, regenerable, session-specific cache this same section already
+warns about), `data/legislators/` is small, static, external reference
+data, so it's safe to copy into a worktree before running
+`build_vocabulary.py` there: `cp
+~/ia/congressional-member-letters/data/legislators/*.json
+<worktree>/data/legislators/`. Without it, a worktree-built
+`vocabulary/relations.csv` is quietly incomplete, not merely different.
+
 **A stuck PDF-to-text/OCR derive on an archive.org item is often fixable with
 item metadata, not a re-upload** (Robin, 12 December 2026). Two specific
 failure modes, both seen on committee-letter PDFs:
