@@ -163,3 +163,12 @@ reordered.
 only after reading the record in full against that copy (Robin, 1 December
 2026): not a 100% match is not a duplicate, and goes back to the two tests
 above instead.
+
+### `retired-records.csv`
+
+A filed record retired as a true duplicate keeps everything it had, so it can
+be restored (Robin, 14 December 2026). One row per record: its `digest`, the
+`replaced_by` digest of the record that stays, its title, date, recipient,
+topics and authors with their sources, and `reviewed_row`, its row from
+`vocabulary/letters-reviewed.csv`. Its posting also has a row in `letters.csv`,
+with a reason beginning "duplicate:".
