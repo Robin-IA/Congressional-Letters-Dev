@@ -17,11 +17,20 @@
 #      letters never reach a build without this; see the project's
 #      auto-memory note project_committee_letters_corpus_adapter), rebuilds
 #      every explorer (build_congress.py --copy-thumbs), the Download data
-#      CSVs, the vocabulary and the home page, writes the progress report
-#      (build/progress.py -> PROGRESS.md and progress.csv in the
-#      letters-from-congress-OCR checkout, from the explorers just built,
-#      so it describes what is about to go live), and runs
+#      CSVs, the vocabulary and the home page, then the Patterns page's own
+#      four visualizations (build_topics_viz.py, build_topics_by_state_viz.py,
+#      build_knowledge_graph.py and build_bills_viz.py -- these are not part
+#      of build_hub.py itself and were going stale with no automatic publish
+#      path at all, discovered 14 December 2026 chasing #2271: a state's
+#      member breakdown and its state-shaped highlight both already worked
+#      in the committed code, just never reached the live site), writes the
+#      progress report (build/progress.py -> PROGRESS.md and progress.csv in
+#      the letters-from-congress-OCR checkout, from the explorers just
+#      built, so it describes what is about to go live), and runs
 #      publish_explorers.sh. A failed report does not stop a publish.
+#      build_bills_viz.py reuses whatever data/bills-119-*.json already
+#      holds; it does not call the slow, resumable fetch_congress_bills.py,
+#      which stays a manual, occasional step same as the Wayback harvests.
 #      CONDITIONAL_SLOT is the same, except it only runs if
 #      vocabulary/letters-reviewed.csv has more rows than at the last
 #      publish -- new letters, not just new vocabulary or thumbnails.
@@ -175,6 +184,10 @@ while true; do
          && python3 build/export_csv.py \
          && python3 build/build_vocabulary.py \
          && python3 build/build_hub.py \
+         && python3 build/build_topics_viz.py \
+         && python3 build/build_topics_by_state_viz.py \
+         && python3 build/build_knowledge_graph.py \
+         && python3 build/build_bills_viz.py \
          && { python3 build/progress.py || echo "progress report FAILED; publishing anyway"; } \
          && bash build/publish_explorers.sh; } >>"$round_log" 2>&1; then
       cat "$round_log" >> "$LOG"

@@ -308,11 +308,14 @@ footer p + p { margin-top: 1em; }
   }
 
   // A member's page: in the chosen Congress's explorer, or across all of
-  // them on the home page. The explorers sit beside the home page.
-  function memberHref(id, when) {
+  // them on the home page. The explorers sit beside the home page. Carries
+  // the topic along (#2271), so the member's page opens already narrowed to
+  // the letters that put them in this state's count.
+  function memberHref(id, when, topic) {
+    var t = "&topic=" + encodeURIComponent(topic);
     return when === "all"
-      ? "./?view=by-member&person=" + encodeURIComponent(id)
-      : "../Explorer-Congressional-Letters-" + when + "/?member=" + encodeURIComponent(id);
+      ? "./?view=by-member&person=" + encodeURIComponent(id) + t
+      : "../Explorer-Congressional-Letters-" + when + "/?member=" + encodeURIComponent(id) + t;
   }
 
   function pick(code) {
@@ -346,7 +349,7 @@ footer p + p { margin-top: 1em; }
       var list = showAll ? people : people.slice(0, FEW);
       var body = el("tbody", {}, list.map(function (p) {
         return el("tr", {}, [
-          el("th", { scope: "row" }, el("a", { href: memberHref(p.id, when) }, p.name)),
+          el("th", { scope: "row" }, el("a", { href: memberHref(p.id, when, topic) }, p.name)),
           el("td", {}, num(p.count))]);
       }));
       // The heading stays in place: moving it would drop the focus it holds.
