@@ -491,6 +491,16 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
         if pause:
             time.sleep(pause)
 
+    # Two in a row above breaks out of the loop over ``range(pages)``
+    # entirely, so any page after the break point was never asked for at
+    # all -- not a success (not in ``done``), not a tracked failure (not in
+    # ``failed``). Folding those in here means the end-of-host retry below
+    # gives them the same fair second try as the pages that actually failed,
+    # and the final union loop never reads ``done[page]`` for a page nobody
+    # ever attempted (#2156).
+    failed.extend(page for page in range(pages)
+                  if page not in done and page not in failed)
+
     # One more try at the pages still failed, after a real rest, before
     # giving up on the host -- see end_of_host_retry_pause's docstring.
     # Cheap when it changes nothing: everything else is already saved, and
