@@ -23569,3 +23569,57 @@ Reproductive Health Technologies Project,1,merge,Reproductive Health Technologie
 Sampada Grameen Mahila Sanstha (SANGRAM),1,merge,Sampada Grameen Mahila Sanstha (SANGRAM),,organization,Nonprofits,Indian HIV/AIDS nonprofit (#2224),accepted
 Avert Society,1,merge,Avert Society,,organization,Nonprofits,"Indian HIV/AIDS nonprofit, funding pass-through for SANGRAM (#2224)",accepted
 Defense Security Service,1,merge,Defense Security Service,,organization,Department of Defense,literal recipient (#2224),accepted
+Prime Minister of Tuvalu,1,merge,Prime Minister of Tuvalu,,office,Foreign governments,literal recipient (#2119),accepted
+President of Tanzania,1,merge,President of Tanzania,,office,Foreign governments,literal recipient (#2119),accepted
+Ministry of Foreign Affairs of Russia,1,merge,Ministry of Foreign Affairs of Russia,,organization,Foreign governments,literal recipient (#2119),accepted
+National Iranian Oil Company,1,merge,National Iranian Oil Company,,organization,Companies,Iranian state oil company (#2119),accepted
+Corporate Council on Africa,1,merge,Corporate Council on Africa,,organization,Associations and other organizations,trade association (#2119),accepted
+Institute of Electrical and Electronics Engineers,1,merge,Institute of Electrical and Electronics Engineers,,organization,Associations and other organizations,professional association (#2119),accepted
+Ministry of Home Affairs of India,1,merge,Ministry of Home Affairs of India,,organization,Foreign governments,literal recipient (#2119),accepted
+Compassion International,1,merge,Compassion International,,organization,Nonprofits,international charity (#2119),accepted
+Nigeria Network of NGOs,1,merge,Nigeria Network of NGOs,,organization,Nonprofits,Nigerian NGO coalition (#2119),accepted
+Bureau of Diplomatic Security,1,merge,Bureau of Diplomatic Security,,office,Department of State,literal recipient (#2119),accepted
+Bureau of African Affairs,1,merge,Bureau of African Affairs,,office,Department of State,literal recipient (#2119),accepted
+Office of the Legal Adviser,1,merge,Office of the Legal Adviser,,office,Department of State,literal recipient (#2119),accepted
+Ministry of Foreign Affairs of Bangladesh,1,merge,Ministry of Foreign Affairs of Bangladesh,,organization,Foreign governments,literal recipient (#2119),accepted
+United States Naval Forces Europe,1,merge,United States Naval Forces Europe,,organization,Department of the Navy,literal recipient (#2119),accepted
+Ministry of External Affairs of India,1,merge,Ministry of External Affairs of India,,organization,Foreign governments,literal recipient (#2119),accepted
+Newport Wafer Fab,1,merge,Newport Wafer Fab,,organization,Companies,UK semiconductor fabricator (#2119),accepted
+Nexperia,1,merge,Nexperia,,organization,Companies,Dutch semiconductor company (#2119),accepted
+Honor Device Co.,1,merge,Honor Device Co.,,organization,Companies,Chinese phone maker split from Huawei (#2119),accepted
+CRRC Corporation,1,merge,CRRC Corporation,,organization,Companies,Chinese state rail manufacturer (#2119),accepted
+Humanists International,1,merge,Humanists International,,organization,Nonprofits,advocacy nonprofit (#2119),accepted
+Office of Global Women's Issues,1,merge,Office of Global Women's Issues,,office,Department of State,literal recipient (#2119),accepted
+Boston University,1,merge,Boston University,,organization,Colleges and universities,literal recipient (#2119),accepted
+Sinochem,1,merge,Sinochem,,organization,Companies,Chinese state chemical company (#2119),accepted
+The Lancet,1,merge,The Lancet,,organization,Companies,"medical journal, literal co-recipient (#2119)",accepted
+Nature Medicine,1,merge,Nature Medicine,,organization,Companies,"medical journal, literal co-recipient (#2119)",accepted
+Time Magazine,1,merge,Time Magazine,,organization,Companies,"news magazine, literal co-recipient (#2119)",accepted
+Penn Biden Center for Diplomacy and Global Engagement,1,merge,Penn Biden Center for Diplomacy and Global Engagement,,organization,Nonprofits,university-affiliated policy center (#2119),accepted
+Helping Hand for Relief and Development,1,merge,Helping Hand for Relief and Development,,organization,Nonprofits,humanitarian nonprofit (#2119),accepted
+Group 42,1,merge,Group 42,,organization,Companies,Emirati AI company (#2119),accepted
+Office of International Religious Freedom,1,merge,Office of International Religious Freedom,,office,Department of State,literal recipient (#2119),accepted
+Shenzhen Holy Reformed Church,1,merge,Shenzhen Holy Reformed Church,,organization,Nonprofits,"Chinese house-church refugee group, known as the Mayflower Church (#2119)",accepted
+Hikvision,1,merge,Hikvision,,organization,Companies,Chinese surveillance equipment maker (#2119),accepted
+Rosatom,1,merge,Rosatom,,organization,Companies,Russian state nuclear company (#2119),accepted
+"Bureau of Democracy, Human Rights, and Labor",1,merge,"Bureau of Democracy, Human Rights, and Labor",,office,Department of State,literal co-recipient (#2119),accepted
+The Economist,1,merge,The Economist,,organization,Companies,literal recipient (#2119),accepted
+Bangladesh Nationalist Party,1,merge,Bangladesh Nationalist Party,,organization,Associations and other organizations,literal co-recipient (#2119),accepted
+Government of Tuvalu,1,merge,Government of Tuvalu,,organization,Foreign governments,see hierarchy.csv (#2119),accepted
+International Security Advisory Board,1,merge,International Security Advisory Board,,organization,Department of State,see hierarchy.csv (#2119),accepted
+Bureau for Cyberspace and the Digital Economy,1,merge,Bureau for Cyberspace and the Digital Economy,,organization,Department of State,see hierarchy.csv (#2119),accepted
+Lebanese Armed Forces,1,merge,Lebanese Armed Forces,,organization,Foreign governments,see hierarchy.csv (#2119),accepted
+Rapid Support Forces,1,merge,Rapid Support Forces,,organization,Foreign governments,see hierarchy.csv (#2119),accepted
+Bureau of South and Central Asian Affairs,1,merge,Bureau of South and Central Asian Affairs,,organization,Department of State,see hierarchy.csv (#2119),accepted
+Integrity Committee of the Council of the Inspectors General on Integrity and Efficiency,1,merge,Integrity Committee of the Council of the Inspectors General on Integrity and Efficiency,,organization,Council of the Inspectors General on Integrity and Efficiency,see hierarchy.csv (#2119),accepted
+China Task Force,1,merge,China Task Force,,organization,Legislative branch,see hierarchy.csv (#2119),accepted
+Global Engagement Center,1,merge,Global Engagement Center,,organization,Department of State,see hierarchy.csv (#2119),accepted
+United Nations Office for Project Services,1,merge,United Nations Office for Project Services,,organization,International organizations,see hierarchy.csv (#2119),accepted
+Chief Rabbinate of Israel,1,merge,Chief Rabbinate of Israel,,organization,Foreign governments,see hierarchy.csv (#2119),accepted
+Nuclear Suppliers Group,1,merge,Nuclear Suppliers Group,,organization,International organizations,see hierarchy.csv (#2119),accepted
+Department of State and Department of the Treasury,1,joint,Department of State;Department of the Treasury,,organization,,checked: the two secretaries named in the letter (#2119),accepted
+The President and Office of Management and Budget,1,joint,The President;Office of Management and Budget,,organization,,checked: the addressees named in the letter (#2119),accepted
+"Office of International Religious Freedom and Bureau of Population, Refugees, and Migration",1,joint,"Office of International Religious Freedom;Bureau of Population, Refugees, and Migration",,organization,,checked: the two officials named in the letter (#2119),accepted
+"Bureau of Democracy, Human Rights, and Labor and Office of International Religious Freedom",1,joint,"Bureau of Democracy, Human Rights, and Labor;Office of International Religious Freedom",,organization,,checked: the two officials named in the letter (#2119),accepted
+The Lancet and Nature Medicine and The New York Times and Time Magazine,1,joint,The Lancet;Nature Medicine;The New York Times;Time Magazine,,organization,,checked: the four publications named in the letter (#2119),accepted
+Prime Minister of Bangladesh and Bangladesh Nationalist Party,1,joint,Prime Minister of Bangladesh;Bangladesh Nationalist Party,,organization,,"checked: bundle of two same-day letters, one to each leader (#2119)",accepted
