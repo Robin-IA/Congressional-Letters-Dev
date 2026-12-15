@@ -691,6 +691,8 @@ def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
                 'class="home" href="../Explorer-Letters/?view=topics"', "home link")
     html = swap(html, 'class="footer-home" href="../"',
                 'class="footer-home" href="../Explorer-Letters/"', "footer home link")
+    html = swap(html, 'class="resources" href="../resources.html"',
+                'class="resources" href="../Explorer-Letters/resources.html"', "resources link")
     html = swap(html, 'class="crumb" href="../"',
                 'class="crumb" href="../Explorer-Letters/"', "crumb link")
     html = swap(html, 'class="brand title" href="../"',
