@@ -8132,7 +8132,7 @@ Financial Regulators Credit Suisse,3,merge,Financial regulators (several),,,,"ch
 First Lady,4,merge,First Lady of the United States,,,,"checked: Mrs. Michelle Obama, First Lady of the United States; Hastings 2010 (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
 Fisher,3,officeholder,Army Corps of Engineers,,,,"checked: Ryan A. Fisher, Acting Assistant Secretary of the Army, addressed at Army Corps of Engineers; Moran 2017 (same as accepted Darcy rows) (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
 Focus On Access,3,officeholder,Office of the US Trade Representative,,,,"checked: Dear Ambassador Schwab, US Trade Representative; Waxman 2008 (file name wrong) (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
-For Doj Ig,3,merge,Council of the Inspectors General on Integrity and Efficiency,,organization,Inspectors general,"checked: Dear Mr. Perkins = Kevin L. Perkins, Chair Integrity Committee, Council of IGs on Integrity and Efficiency; Grassley 2011 Fast and Furious (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
+For Doj Ig,3,merge,Council of the Inspectors General on Integrity and Efficiency,,organization,Executive Office of the President,"checked: Dear Mr. Perkins = Kevin L. Perkins, Chair Integrity Committee, Council of IGs on Integrity and Efficiency; Grassley 2011 Fast and Furious (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
 For Impediments,3,officeholder,Army Corps of Engineers,,,,"checked: Dear Secretary Darcy, Assistant Secretary for Civil Works (Army), Grassley 2012 (file name wrong) (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
 Forest Laboratories Inc,3,merge,Forest Laboratories,,organization,Companies,"checked: Dear Mr. Solomon, Chairman and CEO Forest Laboratories, Inc.; Grassley 2010 (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
 Fta Final,3,officeholder,Federal Transit Administration,,,,"checked: Dear Acting Administrator Williams, FTA; 2020 letters (#97 'Not yet reviewed', the Mac, 18 Nov 2026)",accepted
@@ -16008,8 +16008,8 @@ Steve Womack and Mike Quigley,1,joint,W000809;Q000023,,member,,"checked: the add
 Missouri Department of Health and Senior Services,1,merge,Missouri Department of Health and Senior Services,,organization,Missouri state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Governor of Missouri, Missouri Department of Social Services and Missouri Department of Health and Senior Services",1,joint,Governor of Missouri;Missouri Department of Social Services;Missouri Department of Health and Senior Services,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Grain Belt Express,1,merge,Grain Belt Express,,organization,Companies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-California Labor & Workforce Development Agency,1,merge,California Labor & Workforce Development Agency,,organization,California state government agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
-Department of Labor and California Labor & Workforce Development Agency,1,joint,Department of Labor;California Labor & Workforce Development Agency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
+California Labor & Workforce Development Agency,1,merge,California Labor and Workforce Development Agency,,organization,California state government agencies,"the same agency, written with ""&"": one entry, under the ""and"" spelling (Robin, 14 December 2026)",accepted
+Department of Labor and California Labor and Workforce Development Agency,1,joint,Department of Labor;California Labor and Workforce Development Agency,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
 Montgomery County Police Department,1,merge,Montgomery County Police Department,,organization,Maryland local government and agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 Department of Agriculture Office of Inspector General,1,merge,Department of Agriculture Office of Inspector General,,office,Federal agencies,"a recipient read from the letter's address block (Mac reading, 106th-115th)",accepted
 "Department of Agriculture, Government Accountability Office and Department of Agriculture Office of Inspector General",1,joint,Department of Agriculture;Government Accountability Office;Department of Agriculture Office of Inspector General,,,,"checked: the addressees named in the letter (Mac reading, 106th-115th)",accepted
@@ -22944,7 +22944,7 @@ New York State Department of Transportation,11,merge,New York State Department o
 Connecticut Department of Transportation,11,merge,Connecticut Department of Transportation,,organization,Connecticut state government agencies,"checked: 2016-2017, Commissioner Redeker (#97 unreviewed-candidate triage)",accepted
 Embassy of India,11,merge,Embassy of India,,organization,Foreign governments,"checked: 2020-2022, Ambassador Sandhu (#97 unreviewed-candidate triage)",accepted
 United States Sentencing Commission,9,merge,United States Sentencing Commission,,organization,Courts,checked: Judge Hinojosa (2007) through the Commission itself (2025) (#97 unreviewed-candidate triage),accepted
-Council of the Inspectors General on Integrity and Efficiency,9,merge,Council of the Inspectors General on Integrity and Efficiency,CIGIE,organization,Inspectors general,checked: Chairs Perkins (2011) through Mason (2026) (#97 unreviewed-candidate triage),accepted
+Council of the Inspectors General on Integrity and Efficiency,9,merge,Council of the Inspectors General on Integrity and Efficiency,CIGIE,organization,Executive Office of the President,checked: Chairs Perkins (2011) through Mason (2026) (#97 unreviewed-candidate triage),accepted
 Connecticut Public Utilities Regulatory Authority,9,merge,Connecticut Public Utilities Regulatory Authority,PURA,organization,Connecticut state government agencies,checked: 2014-2024 (#97 unreviewed-candidate triage),accepted
 Embassy of Mexico,9,merge,Embassy of Mexico,,organization,Foreign governments,checked: Ambassadors Medina Mora (2014) through Moctezuma (2023) (#97 unreviewed-candidate triage),accepted
 Congress Members,9,merge,Members of Congress,,organization,Legislative branch,"checked: form letters addressed broadly to every Member (2015-2025), the same kind of legitimate class-noun recipient as the existing 'Congressional leadership' term (#97 unreviewed-candidate triage)",accepted
@@ -23357,3 +23357,199 @@ Lindsey Graham and Dianne Feinstein,4,joint,G000359;F000062,,member,,"checked: L
 Deputy Director Bongino,1,officeholder,Federal Bureau of Investigation,,,,"Dan Bongino, FBI Deputy Director from February 2025 (not Senate-confirmed); committee-letters batch 4, judiciary.senate.gov (#23, #2019)",accepted
 Acting Director Pittella,1,officeholder,U.S. Marshals Service,,,,"Mark P. Pittella, Acting Director of the U.S. Marshals Service as of April 2025; committee-letters batch 4, judiciary.senate.gov (#23, #2019)",accepted
 Director Peters,1,officeholder,Bureau of Prisons,,,,"Colette Peters, Bureau of Prisons Director since 2022; distinct from Sen. Gary Peters (bioguide P000595), already registered under the bare surname 'Peters' as a member term; committee-letters batch 4, judiciary.senate.gov (#23, #2019)",accepted
+Election Assistance Commission Standards Board,1,merge,Election Assistance Commission Standards Board,,organization,Election Assistance Commission,"HAVA's own advisory board on voting system guidelines, membership drawn from state and local election officials (#2207)",accepted
+Washington Secretary of State,1,merge,Washington Secretary of State,,organization,Washington state officials,"the office, not the person; joins Governor of Washington under the state's own officials (#2207)",accepted
+Election Technology Council,1,merge,Election Technology Council,,organization,Associations and other organizations,voting machine makers' trade association (#2207),accepted
+Americans for Campaign Reform,1,merge,Americans for Campaign Reform,,organization,Associations and other organizations,"campaign-finance reform advocacy group, same bucket as Common Cause (#2207)",accepted
+Democracy 21,1,merge,Democracy 21,,organization,Associations and other organizations,"campaign-finance reform advocacy group, same bucket as Common Cause (#2207)",accepted
+Chairman Miller and Ranking Member Brady,1,joint,M001150;B001227,,member,,"the addressees named in the letter, House Administration chair and ranking member in the 113th Congress (#2207)",accepted
+Schering-Plough,1,merge,Schering-Plough,,organization,Companies,pharmaceutical company (#2127),accepted
+Accreditation Council for Continuing Medical Education,1,merge,Accreditation Council for Continuing Medical Education,,organization,Nonprofits,accredits continuing medical education (#2127),accepted
+American College of Cardiology,1,merge,American College of Cardiology,,organization,Associations and other organizations,"professional association, same bucket as American Nurses Association and the American Bar Association (#2127)",accepted
+Cardiovascular Research Foundation,1,merge,Cardiovascular Research Foundation,,organization,Nonprofits,medical research nonprofit (#2127),accepted
+National Council of State Boards of Nursing,1,merge,National Council of State Boards of Nursing,,organization,Nonprofits,nursing-licensure standards body (#2127),accepted
+MV Realty,1,merge,MV Realty,,organization,Companies,real estate company (#2127),accepted
+American Home Furnishings Alliance,1,merge,American Home Furnishings Alliance,,organization,Associations and other organizations,furniture makers' trade association (#2127),accepted
+Home Furnishings Association,1,merge,Home Furnishings Association,,organization,Associations and other organizations,furniture retailers' trade association (#2127),accepted
+Atria Senior Living,1,merge,Atria Senior Living,,organization,Companies,"assisted-living company, same bucket as Brookdale Senior Living (#2127)",accepted
+Sunrise Senior Living,1,merge,Sunrise Senior Living,,organization,Companies,"assisted-living company, same bucket as Brookdale Senior Living (#2127)",accepted
+National Insurance Crime Bureau,1,merge,National Insurance Crime Bureau,,organization,Nonprofits,insurance-fraud prevention nonprofit (#2127),accepted
+State survey agencies,1,merge,State survey agencies,,organization,State and local government,collective term for the state agencies CMS designates to survey/inspect nursing homes; used here instead of listing each of 52 states and territories on one bundled letter (#2127),accepted
+Alabama Department of Public Health,1,merge,Alabama Department of Public Health,,organization,Alabama state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Alaska Department of Health,1,merge,Alaska Department of Health,,organization,Alaska state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Arkansas Department of Health,1,merge,Arkansas Department of Health,,organization,Arkansas state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Connecticut Department of Public Health,1,merge,Connecticut Department of Public Health,,organization,Connecticut state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Delaware Department of Health and Social Services,1,merge,Delaware Department of Health and Social Services,,organization,Delaware state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Idaho Department of Health and Welfare,1,merge,Idaho Department of Health and Welfare,,organization,Idaho state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Iowa Department of Inspections and Appeals,1,merge,Iowa Department of Inspections and Appeals,,organization,Iowa state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Kansas Department for Aging and Disability Services,1,merge,Kansas Department for Aging and Disability Services,,organization,Kansas state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Kentucky Department for Public Health,1,merge,Kentucky Department for Public Health,,organization,Kentucky state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Maine Department of Health and Human Services,1,merge,Maine Department of Health and Human Services,,organization,Maine state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Michigan Department of Licensing and Regulatory Affairs,1,merge,Michigan Department of Licensing and Regulatory Affairs,,organization,Michigan state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Mississippi State Department of Health,1,merge,Mississippi State Department of Health,,organization,Mississippi state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Nebraska Department of Health and Human Services,1,merge,Nebraska Department of Health and Human Services,,organization,Nebraska state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Nevada Department of Health and Human Services,1,merge,Nevada Department of Health and Human Services,,organization,Nevada state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+North Dakota Department of Health,1,merge,North Dakota Department of Health,,organization,North Dakota state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Oregon Department of Human Services,1,merge,Oregon Department of Human Services,,organization,Oregon state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Rhode Island Department of Health,1,merge,Rhode Island Department of Health,,organization,Rhode Island state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+South Dakota Department of Health,1,merge,South Dakota Department of Health,,organization,South Dakota state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Tennessee Health Facilities Commission,1,merge,Tennessee Health Facilities Commission,,organization,Tennessee state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Utah Department of Health and Human Services,1,merge,Utah Department of Health and Human Services,,organization,Utah state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Vermont Department of Health,1,merge,Vermont Department of Health,,organization,Vermont state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Wyoming Department of Health,1,merge,Wyoming Department of Health,,organization,Wyoming state government agencies,the state agency CMS designates to survey/inspect nursing homes (#2127),accepted
+Chairman Nelson and Ranking Member Collins,1,joint,N000032;C001035,,member,,"the addressees named in the letter, Aging Committee chair and ranking member in the 113th Congress (#2127)",accepted
+"Atria Senior Living, Brookdale Senior Living and Sunrise Senior Living",1,joint,Atria Senior Living;Brookdale Senior Living;Sunrise Senior Living,,organization,,"three like letters in one file, each to an assisted-living company (#2127)",accepted
+American Chamber of Commerce in Hong Kong,1,merge,American Chamber of Commerce in Hong Kong,,organization,Associations and other organizations,Hong Kong business chamber (#2120),accepted
+Adidas,1,merge,Adidas,,organization,Companies,apparel company (#2120),accepted
+GGV Capital,1,merge,GGV Capital,,organization,Companies,venture capital firm (#2120),accepted
+Walden International,1,merge,Walden International,,organization,Companies,venture capital firm (#2120),accepted
+Qualcomm,1,merge,Qualcomm,,organization,Companies,"semiconductor company; the letter's addressee, Qualcomm Ventures, is its venture arm (#2120)",accepted
+GSR Ventures,1,merge,GSR Ventures,,organization,Companies,venture capital firm (#2120),accepted
+Sequoia Capital,1,merge,Sequoia Capital,,organization,Companies,venture capital firm (#2120),accepted
+National Committee on U.S.-China Relations,1,merge,National Committee on U.S.-China Relations,,organization,Nonprofits,US-China relations nonprofit (#2120),accepted
+US-China Business Council,1,merge,US-China Business Council,,organization,Nonprofits,US-China trade nonprofit (#2120),accepted
+Autel Robotics,1,merge,Autel Robotics,,organization,Companies,Chinese drone manufacturer (#2120),accepted
+G42,1,merge,G42,,organization,Companies,Emirati AI company (#2120),accepted
+WuXi AppTec,1,merge,WuXi AppTec,,organization,Companies,Chinese biotech company (#2120),accepted
+GenScript Biotech,1,merge,GenScript Biotech,,organization,Companies,Chinese biotech company (#2120),accepted
+Qi Biodesign,1,merge,Qi Biodesign,,organization,Companies,Chinese agricultural biotech company (#2120),accepted
+Anzu Robotics,1,merge,Anzu Robotics,,organization,Companies,drone company (#2120),accepted
+Cogito,1,merge,Cogito,,organization,Companies,drone company (#2120),accepted
+BOE Technology,1,merge,BOE Technology,,organization,Companies,Chinese display maker (#2120),accepted
+Tianma Microelectronics,1,merge,Tianma Microelectronics,,organization,Companies,Chinese display maker (#2120),accepted
+Tokyo Electron,1,merge,Tokyo Electron,,organization,Companies,semiconductor equipment maker (#2120),accepted
+Applied Materials,1,merge,Applied Materials,,organization,Companies,semiconductor equipment maker (#2120),accepted
+Lam Research,1,merge,Lam Research,,organization,Companies,semiconductor equipment maker (#2120),accepted
+KLA Corporation,1,merge,KLA Corporation,,organization,Companies,semiconductor equipment maker (#2120),accepted
+Dahua Technology,1,merge,Dahua Technology,,organization,Companies,Chinese surveillance camera maker (#2120),accepted
+Autel Energy,1,merge,Autel Energy,,organization,Companies,"EV charger maker, related to Autel Robotics (#2120)",accepted
+Hyatt Hotels,1,merge,Hyatt Hotels,,organization,Companies,"hotel company, same bucket as Hilton Worldwide Holdings and Marriott International (#2120)",accepted
+Almonty Industries,1,merge,Almonty Industries,,organization,Companies,tungsten mining company (#2120),accepted
+Eclipse Foundation,1,merge,Eclipse Foundation,,organization,Nonprofits,open-source software foundation (#2120),accepted
+China-United States Exchange Foundation,1,merge,China-United States Exchange Foundation,,organization,Nonprofits,Hong Kong-based exchange foundation (#2120),accepted
+Futurewei Technologies,1,merge,Futurewei Technologies,,organization,Companies,Huawei's US research subsidiary (#2120),accepted
+Zijin Mining Group,1,merge,Zijin Mining Group,,organization,Companies,Chinese mining company (#2120),accepted
+"University of California, Irvine",1,merge,"University of California, Irvine",,organization,Colleges and universities,UC campus (#2120),accepted
+National Security Commission on Emerging Biotechnology,1,merge,National Security Commission on Emerging Biotechnology,,organization,Federal agencies,see hierarchy.csv (#2120),accepted
+China Scholarship Council,1,merge,China Scholarship Council,,organization,Foreign governments,see hierarchy.csv (#2120),accepted
+"City of Battle Creek, Michigan",1,merge,"City of Battle Creek, Michigan",,organization,Michigan local government and agencies,see hierarchy.csv (#2120),accepted
+"City of Des Moines, Iowa",1,merge,"City of Des Moines, Iowa",,organization,Iowa local government and agencies,see hierarchy.csv (#2120),accepted
+Office of the Director of National Intelligence and Federal Bureau of Investigation,1,joint,Office of the Director of National Intelligence;Federal Bureau of Investigation,,organization,,checked: the addressees named in the letter (#2120),accepted
+Hilton Worldwide Holdings and Marriott International and Hyatt Hotels,1,joint,Hilton Worldwide Holdings;Marriott International;Hyatt Hotels,,organization,,checked: the addressees named in the letter (#2120),accepted
+Chairmen Peters and Comer and Ranking Members Paul and Raskin,1,joint,P000595;C001108;P000603;R000606,,member,,"the addressees named in the letter, a letter received from the National Security Commission on Emerging Biotechnology (#2120)",accepted
+Depository Trust & Clearing Corporation,1,merge,Depository Trust & Clearing Corporation,,organization,Companies,financial clearing company (#2116),accepted
+American Financial Services Association,1,merge,American Financial Services Association,,organization,Associations and other organizations,financial trade association (#2116),accepted
+The Clearing House,1,merge,The Clearing House,,organization,Associations and other organizations,banking trade association (#2116),accepted
+NACHA - The Electronic Payments Association,1,merge,NACHA - The Electronic Payments Association,,organization,Associations and other organizations,payments trade association (#2116),accepted
+Property Casualty Insurers Association of America,1,merge,Property Casualty Insurers Association of America,,organization,Associations and other organizations,insurance trade association (#2116),accepted
+Protecting America's Cyber Networks Coalition,1,merge,Protecting America's Cyber Networks Coalition,,organization,Associations and other organizations,cybersecurity coalition of trade associations (#2116),accepted
+GridWise Alliance,1,merge,GridWise Alliance,,organization,Associations and other organizations,electric grid trade association (#2116),accepted
+Large Public Power Council,1,merge,Large Public Power Council,,organization,Associations and other organizations,public power utilities association (#2116),accepted
+National Business Coalition on e-Commerce & Privacy,1,merge,National Business Coalition on e-Commerce & Privacy,,organization,Associations and other organizations,e-commerce privacy coalition (#2116),accepted
+Transmission Access Policy Study Group,1,merge,Transmission Access Policy Study Group,,organization,Associations and other organizations,electric transmission association (#2116),accepted
+American Gas Association,1,merge,American Gas Association,,organization,Associations and other organizations,gas utility trade association (#2116),accepted
+National Association of Chemical Distributors,1,merge,National Association of Chemical Distributors,,organization,Associations and other organizations,chemical trade association (#2116),accepted
+Society of Chemical Manufacturers & Affiliates,1,merge,Society of Chemical Manufacturers & Affiliates,,organization,Associations and other organizations,chemical trade association (#2116),accepted
+Telecommunications Industry Association,1,merge,Telecommunications Industry Association,,organization,Associations and other organizations,telecom trade association (#2116),accepted
+Utilities Telecom Council,1,merge,Utilities Telecom Council,,organization,Associations and other organizations,utility telecom trade association (#2116),accepted
+ASIS International,1,merge,ASIS International,,organization,Associations and other organizations,security professionals' association (#2116),accepted
+College of Healthcare Information Management Executives,1,merge,College of Healthcare Information Management Executives,,organization,Associations and other organizations,healthcare IT professionals' association (#2116),accepted
+Healthcare Information and Management Systems Society,1,merge,Healthcare Information and Management Systems Society,,organization,Associations and other organizations,healthcare IT professionals' association (#2116),accepted
+Health Information Trust Alliance,1,merge,Health Information Trust Alliance,,organization,Nonprofits,healthcare cybersecurity nonprofit (#2116),accepted
+Project Management Institute,1,merge,Project Management Institute,,organization,Associations and other organizations,project management professionals' association (#2116),accepted
+International Biometrics + Identity Association,1,merge,International Biometrics + Identity Association,,organization,Associations and other organizations,biometrics trade association (#2116),accepted
+American Association of Law Libraries,1,merge,American Association of Law Libraries,,organization,Associations and other organizations,law librarians' association (#2116),accepted
+Association of Research Libraries,1,merge,Association of Research Libraries,,organization,Associations and other organizations,research librarians' association (#2116),accepted
+Center for Financial Privacy and Human Rights,1,merge,Center for Financial Privacy and Human Rights,,organization,Nonprofits,privacy advocacy nonprofit (#2116),accepted
+Cyber Privacy Project,1,merge,Cyber Privacy Project,,organization,Nonprofits,privacy advocacy nonprofit (#2116),accepted
+Doctor Patient Medical Association,1,merge,Doctor Patient Medical Association,,organization,Associations and other organizations,medical privacy association (#2116),accepted
+Entertainment Consumers Association,1,merge,Entertainment Consumers Association,,organization,Associations and other organizations,consumer advocacy association (#2116),accepted
+Fight for the Future,1,merge,Fight for the Future,,organization,Nonprofits,digital rights advocacy nonprofit (#2116),accepted
+Privacy Rights Clearinghouse,1,merge,Privacy Rights Clearinghouse,,organization,Nonprofits,privacy advocacy nonprofit (#2116),accepted
+The Rutherford Institute,1,merge,The Rutherford Institute,,organization,Nonprofits,civil liberties advocacy nonprofit (#2116),accepted
+World Privacy Forum,1,merge,World Privacy Forum,,organization,Nonprofits,privacy advocacy nonprofit (#2116),accepted
+Access Now,1,merge,Access Now,,organization,Nonprofits,digital rights advocacy nonprofit (#2116),accepted
+Fisher Sand and Gravel,1,merge,Fisher Sand and Gravel,,organization,Companies,border wall construction contractor (#2116),accepted
+We Build the Wall,1,merge,We Build the Wall,,organization,Nonprofits,private border wall fundraising group (#2116),accepted
+Berkeley Research Group,1,merge,Berkeley Research Group,,organization,Companies,consulting firm (#2116),accepted
+Torrance County Detention Facility,1,merge,Torrance County Detention Facility,,organization,Companies,immigration detention facility operated by CoreCivic (#2116),accepted
+Secure Community Network,1,merge,Secure Community Network,,organization,Nonprofits,Jewish community security nonprofit (#2116),accepted
+Orthodox Union Advocacy Center,1,merge,Orthodox Union Advocacy Center,,organization,Orthodox Union,the Orthodox Union's advocacy arm (#2116),accepted
+Jewish Federations of North America,1,merge,Jewish Federations of North America,,organization,Nonprofits,Jewish communal nonprofit (#2116),accepted
+Alethea Group,1,merge,Alethea Group,,organization,Companies,disinformation research company (#2116),accepted
+Analysis and Resilience Center for Systemic Risk,1,merge,Analysis and Resilience Center for Systemic Risk,,organization,Nonprofits,financial-sector cybersecurity nonprofit (#2116),accepted
+Shanghai Zhenhua Heavy Industries,1,merge,Shanghai Zhenhua Heavy Industries,,organization,Companies,"Chinese crane manufacturer, known as ZPMC (#2116)",accepted
+COSCO Shipping,1,merge,COSCO Shipping,,organization,Companies,Chinese shipping company (#2116),accepted
+BYD,1,merge,BYD,,organization,Companies,Chinese electric vehicle maker (#2116),accepted
+RIDE Mobility,1,merge,RIDE Mobility,,organization,Companies,electric bus maker (#2116),accepted
+Los Angeles 2028 Organizing Committee,1,merge,Los Angeles 2028 Organizing Committee,,organization,Nonprofits,2028 Olympics organizing committee (#2116),accepted
+GitHub,1,merge,GitHub,,organization,Companies,software hosting platform (#2116),accepted
+Anysphere,1,merge,Anysphere,,organization,Companies,maker of the Cursor coding tool (#2116),accepted
+Moonshot AI,1,merge,Moonshot AI,,organization,Companies,Chinese artificial intelligence company (#2116),accepted
+House Select Committee on Homeland Security,1,merge,House Select Committee on Homeland Security,,organization,House committees,see hierarchy.csv (#2116),accepted
+Aviation Security Advisory Committee,1,merge,Aviation Security Advisory Committee,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Coast Guard Training Center Cape May,1,merge,Coast Guard Training Center Cape May,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+National Risk Management Center,1,merge,National Risk Management Center,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Federal Acquisition Security Council,1,merge,Federal Acquisition Security Council,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Energy Threat Analysis Center,1,merge,Energy Threat Analysis Center,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Joint Cyber Defense Collaborative,1,merge,Joint Cyber Defense Collaborative,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Cyber Incident Reporting Council,1,merge,Cyber Incident Reporting Council,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Coast Guard Patrol Forces Southwest Asia,1,merge,Coast Guard Patrol Forces Southwest Asia,,organization,Federal agencies,see hierarchy.csv (#2116),accepted
+Salt Typhoon,1,merge,Salt Typhoon,,organization,Foreign governments,see hierarchy.csv (#2116),accepted
+Michael T. McCaul and John Ratcliffe,1,joint,M001157;R000601,,member,,checked: the addressees named in the letter (#2116),accepted
+Kevin McCarthy and Nancy Pelosi,1,joint,M001165;P000197,,member,,"checked: the addressees named in the letter, House Majority Leader and Minority Leader (#2116)",accepted
+Bennie G. Thompson and John Katko,1,joint,T000193;K000386,,member,,"checked: the addressees named in the letter, Homeland Security chair and ranking member (#2116)",accepted
+Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation,1,joint,Cybersecurity and Infrastructure Security Agency;Federal Bureau of Investigation,,organization,,checked: the addressees named in the letter (#2116),accepted
+"Ron Johnson, Michael T. McCaul, Claire McCaskill and Bennie G. Thompson",1,joint,J000293;M001157;M001170;T000193,,member,,"checked: the addressees named in the letter, chairs and ranking members of the House and Senate Homeland Security committees (#2116)",accepted
+BYD and RIDE Mobility,1,joint,BYD;RIDE Mobility,,organization,,checked: the addressees named in the letter (#2116),accepted
+Los Angeles 2028 Organizing Committee and FIFA,1,joint,Los Angeles 2028 Organizing Committee;FIFA,,organization,,checked: the addressees named in the letter (#2116),accepted
+Telecommunications Development Fund,1,merge,Telecommunications Development Fund,,organization,Nonprofits,federally chartered venture capital fund for telecom investment (#2113),accepted
+NEXGEN Solutions,1,merge,NEXGEN Solutions,,organization,Companies,IT contractor in a dispute with SBA over the Exchange program (#2113),accepted
+J.J. Donahue & Co.,1,merge,J.J. Donahue & Co.,,organization,Companies,office technology company (#2113),accepted
+Farmland Industries,1,merge,Farmland Industries,,organization,Companies,agricultural cooperative whose pork assets Smithfield Foods sought (#2113),accepted
+Southwest Arizona Development Fund,1,merge,Southwest Arizona Development Fund,,organization,Companies,New Markets Venture Capital company (#2113),accepted
+Louisiana District Export Council,1,merge,Louisiana District Export Council,,organization,Associations and other organizations,volunteer trade-promotion council affiliated with the Commerce Department (#2113),accepted
+National Veterans Business Development Corporation,1,merge,National Veterans Business Development Corporation,,organization,Nonprofits,"federally chartered veteran small-business nonprofit, known as the Veterans Corporation (#2113)",accepted
+Blackwater Worldwide,1,merge,Blackwater Worldwide,,organization,Companies,private security contractor (#2113),accepted
+Prince Group,1,merge,Prince Group,,organization,Companies,Blackwater's parent holding company (#2113),accepted
+Business Loan Center,1,merge,Business Loan Center,,organization,Companies,SBA 7(a) lender (#2113),accepted
+JDG Associates,1,merge,JDG Associates,,organization,Companies,contractor disputing a small business set-aside decision (#2113),accepted
+"AEY, Inc.",1,merge,"AEY, Inc.",,organization,Companies,defense munitions contractor (#2113),accepted
+TracFone,1,merge,TracFone,,organization,Companies,Lifeline mobile phone provider (#2113),accepted
+Wesley K. Clark & Associates,1,merge,Wesley K. Clark & Associates,,organization,Companies,consulting firm promoting the Lifeline program (#2113),accepted
+Association for Enterprise Opportunity,1,merge,Association for Enterprise Opportunity,,organization,Associations and other organizations,microenterprise development trade association (#2113),accepted
+Capital Region Minority Supplier Development Council,1,merge,Capital Region Minority Supplier Development Council,,organization,Nonprofits,minority business development nonprofit (#2113),accepted
+National Minority Supplier Development Council,1,merge,National Minority Supplier Development Council,,organization,Nonprofits,minority business development nonprofit (#2113),accepted
+Mission Lenders Working Group,1,merge,Mission Lenders Working Group,,organization,Associations and other organizations,community lenders trade group (#2113),accepted
+National Association of Development Companies,1,merge,National Association of Development Companies,,organization,Associations and other organizations,SBA 504 lenders trade association (#2113),accepted
+Funding Circle,1,merge,Funding Circle,,organization,Companies,online small business lender (#2113),accepted
+Interaction Analytics,1,merge,Interaction Analytics,,organization,Companies,contractor for the Office of Advocacy's regulatory cost research (#2113),accepted
+Louisiana Association of Business and Industry,1,merge,Louisiana Association of Business and Industry,,organization,Associations and other organizations,state business trade association (#2113),accepted
+Society of Louisiana Certified Public Accountants,1,merge,Society of Louisiana Certified Public Accountants,,organization,Associations and other organizations,state accountants' professional association (#2113),accepted
+Small Business Investor Alliance,1,merge,Small Business Investor Alliance,,organization,Associations and other organizations,private equity and venture capital trade association (#2113),accepted
+Small Business Advocacy Council,1,merge,Small Business Advocacy Council,,organization,Associations and other organizations,small business advocacy trade association (#2113),accepted
+South Carolina Small Business Chamber of Commerce,1,merge,South Carolina Small Business Chamber of Commerce,,organization,Associations and other organizations,state small business trade association (#2113),accepted
+National Association of Women Business Owners,1,merge,National Association of Women Business Owners,,organization,Associations and other organizations,women business owners' trade association (#2113),accepted
+Women Impacting Public Policy,1,merge,Women Impacting Public Policy,,organization,Associations and other organizations,women-owned business advocacy trade association (#2113),accepted
+Small Business Administration Office of Advocacy,1,merge,Small Business Administration Office of Advocacy,,office,Small Business Administration,"literal recipient, Chief Counsel's office (#2113)",accepted
+National Women's Business Council,1,merge,National Women's Business Council,,organization,Small Business Administration,see hierarchy.csv (#2113),accepted
+National Small Business Development Center Advisory Board,1,merge,National Small Business Development Center Advisory Board,,organization,Small Business Administration,see hierarchy.csv (#2113),accepted
+United States Commercial Service,1,merge,United States Commercial Service,,organization,Department of Commerce,see hierarchy.csv (#2113),accepted
+Securities and Exchange Commission Advisory Committee on Smaller Public Companies,1,merge,Securities and Exchange Commission Advisory Committee on Smaller Public Companies,,organization,Federal agencies,see hierarchy.csv (#2113),accepted
+President's Advisory Commission on Asian Americans and Pacific Islanders,1,merge,President's Advisory Commission on Asian Americans and Pacific Islanders,,organization,Executive Office of the President,see hierarchy.csv (#2113),accepted
+White House Initiative on Asian Americans and Pacific Islanders,1,merge,White House Initiative on Asian Americans and Pacific Islanders,,organization,Executive Office of the President,see hierarchy.csv (#2113),accepted
+Delta Regional Authority,1,merge,Delta Regional Authority,,organization,Independent agencies and commissions,see hierarchy.csv (#2113),accepted
+National Finance Center,1,merge,National Finance Center,,organization,Department of Agriculture,see hierarchy.csv (#2113),accepted
+Massachusetts State Legislature,1,merge,Massachusetts State Legislature,,organization,Massachusetts state officials,see hierarchy.csv (#2113),accepted
+Max Baucus and Chuck Grassley,1,joint,B000243;G000386,,member,,"checked: the addressees named in the letter, Senate Finance chair and ranking member (#2113)",accepted
+Marco Rubio and Benjamin L. Cardin,1,joint,R000595;C000141,,member,,"checked: the addressees named in the letter, Senate Small Business chair and ranking member (#2113)",accepted
+Benjamin L. Cardin and Tammy Duckworth,1,joint,C000141;D000622,,member,,checked: the addressees named in the letter (#2113),accepted
+Benjamin L. Cardin and Judy Chu,1,joint,C000141;C001080,,member,,"checked: the addressees named in the letter, Senate and House Small Business chairs (#2113)",accepted
+President's Council on Integrity and Efficiency,2,merge,President's Council on Integrity and Efficiency,PCIE,organization,Executive Office of the President,"its own term, linked to its successor as an earlier name (Robin, 14 December 2026, #2214)",accepted
+American Chemical Society,1,merge,American Chemical Society,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+American Mathematical Society,1,merge,American Mathematical Society,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+American Physical Society,1,merge,American Physical Society,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+Alliance for Science & Technology Research in America,1,merge,Alliance for Science & Technology Research in America,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+Computing Research Association,1,merge,Computing Research Association,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+Council on Competitiveness,1,merge,Council on Competitiveness,,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
+Federation of American Societies for Experimental Biology,1,merge,Federation of American Societies for Experimental Biology,FASEB,organization,Associations (Scientific),"a scientific or research association (Robin, 14 December 2026, #2214)",accepted
