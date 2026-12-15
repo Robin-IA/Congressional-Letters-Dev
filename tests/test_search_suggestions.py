@@ -44,6 +44,26 @@ class SearchVocabulary(unittest.TestCase):
         # "regan" is a person first; a search for him is not a search for EPA.
         self.assertNotIn("regan", self.vocab["EPA"][2])
 
+    def test_an_organization_filed_under_its_own_name_has_its_other_spellings(self):
+        # It has no short tag, unlike EPA, and its other names were left out.
+        agency = "California Labor and Workforce Development Agency"
+        _, name, forms, _ = build_site.search_vocabulary([srow("Heat rules", agency)])[0]
+        self.assertEqual(name, "")
+        self.assertIn("California Labor & Workforce Development Agency", forms)
+
+    def test_people_and_single_words_are_not_other_spellings(self):
+        surnames = {"mica", "boehner", "cantor"}
+        ways = "House Committee on Transportation and Infrastructure"
+        for form, label, want in (
+                ("House Transportation and Infrastructure Committee", ways, True),
+                ("state dept", "Department of State", True),
+                ("Chairman Mica", ways, False),
+                ("president trump", "The President", False),
+                ("Boehner And Cantor", "Congressional leadership", False),
+                ("state", "Department of State", False),
+                ("Help", "Senate Committee on Health, Education, Labor, and Pensions", False)):
+            self.assertEqual(build_site.other_spelling(form, label, surnames), want, form)
+
 
 class MemberNames(unittest.TestCase):
     def test_nickname_from_congress_legislators(self):
@@ -88,7 +108,8 @@ class PageSuggestions(unittest.TestCase):
                 srow("Justice for detainees", "ICE"), srow("Postal service delays"),
                 srow("Immigration and Customs Enforcement raids"),
                 srow("AI in hiring"), srow("Said the senator about aid"),
-                srow("Risks of superintelligence")]     # 10: AI also finds it (#1461)
+                srow("Risks of superintelligence"),     # 10: AI also finds it (#1461)
+                srow("Heat rules", "California Labor and Workforce Development Agency")]
         data = {"members": ["S000033"], "recipients": [], "rows": rows,
                 "vocab": build_site.search_vocabulary(rows),
                 "aka": {"S000033": ["Bernie Sanders"]},
@@ -116,6 +137,10 @@ class PageSuggestions(unittest.TestCase):
         self.assertEqual(got["coronavirus"]["filed"], "COVID-19")
         self.assertEqual(got["pandemic"]["filed"], "COVID-19")
         self.assertEqual(got["fentanyl"]["filed"], "Opioids")
+
+    def test_another_spelling_names_its_organization(self):
+        q = "California Labor & Workforce Development Agency"
+        self.assertEqual(self.ask(q)[q]["filed"], "California Labor and Workforce Development Agency")
 
     def test_an_acronym_says_what_it_stands_for(self):
         got = self.ask("ice", "ICE", "ai", "medicare")

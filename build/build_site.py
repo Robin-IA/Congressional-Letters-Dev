@@ -446,6 +446,26 @@ def related_notes(by_member: dict, links: list) -> dict[str, list[list[str]]]:
 VOCABULARY = Path(__file__).resolve().parents[1] / "vocabulary"
 
 
+# Titles that make an alternative name a person's: "Chairman Mica", "Speaker Ryan".
+PERSON_TITLES = set("""administrator ambassador chair chairman chairmen chairwoman
+    commissioner director leader leaders madam madame mr mrs ms pres president
+    secretary senator senators speaker""".split())
+
+
+def other_spelling(form: str, label: str, surnames: set[str]) -> bool:
+    """Whether ``form`` is another way to write the organization ``label``.
+
+    "California Labor & Workforce Development Agency" and "House Judiciary
+    Committee" are. Two kinds of alternative name are not, for a search: one
+    word alone ("state", "finance", "help", "who" mean other things, and
+    search_acronyms() answers for acronyms), and the people who once ran the
+    place ("Chairman Mica", "Boehner And Cantor").
+    """
+    words = re.findall(r"[a-z0-9]+", form.lower())
+    extra = set(words) - set(re.findall(r"[a-z0-9]+", label.lower()))
+    return len(words) > 1 and not (extra & surnames or extra and PERSON_TITLES & set(words))
+
+
 def search_vocabulary(search_rows: list) -> list[list]:
     """The controlled vocabulary, cut down to what the search page needs (#1449).
 
@@ -473,8 +493,12 @@ def search_vocabulary(search_rows: list) -> list[list]:
     terms_csv, relations_csv = VOCABULARY / "terms.csv", VOCABULARY / "relations.csv"
     if terms_csv.exists() and relations_csv.exists():
         with terms_csv.open(newline="", encoding="utf-8") as fh:
-            label_of = {r["term_id"]: r["label"] for r in csv.DictReader(fh)
-                        if r["status"] == "preferred"}
+            terms = [r for r in csv.DictReader(fh) if r["status"] == "preferred"]
+        label_of = {r["term_id"]: r["label"] for r in terms}
+        # Most organizations are filed under their own name, with no short tag.
+        own_name = {r["term_id"]: r["label"] for r in terms
+                    if r["kind"] == "organization" and r["label"] in present}
+        surnames = {r["label"].lower().split()[-1] for r in terms if r["kind"] == "member"}
         with relations_csv.open(newline="", encoding="utf-8") as fh:
             relations = [r for r in csv.DictReader(fh) if r["status"] == "preferred"]
         tag_of = {r["term_id"]: r["value"] for r in relations if r["relation"] == "taggedAs"}
@@ -486,6 +510,9 @@ def search_vocabulary(search_rows: list) -> list[list]:
             # are people first, and a search for one is not a search for EPA.
             if r["term_id"] in tag_of and r["relation"] in ("altLabel", "abbreviation"):
                 alt[tag_of[r["term_id"]]].add(r["value"])
+            elif (r["term_id"] in own_name and r["relation"] == "altLabel"
+                    and other_spelling(r["value"], own_name[r["term_id"]], surnames)):
+                alt[own_name[r["term_id"]]].add(r["value"])
 
     # hierarchy.csv is by label; an organization's row is under its full name.
     by_label = {**{t: t for t in SUBJECTS}, **{n: t for t, n in names.items()}}
