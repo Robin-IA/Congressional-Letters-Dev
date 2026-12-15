@@ -368267,46 +368267,6 @@
    ]
   },
   {
-   "term_id": "C-executive-branch-officials",
-   "label": "Executive branch officials",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "wikidata_qid": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-executive-branch",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
-   "term_id": "C-steve-bannon",
-   "label": "Steve Bannon",
-   "kind": "category",
-   "facet": "group",
-   "status": "preferred",
-   "source": "local",
-   "uri": "",
-   "letters": 0,
-   "note": "",
-   "wikidata_qid": "",
-   "relations": [
-    {
-     "relation": "broader",
-     "value": "C-executive-branch-officials",
-     "status": "preferred",
-     "source": "local"
-    }
-   ]
-  },
-  {
    "term_id": "C-investment-companies",
    "label": "Investment companies",
    "kind": "category",
@@ -464350,16 +464310,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 30
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -464380,6 +464330,16 @@
        ],
        "to": 27,
        "letters": 855
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 30
       },
       {
        "id": "M-M001188",
@@ -464910,16 +464870,16 @@
        "letters": 46
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -477385,18 +477345,6 @@
    "label": "Executive branch",
    "kind": "category",
    "children": [
-    {
-     "id": "C-executive-branch-officials",
-     "label": "Executive branch officials",
-     "kind": "category",
-     "children": [
-      {
-       "id": "C-steve-bannon",
-       "label": "Steve Bannon",
-       "kind": "category"
-      }
-     ]
-    },
     {
      "id": "O-executive-office-of-the-president",
      "label": "Executive Office of the President",
@@ -560182,11 +560130,6 @@
        "letters": 3
       },
       {
-       "id": "C-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "category"
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -560196,6 +560139,11 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "C-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "category"
       },
       {
        "id": "O-dow-corning",
@@ -561455,17 +561403,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -561475,6 +561412,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
