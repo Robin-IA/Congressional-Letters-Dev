@@ -789,8 +789,23 @@ def main() -> int:
 
     # Write ------------------------------------------------------------------------
     OUT.mkdir(exist_ok=True)
+    # wikidata_qid is hand-curated separately from this script (#2334): a full
+    # rebuild used to silently drop it, since it's not one of add()'s fields.
+    # Carry it forward by term_id from the terms.csv this run is about to
+    # overwrite.
+    old_qids: dict[str, str] = {}
+    old_terms_path = OUT / "terms.csv"
+    if old_terms_path.exists():
+        with old_terms_path.open(encoding="utf-8", newline="") as fh:
+            for row in csv.DictReader(fh):
+                if row.get("wikidata_qid"):
+                    old_qids[row["term_id"]] = row["wikidata_qid"]
+    terms_fieldnames = list(terms[0])
+    terms_fieldnames.insert(terms_fieldnames.index("uri") + 1, "wikidata_qid")
+    for t in terms:
+        t["wikidata_qid"] = old_qids.get(t["term_id"], "")
     with (OUT / "terms.csv").open("w", encoding="utf-8", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(terms[0]), lineterminator="\n")
+        w = csv.DictWriter(fh, fieldnames=terms_fieldnames, lineterminator="\n")
         w.writeheader(); w.writerows(terms)
     with (OUT / "relations.csv").open("w", encoding="utf-8", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(relations[0]), lineterminator="\n")
