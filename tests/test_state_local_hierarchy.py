@@ -31,7 +31,7 @@ NOT_ONE_STATE = {
     "Governors",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
     "Interstate Mining Compact Commission",
-    "State SNAP Agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
+    "State SNAP Agencies", "State survey agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
     "Governor of Guam", "Governor of the U.S. Virgin Islands", "Governor of Puerto Rico",
     "Puerto Rico Institute of Statistics", "Puerto Rico Department of Correction and Rehabilitation",
     "President of the Senate of Puerto Rico", "Speaker of the House of Representatives of Puerto Rico",

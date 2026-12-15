@@ -56,6 +56,22 @@ an existing one genuinely doesn't fit -- these are the ones found so far:
   `data/thumb-failures.jsonl`.
 - **needs Robin's judgment call** -- anything the criteria above don't
   settle; say what the call is in `note`.
+- **personal information in the source document** -- the capture shows a
+  private person's home address, phone number, or similar, usually a
+  letter from a private citizen (a victim's family member, a constituent)
+  rather than an organization. Hold it even when the title and every
+  tracked field can be written with no name at all (#2266, 12 December
+  2026: two 2010 letters from accident victims' family members supporting
+  the NTSB Reauthorization Act, home addresses and phone numbers visible
+  on the page, were filed exactly that way -- "from a Family Member of an
+  Accident Victim," no name in any field -- and still had to be pulled
+  back out once found, because the underlying capture itself, which the
+  site links to, carries the person's details regardless of what our own
+  data says). The source capture is already public on the Wayback
+  Machine; what's at issue is only whether this site is the thing making
+  it easy to find. Say what the document shows in `note`, same level of
+  detail as the other categories, without repeating the actual address or
+  number.
 
 ## Who decides, and how a hold is cleared
 
