@@ -395,7 +395,7 @@ second visit (section 5).
    date, subjects, the term or subject needed, and the reason. Write **none**
    of the other rows for it. Then:
    - **One vocabulary issue per batch**, titled "Reading batch N:
-     vocabulary needed", label `vocabulary` (Robin, 17 November 2026), with
+     vocabulary needed", label `QC: vocabulary` (Robin, 17 November 2026), with
      two sections:
      - **Names** (organizations, companies, nonprofits, committees, agencies,
        offices, laws and bills, as recipients or subjects): one row per name,
@@ -460,10 +460,10 @@ it either way.
 
 2. Commit only the CSV files. No code, no `batch-<N>.txt`.
 3. Push the branch and open **one** PR:
-   `gh pr create --base harvest-member-letters --label reading`.
+   `gh pr create --base harvest-member-letters --label "Process: OCR: Reading"`.
    - If any letter was proposed as a discard: **one issue** titled
-     "Reading batch N: proposed discards", labels `quality control` and
-     `reading`, listing each digest, the posting member, what it is, and
+     "Reading batch N: proposed discards", labels `QC` and
+     `Process: OCR: Reading`, listing each digest, the posting member, what it is, and
      which test it fails. Link it from the PR.
    - Title: "Reading batch N: X of 3,000 letters filed, Y held".
    - Body: filed, held (with the term issues linked), the discards issue,
@@ -744,7 +744,7 @@ review.
   a signature.** Where the text has none of these, the signature question
   needs the rendered page: render it and read it.
 - **Non-PDF items and any that fail or half meet a criterion get an issue**
-  (label `quality control`) listing the digest or URL, the format, the
+  (label `QC`) listing the digest or URL, the format, the
   criterion and what was read. Nothing is filed until it is resolved, and
   nothing is silently dropped.
 - **Screening.** The signals (salutation, date, signer title, inside address,
@@ -849,7 +849,7 @@ review.
      `letters-vocabulary-needs/letters.csv`, with the proposed subject. A held
      letter goes in none of the other files until the subject exists.
   2. **Open an issue for the request**, one per term, titled "New
-     vocabulary term needed: <term>" and labelled `vocabulary`: the term,
+     vocabulary term needed: <term>" and labelled `QC: vocabulary`: the term,
      where it would file, the held letters' digests, titles and dates, and
      one line from the text showing why. Not a comment on #221: Robin,
      16 November 2026, "It should file an issue with the vocabulary request
@@ -898,27 +898,27 @@ is only appended rows, and the Mac resolves it by keeping both sets.
 ## 7a. Label every issue and PR (Robin, 16 November 2026)
 
 Every issue and every PR the PC opens gets **at least one topic label**, set
-when it is created: `gh issue create … --label "reading,vocabulary"` or
-`gh pr create … --label reading`. Use as many as fit. Labels are only added,
+when it is created: `gh issue create … --label "Process: OCR: Reading,QC: vocabulary"` or
+`gh pr create … --label "Process: OCR: Reading"`. Use as many as fit. Labels are only added,
 never removed. Use only these (`gh label list` shows them):
 
 | Label | Use it for |
 | --- | --- |
-| `reading` | A reading batch PR; a letter that needs to be read again |
-| `vocabulary` | The batch's "Reading batch N: vocabulary needed" issue, holds, recipients, subjects, `reviews.csv` |
-| `dates` | Letters with no date in their text (the #191 issues), refused dates, holder-check problems |
-| `OCR` | Text missing, cut off or unreadable; OCR batches and returns |
-| `harvest` | Member sites, URLs, captures, letters not found or not in PDF |
-| `quality control` | Checking, reconciling, duplicates, letters that are not letters |
-| `methodologies` | A rule or criterion that needs deciding |
-| `process documentation` | Changes to this file or to how the work is handed over |
-| `search` / `explorer` | How letters are found; the published pages |
-| `bug` / `enhancement` | Code that is wrong / a new feature |
+| `Process: OCR: Reading` | A reading batch PR; a letter that needs to be read again |
+| `QC: vocabulary` | The batch's "Reading batch N: vocabulary needed" issue, holds, recipients, subjects, `reviews.csv` |
+| `QC: dates` | Letters with no date in their text (the #191 issues), refused dates, holder-check problems |
+| `Process: OCR` | Text missing, cut off or unreadable; OCR batches and returns |
+| `Process: Letter harvest` | Member sites, URLs, captures, letters not found or not in PDF |
+| `QC` | Checking, reconciling, duplicates, letters that are not letters |
+| `Process: methodologies` | A rule or criterion that needs deciding |
+| `Documentation Needs` | Changes to this file or to how the work is handed over |
+| `UX: search` / `UX: explorer` | How letters are found; the published pages |
+| `Issue!` / `Enhancements & User Requests` | Code that is wrong / a new feature |
 
-Typical sets: a reading batch PR is `reading` (plus `vocabulary` if it adds
-`reviews.csv` rows); a term request is `vocabulary`; an index of term
-requests is `vocabulary`; an undated-letters issue is `dates` and `reading`;
-an OCR-gap issue is `OCR`. Do not use `important`; that is Robin's.
+Typical sets: a reading batch PR is `Process: OCR: Reading` (plus `QC: vocabulary` if it adds
+`reviews.csv` rows); a term request is `QC: vocabulary`; an index of term
+requests is `QC: vocabulary`; an undated-letters issue is `QC: dates` and `Process: OCR: Reading`;
+an OCR-gap issue is `Process: OCR`. Do not use `important`; that is Robin's.
 
 ## 8. What the PC does not do
 
