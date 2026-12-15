@@ -220,6 +220,10 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
         "washington secretary of state", "washington sos", "wa secretary of state"),
     "State survey agencies": (
         "state survey agencies", "state survey agency"),
+    # One entry for the agency; the "&" spelling is a cross-reference to it
+    # (Robin, 14 December 2026).
+    'California Labor and Workforce Development Agency': (
+        'California Labor & Workforce Development Agency',),
     'House Select Committee on Homeland Security': (),
     'Aviation Security Advisory Committee': ('asac',),
     'Coast Guard Training Center Cape May': (),
@@ -265,6 +269,15 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
                       "president trump", "president biden", "president obama",
                       "white house", "wh", "the white house",
                       "pres biden", "pres trump", "pres obama"),
+    "National Women's Business Council": ('nwbc',),
+    "National Small Business Development Center Advisory Board": (),
+    "United States Commercial Service": ('commercial service',),
+    "Securities and Exchange Commission Advisory Committee on Smaller Public Companies": (),
+    "President's Advisory Commission on Asian Americans and Pacific Islanders": (),
+    "White House Initiative on Asian Americans and Pacific Islanders": (),
+    "Delta Regional Authority": ('dra',),
+    "National Finance Center": ('nfc',),
+    "Massachusetts State Legislature": (),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient
