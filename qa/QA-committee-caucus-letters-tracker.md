@@ -145,18 +145,24 @@ in it the same night (#2475, #2476).
    (`data/letter-text.jsonl` or `data/letter-ocr.jsonl`). **If missing,
    don't file -- open an issue back to the PC instead** (#2418's
    reasoning/template).
-3. **Check that the name actually landed in `reviews.csv` by reading
-   `reviews.csv` itself, not `vocabulary/terms.csv`** (#2475). A name that
-   is a letter's *subject* rather than its *recipient* can sit correctly
-   `decision=merge, status=accepted` in `reviews.csv` and still never
-   appear as its own row in `terms.csv`, even after the corpus is rebuilt
-   and published -- `build_vocabulary.py`'s candidate pool only comes from
-   already-published *recipient* frequency. That's fine: the filing step
-   below reads `reviews.csv` directly (`build/letter_text.py`'s
-   `organizations_to_file_under()`), so it doesn't need `terms.csv` to be
-   right. Just don't use `terms.csv`'s silence as evidence the name wasn't
-   accepted, and don't expect that organization to get a browsable term
-   page out of this -- it may not.
+3. **Check that the name actually landed in `reviews.csv`** before relying
+   on it. The filing step below reads `reviews.csv` directly
+   (`build/letter_text.py`'s `organizations_to_file_under()`), so filing
+   itself never waited on `terms.csv`. Before #2475's fix, a name that was
+   a letter's *subject* rather than its
+   *recipient* could sit correctly `decision=merge, status=accepted` in
+   `reviews.csv` and still silently never appear in `terms.csv` after a
+   rebuild -- `build_vocabulary.py`'s candidate pool only ever came from
+   already-published *recipient* frequency, so a subject-only decision had
+   no candidate row to attach to and was dropped. **That's fixed**: every
+   accepted `reviews.csv` decision now produces a real term after a
+   rebuild (a synthetic zero-count candidate stands in when there's no
+   recipient-based one, so the row still goes through the normal
+   merge/create logic instead of being discarded). `terms.csv`'s silence
+   after a rebuild is a real signal again -- if a name you just accepted
+   isn't there, something is actually wrong (see #2486 for the ~4,000
+   decisions this dropped before the fix, and #2487 for the audit process
+   meant to catch a repeat).
 4. **Before resuming a filing PR whose vocabulary issue just closed, merge
    trunk into it first** (#2476). A filing PR often sits open for days
    while its vocabulary issue is unresolved, with nothing keeping it in
