@@ -128,6 +128,68 @@ usable" question, 8, or 12's text-record check -- those are human-judgment
 checks a reviewer has to actually do, every time, not infer from a clean
 test run.
 
+## Resolving a vocabulary-needed issue
+
+Every `<host> committee letters (#23): vocabulary needed` issue (#2116 and
+its siblings) resolves the same way. This is the standing workflow (Robin,
+15 December 2026), folded in here after #2116's close found two real gaps
+in it the same night (#2475, #2476).
+
+1. **Add the names to `vocabulary/reviews.csv`** (`decision=merge`, correct
+   `kind`, **correct `broader`** -- check `vocabulary/hierarchy.csv`'s
+   existing categories for the right bucket before inventing one; dedupe
+   against existing `reviews.csv` candidates first, since several names
+   across these issues turn out to already be present from earlier
+   batches).
+2. **Before filing, confirm each digest has an OCR/text record**
+   (`data/letter-text.jsonl` or `data/letter-ocr.jsonl`). **If missing,
+   don't file -- open an issue back to the PC instead** (#2418's
+   reasoning/template).
+3. **Check that the name actually landed in `reviews.csv` by reading
+   `reviews.csv` itself, not `vocabulary/terms.csv`** (#2475). A name that
+   is a letter's *subject* rather than its *recipient* can sit correctly
+   `decision=merge, status=accepted` in `reviews.csv` and still never
+   appear as its own row in `terms.csv`, even after the corpus is rebuilt
+   and published -- `build_vocabulary.py`'s candidate pool only comes from
+   already-published *recipient* frequency. That's fine: the filing step
+   below reads `reviews.csv` directly (`build/letter_text.py`'s
+   `organizations_to_file_under()`), so it doesn't need `terms.csv` to be
+   right. Just don't use `terms.csv`'s silence as evidence the name wasn't
+   accepted, and don't expect that organization to get a browsable term
+   page out of this -- it may not.
+4. **Before resuming a filing PR whose vocabulary issue just closed, merge
+   trunk into it first** (#2476). A filing PR often sits open for days
+   while its vocabulary issue is unresolved, with nothing keeping it in
+   sync -- #2374 was 33 commits behind by the time #2116 closed. Expect a
+   conflict in `letters-held/letters.csv` specifically (two batches each
+   appending rows at the same spot is the common shape); resolve it by
+   keeping both sides' rows, never by dropping either.
+5. **Apply the already-recorded reading**
+   (`letters-held/letters.csv`'s title/date/author/recipient/topics) to
+   `letter-authors.csv`, `letter-dates.csv`, `letter-titles.csv`,
+   `letter-topics.csv`, `letter-recipients.csv`, `letters-reviewed.csv`.
+   **Evidence text must name each signer's own committee** (quote the
+   letter's title) -- a generic note breaks
+   `committee_letters_to_corpus.py`'s host-aware primary-author tie-break.
+6. **Remove the row from `letters-held/letters.csv`** (and from
+   `letters-vocabulary-needs/letters.csv`, where present -- see #2477 for
+   why that file's row count isn't itself trustworthy) once filed, never
+   left behind.
+7. **Rebuild and verify the letter actually appears, correctly attributed,
+   before closing the issue.** Scope the rebuild to the Congress(es) the
+   batch's own letters actually fall in, not a full 105-119 rebuild:
+   ```
+   python3 build/committee_letters_to_corpus.py
+   python3 build/build_congress.py <N>              # the Congress(es) touched
+   python3 build/export_csv.py
+   python3 build/build_vocabulary.py
+   CONGRESSES=<N> CONGRESSES_RANGE=<N> build/publish_explorers.sh
+   ```
+   Confirm on the published explorer (`?member=<bioguide>`) that the
+   letter is there, correctly attributed, before closing anything.
+8. **Close the issue (and the filing PR) with a real account of what was
+   done**, not a bare close.
+
 ## Tracker
 
 One row per batch. "Checked" means a reviewer independently verified that
