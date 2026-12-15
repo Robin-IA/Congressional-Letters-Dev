@@ -466716,6 +466716,19 @@
        "letters": 70
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 3
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -466742,19 +466755,6 @@
        ],
        "to": 89,
        "letters": 64
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 3
       },
       {
        "id": "M-R000409",
@@ -558048,17 +558048,6 @@
        "letters": 8
       },
       {
-       "id": "O-citgo-2",
-       "label": "Citgo",
-       "kind": "organization",
-       "names": [
-        "Citgo"
-       ],
-       "tag": "Citgo",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-citgo",
        "label": "CITGO",
        "kind": "organization",
@@ -558068,6 +558057,17 @@
        "tag": "CITGO",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "Citgo",
+       "kind": "organization",
+       "names": [
+        "Citgo"
+       ],
+       "tag": "Citgo",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-city-of-barnesville-municipal-telephone",
@@ -564187,17 +564187,6 @@
        "letters": 123
       },
       {
-       "id": "O-genesis-healthcare",
-       "label": "Genesis HealthCare",
-       "kind": "organization",
-       "names": [
-        "Genesis HealthCare"
-       ],
-       "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 5
-      },
-      {
        "id": "O-genesis-healthcare-2",
        "label": "Genesis Healthcare",
        "kind": "organization",
@@ -564207,6 +564196,17 @@
        "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 6
+      },
+      {
+       "id": "O-genesis-healthcare",
+       "label": "Genesis HealthCare",
+       "kind": "organization",
+       "names": [
+        "Genesis HealthCare"
+       ],
+       "tag": "Genesis HealthCare",
+       "filed": true,
+       "letters": 5
       },
       {
        "id": "O-genesis-toys",
