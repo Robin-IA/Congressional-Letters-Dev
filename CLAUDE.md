@@ -294,6 +294,14 @@ working tree before is no longer being read.**
 
 ## Open
 
+See `~/ia/congressional-member-letters-pickup.md` for the 15 December 2026
+session's handoff: what shipped (caucus/committee filter, #2340, #2337,
+#2405/#2413), the new vocabulary-filing workflow, and **#2418** — 720
+vocabulary-held committee/caucus letters have no OCR/text-extraction record
+in `data/letter-text.jsonl`/`data/letter-ocr.jsonl` (a sync gap: the PC's
+OCR output exists locally but was never merged in). Don't file any
+vocabulary-held letter until that clears.
+
 - Rendering and OCR are running (see above); the PC handed back 7,920 path
   PDFs it did not render, and the Mac is working through them.
 - The main 2000-2026 corpus has not been re-parsed with the date fix: its raw

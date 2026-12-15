@@ -406,17 +406,38 @@ def cdx_rows_paged(host: str, page_size: int = PAGE_SIZE,
     another few seconds of exponential backoff, is what let both of those
     through. Set to 0 to disable (every normal caller leaves this at its
     default).
+
+    The ``showNumPages`` count query itself gets the same 3-attempt retry
+    as a page, with ``page_retry_pause`` applying to it too -- found
+    15 December 2026 against ``hsgac.senate.gov``: a single ``Connection
+    refused`` on this one request, asked before any page loop starts,
+    previously failed the whole host with nothing retried at all. A
+    malformed response (not a number -- Wayback's own "Temporarily
+    Offline" page, seen elsewhere in this project, is text, not JSON)
+    counts as a failure here too, since it is the same kind of transient
+    answer a page would otherwise get retried for.
     """
     count_query = urllib.parse.urlencode(
         [("url", host), ("matchType", "domain"), ("collapse", "urlkey"),
          ("showNumPages", "true"), ("pageSize", page_size)]
         + [("filter", f) for f in ("statuscode:200", r"urlkey:.*letter.*",
                                    r"!urlkey:.*newsletter.*")])
-    text = fetch(f"{CDX}?{count_query}", timeout=120).strip()
-    try:
-        pages = int(text)
-    except ValueError:
-        raise RuntimeError(f"showNumPages answered {text[:40]!r}") from None
+    pages = None
+    count_failure: Exception | None = None
+    count_text: str | None = None
+    for attempt in range(3):
+        try:
+            count_text = fetch(f"{CDX}?{count_query}", timeout=120).strip()
+            pages = int(count_text)
+            break
+        except Exception as exc:  # noqa: BLE001
+            count_failure = exc
+            time.sleep(page_retry_pause if page_retry_pause is not None
+                      else min(45, 5 * (2 ** attempt)))
+    if pages is None:
+        if isinstance(count_failure, ValueError):
+            raise RuntimeError(f"showNumPages answered {(count_text or '')[:40]!r}") from None
+        raise RuntimeError(f"showNumPages failed after 3 attempts: {count_failure}") from count_failure
 
     # PAGES ARE KEPT AS THEY ARRIVE. Under throttling a five-page host would
     # get four pages, lose the fifth, and on the next pass start again from

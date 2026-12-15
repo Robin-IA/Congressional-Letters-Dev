@@ -171,10 +171,18 @@ def clean_committee(rows: list[dict]) -> list[dict]:
 # retries for appropriations.house.gov out to roughly three minutes so
 # Wayback's CDX index gets real room to recover, rather than being hit
 # again seconds later while still under load -- this is the one host that
-# was stuck on sustained throttling at the time. This is scoped to exactly
-# that host: every other host keeps the default schedule unchanged.
+# was stuck on sustained throttling at the time. Added epw.senate.gov and
+# resourcescommittee.house.gov the same way (Robin, 15 December 2026): both
+# were still failing pages after 3 attempts at the default schedule, hours
+# into a run. (hsgac.senate.gov failed differently that same run --
+# Connection refused on the showNumPages count query itself, before any
+# page was even asked for -- which cdx_rows_paged now retries regardless
+# of this dict, so it isn't added here.) Every other host keeps the
+# default schedule unchanged.
 SLOW_HOST_PAGE_RETRY_PAUSE: dict[str, float] = {
     "appropriations.house.gov": 180.0,
+    "epw.senate.gov": 180.0,
+    "resourcescommittee.house.gov": 180.0,
 }
 
 
