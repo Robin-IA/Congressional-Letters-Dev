@@ -132,8 +132,15 @@ def main() -> int:
     # they each carry a data file the explorers alone don't have.
     if (src / "patterns.html").exists():
         shutil.copy2(src / "patterns.html", out / "patterns.html")
-    # The Resources page (#1741): links to the teaching and research documents.
+    # The Resources page (#1741): links to the teaching and research pages.
     shutil.copy2(src / "resources.html", out / "resources.html")
+    # The lesson, assignments and research guide (#1741): real pages, not
+    # Google Docs, each with its own locally-hosted "Download as a PDF" copy
+    # under downloads/ so the PDF link never points off-site.
+    for page in ("lesson.html", "assignments.html", "research-guide.html"):
+        shutil.copy2(src / page, out / page)
+    if (src / "downloads").exists():
+        shutil.copytree(src / "downloads", out / "downloads", dirs_exist_ok=True)
     # Build your own (#2204), reached from Resources. Its script reads hub.json
     # and the Download data files, so it needs no data of its own.
     own = (src / "build-your-own.html").read_text(encoding="utf-8")
