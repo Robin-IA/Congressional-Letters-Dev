@@ -132,6 +132,16 @@ def main() -> int:
     # they each carry a data file the explorers alone don't have.
     if (src / "patterns.html").exists():
         shutil.copy2(src / "patterns.html", out / "patterns.html")
+    # The Resources page (#1741): links to the teaching and research documents.
+    shutil.copy2(src / "resources.html", out / "resources.html")
+    # Build your own (#2204), reached from Resources. Its script reads hub.json
+    # and the Download data files, so it needs no data of its own.
+    own = (src / "build-your-own.html").read_text(encoding="utf-8")
+    if own.count("build-your-own.js?v=STAMP") != 1:
+        sys.exit("build/hub/build-your-own.html: expected one build-your-own.js?v=STAMP")
+    (out / "build-your-own.html").write_text(
+        own.replace("build-your-own.js?v=STAMP", f"build-your-own.js?v={stamp}"), encoding="utf-8")
+    shutil.copy2(src / "build-your-own.js", out / "build-your-own.js")
     # The vocabulary's tree, for the "By topic" view (build_vocabulary.py).
     tree = ROOT / "vocabulary" / "tree.json"
     if tree.exists():
