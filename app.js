@@ -848,6 +848,16 @@ async function viewMember(id) {
             el('h3', {}, 'By year'),
             rankList([...counts.entries()].sort((a, b) => b[0] - a[0]),
               y => link({ year: y }, null, String(y)), 12))
+          : null,
+        // Committees/caucuses this member wrote letters as (#2324), from
+        // build_site.py's own committees.py/caucuses.py label match -- not a
+        // membership roster, just which of their own letters carry one of
+        // those names as a topic. Each links through the same ?topic= filter
+        // the Patterns/Topics-by-state cross-links use (#2271).
+        (m.committees || []).length
+          ? el('div', { class: 'panel' },
+            el('h3', {}, 'Caucuses & committees'),
+            rankList(m.committees, name => link({ member: m.id, topic: name }, null, name)))
           : null)),
   );
 }
@@ -1721,9 +1731,28 @@ async function viewSearch(query) {
     }),
     el('button', { type: 'submit', class: 'go' }, 'Search'));
 
+  // A dedicated search criterion for caucuses and committees (#1913), rather
+  // than requiring a visitor to already know the exact name to type: the
+  // same committee/caucus labels build_site.py tags onto letters' "topics"
+  // column (#2324), offered as a plain list to choose from. Picking one runs
+  // the same search a topic chip's own link does.
+  const committeeCaucusOptions = INDEX.committees_caucuses || [];
+  const committeeFacet = committeeCaucusOptions.length
+    ? el('div', { class: 'controls' },
+        el('label', { class: 'small', for: 'cc-select' }, 'Caucus or committee: '),
+        el('select', {
+          id: 'cc-select',
+          'aria-label': 'Search by caucus or committee',
+          onchange: e => { if (e.target.value) runSearch(e.target.value); },
+        },
+          el('option', { value: '' }, 'Choose one…'),
+          ...committeeCaucusOptions.map(([name, n]) =>
+            el('option', { value: name }, `${name} (${num(n)})`))))
+    : null;
+
   if (!needle) {
     const picks = (INDEX.topics || []).slice(0, 18).map(([t]) => t);
-    return el('div', {}, box,
+    return el('div', {}, box, committeeFacet,
       el('h1', { class: 'hero' }, 'What are you looking for?'),
       el('p', { class: 'sub' },
         'Search ', el('b', {}, num(INDEX.letters)),
@@ -2001,7 +2030,7 @@ async function viewSearch(query) {
       ...(browseTopics() ? [' · ', browseTopics()] : []))
     : null;
 
-  const out = el('div', {}, box,
+  const out = el('div', {}, box, committeeFacet,
     el('h1', { class: 'hero', id: 'sr-h', tabindex: '-1' }, acro ? resultsHeading(query, acro) : `“${query}”`),
     el('p', { class: 'sub' },
       data

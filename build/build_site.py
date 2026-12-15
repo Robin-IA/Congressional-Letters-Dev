@@ -722,6 +722,16 @@ def tidy_subject(subject: str | None) -> str | None:
     return " ".join(out)[:140]
 
 
+def committee_caucus_labels() -> set[str]:
+    """Every committee/caucus name a letter's "topics" column can carry
+    (#2324, #1913): committees.py and caucuses.py's own label sets, read
+    directly rather than through the vocabulary tree -- that tree comes from
+    a later, separate build step (build_vocabulary.py) this one must not
+    depend on."""
+    return ({lab for _, lab in caucuses.CAUCUSES}
+            | {lab for _, _, lab in committees.COMMITTEES})
+
+
 def topic_lists(record: dict, subject: str | None, recipient: str | None, digest: str,
                  caucus_letters: dict, committee_letters: dict, hand_topics: dict,
                  companies: list[str], text_topics_for_digest: list[str]) -> tuple[str, str]:
@@ -1054,12 +1064,15 @@ def main() -> None:
 
     topic_counts: Counter = Counter()
     with_topics = 0
+    cc_labels = committee_caucus_labels()
+    committee_caucus_counts: Counter = Counter()
     for member_rows_ in by_member.values():
         for row in member_rows_:
             tags = [t for t in (row[COLUMNS.index("topics")] or "").split(",") if t]
             if tags:
                 with_topics += 1
             topic_counts.update(tags)
+            committee_caucus_counts.update(t for t in tags if t in cc_labels)
 
     # Rewritten in place, and stale files removed at the end rather than the
     # directory emptied at the start. The uploader reads this directory and
@@ -1133,6 +1146,14 @@ def main() -> None:
         # Chronological, so a member page and the timeline agree without the
         # browser sorting thousands of rows.
         letters.sort(key=lambda row: (row[3] or "9999", row[0]))
+        # The committees/caucuses this member wrote letters as (#2324): their
+        # own written letters only (direction ""), same scope as the
+        # "letters" count below -- not letters merely received, posted with
+        # no member at either end, or cosigned from someone else's site.
+        member_committees = Counter(
+            t for row in letters if not row[D]
+            for t in (row[COLUMNS.index("topics")] or "").split(",")
+            if t in cc_labels)
         if letters:
             m_idx = member_slot.setdefault(bioguide, len(search_members))
             if m_idx == len(search_members):
@@ -1212,6 +1233,10 @@ def main() -> None:
                      if member_years else None),
             "top": [name for name, _ in
                     per_member_recipients.get(bioguide, Counter()).most_common(3)],
+            # Committees/caucuses this member wrote letters as (#2324), most
+            # letters first; app.js links each straight to the matching
+            # ?topic= filter, the same data already used for topic chips.
+            **({"committees": member_committees.most_common()} if member_committees else {}),
         })
     index_members.sort(key=lambda m: -m["letters"])
 
@@ -1243,6 +1268,10 @@ def main() -> None:
         "precisions": dict(precisions),
         "with_topics": with_topics,
         "topics": topic_counts.most_common(120),
+        # Committees/caucuses with at least one letter this Congress (#1913),
+        # for a dedicated search criterion -- alphabetical, since a dropdown
+        # isn't read by popularity the way the topic pills are.
+        "committees_caucuses": sorted(committee_caucus_counts.items()),
         "roles": dict(roles),
         # The page shows the top 200 but must not report that as the total:
         # there are thousands, most of them named once.
