@@ -214,6 +214,10 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
                                         "the inspector general"),
     "Government Publishing Office": ("gpo", "the gpo"),
     "Election Assistance Commission": ("eac", "the eac"),
+    "Election Assistance Commission Standards Board": (
+        "eac standards board", "the eac standards board", "standards board"),
+    "Washington Secretary of State": (
+        "washington secretary of state", "washington sos", "wa secretary of state"),
     "Federal Energy Regulatory Commission": ("ferc", "the ferc"),
     "Office of Personnel Management": ("opm", "the opm"),
     "Small Business Administration": ("sba", "the sba"),
