@@ -282,6 +282,11 @@ RECIPIENTS: dict[str, tuple[str, ...]] = {
     "Delta Regional Authority": ('dra',),
     "National Finance Center": ('nfc',),
     "Massachusetts State Legislature": (),
+    "Portland International Jetport": (),
+    "Terrorist Threat Integration Center": ('ttic',),
+    "Air and Marine Interdiction Coordination Center": ('amicc',),
+    "Goddard Institute for Space Studies": ('giss', 'the giss'),
+    "National Energy Policy Development Group": ('nepdg',),
 }
 
 # Named officials, mapped to the office they held. Without this the recipient
