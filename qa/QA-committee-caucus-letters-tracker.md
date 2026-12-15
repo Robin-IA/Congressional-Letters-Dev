@@ -111,11 +111,22 @@ docstring, independently verified by whoever reviews the PR:
     and `letters-discarded/letters.csv`, so it looks like open, unread work
     forever, batch after batch). See `letters-held/README.md` for the
     category list and the file's columns.
+12. **A hold of `needs a vocabulary term` requires a durable text record
+    already on file** (`data/letter-text.jsonl` or `letter-ocr.jsonl`) --
+    check before writing the row, not after. A letter read in full but
+    missing that record is held as `no durable text record` instead; `needs
+    a vocabulary term` is not a stand-in for "I read this but haven't
+    extracted/synced its text." Found 15 December 2026 (#2418): 725 of 726
+    rows under this category turned out to be exactly that -- real
+    reading, confidently noted, no record another reader could check it
+    against. See `letters-held/README.md`'s "Who decides, and how a hold is
+    cleared" for the full rule.
 
 Passing the test suite is necessary, never sufficient: nothing in it checks
 points 1, 2 (beyond digest collisions), 4, 7's "is this label actually
-usable" question, or 8 -- those are human-judgment checks a reviewer has to
-actually do, every time, not infer from a clean test run.
+usable" question, 8, or 12's text-record check -- those are human-judgment
+checks a reviewer has to actually do, every time, not infer from a clean
+test run.
 
 ## Tracker
 

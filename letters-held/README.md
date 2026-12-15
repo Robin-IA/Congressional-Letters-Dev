@@ -39,6 +39,16 @@ an existing one genuinely doesn't fit -- these are the ones found so far:
 - **text-extraction gap** -- the PDF's text layer is missing a page (often
   the first or the signature page), so the title, date, recipient or signer
   cannot be read reliably; needs a render-and-read pass.
+- **no durable text record** -- the letter has been read in full and every
+  field below is genuinely settled, but the digest has no row yet in
+  `data/letter-text.jsonl` or `data/letter-ocr.jsonl` -- so there is nothing
+  another reader can check the reading against. Distinct from
+  "text-extraction gap" above: that is a rendering problem that stops the
+  reading itself; this is a reading that went fine but never got a durable,
+  checkable record of what was read. **This is not the same gap as "needs a
+  vocabulary term"** -- see below for why the two must not be conflated
+  (#2418, 15 December 2026: 725 of 726 "needs a vocabulary term" rows
+  turned out to actually be this).
 - **unresolved signer** -- the letter itself is legible, but no signer can be
   identified with confidence (illegible cursive signatures, no printed
   names).
@@ -100,6 +110,19 @@ silently reverts the next time anything regenerates the vocabulary -- which
 is exactly what broke the Blue Dog Coalition caucus topic for over a day
 (#2041, #2042). **Never clear a hold, or file the letter, on the strength of
 a decision alone** -- wait for the `reviews.csv` row to actually land.
+
+**`hold_reason = "needs a vocabulary term"` requires a durable text record
+to already exist** (Robin, 15 December 2026, #2418): check
+`data/letter-text.jsonl`/`letter-ocr.jsonl` for the digest *before* writing
+this row, not after. A letter that's been read but has no record there is
+held as **no durable text record** instead -- genuine reading, recorded
+confidently in `note`, is not a substitute for a record another reader can
+actually check it against, and #2418 found 725 of 726 rows under this
+category had exactly that problem: real reading, no record. Once the text
+record exists (merged from wherever it was produced, e.g. a batch landed in
+`Robin-IA/letters-from-congress-OCR`'s `incoming/`), re-check whether a
+vocabulary gap is still the only thing left, and change the row's
+`hold_reason` accordingly.
 
 ## The file
 
