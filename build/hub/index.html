@@ -101,6 +101,14 @@ body.searching .searchbox + .note { display: none; }
 body.searching .hero { padding: 1.6rem 0 .8rem; }
 body.searching .herogrid { grid-template-columns: minmax(0, 1fr); }
 body.searching .searchbox { margin: 1rem 0 0; }
+/* The topics page (#2337): keep the banner photo and the stats, drop the
+   introduction, search box and letter-pages graphic so the vocabulary tree
+   starts right under the photo instead of far down the page. */
+body.topics-view .kicker, body.topics-view .title, body.topics-view .lede,
+body.topics-view .searchbox, body.topics-view .searchbox + .note,
+body.topics-view #pages, body.topics-view .herochart { display: none; }
+body.topics-view .hero { padding: 1.6rem 0 .8rem; }
+body.topics-view .herogrid { grid-template-columns: minmax(0, 1fr); }
 .results-h { font-family: var(--serif); font-size: 2rem; margin: 2rem 0 .6rem; }
 .results-h:focus { outline: 3px solid var(--blue); outline-offset: 4px; }
 .jump { font-size: 1.4rem; margin: 0 0 1rem; padding: .8rem 1.2rem; background: var(--panel);
