@@ -672,6 +672,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `foreign.senate.gov`, batch 1, 47 files (#23, #2649, #2672) | #2672 | checked -- every letter read in full, filed and held alike | checked -- all signatures read from the page images, filed and held alike; two copies are not signed and say so | checked -- filed and held; one date corrected (the letter on Nepal prints 2014 for 2015) | checked -- at least 4 subjects and 2 topics on the letter, filed and held alike | checked -- names checked against the vocabulary and the accepted reviews; 4 missing, on 3 held letters | 43 filed; 3 held; 1 discarded. Holder check not run on the PC |
 
+| Committee: `finance.senate.gov`, batch 1 (#23, #2676) | #2676 | checked -- every letter read in full; signatures read from the page images | checked -- addressees read from the address blocks | checked -- dated from their own datelines | checked -- at least 4 subjects and 2 topics on every letter | checked -- names checked against the vocabulary; 5 letters held for 5 missing names | 35 filed; 5 held; 0 discarded. Tests: run, no errors. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
