@@ -705,5 +705,89 @@
     "url": "https://www.sbc.senate.gov"
    }
   ]
+ },
+ "resourcescommittee.house.gov": {
+  "congresses": [
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ],
+  "committees": [
+   {
+    "congress": 106,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 107,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 108,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 109,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 110,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Natural Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 111,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Natural Resources",
+    "url": "https://resourcescommittee.house.gov"
+   },
+   {
+    "congress": 112,
+    "chamber": "House",
+    "thomas_id": "HSII",
+    "committee": "House Committee on Interior and Insular Affairs",
+    "name_listed": "Committee on Natural Resources",
+    "url": "https://resourcescommittee.house.gov"
+   }
+  ]
+ },
+ "internationalrelations.house.gov": {
+  "congresses": [
+   109
+  ],
+  "committees": [
+   {
+    "congress": 109,
+    "chamber": "House",
+    "thomas_id": "HSFA",
+    "committee": "House Committee on Foreign Affairs",
+    "name_listed": "Committee on International Relations",
+    "url": "https://www.internationalrelations.house.gov"
+   }
+  ]
  }
 }
