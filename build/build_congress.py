@@ -413,8 +413,18 @@ def pdf_dates() -> dict[str, str]:
     return dates
 
 
-def all_letters():
-    """Every parsed letter once, by key, from every harvest so far."""
+def all_postings():
+    """Every parsed letter once, by key, from every harvest so far.
+
+    This is deduplicated only by exact `key` (URL path) -- it still yields a
+    separate record for every distinct posting of a file, including the same
+    member's site re-serving the same bytes at a new address after a move
+    (DEDUPLICATION.md #126/#139). Date logic that aggregates across *all*
+    postings of a digest (build_site.earliest_captures,
+    dates_from_siblings) reads from here, not from all_letters(), so
+    collapsing a same-member duplicate there never hides a capture date this
+    function would otherwise have seen.
+    """
     seen = set()
     for path in [*PARSED, *sorted(ROOT.glob(PARSED_GLOB))]:
         if not path.exists():
@@ -426,6 +436,33 @@ def all_letters():
                     continue
                 seen.add(rec["key"])
                 yield rec
+
+
+def all_letters():
+    """Every LETTER once: all_postings(), collapsed to one record per
+    (digest, bioguide) pair.
+
+    DEDUPLICATION.md's rule (#126/#139): the same member's site re-serving
+    the same file at a new address (a WordPress migration, a re-upload) is
+    one letter, not two, even though each address is its own `key`. A digest
+    posted by a *different* member is a shared, multi-author letter and must
+    still appear once per member -- that case is unaffected, since the
+    (digest, bioguide) pair differs.
+
+    Among postings that collapse together, the first encountered survives
+    (same tie-break all_postings() already used for exact-key duplicates):
+    PARSED (the accumulated main corpus) is read before the harvest shards
+    (PARSED_GLOB, sorted by name), so an already-filed posting is kept over
+    a newly-harvested one at a different address for the same file.
+    """
+    seen_pairs = set()
+    for rec in all_postings():
+        pair = (rec.get("digest"), rec.get("bioguide"))
+        if pair[0] and pair[1]:
+            if pair in seen_pairs:
+                continue
+            seen_pairs.add(pair)
+        yield rec
 
 
 def letterhead_within_bound(head: str | None, bound: str | None) -> bool:
@@ -480,10 +517,15 @@ def sort_letters(congresses: set[int]):
     # posting is placed by the date it will show. The order is the one Robin
     # set on 14 November 2026: the letter's own date, then the file name (here
     # a sibling's), then the PDF's metadata, then the capture.
+    # Both read every posting (all_postings()), not the one-per-member
+    # all_letters(): a digest's earliest capture or its siblings' date can
+    # live on the very posting that all_letters() now collapses away as a
+    # same-member duplicate (#126/#139), and this aggregation must still see
+    # it -- it is keyed by digest, not by which posting survives dedup.
     siblings = build_site.dates_from_siblings(
-        json.dumps(r) for r in all_letters())
+        json.dumps(r) for r in all_postings())
     # The earliest capture of each FILE, across all its postings (#652).
-    earliest = build_site.earliest_captures(json.dumps(r) for r in all_letters())
+    earliest = build_site.earliest_captures(json.dumps(r) for r in all_postings())
     rank = build_site.PRECISION_RANK
     wanted_all = set(congresses)
     by_congress: dict[int, list] = {n: [] for n in congresses}
