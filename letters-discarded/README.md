@@ -70,34 +70,35 @@ recorded here and never needs a search or a missing-letter issue.
 
 ### 2. Does it belong to Congress?
 
-A letter is **kept** if any one of these holds:
+The full rule, with every point and worked examples, is
+[QA-analysis-letter-determination](../qa/QA-analysis-letter-determination.md)'s
+"Test 2" (this is the summary). A letter is **kept** if it is written by a
+member or congressional group; written by members to other members; written
+by a committee/caucus not naming its own members; written by members to a
+committee/caucus; names a member, a member's district, or a delegation
+without being addressed to one; a supplement to a member's letter
+([QA-analysis-supplements](../qa/QA-analysis-supplements.md)); or written by
+a non-member and **found posted on one of its own recipients' sites** (or a
+co-author's/co-recipient's) — never merely because it is addressed to a
+member, whoever posted it (Robin, 15 December 2026, #1646, narrowing the
+earlier, broader rule). **A letter that fails only the last point's site
+test, not whether it belongs to Congress, is raised as an issue for review —
+never silently discarded.**
 
-1. **It is by a member of Congress, or by a congressional group**: a
-   committee, a caucus, a delegation or another group of members.
-2. **It is to a member or congressional group, or names one**: a letter
-   written to a member (#175), or one that refers to a member or a member's
-   district.
-3. **It is a supplement to a member's letter**: an enclosure, a reply, or a
-   document the member's letter cites. It is linked to that letter in
-   `vocabulary/letter-related.csv` (the USGS letter Cantwell cited; #1207).
-   **Any resource of any type that references or supplements a congressional
-   letter is linked to it this way — not just a letter** (Robin,
-   1 December 2026, #1402); see
-   [QA-analysis-supplements](../qa/QA-analysis-supplements.md) for the full
-   procedure, including what to do **when the letter it supplements cannot
-   be found**: an issue for the missing letter, not a bare discard.
+**All of the above are decided by reading the letter's OCR**, not its file
+name or title (Robin, 17 November 2026). The supplement point needs more
+than the letter itself: before a letter is discarded for failing to connect
+to Congress, the posting members' own letters are searched (their OCR) for
+any that cite it, as the Cantwell letter cited the USGS request, **and the
+Wayback Machine, if the corpus doesn't have it** (#1402). `mac_read.py
+write` does this search and leaves the letter out, for a closer reading,
+if anything turns up.
 
-**Both tests are decided by reading the letter's OCR**, not its file name or
-title (Robin, 17 November 2026). Test 2's third point needs more than the
-letter itself: before a letter is discarded under test 2, the posting
-members' own letters are searched (their OCR) for any that cite it, as the
-Cantwell letter cited the USGS request, **and the Wayback Machine, if the
-corpus doesn't have it** (#1402). `mac_read.py write` does this search
-and leaves the letter out, for a closer reading, if anything turns up.
-
-A letter for which **none** holds is **discarded**: correspondence between
-other parties that a member happened to post (the Florida agriculture
-department's letter to the Army Corps; #1207).
+A letter for which **none** of the above holds is **discarded**:
+correspondence between non-members that a member happened to post (the
+Florida agriculture department's letter to the Army Corps; #1207), or a
+non-member-authored letter that reached no recipient's (or co-author's)
+own site and has no supplement connection either (#1646).
 
 **A discard found to support a letter is restored** (Robin, #1289: "Doublecheck
 discards for connection to a letter. If found, connect the discard to the
