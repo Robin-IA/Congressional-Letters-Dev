@@ -744,6 +744,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `waysandmeans.house.gov`, batch 12, 474 of 1,575 files read (#23, #2649, #2753) | #2753 | checked -- every letter read in full; one letter already filed from energycommerce.house.gov and one pair of campaign emails discarded | checked -- signatures on the members' letters read from the page images | checked -- dated from each letter's own dateline; two undated letters, one dated from its file name and one dated to the year, with the reason | checked -- at least 4 subjects and 2 topics on every letter; one held for a name that has no label | checked -- names checked against the vocabulary | 35 filed; 1 held; 2 discarded. Tests: all pass. Holder check not run on the PC |
 
+| Committee: `foreign.senate.gov`, batch 9, 43 files (#23, #2649, #2755) | #2755 | checked -- every letter read in full, filed and held alike | checked -- all signatures read from the page images, filed and held alike | checked -- filed and held | checked -- at least 4 subjects and 2 topics on the letter, filed and held alike | checked -- names checked against the vocabulary and the accepted reviews; 5 missing, on 5 held letters | 35 filed; 5 held; 3 discarded. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
