@@ -217,6 +217,28 @@ class EndOfHostRetryTest(unittest.TestCase):
             self.walk(cdx)
         self.assertEqual(cdx.asked.count(3), 1)
 
+    def test_pages_after_two_in_a_row_are_picked_up_on_recovery(self):
+        # #2156: pages 1 and 2 failing back to back stops the main walk
+        # before pages 3 and 4 are ever asked for -- they're not a success
+        # (not in ``done``) and not a tracked failure (not in ``failed``)
+        # either. If 1 and 2 both recover on the end-of-host retry, the walk
+        # must still pick up 3 and 4 rather than KeyError on them.
+        cdx = FlakyCDX(bad={1, 2}, recovers_after=4)
+        rows = self.walk(cdx)
+        self.assertEqual(len(rows), 10)  # every page's rows, nothing lost
+        self.assertEqual(sorted(set(cdx.asked)), [0, 1, 2, 3, 4])
+
+    def test_pages_after_two_in_a_row_still_fail_the_host_if_unrecovered(self):
+        cdx = FlakyCDX(bad={1, 2}, recovers_after=99)
+        with self.assertRaises(RuntimeError) as caught:
+            self.walk(cdx)
+        self.assertIn("page 1 of 5", str(caught.exception))
+        self.assertIn("3 of 5 pages kept", str(caught.exception))
+        # 3 and 4 were never asked for at all until the retry pass picked
+        # them up alongside 1 and 2, and succeeded there.
+        self.assertIn(3, cdx.asked)
+        self.assertIn(4, cdx.asked)
+
 
 class FlakyCountCDX(FakeCDX):
     """``fetch()`` -- the showNumPages count query, asked once before any
