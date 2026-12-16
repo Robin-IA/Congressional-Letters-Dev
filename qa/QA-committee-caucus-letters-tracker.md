@@ -632,6 +632,7 @@ whatever already shipped, not re-verified here).
 | Committee: `energycommerce.house.gov`, batch 66, files 4631 to 4830 of about 5,200 (#23, #2582) | #2582 | nothing filed -- web pages that announce letters and link to the PDFs | nothing filed | nothing filed | nothing filed | nothing filed | 0 filed; 0 held; 200 discarded. Tests: run, no errors. Holder check not run on the PC |
 
 | Committee: `energycommerce.house.gov`, batch 67, files 5031 to 5190 of about 5,200 (#23, #2587) | #2587 | nothing filed -- web pages that announce letters and link to the PDFs | nothing filed | nothing filed | nothing filed | nothing filed | 0 filed; 0 held; 160 discarded. Tests: run, no errors. Holder check not run on the PC |
+| Committee: `transportation.house.gov`, batch 27, 3 files found behind download pages (#23, #2591) | #2591 | checked -- every letter read in full | checked -- signers read from the letters and the page images; in one letter the names are typed only | checked -- dated from the letters | checked -- at least 4 subjects and 2 topics on every letter; 1 held for vocabulary (#2216) | checked -- names checked against the vocabulary | 2 filed; 1 held; 0 discarded. Tests: all pass. Holder check not run on the PC |
 
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
