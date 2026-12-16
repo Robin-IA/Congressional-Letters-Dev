@@ -652584,16 +652584,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -654620,19 +654620,6 @@
        "letters": 69
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -654661,6 +654648,19 @@
        ],
        "to": 80,
        "letters": 52
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -745519,19 +745519,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -759604,19 +759604,19 @@
        ]
       },
       {
-       "id": "O-the-cranberry-institute",
-       "label": "The Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "The Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-cranberry-institute",
        "label": "Cranberry Institute",
        "kind": "organization",
        "names": [
         "Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-the-cranberry-institute",
+       "label": "The Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "The Cranberry Institute"
        ]
       },
       {
@@ -772623,19 +772623,19 @@
        ]
       },
       {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
-      },
-      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
        "names": [
         "The Lands Council"
+       ]
+      },
+      {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
        ]
       },
       {
@@ -786245,19 +786245,19 @@
        ]
       },
       {
-       "id": "O-the-ohio-manufacturers-association",
-       "label": "The Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "The Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-ohio-manufacturers-association",
        "label": "Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-the-ohio-manufacturers-association",
+       "label": "The Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "The Ohio Manufacturers' Association"
        ]
       },
       {
@@ -816948,6 +816948,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -816958,17 +816969,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -819589,17 +819589,6 @@
        "letters": 2
       },
       {
-       "id": "O-dow-chemical-company",
-       "label": "Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "Dow Chemical Company"
-       ],
-       "tag": "Dow Chemical Company",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-dow-chemical-company",
        "label": "The Dow Chemical Company",
        "kind": "organization",
@@ -819609,6 +819598,17 @@
        "tag": "The Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-dow-chemical-company",
+       "label": "Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "Dow Chemical Company"
+       ],
+       "tag": "Dow Chemical Company",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-dow-corning",
@@ -821068,17 +821068,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -821088,6 +821077,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -855495,6 +855495,17 @@
        ]
       },
       {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -855505,17 +855516,6 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -865402,19 +865402,19 @@
        "letters": 2
       },
       {
-       "id": "O-the-rutherford-institute",
-       "label": "The Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "The Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-rutherford-institute",
        "label": "Rutherford Institute",
        "kind": "organization",
        "names": [
         "Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-the-rutherford-institute",
+       "label": "The Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "The Rutherford Institute"
        ]
       },
       {
