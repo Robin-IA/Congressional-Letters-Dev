@@ -648,8 +648,24 @@ def cdx_rows_partitioned(host: str, start: int = 1996,
 
 
 def canonical(url: str) -> str:
-    """One key per document, so variant renderings collapse to one letter."""
-    cleaned = re.sub(r"[?&](download|inline|ref|utm_\w+)=[^&]*", "", url)
+    """One key per document, so variant renderings collapse to one letter.
+
+    foreign.senate.gov (#2586) carries social/marketing tracking params on
+    many of its PDF links -- Facebook's ``fbclid``, Google Analytics' ``_ga``
+    and ``_gl``, Google Ads' ``gclid``, Instagram's ``igshid``, Mailchimp's
+    ``mc_cid``/``mc_eid``, Oracle Eloqua's ``elq``/``elqTrackId``/
+    ``elqCampaignId``/``elqaid``/``elqat``, and a bare ``source=`` -- each
+    value unique per click or per campaign, so a letter shared on social
+    media several times canonicalized to a several different keys and
+    counted as that many separate candidates (18 distinct documents, 32
+    extra rows, in that one host's 1,305-candidate export). Same class of
+    bug as ``nocache`` on hsgac.senate.gov: strip it in the query, not after
+    counting.
+    """
+    cleaned = re.sub(
+        r"[?&](download|inline|ref|utm_\w+|fbclid|_g[al]|gclid|igshid"
+        r"|mc_[ce]id|elq\w*|source)=[^&]*",
+        "", url)
     cleaned = cleaned.rstrip("?&")
     # Scheme, port and www are not part of the document's identity.
     cleaned = re.sub(r"^https?://", "", cleaned)
