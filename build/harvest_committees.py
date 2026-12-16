@@ -177,12 +177,18 @@ def clean_committee(rows: list[dict]) -> list[dict]:
 # into a run. (hsgac.senate.gov failed differently that same run --
 # Connection refused on the showNumPages count query itself, before any
 # page was even asked for -- which cdx_rows_paged now retries regardless
-# of this dict, so it isn't added here.) Every other host keeps the
-# default schedule unchanged.
+# of this dict, so it wasn't added then.) Added hsgac.senate.gov itself
+# on 16 December 2026 (#2586): once the count query above got through,
+# page 0 kept failing all 3 default-schedule attempts, alternating
+# URLError (connection refused) and http504, with other background
+# harvests sharing the same CDX endpoint at the time -- the same
+# sustained-throttling shape as the other three hosts, not a one-off.
+# Every other host keeps the default schedule unchanged.
 SLOW_HOST_PAGE_RETRY_PAUSE: dict[str, float] = {
     "appropriations.house.gov": 180.0,
     "epw.senate.gov": 180.0,
     "resourcescommittee.house.gov": 180.0,
+    "hsgac.senate.gov": 180.0,
 }
 
 
