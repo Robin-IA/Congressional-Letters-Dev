@@ -31,6 +31,8 @@ NOT_ONE_STATE = {
     "Governors",
     "Interstate Commission for Adult Offender Supervision", "Great Lakes Commission",
     "Interstate Mining Compact Commission",
+    # Another interstate compact body, no one state's (#2214).
+    "Northwest Interstate Compact on Low-Level Radioactive Waste Management",
     "State SNAP Agencies", "State survey agencies", "District of Columbia", "Commonwealth of the Northern Mariana Islands",
     "Governor of Guam", "Governor of the U.S. Virgin Islands", "Governor of Puerto Rico",
     "Puerto Rico Institute of Statistics", "Puerto Rico Department of Correction and Rehabilitation",
