@@ -638,6 +638,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `science.house.gov`, batch 33, 4 letters found behind download pages (#23, #2593) | #2593 | checked -- every page read in full, filed and held alike | checked -- all 4 signatures read from the page images; offices checked for 2019 | checked -- all four dates come from the letters' own datelines | checked -- at least 4 subjects and 2 topics on every letter, filed and held | checked -- names checked against the vocabulary and the accepted reviews; 2 missing, on 2 held letters | 2 filed; 2 held; 0 discarded. Tests: 649 run, none failed (14 skipped). Holder check not run on the PC |
 
+| Committee: `budget.senate.gov` batch 8 and `agriculture.senate.gov` batch 5, 10 letters found behind download pages, and 10 of 15 undecided download pages (#23, #2594) | #2594 | checked -- every letter read in full; compared with the filed letters of the same date and subject; two are also filed from another site, and their notes say so | checked -- every signature read on the page image; the held letter has typed organization names only | checked -- every letter is dated from its own dateline | checked -- at least 4 subjects and 2 topics on every letter; 1 held for vocabulary terms (#2280) | checked -- names checked against the vocabulary and `reviews.csv` | 9 filed; 1 held; 20 discarded, all download pages. 37 earlier download-page rows re-checked: 20 confirmed by capture time, 1 corrected. 5 download pages not decided. Tests: 649 run, no errors. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
