@@ -38,6 +38,23 @@ Counts are letters in the published explorers (../explorers/), so they agree
 with what a visitor sees. Text-based terms -- organizations and people named
 inside the letters -- come once the OCR is done (#40).
 
+THE REVIEWS CONTRACT (#2475, #2486)
+  Every row in vocabulary/reviews.csv with status "accepted" (or "proposed"
+  under --apply-proposed) and a decision other than "hold" or "reject" MUST
+  produce a real preferred term after this script runs -- never silently
+  dropped. Before this was enforced, a row only reached the merge/create
+  logic below if it already had a matching CANDIDATE term, and a candidate
+  only ever came from a published letter's RECIPIENT field -- so a name
+  that was a letter's SUBJECT, never its recipient, had no candidate to
+  attach to and the accepted decision vanished with no error, no warning,
+  silently, on every rebuild. ~4,000 decisions were lost this way before
+  it was caught (#2486). The fix: a decision with no real candidate gets a
+  synthetic zero-count one instead of being skipped, so it still goes
+  through the ordinary merge-into-existing-term or create-new-term path.
+  If you touch the reviews loop below, preserve this: an accepted decision
+  disappearing from terms.csv after a rebuild is always a bug, never an
+  expected outcome -- there is no legitimate reason for one to vanish.
+
 Writes vocabulary/terms.csv, relations.csv, sources.csv and vocabulary.json.
 """
 from __future__ import annotations
@@ -479,17 +496,34 @@ def main() -> int:
         if rv["status"] not in wanted or rv["decision"] == "hold":
             continue
         cand = cand_by_label.get(rv["candidate"])
-        if not cand or cand["term_id"] in gone:
-            continue                       # gone from the data, or folded in already
-        gone.add(cand["term_id"])
+        if cand and cand["term_id"] in gone:
+            continue                       # folded in already
+        # #2475: a candidate only ever comes from a published letter's
+        # RECIPIENT field (explorer_counts()'s per_recipient) -- a name that
+        # is a letter's SUBJECT, never its recipient (a committee or agency
+        # discussed, not addressed), never becomes a candidate at all, no
+        # matter how many times this regenerates. filed_orgs.py already
+        # covers the non-government case (a company/nonprofit whose
+        # recipient role is blanked and refiled as a topic); this is the
+        # government-body case that mechanism doesn't reach. An accepted
+        # review is still a real decision, so synthesize a zero-count
+        # placeholder rather than silently dropping the row forever -- the
+        # letter's own filing already counts its real topic-column usage
+        # elsewhere; this only needs to stop discarding the row.
+        synthetic = cand is None
+        if synthetic:
+            cand = {"term_id": None, "label": rv["candidate"], "letters": 0}
         applied[rv["decision"]] += 1
-        names = [cand["label"]] + [r["value"] for r in relations
-                                   if r["term_id"] == cand["term_id"] and r["relation"] == "altLabel"]
-        # Gone now, so a new term may take the same ID ("Census Bureau" the
-        # candidate becomes "Census Bureau" the agency).
-        terms.remove(cand)
-        ids.discard(cand["term_id"])
-        relations[:] = [r for r in relations if r["term_id"] != cand["term_id"]]
+        names = [cand["label"]] if synthetic else (
+            [cand["label"]] + [r["value"] for r in relations
+                               if r["term_id"] == cand["term_id"] and r["relation"] == "altLabel"])
+        if not synthetic:
+            gone.add(cand["term_id"])
+            # Gone now, so a new term may take the same ID ("Census Bureau" the
+            # candidate becomes "Census Bureau" the agency).
+            terms.remove(cand)
+            ids.discard(cand["term_id"])
+            relations[:] = [r for r in relations if r["term_id"] != cand["term_id"]]
         if rv["decision"] == "reject":
             continue
         if rv["decision"] == "split":
@@ -540,7 +574,12 @@ def main() -> int:
                 for nm in names:
                     rel(tid, "recipientName", nm, "preferred", "reviewed")
             continue
-        target = next((t_ for t_ in terms if t_["label"] == rv["target"]
+        # Case-insensitive: two reviews.csv rows for the same org differently
+        # cased ("Citgo", "CITGO") must land on one term, not collide on the
+        # same slug ((#2475's fix surfaced this -- previously invisible
+        # because a target only existed here once something else had already
+        # made it a candidate).
+        target = next((t_ for t_ in terms if t_["label"].lower() == rv["target"].lower()
                        and t_["status"] == "preferred"), None)
         # An unreviewed term with the target's own name is the same thing:
         # fold it in ("Surface Transportation Board" under "Stb").
