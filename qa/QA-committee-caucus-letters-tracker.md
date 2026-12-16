@@ -121,12 +121,26 @@ docstring, independently verified by whoever reviews the PR:
     reading, confidently noted, no record another reader could check it
     against. See `letters-held/README.md`'s "Who decides, and how a hold is
     cleared" for the full rule.
+13. **A `wayback_url` is never hand-retyped into an issue, PR body, report,
+    or chat reply without a round-trip check first.** A selective,
+    hand-made decode (one `%23` typed back to a literal `#`, another left
+    escaped) still reads as a normal URL, but a literal `#` or `?` in the
+    path turns everything after it into a fragment or query string the
+    server never sees -- 404, not the letter. Common on this corpus: Quill
+    filenames with `#`, `@`, or spaces are 18% of all candidates
+    (`evo-subsites`-shaped URLs). Before presenting any `wayback_url`
+    containing a `%`-escaped character, run it through
+    `qa/check_url_encoding.py`, or at minimum confirm
+    `urllib.parse.quote(urllib.parse.unquote(url), safe=":/") == url`.
+    Found 15 December 2026 (#2048): the Blue Dog Coalition HALT Fentanyl
+    letter's link, presented in chat with both `%23`s decoded to literal
+    `#`s.
 
 Passing the test suite is necessary, never sufficient: nothing in it checks
 points 1, 2 (beyond digest collisions), 4, 7's "is this label actually
-usable" question, 8, or 12's text-record check -- those are human-judgment
-checks a reviewer has to actually do, every time, not infer from a clean
-test run.
+usable" question, 8, 12's text-record check, or 13's URL round-trip --
+those are human-judgment checks (or a separate script) a reviewer has to
+actually run, every time, not infer from a clean test run.
 
 ## Resolving a vocabulary-needed issue
 
