@@ -660,6 +660,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `waysandmeans.house.gov`, batch 1, 40 of 1,575 files (#23, #2649, #2661) | #2661 | checked -- every letter read in full; no digest in two places; nine press releases and statements discarded | checked -- signatures of letters by members read on the page images | checked -- every letter is dated from its own dateline; one held letter is dated from an office stamp | checked -- at least 4 subjects and 2 topics on every letter; 6 letters held for names the vocabulary lacks, 1 for its text | checked -- names checked against the vocabulary | 24 filed; 7 held; 9 discarded. Tests: all pass. Holder check not run on the PC |
 
+| Committee: `banking.senate.gov`, batch 1, forty of the 900 files still unread (#2649, #2662) | #2662 | checked -- every letter read in full; no digest in two places; 28 second uploads or non-letters discarded | checked -- signatures of letters with several signers read on the page images | checked -- every letter is dated from its own dateline, or its row says how the date was found | checked -- at least 4 subjects and 2 topics on every letter; 0 letters held for names the vocabulary lacks | checked -- names checked against the vocabulary | 12 filed; 0 held; 28 discarded.  Tests: all pass. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
