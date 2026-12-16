@@ -191,7 +191,22 @@ ROLE_RANK = {
     # Democratic Leaders Schumer and Pelosi co-signing alongside five
     # committees' own Ranking Members).
     "democratic_leader": -1,
+    # A chamber's own floor leader of either party (build/file_committee_
+    # banking_batch7.py, banking.senate.gov batch 7, 2026-12-16: Nancy Pelosi
+    # as Speaker and Chuck Schumer as a chamber leader co-signing alongside
+    # committee chairs/ranking members) -- same tier and same rationale as
+    # "democratic_leader" above, just not limited to one party's leader.
+    "chamber_leader": -1,
     "chair": 0,
+    # The signer credited as a joint letter's lead author among several
+    # co-equal committee chairs/ranking members (build/file_committee_
+    # banking_batch7.py: e.g. Carolyn Maloney as House Oversight's own
+    # Chairwoman leading a letter Sherrod Brown and Maxine Waters also
+    # signed as their own committees' chair/ranking member). Ranked with
+    # "chair" since the role is in substance a full-committee chair or
+    # ranking member, just labelled "lead" to mark it as the letter's
+    # primary signer among several co-equal officers.
+    "lead": 0,
     "acting_chair": 1,
     "ranking_member": 2,
     "acting_ranking_member": 3,
