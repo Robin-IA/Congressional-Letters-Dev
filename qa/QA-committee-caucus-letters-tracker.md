@@ -621,6 +621,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `transportation.house.gov`, batch 16, 40 files of 973 (#23, #2439) | #2439 | checked -- every letter read in full; two discarded | checked -- signers read from the letters, and on the page images where the text layer lacked them | checked -- dated from the letters | checked -- at least 4 subjects and 2 topics on every letter; 7 letters held for names the vocabulary lacks | checked -- names checked against the vocabulary | 31 filed; 7 held; 2 discarded. Tests: all pass. Holder check not run on the PC |
 
+| Committee: Budget and Agriculture leftovers: 37 of 52 `agriculture.senate.gov` download pages, 3 `agriculture.house.gov` files, 1 `budget.senate.gov` letter (#23, #2492) | #2492 | checked -- the letter was read in full; each download page is matched to a decided letter by its address and capture date, not by its PDF; no digest in two places | checked -- signature read on the page image | checked -- dated from its own dateline | checked -- at least 4 subjects and 2 topics | checked -- names checked against the vocabulary | 1 filed; 0 held; 40 discarded. 15 download pages not decided: the letters behind them have not been matched. Tests: 640 run, no errors. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
