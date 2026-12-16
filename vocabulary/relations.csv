@@ -32344,6 +32344,27 @@ M-M001224,recipientName,"Senators Blackburn, Wicker, Thune, Blunt, Cruz, Moran, 
 M-C001047,recipientName,"Senators Blackburn, Wicker, Thune, Blunt, Cruz, Moran, Capito, Lummis, and Daines",preferred,reviewed
 M-L000571,recipientName,"Senators Blackburn, Wicker, Thune, Blunt, Cruz, Moran, Capito, Lummis, and Daines",preferred,reviewed
 M-D000618,recipientName,"Senators Blackburn, Wicker, Thune, Blunt, Cruz, Moran, Capito, Lummis, and Daines",preferred,reviewed
+M-I000024,recipientName,"Chairman Inhofe, Ranking Member Boxer, Chairman Capito and Ranking Member Carper",preferred,reviewed
+M-B000711,recipientName,"Chairman Inhofe, Ranking Member Boxer, Chairman Capito and Ranking Member Carper",preferred,reviewed
+M-C001047,recipientName,"Chairman Inhofe, Ranking Member Boxer, Chairman Capito and Ranking Member Carper",preferred,reviewed
+M-C000174,recipientName,"Chairman Inhofe, Ranking Member Boxer, Chairman Capito and Ranking Member Carper",preferred,reviewed
+M-I000024,recipientName,"Chairman Inhofe and Senators Booker, Whitehouse and Crapo",preferred,reviewed
+M-B001288,recipientName,"Chairman Inhofe and Senators Booker, Whitehouse and Crapo",preferred,reviewed
+M-W000802,recipientName,"Chairman Inhofe and Senators Booker, Whitehouse and Crapo",preferred,reviewed
+M-C000880,recipientName,"Chairman Inhofe and Senators Booker, Whitehouse and Crapo",preferred,reviewed
+O-senate-committee-on-environment-and-public-works,altLabel,Chairman Inhofe and Ranking Member Boxer,preferred,reviewed
+M-M000355,recipientName,"Majority Leader McConnell, Minority Leader Reid, Speaker Boehner and Minority Leader Pelosi",preferred,reviewed
+M-R000146,recipientName,"Majority Leader McConnell, Minority Leader Reid, Speaker Boehner and Minority Leader Pelosi",preferred,reviewed
+M-B000589,recipientName,"Majority Leader McConnell, Minority Leader Reid, Speaker Boehner and Minority Leader Pelosi",preferred,reviewed
+M-P000197,recipientName,"Majority Leader McConnell, Minority Leader Reid, Speaker Boehner and Minority Leader Pelosi",preferred,reviewed
+M-T000326,recipientName,Towns and Markey,preferred,reviewed
+M-M000133,recipientName,Towns and Markey,preferred,reviewed
+M-W000215,recipientName,Waxman and Kucinich,preferred,reviewed
+M-K000336,recipientName,Waxman and Kucinich,preferred,reviewed
+M-W000215,recipientName,Waxman and Clay,preferred,reviewed
+M-C001049,recipientName,Waxman and Clay,preferred,reviewed
+M-M001120,recipientName,Murtha and Young,preferred,reviewed
+M-Y000031,recipientName,Murtha and Young,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -52778,6 +52799,8 @@ O-media-rating-council,broader,C-tech-industry,preferred,local
 O-doubleverify,broader,C-tech-industry,preferred,local
 O-pimeyes,broader,C-tech-industry,preferred,local
 O-medialab,broader,C-tech-industry,preferred,local
+O-countrywide-financial,broader,C-financial-industry,preferred,local
+O-office-of-labor-management-standards,broader,O-department-of-labor,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
