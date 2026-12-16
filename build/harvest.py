@@ -142,7 +142,15 @@ PRESS_RELEASE = re.compile(
     r"/(press-releases?|newsroom|media-center|news|posts|press_release)/", re.I)
 
 # A paginated list view, not a document.
-PAGINATION = re.compile(r"[?&]page=\d+", re.IGNORECASE)
+#
+# ``PageNum_rs`` joined 16 December 2026 (#2586): naturalresources.house.gov's
+# CMS (a RadGrid-style listing, same family as the ``page=`` case above) pages
+# its letters listing with ``?PageNum_rs=<n>&`` -- and, on the listing's first
+# page, with the parameter present but empty (``?PageNum_rs=``) -- neither of
+# which the digit-only ``page=\d+`` form matched, so every page of the listing
+# itself was slipping through as if it were a letter. ``\d*`` (not ``\d+``)
+# so the empty-value form is caught too.
+PAGINATION = re.compile(r"[?&](page|PageNum_rs)=\d*", re.IGNORECASE)
 
 # THE LETTER, NOT A PAGE ABOUT THE LETTER.
 #
@@ -180,7 +188,13 @@ HTML_BUT_A_FILE = re.compile(r"\.pdf$", re.IGNORECASE)
 # The section's own index page: /media-center/letters, /posts/letters,
 # /media/letters-0. The depth rule cannot catch these, because the word IS the
 # last segment — it is just the name of a listing rather than of a letter.
-SECTION_INDEX = re.compile(r"/letters?(?:-\d+)?/?$", re.IGNORECASE)
+#
+# ``/table`` joined 16 December 2026 (#2586): naturalresources.house.gov's
+# CMS serves the same listing a second way at /media/letters/table (a grid
+# view, sibling to /media/letters itself) -- "table" one segment further
+# along is still the listing's own name, not a document under it, so it gets
+# the same pass as the bare index page.
+SECTION_INDEX = re.compile(r"/letters?(?:-\d+)?(?:/table)?/?$", re.IGNORECASE)
 
 # How far from the end of the path the word "letter" may sit.
 #
