@@ -39,6 +39,24 @@ in [METHODOLOGY.md](../METHODOLOGY.md) "Dating".
 - Write a `letter-dates.csv` row only when the date differs from the published
   one.
 
+**A letter dated before the 105th Congress (3 January 1997, this project's
+own starting point) needs no special rule of its own** (Robin, 15 December
+2026, #2163/#2164): the project's coverage is "every Congress from the
+105th on," not "every letter dated from the 105th on" — a letter a member,
+caucus, or committee posted later, however old, is subject to the same
+tests as any other letter (letter determination, authorship,
+[QA-analysis-filing-determination](QA-analysis-filing-determination.md)'s
+site-connection test for a non-member author), never an extra date-based
+cutoff. In practice this mostly collapses the question into "is it
+member-authored, or does it pass the site-connection test" regardless of
+how old it is — three letters that only survived under the old, broader
+rule (a non-member writing to, or about, a member, posted by an unconnected
+third party, or to a non-member entirely) were discarded on exactly this
+basis (#2163). The still-open `1980 <= year` floor in
+`test_vocabulary_by_hand.py`'s `test_dates` is a separate, narrower check
+(keeps obvious date-OCR errors out, not a scope rule) and untouched by
+this.
+
 ## Troubleshooting
 
 **A letter stuck on tier 3 or 4 (scan timestamp or harvest only) is almost

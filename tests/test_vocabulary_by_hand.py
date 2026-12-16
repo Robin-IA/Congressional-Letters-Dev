@@ -58,7 +58,8 @@ class ByHand(unittest.TestCase):
             datetime.date.fromisoformat(r["date"])
             self.assertIn(r["precision"] or "day", PRECISIONS, r["digest"])
             # Older letters posted later are kept at their own date (#239,
-            # #1284): Coretta Scott King's 1986 letter, re-posted in 2017.
+            # #1284): Waxman's 1986 letter to the LA Times on the Armenian
+            # Genocide Commemoration, re-posted decades later (#2163).
             self.assertTrue(1980 <= int(r["date"][:4]) <= datetime.date.today().year,
                             f"letter-dates.csv: {r['digest']} dated {r['date']}")
         self.assertEqual(len(letter_text.dates_by_hand()), len(rows("letter-dates.csv")))
