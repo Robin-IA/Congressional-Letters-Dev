@@ -229,6 +229,18 @@ treats a known cap size, and a PDF that will not render, as a bad capture and
 asks CDX for the others: 4 of 12 rescued in the first measured batch. Rare in
 the end — 6 in 9,178.
 
+**`auto_publish.sh` never pulls trunk, so the live checkout can run for a long
+time silently behind `dev/harvest-member-letters`.** Its merge loop only fetches
+four fixed PC hand-off branch names each round — never
+`dev/harvest-member-letters` itself. A PR merged on GitHub does not reach the
+live site until someone fast-forwards the checkout's local `harvest-member-letters`
+branch by hand; nothing in the pipeline errors or warns when this hasn't
+happened, it just keeps rebuilding from a stale commit. Found 16 December 2026
+after the checkout ran a full day of scheduled publishes over 150 merged PRs
+behind trunk. Full detail, including the `PUBLISH_MAX_DROP` guard this also
+interacts with, in
+[docs/methodologies/republishing-explorers.md](docs/methodologies/republishing-explorers.md).
+
 **A fresh worktree cannot safely publish.** `build/build_congress.py` reads
 `data/letters-parsed.jsonl` and the `harvest/letters/letters-parsed-*.jsonl`
 shards — both real, necessary inputs, and neither one tracked in git (too
