@@ -37,24 +37,28 @@ House and Senate member directories as archived in Wayback (`directory-urls-NNN.
 Built by `build/congress_roster.py`. This is step 1 of [`METHODOLOGY.md`](../../METHODOLOGY.md).
 URLs are recorded in whatever form the source gives, for lookup in the Wayback Machine in step 2.
 
-## Zero-letter and no-URL members, across all 15 explorers
+## Zero-letter and no-URL members, every Congress combined
 
 [Issue #68](https://github.com/Robin-IA/Congressional-Letters-Dev/issues/68) asked for the
 119th's "26 members with no letters" table extended to every Congress, and for the separate
 no-website case this project already tracks a few of (Hefley, Jackson Jr., Barkley, Goodwin,
-above) to be checked for completeness too. Two files, computed 16 December 2026 by cross-
-referencing each `congressN-roster.csv` against that Congress's published
-`payload/member/*.json`:
+above) to be checked for completeness too.
 
-- **`../members-zero-letters.csv`** (2,740 rows): every member of every Congress 105th–119th
-  with no letter in that Congress's explorer. `url` is `website_at_the_time` from the roster —
-  most of these (2,666 of 2,740) have a recorded website and genuinely published nothing found,
-  a genuine non-publisher, or a harvest/criteria miss; per #68, **a zero here is not yet
-  confirmed as a true negative** and needs the same per-member check #68 describes before it
-  means anything more than "no file exists."
-- **`../members-no-url.csv`** (77 rows): every member of every Congress with no
-  `website_at_the_time` at all — concentrated almost entirely in the 105th and the start of the
-  106th, where the source records fewest URLs (see "Known limits" above).
+**`../members-zero-letters-or-no-url.csv`** (298 rows, computed 16 December 2026): one row per
+member, across their whole career (105th–119th), who either has zero letters in every Congress
+they served or has no `website_at_the_time` recorded in any of them (in practice the second is
+always a subset of the first — no URL recorded means the harvest had nothing to search). Built
+by cross-referencing every `congressN-roster.csv` against every explorer's published
+`payload/member/*.json`.
 
-Neither file distinguishes "publishes none" from "harvest missed them" from "criteria rejected
-them" — that confirmation pass is #68's own next step, not done here.
+| Column | Meaning |
+| --- | --- |
+| `name` | As the roster spells it |
+| `years_served` | First term's start year to the last term's end year (or `-present`), from `data/legislators/legislators-{historical,current}.json` |
+| `chamber` | `House`, `Senate`, or `House, Senate` for a member who served in both |
+| `url` | Every `website_at_the_time` recorded across their career, `\|`-joined; blank if none ever recorded |
+| `letter_count` | Blank — every member on this list has zero, by construction |
+
+This is the raw list only, not a confirmed one: a zero here means "no file exists," not
+"publishes none" — [#2596](https://github.com/Robin-IA/Congressional-Letters-Dev/issues/2596)
+tracks the follow-up check #68 itself asks for.
