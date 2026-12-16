@@ -623,6 +623,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: Budget and Agriculture leftovers: 37 of 52 `agriculture.senate.gov` download pages, 3 `agriculture.house.gov` files, 1 `budget.senate.gov` letter (#23, #2492) | #2492 | checked -- the letter was read in full; each download page is matched to a decided letter by its address and capture date, not by its PDF; no digest in two places | checked -- signature read on the page image | checked -- dated from its own dateline | checked -- at least 4 subjects and 2 topics | checked -- names checked against the vocabulary | 1 filed; 0 held; 40 discarded. 15 download pages not decided: the letters behind them have not been matched. Tests: 640 run, no errors. Holder check not run on the PC |
 
+| Committee: `energycommerce.house.gov`, second reader batch 16, 40 files of about 5,200, positions 2610 to 2629 and 2830 to 2849 (#23, #2539) | #2539 | checked, filed and held -- every letter read in full; all signature pages of members read as pictures | checked, filed and held -- addressees read from the address blocks, or from the salutation where there is none | checked, filed and held -- dated from their own datelines or date stamps | checked, filed and held -- at least 4 subjects and 2 topics on every letter; 6 held for vocabulary (#2270) | checked, filed and held -- names checked against the vocabulary and its accepted reviews | 34 filed; 6 held; 0 discarded. Tests: 640 run, no errors, 14 skipped. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
