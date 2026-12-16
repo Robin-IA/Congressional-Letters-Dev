@@ -648,8 +648,19 @@ def cdx_rows_partitioned(host: str, start: int = 1996,
 
 
 def canonical(url: str) -> str:
-    """One key per document, so variant renderings collapse to one letter."""
-    cleaned = re.sub(r"[?&](download|inline|ref|utm_\w+)=[^&]*", "", url)
+    """One key per document, so variant renderings collapse to one letter.
+
+    ``nocache`` joined the stripped list 16 December 2026 (#2586):
+    hsgac.senate.gov's own CMS appends ``?nocache=<timestamp>`` to every
+    document link, a cache-buster that changes on nearly every crawl with no
+    effect on the document itself. Left in, it inflated 9,814 actual
+    documents into 45,731 "distinct" rows -- 35,911 of them the same letter
+    recaptured under a new nocache value -- and the resulting export tripped
+    GitHub's 100 MB file-size limit. Stripping it collapses those back to one
+    row per letter, same as ``download``/``inline``/``ref``/``utm_*`` already
+    do for other sites' own cache-busting and tracking params.
+    """
+    cleaned = re.sub(r"[?&](download|inline|ref|nocache|utm_\w+)=[^&]*", "", url)
     cleaned = cleaned.rstrip("?&")
     # Scheme, port and www are not part of the document's identity.
     cleaned = re.sub(r"^https?://", "", cleaned)
