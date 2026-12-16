@@ -27,7 +27,10 @@ PC, 116th–119th) and [MAC-READING.md](../MAC-READING.md) (the Mac,
 106th–115th). Where they and these documents differ, **these documents win**,
 and the procedure is corrected.
 
-Related: [QA-analysis-supplements](QA-analysis-supplements.md) (linking a
+Related: [QA-analysis-filing-determination](QA-analysis-filing-determination.md)
+(worked examples for steps 1–3: who a letter is filed under, and whether an
+outside-authored letter addressed to a member belongs to Congress at all),
+[QA-analysis-supplements](QA-analysis-supplements.md) (linking a
 resource to the letter it supplements, or filing an issue for the letter
 when it can't be found, #1402), [QA-analysis-missing-letter-search](QA-analysis-missing-letter-search.md)
 (deepening that search -- the Wayback `.gov PDFs` collection-search, the

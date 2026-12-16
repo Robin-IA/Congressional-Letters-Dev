@@ -88,16 +88,47 @@ about. Two examples read and discarded on this basis:
 
 A letter is **kept** if any one holds:
 
-1. **By a member or a congressional group** (committee, caucus, delegation,
-   group of members).
-2. **To a member or group, or naming one**: a letter written to a member
-   (title it with the sender, #175), or naming a member, a member's district,
-   or a congressional delegation ("Nevada's congressional delegation").
-3. **A supplement to a member's letter**: an enclosure, a reply, a document
-   the member's letter cites, or a letter on the same matter that the member
-   posted with their own letter.
+1. **Written by a member of Congress, or several** — file under every
+   member who authored it.
+2. **Written by one or more members to one or more other members** — file
+   the writers as authors, the addressees as recipients.
+3. **Written by a congressional committee or caucus that does not name its
+   own members individually** — file under the committee or caucus, and
+   under the members too where that can be determined.
+4. **Written by a member or members to a congressional committee or
+   caucus** — file the writers as authors, the committee or caucus as
+   recipient, and the committee's or caucus's own members as recipients
+   too where that can be determined.
+5. **Names a member, a member's district, or a congressional delegation**
+   ("Nevada's congressional delegation"), without being addressed to one —
+   kept regardless of who wrote it (unchanged by the 15 December 2026
+   narrowing below; this is a different clause from "addressed to a
+   member").
+6. **A supplement to a member's letter**: an enclosure, a reply, a document
+   the member's letter cites, or a letter on the same matter that the
+   member posted with their own letter.
+7. **Written by a non-member (an agency, office, organization, company,
+   etc.) to one or more members or a committee/caucus, AND found posted on
+   one of its own recipients' sites** (or a co-author's/co-recipient's):
+   file the author under its own vocabulary term, **never as "part of
+   Congress"**, and every named recipient as a recipient. (Robin,
+   15 December 2026, #1646 — replaces the earlier, broader rule that kept
+   *any* letter addressed to a member regardless of who wrote it or who
+   posted it.)
 
-A letter for which **none** holds is discarded.
+**Point 7's site test is separate from what the letter names.** A
+non-member-authored letter addressed to a member only belongs to Congress
+by having actually reached that member — found on a site that isn't any of
+its own authors' or recipients' doesn't establish that, and posting it
+there is not something this project can assume was done with anyone's
+permission. **A letter that fails point 7 only because of where it was
+found, not whether it belongs to Congress, is raised as an issue for
+review — never silently discarded**; these are rare, and each one is its
+own judgment call, not a pattern to automate. Worked examples for every
+point above are in
+[QA-analysis-filing-determination](QA-analysis-filing-determination.md).
+
+A letter for which **none** of the above holds is discarded.
 
 **Campaign letters** (Robin, 17 November 2026, #411). A letter written as a
 candidate or by a campaign (campaign letterhead or site, "paid for by",
