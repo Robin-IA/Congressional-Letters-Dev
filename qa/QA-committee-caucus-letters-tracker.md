@@ -601,6 +601,8 @@ whatever already shipped, not re-verified here).
 
 | Committee: `energycommerce.house.gov`, batch 60, files 3535 to 3591 of about 5,200 (#23, #2566) | #2566 | nothing filed -- every file is a later version of a page already read | nothing filed | nothing filed | nothing filed | nothing filed | 0 filed; 0 held; 57 discarded. Tests: run, no errors. Holder check not run on the PC |
 
+| Committee: `energycommerce.house.gov`, second reader batch 22, 40 files of about 5,200, positions 3250 to 3289 (#23, #2567) | #2567 | checked, filed and held -- every letter read in full; the letters are web pages with typed names and no signature pictures | checked, filed and held -- addressees read from the address blocks, or from the page heading where there is none | checked, filed and held -- dated from their own datelines; two letters without a date take it from their web pages | checked, filed and held -- at least 4 subjects and 2 topics on every letter; 3 held for vocabulary (#2270), 1 for personal information in the source | checked, filed and held -- names checked against the vocabulary and its accepted reviews | 10 filed; 4 held; 26 discarded. Tests: 640 run, no errors, 14 skipped. Holder check not run on the PC |
+
 Update this table when a batch is reviewed or re-reviewed -- that is the
 entire point of it existing. A batch that merges without every column
 filled in has not actually been checked against this document.
