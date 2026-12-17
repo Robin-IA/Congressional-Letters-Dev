@@ -32396,6 +32396,14 @@ M-S001176,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and
 M-F000456,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
 M-M001192,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
 O-association-of-air-pollution-control-agencies,abbreviation,AAPCA,preferred,reviewed
+O-aig-credit-facility-trust,altLabel,Aig Credit Facility Trust,preferred,reviewed
+O-heb-international-logistics,altLabel,Heb International Logistics,preferred,reviewed
+O-anham-llc,altLabel,Anham Llc,preferred,reviewed
+O-ncl-holdings,altLabel,Ncl Holdings,preferred,reviewed
+O-djsp-enterprises,altLabel,Djsp Enterprises,preferred,reviewed
+O-phh-mortgage,altLabel,Phh Mortgage,preferred,reviewed
+O-pnc-financial-services-group,altLabel,Pnc Financial Services Group,preferred,reviewed
+O-suntrust-banks,altLabel,Suntrust Banks,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -53300,6 +53308,22 @@ O-new-york-state-homes-and-community-renewal,broader,C-new-york-agencies-and-org
 O-council-of-inspectors-general-on-financial-oversight,broader,C-associations-and-other-organizations,preferred,local
 O-university-of-massachusetts,broader,C-companies-and-organizations-education,preferred,local
 O-association-of-air-pollution-control-agencies,broader,C-companies-and-organizations-associations-and-other-organizat,preferred,local
+O-aig-credit-facility-trust,broader,C-financial-industry,preferred,local
+O-heb-international-logistics,broader,C-companies,preferred,local
+O-the-sandi-group,broader,C-companies,preferred,local
+O-afghan-american-army,broader,C-companies,preferred,local
+O-anham-llc,broader,C-companies,preferred,local
+O-guzar-mirbacha-kot-transportation,broader,C-companies,preferred,local
+O-three-bullets-international,broader,C-companies,preferred,local
+O-four-horsemen-international,broader,C-companies,preferred,local
+O-ncl-holdings,broader,C-companies,preferred,local
+O-mesopotamia-group,broader,C-companies,preferred,local
+O-delaware-commissioner-of-elections,broader,C-state-of-delaware,preferred,local
+O-delaware-public-integrity-commission,broader,C-state-of-delaware,preferred,local
+O-inmar-inc,broader,C-companies,preferred,local
+O-djsp-enterprises,broader,C-companies,preferred,local
+O-phh-mortgage,broader,C-financial-industry,preferred,local
+O-suntrust-banks,broader,C-financial-industry,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local

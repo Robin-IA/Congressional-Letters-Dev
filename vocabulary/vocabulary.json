@@ -257918,6 +257918,12 @@
    "wikidata_qid": "",
    "relations": [
     {
+     "relation": "altLabel",
+     "value": "Pnc Financial Services Group",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-banking-industry",
      "status": "preferred",
@@ -645668,6 +645674,368 @@
    ]
   },
   {
+   "term_id": "O-aig-credit-facility-trust",
+   "label": "AIG Credit Facility Trust",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Aig Credit Facility Trust",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-financial-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-heb-international-logistics",
+   "label": "HEB International Logistics",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Heb International Logistics",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-the-sandi-group",
+   "label": "The Sandi Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-afghan-american-army",
+   "label": "Afghan American Army",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-anham-llc",
+   "label": "Anham LLC",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Anham Llc",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-guzar-mirbacha-kot-transportation",
+   "label": "Guzar Mirbacha Kot Transportation",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-three-bullets-international",
+   "label": "Three Bullets International",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-four-horsemen-international",
+   "label": "Four Horsemen International",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ncl-holdings",
+   "label": "NCL Holdings",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Ncl Holdings",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-mesopotamia-group",
+   "label": "Mesopotamia Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-delaware-commissioner-of-elections",
+   "label": "Delaware Commissioner of Elections",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-state-of-delaware",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-delaware-public-integrity-commission",
+   "label": "Delaware Public Integrity Commission",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-state-of-delaware",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-inmar-inc",
+   "label": "Inmar Inc",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-djsp-enterprises",
+   "label": "DJSP Enterprises",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Djsp Enterprises",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-phh-mortgage",
+   "label": "PHH Mortgage",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Phh Mortgage",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-financial-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-suntrust-banks",
+   "label": "SunTrust Banks",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "altLabel",
+     "value": "Suntrust Banks",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-financial-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -659384,20 +659752,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
-        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More",
-        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
-       ],
-       "to": 5,
-       "letters": 27
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -659410,6 +659764,20 @@
        ],
        "to": 11,
        "letters": 3
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
+        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More",
+        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
+       ],
+       "to": 5,
+       "letters": 27
       },
       {
        "id": "M-H001100",
@@ -664973,6 +665341,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665001,19 +665382,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -709347,6 +709715,19 @@
        ]
       },
       {
+       "id": "O-delaware-commissioner-of-elections",
+       "label": "Delaware Commissioner of Elections",
+       "kind": "office"
+      },
+      {
+       "id": "O-delaware-public-integrity-commission",
+       "label": "Delaware Public Integrity Commission",
+       "kind": "organization",
+       "names": [
+        "Delaware Public Integrity Commission"
+       ]
+      },
+      {
        "id": "O-governor-of-delaware",
        "label": "Governor of Delaware",
        "kind": "office",
@@ -746375,17 +746756,6 @@
            "letters": 1
           },
           {
-           "id": "O-ohio-state-university",
-           "label": "Ohio State University",
-           "kind": "organization",
-           "names": [
-            "Ohio State University"
-           ],
-           "tag": "Ohio State University",
-           "filed": true,
-           "letters": 13
-          },
-          {
            "id": "O-the-ohio-state-university",
            "label": "The Ohio State University",
            "kind": "organization",
@@ -746395,6 +746765,17 @@
            "tag": "The Ohio State University",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "O-ohio-state-university",
+           "label": "Ohio State University",
+           "kind": "organization",
+           "names": [
+            "Ohio State University"
+           ],
+           "tag": "Ohio State University",
+           "filed": true,
+           "letters": 13
           },
           {
            "id": "O-oklahoma-state-university",
@@ -756460,19 +756841,19 @@
        ]
       },
       {
-       "id": "O-the-als-association",
-       "label": "The ALS Association",
-       "kind": "organization",
-       "names": [
-        "The ALS Association"
-       ]
-      },
-      {
        "id": "O-als-association",
        "label": "ALS Association",
        "kind": "organization",
        "names": [
         "ALS Association"
+       ]
+      },
+      {
+       "id": "O-the-als-association",
+       "label": "The ALS Association",
+       "kind": "organization",
+       "names": [
+        "The ALS Association"
        ]
       },
       {
@@ -764184,15 +764565,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -764202,6 +764574,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -771323,19 +771704,19 @@
        ]
       },
       {
-       "id": "O-cranberry-institute",
-       "label": "Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-the-cranberry-institute",
        "label": "The Cranberry Institute",
        "kind": "organization",
        "names": [
         "The Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-cranberry-institute",
+       "label": "Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "Cranberry Institute"
        ]
       },
       {
@@ -799551,19 +799932,19 @@
        ]
       },
       {
-       "id": "O-ohio-manufacturers-association",
-       "label": "Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-the-ohio-manufacturers-association",
        "label": "The Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "The Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-ohio-manufacturers-association",
+       "label": "Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "Ohio Manufacturers' Association"
        ]
       },
       {
@@ -819843,17 +820224,6 @@
        "letters": 1
       },
       {
-       "id": "O-ohio-state-university",
-       "label": "Ohio State University",
-       "kind": "organization",
-       "names": [
-        "Ohio State University"
-       ],
-       "tag": "Ohio State University",
-       "filed": true,
-       "letters": 13
-      },
-      {
        "id": "O-the-ohio-state-university",
        "label": "The Ohio State University",
        "kind": "organization",
@@ -819863,6 +820233,17 @@
        "tag": "The Ohio State University",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ohio-state-university",
+       "label": "Ohio State University",
+       "kind": "organization",
+       "names": [
+        "Ohio State University"
+       ],
+       "tag": "Ohio State University",
+       "filed": true,
+       "letters": 13
       },
       {
        "id": "O-oklahoma-state-university",
@@ -824040,6 +824421,14 @@
        ]
       },
       {
+       "id": "O-afghan-american-army",
+       "label": "Afghan American Army",
+       "kind": "organization",
+       "names": [
+        "Afghan American Army"
+       ]
+      },
+      {
        "id": "O-afk-sistema",
        "label": "AFK Sistema",
        "kind": "organization",
@@ -825727,6 +826116,15 @@
        "tag": "Angeles Equity Partners",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-anham-llc",
+       "label": "Anham LLC",
+       "kind": "organization",
+       "names": [
+        "Anham LLC",
+        "Anham Llc"
+       ]
       },
       {
        "id": "O-anheuser-busch",
@@ -831787,17 +832185,6 @@
        "letters": 5
       },
       {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -831808,6 +832195,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -834443,6 +834841,15 @@
        "letters": 11
       },
       {
+       "id": "O-djsp-enterprises",
+       "label": "DJSP Enterprises",
+       "kind": "organization",
+       "names": [
+        "DJSP Enterprises",
+        "Djsp Enterprises"
+       ]
+      },
+      {
        "id": "O-dla-piper",
        "label": "DLA Piper",
        "kind": "organization",
@@ -836131,17 +836538,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -836151,6 +836547,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -837122,6 +837529,15 @@
          "letters": 15
         },
         {
+         "id": "O-aig-credit-facility-trust",
+         "label": "AIG Credit Facility Trust",
+         "kind": "organization",
+         "names": [
+          "AIG Credit Facility Trust",
+          "Aig Credit Facility Trust"
+         ]
+        },
+        {
          "id": "O-alden-global-capital",
          "label": "Alden Global Capital",
          "kind": "organization",
@@ -837406,7 +837822,8 @@
            "label": "PNC Financial Services Group",
            "kind": "organization",
            "names": [
-            "PNC Financial Services Group"
+            "PNC Financial Services Group",
+            "Pnc Financial Services Group"
            ],
            "tag": "PNC Financial Services Group",
            "filed": true,
@@ -838120,6 +838537,15 @@
          ]
         },
         {
+         "id": "O-phh-mortgage",
+         "label": "PHH Mortgage",
+         "kind": "organization",
+         "names": [
+          "PHH Mortgage",
+          "Phh Mortgage"
+         ]
+        },
+        {
          "id": "O-physicians-mutual-insurance",
          "label": "Physicians Mutual Insurance",
          "kind": "organization",
@@ -838245,6 +838671,15 @@
          "tag": "Suncoast Credit Union",
          "filed": true,
          "letters": 1
+        },
+        {
+         "id": "O-suntrust-banks",
+         "label": "SunTrust Banks",
+         "kind": "organization",
+         "names": [
+          "SunTrust Banks",
+          "Suntrust Banks"
+         ]
         },
         {
          "id": "O-synchrony-financial",
@@ -838886,6 +839321,14 @@
        "tag": "Foster Farms",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-four-horsemen-international",
+       "label": "Four Horsemen International",
+       "kind": "organization",
+       "names": [
+        "Four Horsemen International"
+       ]
       },
       {
        "id": "O-foursquare-labs",
@@ -840774,6 +841217,14 @@
        ]
       },
       {
+       "id": "O-guzar-mirbacha-kot-transportation",
+       "label": "Guzar Mirbacha Kot Transportation",
+       "kind": "organization",
+       "names": [
+        "Guzar Mirbacha Kot Transportation"
+       ]
+      },
+      {
        "id": "O-h-r-block",
        "label": "H&R Block",
        "kind": "organization",
@@ -841338,6 +841789,15 @@
        "tag": "Heartland Fabrication",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-heb-international-logistics",
+       "label": "HEB International Logistics",
+       "kind": "organization",
+       "names": [
+        "HEB International Logistics",
+        "Heb International Logistics"
+       ]
       },
       {
        "id": "O-height-analytics",
@@ -842665,6 +843125,14 @@
        "kind": "organization",
        "names": [
         "InHealth Mutual"
+       ]
+      },
+      {
+       "id": "O-inmar-inc",
+       "label": "Inmar Inc",
+       "kind": "organization",
+       "names": [
+        "Inmar Inc"
        ]
       },
       {
@@ -846749,6 +847217,14 @@
        "letters": 5
       },
       {
+       "id": "O-mesopotamia-group",
+       "label": "Mesopotamia Group",
+       "kind": "organization",
+       "names": [
+        "Mesopotamia Group"
+       ]
+      },
+      {
        "id": "O-meta-facebook",
        "label": "Meta (Facebook)",
        "kind": "organization",
@@ -848453,6 +848929,15 @@
        ]
       },
       {
+       "id": "O-ncl-holdings",
+       "label": "NCL Holdings",
+       "kind": "organization",
+       "names": [
+        "NCL Holdings",
+        "Ncl Holdings"
+       ]
+      },
+      {
        "id": "O-near-intelligence",
        "label": "Near Intelligence",
        "kind": "organization",
@@ -848823,18 +849308,6 @@
        "letters": 13
       },
       {
-       "id": "O-the-new-york-times",
-       "label": "The New York Times",
-       "kind": "organization",
-       "names": [
-        "The Lancet and Nature Medicine and The New York Times and Time Magazine",
-        "The New York Times"
-       ],
-       "tag": "The New York Times",
-       "filed": true,
-       "letters": 38
-      },
-      {
        "id": "O-new-york-times",
        "label": "New York Times",
        "kind": "organization",
@@ -848845,6 +849318,18 @@
        "tag": "New York Times",
        "filed": true,
        "letters": 66
+      },
+      {
+       "id": "O-the-new-york-times",
+       "label": "The New York Times",
+       "kind": "organization",
+       "names": [
+        "The Lancet and Nature Medicine and The New York Times and Time Magazine",
+        "The New York Times"
+       ],
+       "tag": "The New York Times",
+       "filed": true,
+       "letters": 38
       },
       {
        "id": "O-the-new-yorker",
@@ -854510,6 +854995,14 @@
        "letters": 3
       },
       {
+       "id": "O-the-sandi-group",
+       "label": "The Sandi Group",
+       "kind": "organization",
+       "names": [
+        "The Sandi Group"
+       ]
+      },
+      {
        "id": "O-sandwich-isles-communications",
        "label": "Sandwich Isles Communications",
        "kind": "organization",
@@ -858969,6 +859462,14 @@
        "tag": "Thomas Built Buses",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-three-bullets-international",
+       "label": "Three Bullets International",
+       "kind": "organization",
+       "names": [
+        "Three Bullets International"
+       ]
       },
       {
        "id": "O-threshold-group",
@@ -872166,17 +872667,6 @@
        ]
       },
       {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -872187,6 +872677,17 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -878842,17 +879343,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -878860,6 +879350,17 @@
         "Nemours Foundation"
        ],
        "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
       },
