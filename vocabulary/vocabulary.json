@@ -646036,6 +646036,46 @@
    ]
   },
   {
+   "term_id": "O-united-states-magnetic-materials-association",
+   "label": "United States Magnetic Materials Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-california-environmental-water-caucus",
+   "label": "California Environmental Water Caucus",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -665341,19 +665381,6 @@
        "letters": 69
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665382,6 +665409,19 @@
        ],
        "to": 80,
        "letters": 52
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -756903,19 +756943,19 @@
        ]
       },
       {
-       "id": "O-the-aluminum-association",
-       "label": "The Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "The Aluminum Association"
-       ]
-      },
-      {
        "id": "O-aluminum-association",
        "label": "Aluminum Association",
        "kind": "organization",
        "names": [
         "Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-the-aluminum-association",
+       "label": "The Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "The Aluminum Association"
        ]
       },
       {
@@ -764169,15 +764209,6 @@
        "letters": 1
       },
       {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
-      },
-      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764187,6 +764218,15 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -764565,6 +764605,15 @@
        ]
       },
       {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
+      },
+      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -764574,15 +764623,6 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -785610,6 +785650,14 @@
        ]
       },
       {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
+      },
+      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -785619,14 +785667,6 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -832185,6 +832225,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -832195,17 +832246,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -834994,17 +835034,6 @@
        "letters": 2
       },
       {
-       "id": "O-dow-chemical-company",
-       "label": "Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "Dow Chemical Company"
-       ],
-       "tag": "Dow Chemical Company",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-dow-chemical-company",
        "label": "The Dow Chemical Company",
        "kind": "organization",
@@ -835014,6 +835043,17 @@
        "tag": "The Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-dow-chemical-company",
+       "label": "Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "Dow Chemical Company"
+       ],
+       "tag": "Dow Chemical Company",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-dow-corning",
@@ -836538,17 +836578,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -836558,6 +836587,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-entergy",
@@ -840070,6 +840110,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -840078,17 +840129,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -849308,18 +849348,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -849330,6 +849358,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -894453,6 +894493,14 @@
        ]
       },
       {
+       "id": "O-california-environmental-water-caucus",
+       "label": "California Environmental Water Caucus",
+       "kind": "organization",
+       "names": [
+        "California Environmental Water Caucus"
+       ]
+      },
+      {
        "id": "O-california-human-development",
        "label": "California Human Development",
        "kind": "organization",
@@ -896728,6 +896776,14 @@
        "kind": "organization",
        "names": [
         "United States District Court for the District of Kansas"
+       ]
+      },
+      {
+       "id": "O-united-states-magnetic-materials-association",
+       "label": "United States Magnetic Materials Association",
+       "kind": "organization",
+       "names": [
+        "United States Magnetic Materials Association"
        ]
       },
       {
