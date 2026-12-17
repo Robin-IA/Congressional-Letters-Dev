@@ -32771,6 +32771,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -91975,6 +91981,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -99445,6 +99457,12 @@
      "value": "115th Congress",
      "status": "preferred",
      "source": "rosters"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
     },
     {
      "relation": "broader",
@@ -122081,6 +122099,12 @@
     {
      "relation": "recipientName",
      "value": "Congressman Rigell",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -646294,6 +646318,146 @@
    ]
   },
   {
+   "term_id": "O-police-executive-research-forum",
+   "label": "Police Executive Research Forum",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-virginia-association-of-chiefs-of-police",
+   "label": "Virginia Association of Chiefs of Police",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-virginia-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-city-of-minneapolis",
+   "label": "City of Minneapolis",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-minnesota-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ceasefirepa",
+   "label": "CeaseFirePA",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-law-center-to-prevent-gun-violence",
+   "label": "Law Center to Prevent Gun Violence",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-the-institute-for-college-access-and-success",
+   "label": "The Institute for College Access and Success",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-sunshine-in-government-initiative",
+   "label": "Sunshine in Government Initiative",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -656381,6 +656545,7 @@
         "Darrell Issa, Jason Chaffetz, Elijah E. Cummings and John F. Tierney",
         "Darrell Issa, Thomas R. Carper, Elijah E. Cummings and Tom Coburn",
         "Elijah E. Cummings and Elizabeth Warren",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Elizabeth Warren and Elijah E. Cummings",
         "Elizabeth Warren, Elijah E. Cummings and Suzanne Bonamici",
         "Gerald E. Connolly, James P. Moran and Elijah E. Cummings",
@@ -662142,6 +662307,7 @@
         "Comm Chairs",
         "Cor Chair Maloney",
         "Daniel Coats and Carolyn B. Maloney",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Elizabeth Warren and Carolyn B. Maloney",
         "Lynn A. Westmoreland and Carolyn B. Maloney",
         "Maloney",
@@ -662900,6 +663066,10 @@
        "id": "M-M001181",
        "label": "Patrick Meehan",
        "kind": "member",
+       "names": [
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan"
+       ],
+       "to": 0,
        "letters": 40
       },
       {
@@ -663574,16 +663744,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -665412,6 +665582,7 @@
        "kind": "member",
        "names": [
         "Congressman Rigell",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Representative Rigell"
        ],
        "to": 0,
@@ -665612,19 +665783,6 @@
        "letters": 69
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665653,6 +665811,19 @@
        ],
        "to": 80,
        "letters": 52
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -721979,6 +722150,14 @@
            "letters": 1
           },
           {
+           "id": "O-city-of-minneapolis",
+           "label": "City of Minneapolis",
+           "kind": "organization",
+           "names": [
+            "City of Minneapolis"
+           ]
+          },
+          {
            "id": "O-city-of-moorhead",
            "label": "City of Moorhead",
            "kind": "organization",
@@ -733566,6 +733745,14 @@
        "kind": "category",
        "children": [
         {
+         "id": "O-ceasefirepa",
+         "label": "CeaseFirePA",
+         "kind": "organization",
+         "names": [
+          "CeaseFirePA"
+         ]
+        },
+        {
          "id": "O-excela-health",
          "label": "Excela Health",
          "kind": "organization",
@@ -739622,6 +739809,14 @@
          "tag": "Northwest Virginia Regional Drug/Gang Task Force",
          "filed": true,
          "letters": 2
+        },
+        {
+         "id": "O-virginia-association-of-chiefs-of-police",
+         "label": "Virginia Association of Chiefs of Police",
+         "kind": "organization",
+         "names": [
+          "Virginia Association of Chiefs of Police"
+         ]
         },
         {
          "id": "O-virginia-bankers-association",
@@ -757194,19 +757389,19 @@
        ]
       },
       {
-       "id": "O-the-aluminum-association",
-       "label": "The Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "The Aluminum Association"
-       ]
-      },
-      {
        "id": "O-aluminum-association",
        "label": "Aluminum Association",
        "kind": "organization",
        "names": [
         "Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-the-aluminum-association",
+       "label": "The Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "The Aluminum Association"
        ]
       },
       {
@@ -782256,6 +782451,14 @@
        ]
       },
       {
+       "id": "O-the-institute-for-college-access-and-success",
+       "label": "The Institute for College Access and Success",
+       "kind": "organization",
+       "names": [
+        "The Institute for College Access and Success"
+       ]
+      },
+      {
        "id": "O-institute-for-liberty",
        "label": "Institute for Liberty",
        "kind": "organization",
@@ -786043,6 +786246,14 @@
        "kind": "organization",
        "names": [
         "Lava Lake Institute for Science and Conservation (ID)"
+       ]
+      },
+      {
+       "id": "O-law-center-to-prevent-gun-violence",
+       "label": "Law Center to Prevent Gun Violence",
+       "kind": "organization",
+       "names": [
+        "Law Center to Prevent Gun Violence"
        ]
       },
       {
@@ -803196,6 +803407,14 @@
        "letters": 1
       },
       {
+       "id": "O-police-executive-research-forum",
+       "label": "Police Executive Research Forum",
+       "kind": "organization",
+       "names": [
+        "Police Executive Research Forum"
+       ]
+      },
+      {
        "id": "O-policylink",
        "label": "PolicyLink",
        "kind": "organization",
@@ -810489,6 +810708,14 @@
        "kind": "organization",
        "names": [
         "Sunman-Dearborn Intermediate School (IN)"
+       ]
+      },
+      {
+       "id": "O-sunshine-in-government-initiative",
+       "label": "Sunshine in Government Initiative",
+       "kind": "organization",
+       "names": [
+        "Sunshine in Government Initiative"
        ]
       },
       {
@@ -832500,17 +832727,6 @@
        "letters": 5
       },
       {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -832521,6 +832737,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -836853,17 +837080,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -836873,6 +837089,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-entergy",
@@ -840385,6 +840612,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -840393,17 +840631,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -849631,18 +849858,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -849653,6 +849868,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -873006,17 +873233,6 @@
        ]
       },
       {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -873027,6 +873243,17 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -879682,17 +879909,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -879700,6 +879916,17 @@
         "Nemours Foundation"
        ],
        "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -883026,19 +883253,19 @@
        "letters": 2
       },
       {
-       "id": "O-the-rutherford-institute",
-       "label": "The Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "The Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-rutherford-institute",
        "label": "Rutherford Institute",
        "kind": "organization",
        "names": [
         "Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-the-rutherford-institute",
+       "label": "The Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "The Rutherford Institute"
        ]
       },
       {
