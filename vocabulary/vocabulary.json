@@ -643418,6 +643418,586 @@
    ]
   },
   {
+   "term_id": "O-mgx",
+   "label": "MGX",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-empower-retirement",
+   "label": "Empower Retirement",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-kroll-bond-rating-agency",
+   "label": "Kroll Bond Rating Agency",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-demotech",
+   "label": "Demotech",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-morningstar-dbrs",
+   "label": "Morningstar DBRS",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-fifth-third-bank",
+   "label": "Fifth Third Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-glacier-bank",
+   "label": "Glacier Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-community-bank-n-a",
+   "label": "Community Bank, N.A.",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-simmons-bank",
+   "label": "Simmons Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-grounded-solutions-network",
+   "label": "Grounded Solutions Network",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-academy-bank",
+   "label": "Academy Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-woodforest-national-bank",
+   "label": "Woodforest National Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-associated-bank",
+   "label": "Associated Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-northwest-bank",
+   "label": "Northwest Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-bancfirst",
+   "label": "BancFirst",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-armed-forces-bank",
+   "label": "Armed Forces Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-first-national-bank-of-texas",
+   "label": "First National Bank of Texas",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-dollar-bank",
+   "label": "Dollar Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-arvest-bank",
+   "label": "Arvest Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-mechanics-bank",
+   "label": "Mechanics Bank",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-goal-solutions",
+   "label": "Goal Solutions",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-automatic-data-processing",
+   "label": "Automatic Data Processing",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-affirm",
+   "label": "Affirm",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-splitit",
+   "label": "Splitit",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-klarna",
+   "label": "Klarna",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-zip-inc",
+   "label": "Zip Inc",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-sezzle",
+   "label": "Sezzle",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-block-inc",
+   "label": "Block, Inc.",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-aon",
+   "label": "Aon",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -657104,20 +657684,6 @@
        "letters": 10
       },
       {
-       "id": "M-H000981",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
-        "Chairmen Levin",
-        "Ike Skelton And Duncan Hunter",
-        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
-        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
-       ],
-       "to": 11,
-       "letters": 3
-      },
-      {
        "id": "M-H001048",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -657130,6 +657696,20 @@
        ],
        "to": 5,
        "letters": 27
+      },
+      {
+       "id": "M-H000981",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
+        "Chairmen Levin",
+        "Ike Skelton And Duncan Hunter",
+        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
+        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
+       ],
+       "to": 11,
+       "letters": 3
       },
       {
        "id": "M-H001100",
@@ -754119,19 +754699,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -754181,19 +754761,19 @@
        ]
       },
       {
-       "id": "O-aluminum-association",
-       "label": "Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "Aluminum Association"
-       ]
-      },
-      {
        "id": "O-the-aluminum-association",
        "label": "The Aluminum Association",
        "kind": "organization",
        "names": [
         "The Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-aluminum-association",
+       "label": "Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "Aluminum Association"
        ]
       },
       {
@@ -782832,14 +783412,6 @@
        ]
       },
       {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
-      },
-      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -782849,6 +783421,14 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -821024,6 +821604,14 @@
        ]
       },
       {
+       "id": "O-academy-bank",
+       "label": "Academy Bank",
+       "kind": "organization",
+       "names": [
+        "Academy Bank"
+       ]
+      },
+      {
        "id": "O-acadia-corporation",
        "label": "Acadia Corporation",
        "kind": "organization",
@@ -821577,6 +822165,14 @@
        "tag": "Affinity Medical Center",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-affirm",
+       "label": "Affirm",
+       "kind": "organization",
+       "names": [
+        "Affirm"
+       ]
       },
       {
        "id": "O-afk-sistema",
@@ -823398,6 +823994,14 @@
        ]
       },
       {
+       "id": "O-aon",
+       "label": "Aon",
+       "kind": "organization",
+       "names": [
+        "Aon"
+       ]
+      },
+      {
        "id": "O-apa-corporation",
        "label": "APA Corporation",
        "kind": "organization",
@@ -823845,6 +824449,14 @@
        ]
       },
       {
+       "id": "O-armed-forces-bank",
+       "label": "Armed Forces Bank",
+       "kind": "organization",
+       "names": [
+        "Armed Forces Bank"
+       ]
+      },
+      {
        "id": "O-armored-republic-holdings-inc",
        "label": "Armored Republic Holdings, Inc.",
        "kind": "organization",
@@ -823892,6 +824504,14 @@
        "tag": "ARUP Laboratories",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-arvest-bank",
+       "label": "Arvest Bank",
+       "kind": "organization",
+       "names": [
+        "Arvest Bank"
+       ]
       },
       {
        "id": "O-ascena-retail-group",
@@ -824025,6 +824645,14 @@
        "tag": "Associate Capital",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-associated-bank",
+       "label": "Associated Bank",
+       "kind": "organization",
+       "names": [
+        "Associated Bank"
+       ]
       },
       {
        "id": "O-associated-electric-cooperative",
@@ -825028,6 +825656,14 @@
        ]
       },
       {
+       "id": "O-automatic-data-processing",
+       "label": "Automatic Data Processing",
+       "kind": "organization",
+       "names": [
+        "Automatic Data Processing"
+       ]
+      },
+      {
        "id": "O-automatic-sync-technologies-llc",
        "label": "Automatic Sync Technologies, LLC",
        "kind": "organization",
@@ -825398,6 +826034,14 @@
        "tag": "BAM Trading Services",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-bancfirst",
+       "label": "BancFirst",
+       "kind": "organization",
+       "names": [
+        "BancFirst"
+       ]
       },
       {
        "id": "O-banco-popular-de-puerto-rico",
@@ -826348,6 +826992,14 @@
        "tag": "BlinkRx",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-block-inc",
+       "label": "Block, Inc.",
+       "kind": "organization",
+       "names": [
+        "Block, Inc."
+       ]
       },
       {
        "id": "O-bloomberg-l-p",
@@ -829214,6 +829866,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -829224,17 +829887,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -829885,6 +830537,14 @@
        "tag": "Commscope",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-community-bank-n-a",
+       "label": "Community Bank, N.A.",
+       "kind": "organization",
+       "names": [
+        "Community Bank, N.A."
+       ]
       },
       {
        "id": "O-community-health-options",
@@ -831554,6 +832214,14 @@
        "letters": 2
       },
       {
+       "id": "O-demotech",
+       "label": "Demotech",
+       "kind": "organization",
+       "names": [
+        "Demotech"
+       ]
+      },
+      {
        "id": "O-denison-mines",
        "label": "Denison Mines",
        "kind": "organization",
@@ -831867,6 +832535,14 @@
        "tag": "Dole Food Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-dollar-bank",
+       "label": "Dollar Bank",
+       "kind": "organization",
+       "names": [
+        "Dollar Bank"
+       ]
       },
       {
        "id": "O-dollar-general",
@@ -832804,6 +833480,14 @@
        "letters": 1
       },
       {
+       "id": "O-empower-retirement",
+       "label": "Empower Retirement",
+       "kind": "organization",
+       "names": [
+        "Empower Retirement"
+       ]
+      },
+      {
        "id": "O-emvco",
        "label": "EMVCo",
        "kind": "organization",
@@ -833518,17 +834202,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -833538,6 +834211,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -834456,6 +835140,14 @@
        "tag": "Fiat Chrysler Automobiles",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-fifth-third-bank",
+       "label": "Fifth Third Bank",
+       "kind": "organization",
+       "names": [
+        "Fifth Third Bank"
+       ]
       },
       {
        "id": "O-fight-fight-fight-llc",
@@ -835819,6 +836511,14 @@
        "tag": "First Liberty Building and Loan",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-first-national-bank-of-texas",
+       "label": "First National Bank of Texas",
+       "kind": "organization",
+       "names": [
+        "First National Bank of Texas"
+       ]
       },
       {
        "id": "O-first-niagara-financial-group",
@@ -837273,6 +837973,14 @@
        "letters": 3
       },
       {
+       "id": "O-glacier-bank",
+       "label": "Glacier Bank",
+       "kind": "organization",
+       "names": [
+        "Glacier Bank"
+       ]
+      },
+      {
        "id": "O-glacier-water-services",
        "label": "Glacier Water Services",
        "kind": "organization",
@@ -837442,6 +838150,14 @@
        "kind": "organization",
        "names": [
         "GNC"
+       ]
+      },
+      {
+       "id": "O-goal-solutions",
+       "label": "Goal Solutions",
+       "kind": "organization",
+       "names": [
+        "Goal Solutions"
        ]
       },
       {
@@ -841445,6 +842161,14 @@
        "letters": 1
       },
       {
+       "id": "O-klarna",
+       "label": "Klarna",
+       "kind": "organization",
+       "names": [
+        "Klarna"
+       ]
+      },
+      {
        "id": "O-kmart",
        "label": "Kmart",
        "kind": "organization",
@@ -841616,6 +842340,14 @@
        "tag": "Kroger",
        "filed": true,
        "letters": 48
+      },
+      {
+       "id": "O-kroll-bond-rating-agency",
+       "label": "Kroll Bond Rating Agency",
+       "kind": "organization",
+       "names": [
+        "Kroll Bond Rating Agency"
+       ]
       },
       {
        "id": "O-kucoin",
@@ -843733,6 +844465,14 @@
        "letters": 3
       },
       {
+       "id": "O-mechanics-bank",
+       "label": "Mechanics Bank",
+       "kind": "organization",
+       "names": [
+        "Mechanics Bank"
+       ]
+      },
+      {
        "id": "O-med-prep-consulting-inc",
        "label": "Med Prep Consulting, Inc.",
        "kind": "organization",
@@ -844152,6 +844892,14 @@
        "kind": "organization",
        "names": [
         "MFA Incorporated"
+       ]
+      },
+      {
+       "id": "O-mgx",
+       "label": "MGX",
+       "kind": "organization",
+       "names": [
+        "MGX"
        ]
       },
       {
@@ -844949,6 +845697,14 @@
        "kind": "organization",
        "names": [
         "Moridge Manufacturing Company"
+       ]
+      },
+      {
+       "id": "O-morningstar-dbrs",
+       "label": "Morningstar DBRS",
+       "kind": "organization",
+       "names": [
+        "Morningstar DBRS"
        ]
       },
       {
@@ -846106,18 +846862,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -846128,6 +846872,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -846649,6 +847405,14 @@
        "tag": "Northwest Airlines",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-northwest-bank",
+       "label": "Northwest Bank",
+       "kind": "organization",
+       "names": [
+        "Northwest Bank"
+       ]
       },
       {
        "id": "O-northwest-natural",
@@ -852351,6 +853115,14 @@
        "letters": 1
       },
       {
+       "id": "O-sezzle",
+       "label": "Sezzle",
+       "kind": "organization",
+       "names": [
+        "Sezzle"
+       ]
+      },
+      {
        "id": "O-sfbc-international",
        "label": "SFBC International",
        "kind": "organization",
@@ -852691,6 +853463,14 @@
        "tag": "Silvergate Bank",
        "filed": true,
        "letters": 4
+      },
+      {
+       "id": "O-simmons-bank",
+       "label": "Simmons Bank",
+       "kind": "organization",
+       "names": [
+        "Simmons Bank"
+       ]
       },
       {
        "id": "O-simon-schuster",
@@ -853590,6 +854370,14 @@
        "tag": "Spirit Airlines",
        "filed": true,
        "letters": 22
+      },
+      {
+       "id": "O-splitit",
+       "label": "Splitit",
+       "kind": "organization",
+       "names": [
+        "Splitit"
+       ]
       },
       {
        "id": "O-spotify",
@@ -860105,6 +860893,14 @@
        ]
       },
       {
+       "id": "O-woodforest-national-bank",
+       "label": "Woodforest National Bank",
+       "kind": "organization",
+       "names": [
+        "Woodforest National Bank"
+       ]
+      },
+      {
        "id": "O-workit-health",
        "label": "Workit Health",
        "kind": "organization",
@@ -860526,6 +861322,14 @@
        "tag": "Zions Bank",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-zip-inc",
+       "label": "Zip Inc",
+       "kind": "organization",
+       "names": [
+        "Zip Inc"
+       ]
       },
       {
        "id": "O-zogenix-inc",
@@ -870105,6 +870909,14 @@
        "letters": 35
       },
       {
+       "id": "O-grounded-solutions-network",
+       "label": "Grounded Solutions Network",
+       "kind": "organization",
+       "names": [
+        "Grounded Solutions Network"
+       ]
+      },
+      {
        "id": "O-groundwork-action",
        "label": "Groundwork Action",
        "kind": "organization",
@@ -875861,17 +876673,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -875879,6 +876680,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -879181,19 +879993,19 @@
        "letters": 2
       },
       {
-       "id": "O-rutherford-institute",
-       "label": "Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-the-rutherford-institute",
        "label": "The Rutherford Institute",
        "kind": "organization",
        "names": [
         "The Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-rutherford-institute",
+       "label": "Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "Rutherford Institute"
        ]
       },
       {
