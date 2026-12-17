@@ -32381,6 +32381,10 @@ M-H000329,recipientName,Chairman Rahall and Ranking Member Hastings,preferred,re
 M-B000589,recipientName,"Speaker Boehner, Chairman Upton, and Chairman Stearns",preferred,reviewed
 M-U000031,recipientName,"Speaker Boehner, Chairman Upton, and Chairman Stearns",preferred,reviewed
 M-S000822,recipientName,"Speaker Boehner, Chairman Upton, and Chairman Stearns",preferred,reviewed
+O-california-state-teachers-retirement-system,altLabel,CalSTRS,preferred,reviewed
+O-california-state-teachers-retirement-system,abbreviation,CalSTRS,preferred,reviewed
+O-california-department-of-business-oversight,altLabel,California Department of Financial Protection and Innovation,preferred,reviewed
+O-california-department-of-business-oversight,abbreviation,DFPI,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -53179,6 +53183,27 @@ O-countrywide-financial,broader,C-financial-industry,preferred,local
 O-office-of-labor-management-standards,broader,O-department-of-labor,preferred,local
 O-recovery-accountability-and-transparency-board,broader,C-independent-agencies-and-commissions,preferred,local
 O-shorebank,broader,C-financial-industry,preferred,local
+O-lakeview-loan-servicing,broader,C-companies,preferred,local
+O-newrez,broader,C-companies,preferred,local
+O-financial-innovation-now,broader,C-associations-and-other-organizations,preferred,local
+O-marketplace-lending-association,broader,C-associations-and-other-organizations,preferred,local
+O-california-reinvestment-coalition,broader,C-associations-and-other-organizations,preferred,local
+O-corporate-reform-coalition,broader,C-associations-and-other-organizations,preferred,local
+O-friends-fiduciary,broader,T-nonprofits,preferred,local
+O-newground-social-investment,broader,C-companies,preferred,local
+O-nia-impact-advisors,broader,C-companies,preferred,local
+O-northstar-asset-management,broader,C-companies,preferred,local
+O-principles-for-responsible-investment,broader,T-nonprofits,preferred,local
+O-sisters-of-mercy-of-the-americas,broader,T-nonprofits,preferred,local
+O-threshold-group,broader,C-companies,preferred,local
+O-tri-state-coalition-for-responsible-investment,broader,T-nonprofits,preferred,local
+O-us-sif,broader,C-associations-and-other-organizations,preferred,local
+O-zevin-asset-management,broader,C-companies,preferred,local
+O-camber-property-group,broader,C-companies,preferred,local
+O-lihc-investment-group,broader,C-companies,preferred,local
+O-mayor-of-philadelphia,broader,C-pennsylvania-local-government-and-agencies,preferred,local
+O-new-york-state-homes-and-community-renewal,broader,C-new-york-agencies-and-organizations,preferred,local
+O-council-of-inspectors-general-on-financial-oversight,broader,C-associations-and-other-organizations,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local

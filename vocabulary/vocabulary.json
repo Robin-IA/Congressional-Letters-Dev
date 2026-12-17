@@ -305466,6 +305466,18 @@
    "wikidata_qid": "",
    "relations": [
     {
+     "relation": "altLabel",
+     "value": "California Department of Financial Protection and Innovation",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "abbreviation",
+     "value": "DFPI",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-california-state-government-agencies",
      "status": "preferred",
@@ -641990,6 +642002,18 @@
    "wikidata_qid": "",
    "relations": [
     {
+     "relation": "altLabel",
+     "value": "CalSTRS",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "abbreviation",
+     "value": "CalSTRS",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-california-agencies-and-organizations",
      "status": "preferred",
@@ -643412,6 +643436,426 @@
     {
      "relation": "broader",
      "value": "C-financial-industry",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-lakeview-loan-servicing",
+   "label": "Lakeview Loan Servicing",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-newrez",
+   "label": "NewRez",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-financial-innovation-now",
+   "label": "Financial Innovation Now",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-marketplace-lending-association",
+   "label": "Marketplace Lending Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-california-reinvestment-coalition",
+   "label": "California Reinvestment Coalition",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-corporate-reform-coalition",
+   "label": "Corporate Reform Coalition",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-friends-fiduciary",
+   "label": "Friends Fiduciary",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-newground-social-investment",
+   "label": "Newground Social Investment",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-nia-impact-advisors",
+   "label": "Nia Impact Advisors",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-northstar-asset-management",
+   "label": "NorthStar Asset Management",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-principles-for-responsible-investment",
+   "label": "Principles for Responsible Investment",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-sisters-of-mercy-of-the-americas",
+   "label": "Sisters of Mercy of the Americas",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-threshold-group",
+   "label": "Threshold Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-tri-state-coalition-for-responsible-investment",
+   "label": "Tri-State Coalition for Responsible Investment",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-us-sif",
+   "label": "US SIF",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-zevin-asset-management",
+   "label": "Zevin Asset Management",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-camber-property-group",
+   "label": "Camber Property Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-lihc-investment-group",
+   "label": "LIHC Investment Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-mayor-of-philadelphia",
+   "label": "Mayor of Philadelphia",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-new-york-state-homes-and-community-renewal",
+   "label": "New York State Homes and Community Renewal",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-new-york-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-council-of-inspectors-general-on-financial-oversight",
+   "label": "Council of Inspectors General on Financial Oversight",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
      "status": "preferred",
      "source": "local"
     }
@@ -660034,16 +660478,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 23
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -660072,6 +660506,16 @@
        ],
        "to": 21,
        "letters": 1054
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 23
       },
       {
        "id": "M-M001188",
@@ -660654,16 +661098,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -662692,6 +663136,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -662720,19 +663177,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -703578,7 +704022,9 @@
            "label": "California Department of Business Oversight",
            "kind": "organization",
            "names": [
-            "California Department of Business Oversight"
+            "California Department of Business Oversight",
+            "California Department of Financial Protection and Innovation",
+            "DFPI"
            ],
            "tag": "California Department of Business Oversight",
            "filed": true,
@@ -726509,6 +726955,14 @@
          ]
         },
         {
+         "id": "O-new-york-state-homes-and-community-renewal",
+         "label": "New York State Homes and Community Renewal",
+         "kind": "organization",
+         "names": [
+          "New York State Homes and Community Renewal"
+         ]
+        },
+        {
          "id": "O-new-york-state-office-of-children-and-family-services",
          "label": "New York State Office of Children and Family Services",
          "kind": "organization",
@@ -731278,6 +731732,14 @@
            "tag": "Luzerne County Planning Commission",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "O-mayor-of-philadelphia",
+           "label": "Mayor of Philadelphia",
+           "kind": "organization",
+           "names": [
+            "Mayor of Philadelphia"
+           ]
           },
           {
            "id": "O-mayor-of-punxsutawney",
@@ -744034,17 +744496,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -744054,6 +744505,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -754119,19 +754581,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -754181,19 +754643,19 @@
        ]
       },
       {
-       "id": "O-aluminum-association",
-       "label": "Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "Aluminum Association"
-       ]
-      },
-      {
        "id": "O-the-aluminum-association",
        "label": "The Aluminum Association",
        "kind": "organization",
        "names": [
         "The Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-aluminum-association",
+       "label": "Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "Aluminum Association"
        ]
       },
       {
@@ -761431,6 +761893,15 @@
        "letters": 1
       },
       {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
+      },
+      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -761440,15 +761911,6 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -763456,6 +763918,14 @@
        "kind": "organization",
        "names": [
         "California Primary Care Association"
+       ]
+      },
+      {
+       "id": "O-california-reinvestment-coalition",
+       "label": "California Reinvestment Coalition",
+       "kind": "organization",
+       "names": [
+        "California Reinvestment Coalition"
        ]
       },
       {
@@ -768500,6 +768970,14 @@
        "letters": 1
       },
       {
+       "id": "O-corporate-reform-coalition",
+       "label": "Corporate Reform Coalition",
+       "kind": "organization",
+       "names": [
+        "Corporate Reform Coalition"
+       ]
+      },
+      {
        "id": "O-the-corps-network",
        "label": "The Corps Network",
        "kind": "organization",
@@ -768734,6 +769212,14 @@
        "kind": "organization",
        "names": [
         "Council of Infrastructure Financing Authorities"
+       ]
+      },
+      {
+       "id": "O-council-of-inspectors-general-on-financial-oversight",
+       "label": "Council of Inspectors General on Financial Oversight",
+       "kind": "organization",
+       "names": [
+        "Council of Inspectors General on Financial Oversight"
        ]
       },
       {
@@ -772588,6 +773074,14 @@
        "kind": "organization",
        "names": [
         "Financial Executives International"
+       ]
+      },
+      {
+       "id": "O-financial-innovation-now",
+       "label": "Financial Innovation Now",
+       "kind": "organization",
+       "names": [
+        "Financial Innovation Now"
        ]
       },
       {
@@ -784512,6 +785006,14 @@
        "tag": "Maritime Association of the Port of New York/New Jersey",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-marketplace-lending-association",
+       "label": "Marketplace Lending Association",
+       "kind": "organization",
+       "names": [
+        "Marketplace Lending Association"
+       ]
       },
       {
        "id": "O-mars-incorporated-1b7c848c",
@@ -810746,6 +811248,14 @@
        ]
       },
       {
+       "id": "O-us-sif",
+       "label": "US SIF",
+       "kind": "organization",
+       "names": [
+        "US SIF"
+       ]
+      },
+      {
        "id": "O-us-sweet-potato-council",
        "label": "US Sweet Potato Council",
        "kind": "organization",
@@ -817398,17 +817908,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -817418,6 +817917,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -827734,6 +828244,14 @@
        ]
       },
       {
+       "id": "O-camber-property-group",
+       "label": "Camber Property Group",
+       "kind": "organization",
+       "names": [
+        "Camber Property Group"
+       ]
+      },
+      {
        "id": "O-cambia-health-solutions",
        "label": "Cambia Health Solutions",
        "kind": "organization",
@@ -829214,6 +829732,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -829224,17 +829753,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -833518,17 +834036,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -833538,6 +834045,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -836990,6 +837508,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -836998,17 +837527,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -841792,6 +842310,14 @@
        "letters": 2
       },
       {
+       "id": "O-lakeview-loan-servicing",
+       "label": "Lakeview Loan Servicing",
+       "kind": "organization",
+       "names": [
+        "Lakeview Loan Servicing"
+       ]
+      },
+      {
        "id": "O-lallemand-animal-nutrition",
        "label": "Lallemand Animal Nutrition",
        "kind": "organization",
@@ -842281,6 +842807,14 @@
        "tag": "LightSquared",
        "filed": true,
        "letters": 18
+      },
+      {
+       "id": "O-lihc-investment-group",
+       "label": "LIHC Investment Group",
+       "kind": "organization",
+       "names": [
+        "LIHC Investment Group"
+       ]
       },
       {
        "id": "O-lilium",
@@ -846149,6 +846683,14 @@
        ]
       },
       {
+       "id": "O-newground-social-investment",
+       "label": "Newground Social Investment",
+       "kind": "organization",
+       "names": [
+        "Newground Social Investment"
+       ]
+      },
+      {
        "id": "O-newmark-group",
        "label": "Newmark Group",
        "kind": "organization",
@@ -846169,6 +846711,14 @@
        "tag": "Newport Wafer Fab",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-newrez",
+       "label": "NewRez",
+       "kind": "organization",
+       "names": [
+        "NewRez"
+       ]
       },
       {
        "id": "O-news-corporation",
@@ -846298,6 +846848,14 @@
        "tag": "Nextdoor",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-nia-impact-advisors",
+       "label": "Nia Impact Advisors",
+       "kind": "organization",
+       "names": [
+        "Nia Impact Advisors"
+       ]
       },
       {
        "id": "O-niantic",
@@ -846627,6 +847185,14 @@
        "tag": "Northrop Grumman",
        "filed": true,
        "letters": 16
+      },
+      {
+       "id": "O-northstar-asset-management",
+       "label": "NorthStar Asset Management",
+       "kind": "organization",
+       "names": [
+        "NorthStar Asset Management"
+       ]
       },
       {
        "id": "O-northwell-health",
@@ -856158,6 +856724,14 @@
        "letters": 1
       },
       {
+       "id": "O-threshold-group",
+       "label": "Threshold Group",
+       "kind": "organization",
+       "names": [
+        "Threshold Group"
+       ]
+      },
+      {
        "id": "O-tiaa",
        "label": "TIAA",
        "kind": "organization",
@@ -860492,6 +861066,14 @@
        "kind": "organization",
        "names": [
         "Zendex Corporation"
+       ]
+      },
+      {
+       "id": "O-zevin-asset-management",
+       "label": "Zevin Asset Management",
+       "kind": "organization",
+       "names": [
+        "Zevin Asset Management"
        ]
       },
       {
@@ -869257,6 +869839,17 @@
        ]
       },
       {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -869267,17 +869860,6 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -869319,6 +869901,14 @@
        "tag": "Friendly Sons of the Shillelagh of the Jersey Shore",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-friends-fiduciary",
+       "label": "Friends Fiduciary",
+       "kind": "organization",
+       "names": [
+        "Friends Fiduciary"
+       ]
       },
       {
        "id": "O-friends-of-cedar-mesa",
@@ -878024,6 +878614,14 @@
        ]
       },
       {
+       "id": "O-principles-for-responsible-investment",
+       "label": "Principles for Responsible Investment",
+       "kind": "organization",
+       "names": [
+        "Principles for Responsible Investment"
+       ]
+      },
+      {
        "id": "O-prison-policy-initiative",
        "label": "Prison Policy Initiative",
        "kind": "organization",
@@ -879959,6 +880557,14 @@
        ]
       },
       {
+       "id": "O-sisters-of-mercy-of-the-americas",
+       "label": "Sisters of Mercy of the Americas",
+       "kind": "organization",
+       "names": [
+        "Sisters of Mercy of the Americas"
+       ]
+      },
+      {
        "id": "O-sisters-of-mercy-of-the-americas-institute-justice-team",
        "label": "Sisters of Mercy of the Americas - Institute Justice Team",
        "kind": "organization",
@@ -881150,6 +881756,14 @@
        "tag": "Tri-County Community Services",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-tri-state-coalition-for-responsible-investment",
+       "label": "Tri-State Coalition for Responsible Investment",
+       "kind": "organization",
+       "names": [
+        "Tri-State Coalition for Responsible Investment"
+       ]
       },
       {
        "id": "O-trinity-alliance-of-the-capital-region",
