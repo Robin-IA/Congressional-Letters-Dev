@@ -32407,6 +32407,10 @@ O-suntrust-banks,altLabel,Suntrust Banks,preferred,reviewed
 O-coordinating-research-council,abbreviation,CRC,preferred,reviewed
 M-R000361,recipientName,"The Honorable John D. Rockefeller, IV and Joe Manchin III",preferred,reviewed
 M-M001183,recipientName,"The Honorable John D. Rockefeller, IV and Joe Manchin III",preferred,reviewed
+M-C000984,recipientName,"Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",preferred,reviewed
+M-M000087,recipientName,"Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",preferred,reviewed
+M-R000589,recipientName,"Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",preferred,reviewed
+M-M001181,recipientName,"Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -53336,6 +53340,14 @@ O-national-bar-association,broader,C-associations-and-other-organizations,prefer
 O-national-asian-pacific-american-bar-association,broader,C-associations-and-other-organizations,preferred,local
 O-level-one-technologies,broader,C-companies,preferred,local
 O-federal-housing-finance-agency-oversight-board,broader,O-federal-housing-finance-agency,preferred,local
+O-patagonia,broader,C-companies,preferred,local
+O-police-executive-research-forum,broader,C-associations-and-other-organizations,preferred,local
+O-virginia-association-of-chiefs-of-police,broader,C-virginia-agencies-and-organizations,preferred,local
+O-city-of-minneapolis,broader,C-minnesota-local-government-and-agencies,preferred,local
+O-ceasefirepa,broader,C-pennsylvania-agencies-and-organizations,preferred,local
+O-law-center-to-prevent-gun-violence,broader,C-associations-and-other-organizations,preferred,local
+O-the-institute-for-college-access-and-success,broader,C-associations-and-other-organizations,preferred,local
+O-sunshine-in-government-initiative,broader,C-associations-and-other-organizations,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local

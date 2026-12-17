@@ -32771,6 +32771,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -91975,6 +91981,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -99445,6 +99457,12 @@
      "value": "115th Congress",
      "status": "preferred",
      "source": "rosters"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
+     "status": "preferred",
+     "source": "reviewed"
     },
     {
      "relation": "broader",
@@ -122081,6 +122099,12 @@
     {
      "relation": "recipientName",
      "value": "Congressman Rigell",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -646274,6 +646298,166 @@
    ]
   },
   {
+   "term_id": "O-patagonia",
+   "label": "Patagonia",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-police-executive-research-forum",
+   "label": "Police Executive Research Forum",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-virginia-association-of-chiefs-of-police",
+   "label": "Virginia Association of Chiefs of Police",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-virginia-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-city-of-minneapolis",
+   "label": "City of Minneapolis",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-minnesota-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ceasefirepa",
+   "label": "CeaseFirePA",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-agencies-and-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-law-center-to-prevent-gun-violence",
+   "label": "Law Center to Prevent Gun Violence",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-the-institute-for-college-access-and-success",
+   "label": "The Institute for College Access and Success",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-sunshine-in-government-initiative",
+   "label": "Sunshine in Government Initiative",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -656361,6 +656545,7 @@
         "Darrell Issa, Jason Chaffetz, Elijah E. Cummings and John F. Tierney",
         "Darrell Issa, Thomas R. Carper, Elijah E. Cummings and Tom Coburn",
         "Elijah E. Cummings and Elizabeth Warren",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Elizabeth Warren and Elijah E. Cummings",
         "Elizabeth Warren, Elijah E. Cummings and Suzanne Bonamici",
         "Gerald E. Connolly, James P. Moran and Elijah E. Cummings",
@@ -660003,20 +660188,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
-        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More",
-        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
-       ],
-       "to": 5,
-       "letters": 27
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -660029,6 +660200,20 @@
        ],
        "to": 11,
        "letters": 3
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
+        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More",
+        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
+       ],
+       "to": 5,
+       "letters": 27
       },
       {
        "id": "M-H001100",
@@ -662122,6 +662307,7 @@
         "Comm Chairs",
         "Cor Chair Maloney",
         "Daniel Coats and Carolyn B. Maloney",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Elizabeth Warren and Carolyn B. Maloney",
         "Lynn A. Westmoreland and Carolyn B. Maloney",
         "Maloney",
@@ -662880,6 +663066,10 @@
        "id": "M-M001181",
        "label": "Patrick Meehan",
        "kind": "member",
+       "names": [
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan"
+       ],
+       "to": 0,
        "letters": 40
       },
       {
@@ -662934,16 +663124,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 23
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -662972,6 +663152,16 @@
        ],
        "to": 21,
        "letters": 1054
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 23
       },
       {
        "id": "M-M001188",
@@ -665392,6 +665582,7 @@
        "kind": "member",
        "names": [
         "Congressman Rigell",
+        "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",
         "Representative Rigell"
        ],
        "to": 0,
@@ -721959,6 +722150,14 @@
            "letters": 1
           },
           {
+           "id": "O-city-of-minneapolis",
+           "label": "City of Minneapolis",
+           "kind": "organization",
+           "names": [
+            "City of Minneapolis"
+           ]
+          },
+          {
            "id": "O-city-of-moorhead",
            "label": "City of Moorhead",
            "kind": "organization",
@@ -733546,6 +733745,14 @@
        "kind": "category",
        "children": [
         {
+         "id": "O-ceasefirepa",
+         "label": "CeaseFirePA",
+         "kind": "organization",
+         "names": [
+          "CeaseFirePA"
+         ]
+        },
+        {
          "id": "O-excela-health",
          "label": "Excela Health",
          "kind": "organization",
@@ -739602,6 +739809,14 @@
          "tag": "Northwest Virginia Regional Drug/Gang Task Force",
          "filed": true,
          "letters": 2
+        },
+        {
+         "id": "O-virginia-association-of-chiefs-of-police",
+         "label": "Virginia Association of Chiefs of Police",
+         "kind": "organization",
+         "names": [
+          "Virginia Association of Chiefs of Police"
+         ]
         },
         {
          "id": "O-virginia-bankers-association",
@@ -747027,17 +747242,6 @@
            "letters": 1
           },
           {
-           "id": "O-ohio-state-university",
-           "label": "Ohio State University",
-           "kind": "organization",
-           "names": [
-            "Ohio State University"
-           ],
-           "tag": "Ohio State University",
-           "filed": true,
-           "letters": 13
-          },
-          {
            "id": "O-the-ohio-state-university",
            "label": "The Ohio State University",
            "kind": "organization",
@@ -747047,6 +747251,17 @@
            "tag": "The Ohio State University",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "O-ohio-state-university",
+           "label": "Ohio State University",
+           "kind": "organization",
+           "names": [
+            "Ohio State University"
+           ],
+           "tag": "Ohio State University",
+           "filed": true,
+           "letters": 13
           },
           {
            "id": "O-oklahoma-state-university",
@@ -757174,19 +757389,19 @@
        ]
       },
       {
-       "id": "O-the-aluminum-association",
-       "label": "The Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "The Aluminum Association"
-       ]
-      },
-      {
        "id": "O-aluminum-association",
        "label": "Aluminum Association",
        "kind": "organization",
        "names": [
         "Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-the-aluminum-association",
+       "label": "The Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "The Aluminum Association"
        ]
       },
       {
@@ -764440,6 +764655,15 @@
        "letters": 1
       },
       {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
+      },
+      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764449,15 +764673,6 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -764836,15 +765051,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -764854,6 +765060,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -771975,19 +772190,19 @@
        ]
       },
       {
-       "id": "O-the-cranberry-institute",
-       "label": "The Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "The Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-cranberry-institute",
        "label": "Cranberry Institute",
        "kind": "organization",
        "names": [
         "Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-the-cranberry-institute",
+       "label": "The Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "The Cranberry Institute"
        ]
       },
       {
@@ -782236,6 +782451,14 @@
        ]
       },
       {
+       "id": "O-the-institute-for-college-access-and-success",
+       "label": "The Institute for College Access and Success",
+       "kind": "organization",
+       "names": [
+        "The Institute for College Access and Success"
+       ]
+      },
+      {
        "id": "O-institute-for-liberty",
        "label": "Institute for Liberty",
        "kind": "organization",
@@ -785881,14 +786104,6 @@
        ]
       },
       {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
-      },
-      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -785898,6 +786113,14 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -786023,6 +786246,14 @@
        "kind": "organization",
        "names": [
         "Lava Lake Institute for Science and Conservation (ID)"
+       ]
+      },
+      {
+       "id": "O-law-center-to-prevent-gun-violence",
+       "label": "Law Center to Prevent Gun Violence",
+       "kind": "organization",
+       "names": [
+        "Law Center to Prevent Gun Violence"
        ]
       },
       {
@@ -803176,6 +803407,14 @@
        "letters": 1
       },
       {
+       "id": "O-police-executive-research-forum",
+       "label": "Police Executive Research Forum",
+       "kind": "organization",
+       "names": [
+        "Police Executive Research Forum"
+       ]
+      },
+      {
        "id": "O-policylink",
        "label": "PolicyLink",
        "kind": "organization",
@@ -810469,6 +810708,14 @@
        "kind": "organization",
        "names": [
         "Sunman-Dearborn Intermediate School (IN)"
+       ]
+      },
+      {
+       "id": "O-sunshine-in-government-initiative",
+       "label": "Sunshine in Government Initiative",
+       "kind": "organization",
+       "names": [
+        "Sunshine in Government Initiative"
        ]
       },
       {
@@ -820519,17 +820766,6 @@
        "letters": 1
       },
       {
-       "id": "O-ohio-state-university",
-       "label": "Ohio State University",
-       "kind": "organization",
-       "names": [
-        "Ohio State University"
-       ],
-       "tag": "Ohio State University",
-       "filed": true,
-       "letters": 13
-      },
-      {
        "id": "O-the-ohio-state-university",
        "label": "The Ohio State University",
        "kind": "organization",
@@ -820539,6 +820775,17 @@
        "tag": "The Ohio State University",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ohio-state-university",
+       "label": "Ohio State University",
+       "kind": "organization",
+       "names": [
+        "Ohio State University"
+       ],
+       "tag": "Ohio State University",
+       "filed": true,
+       "letters": 13
       },
       {
        "id": "O-oklahoma-state-university",
@@ -835289,17 +835536,6 @@
        "letters": 2
       },
       {
-       "id": "O-dow-chemical-company",
-       "label": "Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "Dow Chemical Company"
-       ],
-       "tag": "Dow Chemical Company",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-dow-chemical-company",
        "label": "The Dow Chemical Company",
        "kind": "organization",
@@ -835309,6 +835545,17 @@
        "tag": "The Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-dow-chemical-company",
+       "label": "Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "Dow Chemical Company"
+       ],
+       "tag": "Dow Chemical Company",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-dow-corning",
@@ -836833,17 +837080,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -836853,6 +837089,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-entergy",
@@ -849611,18 +849858,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -849633,6 +849868,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -851513,6 +851760,14 @@
        "tag": "Pasha Hawaii",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-patagonia",
+       "label": "Patagonia",
+       "kind": "organization",
+       "names": [
+        "Patagonia"
+       ]
       },
       {
        "id": "O-path",
@@ -882998,19 +883253,19 @@
        "letters": 2
       },
       {
-       "id": "O-the-rutherford-institute",
-       "label": "The Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "The Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-rutherford-institute",
        "label": "Rutherford Institute",
        "kind": "organization",
        "names": [
         "Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-the-rutherford-institute",
+       "label": "The Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "The Rutherford Institute"
        ]
       },
       {
