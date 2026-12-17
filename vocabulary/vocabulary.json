@@ -646134,6 +646134,146 @@
    ]
   },
   {
+   "term_id": "O-superior-medical-supply",
+   "label": "Superior Medical Supply",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-action-network",
+   "label": "National Action Network",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-bar-association",
+   "label": "National Bar Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-asian-pacific-american-bar-association",
+   "label": "National Asian Pacific American Bar Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-philadelphia-police-department",
+   "label": "Philadelphia Police Department",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-pennsylvania-local-government-and-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-level-one-technologies",
+   "label": "Level One Technologies",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-federal-housing-finance-agency-oversight-board",
+   "label": "Federal Housing Finance Agency Oversight Board",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-federal-housing-finance-agency",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -659863,20 +660003,6 @@
        "letters": 10
       },
       {
-       "id": "M-H000981",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
-        "Chairmen Levin",
-        "Ike Skelton And Duncan Hunter",
-        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
-        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
-       ],
-       "to": 11,
-       "letters": 3
-      },
-      {
        "id": "M-H001048",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -659889,6 +660015,20 @@
        ],
        "to": 5,
        "letters": 27
+      },
+      {
+       "id": "M-H000981",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
+        "Chairmen Levin",
+        "Ike Skelton And Duncan Hunter",
+        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
+        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
+       ],
+       "to": 11,
+       "letters": 3
       },
       {
        "id": "M-H001100",
@@ -665452,19 +665592,6 @@
        "letters": 69
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665493,6 +665620,19 @@
        ],
        "to": 80,
        "letters": 52
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -695565,7 +695705,17 @@
        ],
        "tag": "Federal Housing Finance Agency",
        "filed": true,
-       "letters": 379
+       "letters": 379,
+       "children": [
+        {
+         "id": "O-federal-housing-finance-agency-oversight-board",
+         "label": "Federal Housing Finance Agency Oversight Board",
+         "kind": "organization",
+         "names": [
+          "Federal Housing Finance Agency Oversight Board"
+         ]
+        }
+       ]
       },
       {
        "id": "O-federal-labor-relations-authority",
@@ -734252,6 +734402,14 @@
            "letters": 1
           },
           {
+           "id": "O-philadelphia-police-department",
+           "label": "Philadelphia Police Department",
+           "kind": "organization",
+           "names": [
+            "Philadelphia Police Department"
+           ]
+          },
+          {
            "id": "O-pittsburgh-regional-transit",
            "label": "Pittsburgh Regional Transit",
            "kind": "organization",
@@ -764282,15 +764440,6 @@
        "letters": 1
       },
       {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
-      },
-      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764300,6 +764449,15 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -764678,6 +764836,15 @@
        ]
       },
       {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
+      },
+      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -764687,15 +764854,6 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -771817,19 +771975,19 @@
        ]
       },
       {
-       "id": "O-cranberry-institute",
-       "label": "Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-the-cranberry-institute",
        "label": "The Cranberry Institute",
        "kind": "organization",
        "names": [
         "The Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-cranberry-institute",
+       "label": "Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "Cranberry Institute"
        ]
       },
       {
@@ -790931,6 +791089,14 @@
        "letters": 55
       },
       {
+       "id": "O-national-action-network",
+       "label": "National Action Network",
+       "kind": "organization",
+       "names": [
+        "National Action Network"
+       ]
+      },
+      {
        "id": "O-national-active-and-retired-federal-employees-association",
        "label": "National Active and Retired Federal Employees Association",
        "kind": "organization",
@@ -791160,6 +791326,14 @@
        "tag": "National Armored Car Association",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-national-asian-pacific-american-bar-association",
+       "label": "National Asian Pacific American Bar Association",
+       "kind": "organization",
+       "names": [
+        "National Asian Pacific American Bar Association"
+       ]
       },
       {
        "id": "O-national-asphalt-pavement-association",
@@ -792442,6 +792616,14 @@
        "tag": "National Bankruptcy Conference",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-national-bar-association",
+       "label": "National Bar Association",
+       "kind": "organization",
+       "names": [
+        "National Bar Association"
+       ]
       },
       {
        "id": "O-national-barley-growers-association",
@@ -800045,19 +800227,19 @@
        ]
       },
       {
-       "id": "O-ohio-manufacturers-association",
-       "label": "Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-the-ohio-manufacturers-association",
        "label": "The Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "The Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-ohio-manufacturers-association",
+       "label": "Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "Ohio Manufacturers' Association"
        ]
       },
       {
@@ -836651,17 +836833,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -836671,6 +836842,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -845406,6 +845588,14 @@
        "kind": "organization",
        "names": [
         "Level 3 Communications"
+       ]
+      },
+      {
+       "id": "O-level-one-technologies",
+       "label": "Level One Technologies",
+       "kind": "organization",
+       "names": [
+        "Level One Technologies"
        ]
       },
       {
@@ -857758,6 +857948,14 @@
        "kind": "organization",
        "names": [
         "Sunshine State Insurance Company"
+       ]
+      },
+      {
+       "id": "O-superior-medical-supply",
+       "label": "Superior Medical Supply",
+       "kind": "organization",
+       "names": [
+        "Superior Medical Supply"
        ]
       },
       {
@@ -879456,17 +879654,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -879474,6 +879661,17 @@
         "Nemours Foundation"
        ],
        "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -882800,19 +882998,19 @@
        "letters": 2
       },
       {
-       "id": "O-rutherford-institute",
-       "label": "Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-the-rutherford-institute",
        "label": "The Rutherford Institute",
        "kind": "organization",
        "names": [
         "The Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-rutherford-institute",
+       "label": "Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "Rutherford Institute"
        ]
       },
       {
