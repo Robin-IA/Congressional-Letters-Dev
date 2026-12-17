@@ -646751,6 +646751,186 @@
    ]
   },
   {
+   "term_id": "O-alliance-for-the-wild-rockies",
+   "label": "Alliance for the Wild Rockies",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-greenpeace-usa",
+   "label": "Greenpeace USA",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-catholic-charities-usa",
+   "label": "Catholic Charities USA",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-alaska-coal-association",
+   "label": "Alaska Coal Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-klamath-water-users-association",
+   "label": "Klamath Water Users Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-friant-water-authority",
+   "label": "Friant Water Authority",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-us-oil-gas-association",
+   "label": "US Oil & Gas Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-america-s-natural-gas-alliance",
+   "label": "America's Natural Gas Alliance",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-cape-fox-corporation",
+   "label": "Cape Fox Corporation",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-businesses-and-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -660494,20 +660674,6 @@
        "letters": 10
       },
       {
-       "id": "M-H001048",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
-        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
-        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
-        "Hunter And Skelton And Warner And 1 More",
-        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
-       ],
-       "to": 5,
-       "letters": 27
-      },
-      {
        "id": "M-H000981",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -660520,6 +660686,20 @@
        ],
        "to": 11,
        "letters": 3
+      },
+      {
+       "id": "M-H001048",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Duncan Hunter and Nick J. Rahall II",
+        "Bill Shuster, Duncan Hunter, Nick J. Rahall II and John Garamendi",
+        "Dianne Feinstein, Barbara Boxer, Brian P. Bilbray, Susan A. Davis, Bob Filner, Duncan Hunter and Darrell Issa",
+        "Hunter And Skelton And Warner And 1 More",
+        "John Kline, Duncan Hunter, George Miller and Dale E. Kildee"
+       ],
+       "to": 5,
+       "letters": 27
       },
       {
        "id": "M-H001100",
@@ -663430,16 +663610,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 23
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -663468,6 +663638,16 @@
        ],
        "to": 21,
        "letters": 1054
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 23
       },
       {
        "id": "M-M001188",
@@ -664050,16 +664230,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -681183,6 +681363,11 @@
        "letters": 679
       },
       {
+       "id": "O-white-house",
+       "label": "White House",
+       "kind": "office"
+      },
+      {
        "id": "O-the-white-house",
        "label": "The White House",
        "kind": "office",
@@ -681194,11 +681379,6 @@
          "letters": 1
         }
        ]
-      },
-      {
-       "id": "O-white-house",
-       "label": "White House",
-       "kind": "office"
       },
       {
        "id": "O-white-house-border-czar",
@@ -747553,17 +747733,6 @@
            "letters": 1
           },
           {
-           "id": "O-ohio-state-university",
-           "label": "Ohio State University",
-           "kind": "organization",
-           "names": [
-            "Ohio State University"
-           ],
-           "tag": "Ohio State University",
-           "filed": true,
-           "letters": 13
-          },
-          {
            "id": "O-the-ohio-state-university",
            "label": "The Ohio State University",
            "kind": "organization",
@@ -747573,6 +747742,17 @@
            "tag": "The Ohio State University",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "O-ohio-state-university",
+           "label": "Ohio State University",
+           "kind": "organization",
+           "names": [
+            "Ohio State University"
+           ],
+           "tag": "Ohio State University",
+           "filed": true,
+           "letters": 13
           },
           {
            "id": "O-oklahoma-state-university",
@@ -757023,6 +757203,14 @@
        "letters": 1
       },
       {
+       "id": "O-alaska-coal-association",
+       "label": "Alaska Coal Association",
+       "kind": "organization",
+       "names": [
+        "Alaska Coal Association"
+       ]
+      },
+      {
        "id": "O-alaska-community-action-on-toxics",
        "label": "Alaska Community Action on Toxics",
        "kind": "organization",
@@ -757491,6 +757679,14 @@
        "letters": 2
       },
       {
+       "id": "O-alliance-for-the-wild-rockies",
+       "label": "Alliance for the Wild Rockies",
+       "kind": "organization",
+       "names": [
+        "Alliance for the Wild Rockies"
+       ]
+      },
+      {
        "id": "O-alliance-for-toll-free-interstates",
        "label": "Alliance for Toll-Free Interstates",
        "kind": "organization",
@@ -757897,6 +758093,14 @@
        "kind": "organization",
        "names": [
         "America's Infrastructure Alliance"
+       ]
+      },
+      {
+       "id": "O-america-s-natural-gas-alliance",
+       "label": "America's Natural Gas Alliance",
+       "kind": "organization",
+       "names": [
+        "America's Natural Gas Alliance"
        ]
       },
       {
@@ -764974,6 +765178,15 @@
        "letters": 1
       },
       {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
+      },
+      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764983,15 +765196,6 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -767707,6 +767911,14 @@
        "tag": "Catholic Charities",
        "filed": true,
        "letters": 10
+      },
+      {
+       "id": "O-catholic-charities-usa",
+       "label": "Catholic Charities USA",
+       "kind": "organization",
+       "names": [
+        "Catholic Charities USA"
+       ]
       },
       {
        "id": "O-catholic-health-association",
@@ -772509,19 +772721,19 @@
        ]
       },
       {
-       "id": "O-the-cranberry-institute",
-       "label": "The Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "The Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-cranberry-institute",
        "label": "Cranberry Institute",
        "kind": "organization",
        "names": [
         "Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-the-cranberry-institute",
+       "label": "The Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "The Cranberry Institute"
        ]
       },
       {
@@ -777449,6 +777661,14 @@
        ]
       },
       {
+       "id": "O-friant-water-authority",
+       "label": "Friant Water Authority",
+       "kind": "organization",
+       "names": [
+        "Friant Water Authority"
+       ]
+      },
+      {
        "id": "O-friant-water-users-authority",
        "label": "Friant Water Users Authority",
        "kind": "organization",
@@ -779579,6 +779799,14 @@
        "kind": "organization",
        "names": [
         "GreenLatinos"
+       ]
+      },
+      {
+       "id": "O-greenpeace-usa",
+       "label": "Greenpeace USA",
+       "kind": "organization",
+       "names": [
+        "Greenpeace USA"
        ]
       },
       {
@@ -785921,6 +786149,14 @@
        "letters": 1
       },
       {
+       "id": "O-klamath-water-users-association",
+       "label": "Klamath Water Users Association",
+       "kind": "organization",
+       "names": [
+        "Klamath Water Users Association"
+       ]
+      },
+      {
        "id": "O-klippel-feil-syndrome-freedom",
        "label": "Klippel-Feil Syndrome Freedom",
        "kind": "organization",
@@ -786431,6 +786667,14 @@
        ]
       },
       {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
+      },
+      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -786440,14 +786684,6 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -814441,6 +814677,14 @@
        ]
       },
       {
+       "id": "O-us-oil-gas-association",
+       "label": "US Oil & Gas Association",
+       "kind": "organization",
+       "names": [
+        "US Oil & Gas Association"
+       ]
+      },
+      {
        "id": "O-us-pain-foundation",
        "label": "US Pain Foundation",
        "kind": "organization",
@@ -821125,17 +821369,6 @@
        "letters": 1
       },
       {
-       "id": "O-ohio-state-university",
-       "label": "Ohio State University",
-       "kind": "organization",
-       "names": [
-        "Ohio State University"
-       ],
-       "tag": "Ohio State University",
-       "filed": true,
-       "letters": 13
-      },
-      {
        "id": "O-the-ohio-state-university",
        "label": "The Ohio State University",
        "kind": "organization",
@@ -821145,6 +821378,17 @@
        "tag": "The Ohio State University",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ohio-state-university",
+       "label": "Ohio State University",
+       "kind": "organization",
+       "names": [
+        "Ohio State University"
+       ],
+       "tag": "Ohio State University",
+       "filed": true,
+       "letters": 13
       },
       {
        "id": "O-oklahoma-state-university",
@@ -835895,17 +836139,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "The Dow Chemical Company"
-       ],
-       "tag": "The Dow Chemical Company",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -835915,6 +836148,17 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "The Dow Chemical Company"
+       ],
+       "tag": "The Dow Chemical Company",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-dow-corning",
@@ -837439,17 +837683,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ensign-group",
-       "label": "The Ensign Group",
-       "kind": "organization",
-       "names": [
-        "The Ensign Group"
-       ],
-       "tag": "The Ensign Group",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ensign-group",
        "label": "Ensign Group",
        "kind": "organization",
@@ -837459,6 +837692,17 @@
        "tag": "Ensign Group",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-ensign-group",
+       "label": "The Ensign Group",
+       "kind": "organization",
+       "names": [
+        "The Ensign Group"
+       ],
+       "tag": "The Ensign Group",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-entergy",
@@ -840971,6 +841215,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -840979,17 +841234,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -850217,18 +850461,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -850239,6 +850471,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -880268,17 +880512,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -880286,6 +880519,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
