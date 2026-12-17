@@ -643418,6 +643418,266 @@
    ]
   },
   {
+   "term_id": "O-alabama-real-estate-appraisers-board",
+   "label": "Alabama Real Estate Appraisers Board",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-alabama-state-government-agencies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-baker-donelson",
+   "label": "Baker Donelson",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-brookfield-asset-management",
+   "label": "Brookfield Asset Management",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-health-services-advisory-group",
+   "label": "Health Services Advisory Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ipro",
+   "label": "IPRO",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-institute-for-child-health-policy",
+   "label": "Institute for Child Health Policy",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-kansas-foundation-for-medical-care",
+   "label": "Kansas Foundation for Medical Care",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-medical-transportation-access-coalition",
+   "label": "Medical Transportation Access Coalition",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-mercer-government-human-services-consulting",
+   "label": "Mercer Government Human Services Consulting",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-metastar",
+   "label": "MetaStar",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-public-sector-healthcare-roundtable",
+   "label": "Public Sector HealthCare Roundtable",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-qsource",
+   "label": "Qsource",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-telligen",
+   "label": "Telligen",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -657104,20 +657364,6 @@
        "letters": 10
       },
       {
-       "id": "M-H000981",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
-        "Chairmen Levin",
-        "Ike Skelton And Duncan Hunter",
-        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
-        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
-       ],
-       "to": 11,
-       "letters": 3
-      },
-      {
        "id": "M-H001048",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -657130,6 +657376,20 @@
        ],
        "to": 5,
        "letters": 27
+      },
+      {
+       "id": "M-H000981",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
+        "Chairmen Levin",
+        "Ike Skelton And Duncan Hunter",
+        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
+        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
+       ],
+       "to": 11,
+       "letters": 3
       },
       {
        "id": "M-H001100",
@@ -660654,16 +660914,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -697658,6 +697918,14 @@
            "tag": "Alabama Emergency Management Agency",
            "filed": true,
            "letters": 3
+          },
+          {
+           "id": "O-alabama-real-estate-appraisers-board",
+           "label": "Alabama Real Estate Appraisers Board",
+           "kind": "organization",
+           "names": [
+            "Alabama Real Estate Appraisers Board"
+           ]
           },
           {
            "id": "O-alabama-state-port-authority",
@@ -744034,17 +744302,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -744054,6 +744311,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -754119,19 +754387,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -782832,14 +783100,6 @@
        ]
       },
       {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
-      },
-      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -782849,6 +783109,14 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -785216,6 +785484,14 @@
        "kind": "organization",
        "names": [
         "Medical Students for Choice"
+       ]
+      },
+      {
+       "id": "O-medical-transportation-access-coalition",
+       "label": "Medical Transportation Access Coalition",
+       "kind": "organization",
+       "names": [
+        "Medical Transportation Access Coalition"
        ]
       },
       {
@@ -817398,17 +817674,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -817418,6 +817683,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -825300,6 +825576,14 @@
        "letters": 1
       },
       {
+       "id": "O-baker-donelson",
+       "label": "Baker Donelson",
+       "kind": "organization",
+       "names": [
+        "Baker Donelson"
+       ]
+      },
+      {
        "id": "O-baker-hughes",
        "label": "Baker Hughes",
        "kind": "organization",
@@ -827228,6 +827512,14 @@
        "tag": "Brookdale Senior Living",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-brookfield-asset-management",
+       "label": "Brookfield Asset Management",
+       "kind": "organization",
+       "names": [
+        "Brookfield Asset Management"
+       ]
       },
       {
        "id": "O-brooks-brothers",
@@ -831982,17 +832274,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "The Dow Chemical Company"
-       ],
-       "tag": "The Dow Chemical Company",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -832002,6 +832283,17 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "The Dow Chemical Company"
+       ],
+       "tag": "The Dow Chemical Company",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-dow-corning",
@@ -833518,17 +833810,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -833538,6 +833819,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -836990,6 +837282,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -836998,17 +837301,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -846106,18 +846398,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -846128,6 +846408,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -870442,6 +870734,14 @@
        ]
       },
       {
+       "id": "O-health-services-advisory-group",
+       "label": "Health Services Advisory Group",
+       "kind": "organization",
+       "names": [
+        "Health Services Advisory Group"
+       ]
+      },
+      {
        "id": "O-healthfirst-bluegrass",
        "label": "HealthFirst Bluegrass",
        "kind": "organization",
@@ -871487,6 +871787,14 @@
        "letters": 2
       },
       {
+       "id": "O-institute-for-child-health-policy",
+       "label": "Institute for Child Health Policy",
+       "kind": "organization",
+       "names": [
+        "Institute for Child Health Policy"
+       ]
+      },
+      {
        "id": "O-institute-for-conflict-prevention-resolution",
        "label": "Institute for Conflict Prevention & Resolution",
        "kind": "organization",
@@ -871806,6 +872114,14 @@
        "tag": "Iowa Consortium of Veteran Excellence",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ipro",
+       "label": "IPRO",
+       "kind": "organization",
+       "names": [
+        "IPRO"
+       ]
       },
       {
        "id": "O-iraq-and-afghanistan-veterans-of-america",
@@ -872213,6 +872529,14 @@
        "kind": "organization",
        "names": [
         "Kansas City Area Life Sciences Institute"
+       ]
+      },
+      {
+       "id": "O-kansas-foundation-for-medical-care",
+       "label": "Kansas Foundation for Medical Care",
+       "kind": "organization",
+       "names": [
+        "Kansas Foundation for Medical Care"
        ]
       },
       {
@@ -873562,6 +873886,14 @@
        "letters": 1
       },
       {
+       "id": "O-mercer-government-human-services-consulting",
+       "label": "Mercer Government Human Services Consulting",
+       "kind": "organization",
+       "names": [
+        "Mercer Government Human Services Consulting"
+       ]
+      },
+      {
        "id": "O-mercy-health",
        "label": "Mercy Health",
        "kind": "organization",
@@ -873589,6 +873921,14 @@
        "kind": "organization",
        "names": [
         "Metal Trades Department, AFL-CIO"
+       ]
+      },
+      {
+       "id": "O-metastar",
+       "label": "MetaStar",
+       "kind": "organization",
+       "names": [
+        "MetaStar"
        ]
       },
       {
@@ -878412,6 +878752,14 @@
        ]
       },
       {
+       "id": "O-public-sector-healthcare-roundtable",
+       "label": "Public Sector HealthCare Roundtable",
+       "kind": "organization",
+       "names": [
+        "Public Sector HealthCare Roundtable"
+       ]
+      },
+      {
        "id": "O-puente-learning-center",
        "label": "PUENTE Learning Center",
        "kind": "organization",
@@ -878462,6 +878810,14 @@
        "tag": "Purpose Built Communities",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-qsource",
+       "label": "Qsource",
+       "kind": "organization",
+       "names": [
+        "Qsource"
+       ]
       },
       {
        "id": "O-quad-county-urban-league",
@@ -880820,6 +881176,14 @@
        "tag": "Television Academy",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-telligen",
+       "label": "Telligen",
+       "kind": "organization",
+       "names": [
+        "Telligen"
+       ]
       },
       {
        "id": "O-tenderloin-neighborhood-development-corporation",
