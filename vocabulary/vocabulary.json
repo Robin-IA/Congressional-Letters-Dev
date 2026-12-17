@@ -646571,6 +646571,26 @@
    ]
   },
   {
+   "term_id": "O-white-house",
+   "label": "White House",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-executive-office-of-the-president",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -663237,16 +663257,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 23
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -663275,6 +663285,16 @@
        ],
        "to": 21,
        "letters": 1054
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 23
       },
       {
        "id": "M-M001188",
@@ -663857,16 +663877,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -665896,6 +665916,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665924,19 +665957,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -681001,6 +681021,11 @@
          "letters": 1
         }
        ]
+      },
+      {
+       "id": "O-white-house",
+       "label": "White House",
+       "kind": "office"
       },
       {
        "id": "O-white-house-border-czar",
@@ -747355,17 +747380,6 @@
            "letters": 1
           },
           {
-           "id": "O-ohio-state-university",
-           "label": "Ohio State University",
-           "kind": "organization",
-           "names": [
-            "Ohio State University"
-           ],
-           "tag": "Ohio State University",
-           "filed": true,
-           "letters": 13
-          },
-          {
            "id": "O-the-ohio-state-university",
            "label": "The Ohio State University",
            "kind": "organization",
@@ -747375,6 +747389,17 @@
            "tag": "The Ohio State University",
            "filed": true,
            "letters": 1
+          },
+          {
+           "id": "O-ohio-state-university",
+           "label": "Ohio State University",
+           "kind": "organization",
+           "names": [
+            "Ohio State University"
+           ],
+           "tag": "Ohio State University",
+           "filed": true,
+           "letters": 13
           },
           {
            "id": "O-oklahoma-state-university",
@@ -764768,15 +764793,6 @@
        "letters": 1
       },
       {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
-      },
-      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764786,6 +764802,15 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -786217,14 +786242,6 @@
        ]
       },
       {
-       "id": "O-lands-council",
-       "label": "Lands Council",
-       "kind": "organization",
-       "names": [
-        "Lands Council"
-       ]
-      },
-      {
        "id": "O-the-lands-council",
        "label": "The Lands Council",
        "kind": "organization",
@@ -786234,6 +786251,14 @@
        "tag": "The Lands Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-lands-council",
+       "label": "Lands Council",
+       "kind": "organization",
+       "names": [
+        "Lands Council"
+       ]
       },
       {
        "id": "O-landus-cooperative",
@@ -800571,19 +800596,19 @@
        ]
       },
       {
-       "id": "O-ohio-manufacturers-association",
-       "label": "Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-the-ohio-manufacturers-association",
        "label": "The Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "The Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-ohio-manufacturers-association",
+       "label": "Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "Ohio Manufacturers' Association"
        ]
       },
       {
@@ -820879,17 +820904,6 @@
        "letters": 1
       },
       {
-       "id": "O-ohio-state-university",
-       "label": "Ohio State University",
-       "kind": "organization",
-       "names": [
-        "Ohio State University"
-       ],
-       "tag": "Ohio State University",
-       "filed": true,
-       "letters": 13
-      },
-      {
        "id": "O-the-ohio-state-university",
        "label": "The Ohio State University",
        "kind": "organization",
@@ -820899,6 +820913,17 @@
        "tag": "The Ohio State University",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ohio-state-university",
+       "label": "Ohio State University",
+       "kind": "organization",
+       "names": [
+        "Ohio State University"
+       ],
+       "tag": "Ohio State University",
+       "filed": true,
+       "letters": 13
       },
       {
        "id": "O-oklahoma-state-university",
@@ -835649,17 +835674,6 @@
        "letters": 2
       },
       {
-       "id": "O-dow-chemical-company",
-       "label": "Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "Dow Chemical Company"
-       ],
-       "tag": "Dow Chemical Company",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-dow-chemical-company",
        "label": "The Dow Chemical Company",
        "kind": "organization",
@@ -835669,6 +835683,17 @@
        "tag": "The Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-dow-chemical-company",
+       "label": "Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "Dow Chemical Company"
+       ],
+       "tag": "Dow Chemical Company",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-dow-corning",
@@ -849971,18 +849996,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -849993,6 +850006,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -873346,17 +873371,6 @@
        ]
       },
       {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -873367,6 +873381,17 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
