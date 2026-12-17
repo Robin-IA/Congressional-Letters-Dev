@@ -21885,6 +21885,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -46529,6 +46535,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -61723,6 +61735,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Senator Udall and Senator Heinrich",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -69167,6 +69185,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Chairman Inhofe, Senator Udall and Senator Vitter",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-senators",
      "status": "preferred",
@@ -75335,6 +75359,12 @@
     {
      "relation": "recipientName",
      "value": "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -93959,6 +93989,12 @@
     {
      "relation": "recipientName",
      "value": "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -129927,6 +129963,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -148531,6 +148573,18 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "Senator Udall and Senator Heinrich",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Chairman Inhofe, Senator Udall and Senator Vitter",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-representatives",
      "status": "preferred",
@@ -150169,6 +150223,12 @@
     {
      "relation": "recipientName",
      "value": "Barbara Boxer, Max Baucus, John D. Rockefeller, IV, Richard J. Durbin, Tim Johnson, Charles E. Schumer, Bill Nelson, Robert Menendez, James M. Inhofe, David Vitter, Richard C. Shelby, Orrin G. Hatch, Kay Bailey Hutchison and John Hoeven",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "Chairman Inhofe, Senator Udall and Senator Vitter",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -645562,6 +645622,52 @@
    ]
   },
   {
+   "term_id": "O-university-of-massachusetts",
+   "label": "University of Massachusetts",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations-education",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-association-of-air-pollution-control-agencies",
+   "label": "Association of Air Pollution Control Agencies",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "abbreviation",
+     "value": "AAPCA",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations-associations-and-other-organizat",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -652275,6 +652381,32 @@
      "source": "local"
     }
    ]
+  },
+  {
+   "term_id": "C-companies-and-organizations-education",
+   "label": "Companies and organizations › Education",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": []
+  },
+  {
+   "term_id": "C-companies-and-organizations-associations-and-other-organizat",
+   "label": "Companies and organizations › Associations and other organizations",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": []
   }
  ],
  "tree": [
@@ -653642,7 +653774,8 @@
         "Charles W. Boustany Jr. and Richard E. Neal",
         "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",
         "Congressman Boustany",
-        "Representative Boustany"
+        "Representative Boustany",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister"
        ],
        "to": 2,
        "letters": 49
@@ -654571,6 +654704,7 @@
         "Michael F. Bennet, Bill Cassidy, Peter Welch and Michael C. Burgess",
         "Representative Cassidy",
         "Representatives Cassidy and Davis",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
         "Sanders And Cassidy And Foxx And Scott",
         "Sen. Bill Cassidy",
         "Senator Cassidy",
@@ -657079,7 +657213,8 @@
         "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",
         "Doc Hastings and John Fleming",
         "Doc Hastings, Edward J. Markey, John Fleming and Gregorio Kilili Camacho Sablan",
-        "John Fleming and Jared Huffman"
+        "John Fleming and Jared Huffman",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister"
        ],
        "to": 4,
        "letters": 25
@@ -658692,7 +658827,8 @@
         "Patrick J. Leahy, Richard C. Shelby, Martin Heinrich and John Boozman",
         "Patty Murray, Susan M. Collins, Martin Heinrich and John Hoeven",
         "Senator Heinrich",
-        "Senator Heinrich and Senator Collins"
+        "Senator Heinrich and Senator Collins",
+        "Senator Udall and Senator Heinrich"
        ],
        "to": 31,
        "letters": 441
@@ -661616,7 +661752,8 @@
        "label": "Vance M. McAllister",
        "kind": "member",
        "names": [
-        "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise"
+        "Charles W. Boustany Jr., John Fleming, Bill Cassidy, Vance M. McAllister and Steve Scalise",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister"
        ],
        "to": 1
       },
@@ -662798,16 +662935,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -665489,6 +665626,7 @@
         "Paul D. Ryan, Kevin McCarthy and Steve Scalise",
         "Paul D. Ryan, Kevin McCarthy, Steve Scalise, Nancy Pelosi, Rodney P. Frelinghuysen, Nita M. Lowey, Tom Cole and Rosa L. DeLauro",
         "Representative Scalise and Representative Jeffries",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
         "Steve Scalise and Hakeem S. Jeffries"
        ],
        "to": 41,
@@ -667474,6 +667612,7 @@
        "kind": "member",
        "names": [
         "Barbara A. Mikulski, Richard C. Shelby, Tom Udall and Mike Johanns",
+        "Chairman Inhofe, Senator Udall and Senator Vitter",
         "Department of the Interior, Tom Udall and Martin Heinrich",
         "Harry Reid, Barbara Boxer, Richard J. Durbin, Jack Reed, Charles E. Schumer, Benjamin L. Cardin, Sheldon Whitehouse, Tom Udall, Jeanne Shaheen, Jeff Merkley, Al Franken, Christopher A. Coons, Richard Blumenthal, Brian Schatz, Martin Heinrich, Tim Kaine, Elizabeth Warren, Edward J. Markey and Gary C. Peters",
         "Lisa Murkowski and Tom Udall",
@@ -667484,6 +667623,7 @@
         "Senator Udall and Congressman Beyer",
         "Senator Udall and Representative Lowenthal",
         "Senator Udall and Senator Bennet",
+        "Senator Udall and Senator Heinrich",
         "Senator Wyden and Senator Udall",
         "Senators Udall and Bennet",
         "Senators Wyden and Udall",
@@ -667755,6 +667895,7 @@
         "Barbara Boxer, Bill Shuster, David Vitter and Nick J. Rahall II",
         "Barbara Boxer, David Vitter, Bill Shuster and Nick J. Rahall II",
         "Barbara Boxer, Max Baucus, John D. Rockefeller, IV, Richard J. Durbin, Tim Johnson, Charles E. Schumer, Bill Nelson, Robert Menendez, James M. Inhofe, David Vitter, Richard C. Shelby, Orrin G. Hatch, Kay Bailey Hutchison and John Hoeven",
+        "Chairman Inhofe, Senator Udall and Senator Vitter",
         "Chuck Grassley, Orrin G. Hatch, Jeff Sessions, Lindsey Graham, John Cornyn, Mike Lee, Ted Cruz, Jeff Flake, David Vitter, David Perdue and Thom Tillis",
         "David Vitter and Rob Bishop",
         "David Vitter, Patrick J. Toomey, Chuck Grassley, Ted Cruz and Ron Johnson",
@@ -669615,6 +669756,7 @@
         "Michael F. Bennet, Bill Cassidy, Peter Welch and Michael C. Burgess",
         "Representative Cassidy",
         "Representatives Cassidy and Davis",
+        "Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",
         "Sanders And Cassidy And Foxx And Scott",
         "Sen. Bill Cassidy",
         "Senator Cassidy",
@@ -671203,7 +671345,8 @@
         "Patrick J. Leahy, Richard C. Shelby, Martin Heinrich and John Boozman",
         "Patty Murray, Susan M. Collins, Martin Heinrich and John Hoeven",
         "Senator Heinrich",
-        "Senator Heinrich and Senator Collins"
+        "Senator Heinrich and Senator Collins",
+        "Senator Udall and Senator Heinrich"
        ],
        "to": 31,
        "letters": 441
@@ -671429,6 +671572,7 @@
         "Chairman Inhofe, Ranking Member Boxer and Senators Booker, Whitehouse and Crapo",
         "Chairman Inhofe, Ranking Member Boxer, Chairman Capito and Ranking Member Carper",
         "Chairman Inhofe, Ranking Member Boxer, Chairman Roberts and Ranking Member Stabenow",
+        "Chairman Inhofe, Senator Udall and Senator Vitter",
         "Chairmen Reed and Smith and Ranking Members Inhofe and Rogers",
         "Charles E. Schumer, Mitch McConnell, Jack Reed and James M. Inhofe",
         "Harry Reid, Debbie Stabenow, Barbara Boxer, Mitch McConnell, Pat Roberts and James M. Inhofe",
@@ -674502,6 +674646,7 @@
        "kind": "member",
        "names": [
         "Barbara A. Mikulski, Richard C. Shelby, Tom Udall and Mike Johanns",
+        "Chairman Inhofe, Senator Udall and Senator Vitter",
         "Department of the Interior, Tom Udall and Martin Heinrich",
         "Harry Reid, Barbara Boxer, Richard J. Durbin, Jack Reed, Charles E. Schumer, Benjamin L. Cardin, Sheldon Whitehouse, Tom Udall, Jeanne Shaheen, Jeff Merkley, Al Franken, Christopher A. Coons, Richard Blumenthal, Brian Schatz, Martin Heinrich, Tim Kaine, Elizabeth Warren, Edward J. Markey and Gary C. Peters",
         "Lisa Murkowski and Tom Udall",
@@ -674512,6 +674657,7 @@
         "Senator Udall and Congressman Beyer",
         "Senator Udall and Representative Lowenthal",
         "Senator Udall and Senator Bennet",
+        "Senator Udall and Senator Heinrich",
         "Senator Wyden and Senator Udall",
         "Senators Udall and Bennet",
         "Senators Wyden and Udall",
@@ -674587,6 +674733,7 @@
         "Barbara Boxer, Bill Shuster, David Vitter and Nick J. Rahall II",
         "Barbara Boxer, David Vitter, Bill Shuster and Nick J. Rahall II",
         "Barbara Boxer, Max Baucus, John D. Rockefeller, IV, Richard J. Durbin, Tim Johnson, Charles E. Schumer, Bill Nelson, Robert Menendez, James M. Inhofe, David Vitter, Richard C. Shelby, Orrin G. Hatch, Kay Bailey Hutchison and John Hoeven",
+        "Chairman Inhofe, Senator Udall and Senator Vitter",
         "Chuck Grassley, Orrin G. Hatch, Jeff Sessions, Lindsey Graham, John Cornyn, Mike Lee, Ted Cruz, Jeff Flake, David Vitter, David Perdue and Thom Tillis",
         "David Vitter and Rob Bishop",
         "David Vitter, Patrick J. Toomey, Chuck Grassley, Ted Cruz and Ron Johnson",
@@ -746228,17 +746375,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -746248,6 +746384,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -756375,19 +756522,19 @@
        ]
       },
       {
-       "id": "O-aluminum-association",
-       "label": "Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "Aluminum Association"
-       ]
-      },
-      {
        "id": "O-the-aluminum-association",
        "label": "The Aluminum Association",
        "kind": "organization",
        "names": [
         "The Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-aluminum-association",
+       "label": "Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "Aluminum Association"
        ]
       },
       {
@@ -763641,6 +763788,15 @@
        "letters": 1
       },
       {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
+      },
+      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -763650,15 +763806,6 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -771176,19 +771323,19 @@
        ]
       },
       {
-       "id": "O-the-cranberry-institute",
-       "label": "The Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "The Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-cranberry-institute",
        "label": "Cranberry Institute",
        "kind": "organization",
        "names": [
         "Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-the-cranberry-institute",
+       "label": "The Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "The Cranberry Institute"
        ]
       },
       {
@@ -799404,19 +799551,19 @@
        ]
       },
       {
-       "id": "O-the-ohio-manufacturers-association",
-       "label": "The Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "The Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-ohio-manufacturers-association",
        "label": "Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-the-ohio-manufacturers-association",
+       "label": "The Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "The Ohio Manufacturers' Association"
        ]
       },
       {
@@ -819696,17 +819843,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -819716,6 +819852,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -831640,6 +831787,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -831650,17 +831808,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -834440,17 +834587,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "The Dow Chemical Company"
-       ],
-       "tag": "The Dow Chemical Company",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -834460,6 +834596,17 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "The Dow Chemical Company"
+       ],
+       "tag": "The Dow Chemical Company",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-dow-corning",
@@ -848676,18 +848823,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -848698,6 +848833,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -872019,6 +872166,17 @@
        ]
       },
       {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -872029,17 +872187,6 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -878695,17 +878842,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -878713,6 +878849,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },

@@ -32385,6 +32385,17 @@ O-california-state-teachers-retirement-system,altLabel,CalSTRS,preferred,reviewe
 O-california-state-teachers-retirement-system,abbreviation,CalSTRS,preferred,reviewed
 O-california-department-of-business-oversight,altLabel,California Department of Financial Protection and Innovation,preferred,reviewed
 O-california-department-of-business-oversight,abbreviation,DFPI,preferred,reviewed
+M-U000039,recipientName,Senator Udall and Senator Heinrich,preferred,reviewed
+M-H001046,recipientName,Senator Udall and Senator Heinrich,preferred,reviewed
+M-I000024,recipientName,"Chairman Inhofe, Senator Udall and Senator Vitter",preferred,reviewed
+M-U000039,recipientName,"Chairman Inhofe, Senator Udall and Senator Vitter",preferred,reviewed
+M-V000127,recipientName,"Chairman Inhofe, Senator Udall and Senator Vitter",preferred,reviewed
+M-C001075,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
+M-B001255,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
+M-S001176,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
+M-F000456,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
+M-M001192,recipientName,"Representatives Cassidy, Boustany, Scalise, Fleming and McAllister",preferred,reviewed
+O-association-of-air-pollution-control-agencies,abbreviation,AAPCA,preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -53287,6 +53298,8 @@ O-lihc-investment-group,broader,C-companies,preferred,local
 O-mayor-of-philadelphia,broader,C-pennsylvania-local-government-and-agencies,preferred,local
 O-new-york-state-homes-and-community-renewal,broader,C-new-york-agencies-and-organizations,preferred,local
 O-council-of-inspectors-general-on-financial-oversight,broader,C-associations-and-other-organizations,preferred,local
+O-university-of-massachusetts,broader,C-companies-and-organizations-education,preferred,local
+O-association-of-air-pollution-control-agencies,broader,C-companies-and-organizations-associations-and-other-organizat,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local
