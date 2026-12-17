@@ -646931,6 +646931,86 @@
    ]
   },
   {
+   "term_id": "O-tennessee-mining-association",
+   "label": "Tennessee Mining Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-tread-lightly",
+   "label": "Tread Lightly!",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-virginia-coal-and-energy-alliance",
+   "label": "Virginia Coal and Energy Alliance",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-wilderness-watch",
+   "label": "Wilderness Watch",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -666269,19 +666349,6 @@
        "letters": 69
       },
       {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
-      },
-      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -666310,6 +666377,19 @@
        ],
        "to": 80,
        "letters": 52
+      },
+      {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -681363,11 +681443,6 @@
        "letters": 679
       },
       {
-       "id": "O-white-house",
-       "label": "White House",
-       "kind": "office"
-      },
-      {
        "id": "O-the-white-house",
        "label": "The White House",
        "kind": "office",
@@ -681379,6 +681454,11 @@
          "letters": 1
         }
        ]
+      },
+      {
+       "id": "O-white-house",
+       "label": "White House",
+       "kind": "office"
       },
       {
        "id": "O-white-house-border-czar",
@@ -747733,17 +747813,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -747753,6 +747822,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -757896,19 +757976,19 @@
        ]
       },
       {
-       "id": "O-the-aluminum-association",
-       "label": "The Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "The Aluminum Association"
-       ]
-      },
-      {
        "id": "O-aluminum-association",
        "label": "Aluminum Association",
        "kind": "organization",
        "names": [
         "Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-the-aluminum-association",
+       "label": "The Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "The Aluminum Association"
        ]
       },
       {
@@ -765574,15 +765654,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -765592,6 +765663,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -812064,6 +812144,14 @@
        ]
       },
       {
+       "id": "O-tennessee-mining-association",
+       "label": "Tennessee Mining Association",
+       "kind": "organization",
+       "names": [
+        "Tennessee Mining Association"
+       ]
+      },
+      {
        "id": "O-tennessee-road-builders-association",
        "label": "Tennessee Road Builders Association",
        "kind": "organization",
@@ -813041,6 +813129,14 @@
        "kind": "organization",
        "names": [
         "TRC Trading Corporation"
+       ]
+      },
+      {
+       "id": "O-tread-lightly",
+       "label": "Tread Lightly!",
+       "kind": "organization",
+       "names": [
+        "Tread Lightly!"
        ]
       },
       {
@@ -815702,6 +815798,14 @@
        ]
       },
       {
+       "id": "O-virginia-coal-and-energy-alliance",
+       "label": "Virginia Coal and Energy Alliance",
+       "kind": "organization",
+       "names": [
+        "Virginia Coal and Energy Alliance"
+       ]
+      },
+      {
        "id": "O-virginia-conservation-network",
        "label": "Virginia Conservation Network",
        "kind": "organization",
@@ -817494,6 +817598,14 @@
        "tag": "WildEarth Guardians",
        "filed": true,
        "letters": 5
+      },
+      {
+       "id": "O-wilderness-watch",
+       "label": "Wilderness Watch",
+       "kind": "organization",
+       "names": [
+        "Wilderness Watch"
+       ]
       },
       {
        "id": "O-wildlands-network",
@@ -821369,17 +821481,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -821389,6 +821490,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -833330,17 +833442,6 @@
        "letters": 5
       },
       {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -833351,6 +833452,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -836139,17 +836251,6 @@
        "letters": 2
       },
       {
-       "id": "O-dow-chemical-company",
-       "label": "Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "Dow Chemical Company"
-       ],
-       "tag": "Dow Chemical Company",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-dow-chemical-company",
        "label": "The Dow Chemical Company",
        "kind": "organization",
@@ -836159,6 +836260,17 @@
        "tag": "The Dow Chemical Company",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-dow-chemical-company",
+       "label": "Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "Dow Chemical Company"
+       ],
+       "tag": "Dow Chemical Company",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-dow-corning",
@@ -873836,6 +873948,17 @@
        ]
       },
       {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -873846,17 +873969,6 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -880512,17 +880624,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-nemours-foundation",
-       "label": "The Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "The Nemours Foundation"
-       ],
-       "tag": "The Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-nemours-foundation",
        "label": "Nemours Foundation",
        "kind": "organization",
@@ -880530,6 +880631,17 @@
         "Nemours Foundation"
        ],
        "tag": "Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-the-nemours-foundation",
+       "label": "The Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "The Nemours Foundation"
+       ],
+       "tag": "The Nemours Foundation",
        "filed": true,
        "letters": 1
       },
