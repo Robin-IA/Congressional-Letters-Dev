@@ -643418,6 +643418,406 @@
    ]
   },
   {
+   "term_id": "O-tamimi-group",
+   "label": "Tamimi Group",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-us-foods",
+   "label": "US Foods",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-vetjobs",
+   "label": "VetJobs",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-the-mission-continues",
+   "label": "The Mission Continues",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-mantech-international-corporation",
+   "label": "ManTech International Corporation",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-aviary-inc",
+   "label": "Aviary, Inc.",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-center-for-media-and-democracy",
+   "label": "Center for Media and Democracy",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-center-for-national-security-studies",
+   "label": "Center for National Security Studies",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-center-for-rights",
+   "label": "Center for Rights",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-democrats-com",
+   "label": "Democrats.com",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-free-press-action-fund",
+   "label": "Free Press Action Fund",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-politihacks",
+   "label": "PolitiHacks",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-privacy-activism",
+   "label": "Privacy Activism",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-techdirt",
+   "label": "Techdirt",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-center-for-global-development",
+   "label": "Center for Global Development",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-washington-institute-for-near-east-policy",
+   "label": "Washington Institute for Near East Policy",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-american-israel-public-affairs-committee-7ba48364",
+   "label": "American Israel Public Affairs Committee",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-american-foreign-policy-council",
+   "label": "American Foreign Policy Council",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-center-for-a-new-american-security",
+   "label": "Center for a New American Security",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-foundation-for-defense-of-democracies",
+   "label": "Foundation for Defense of Democracies",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "T-nonprofits",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -662692,6 +663092,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -662720,19 +663133,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -744034,17 +744434,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -744054,6 +744443,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -754119,19 +754519,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -754181,19 +754581,19 @@
        ]
       },
       {
-       "id": "O-aluminum-association",
-       "label": "Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "Aluminum Association"
-       ]
-      },
-      {
        "id": "O-the-aluminum-association",
        "label": "The Aluminum Association",
        "kind": "organization",
        "names": [
         "The Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-aluminum-association",
+       "label": "Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "Aluminum Association"
        ]
       },
       {
@@ -761827,15 +762227,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -761845,6 +762236,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -768934,19 +769334,19 @@
        ]
       },
       {
-       "id": "O-cranberry-institute",
-       "label": "Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-the-cranberry-institute",
        "label": "The Cranberry Institute",
        "kind": "organization",
        "names": [
         "The Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-cranberry-institute",
+       "label": "Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "Cranberry Institute"
        ]
       },
       {
@@ -797114,19 +797514,19 @@
        ]
       },
       {
-       "id": "O-ohio-manufacturers-association",
-       "label": "Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-the-ohio-manufacturers-association",
        "label": "The Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "The Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-ohio-manufacturers-association",
+       "label": "Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "Ohio Manufacturers' Association"
        ]
       },
       {
@@ -817398,17 +817798,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -817418,6 +817807,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -825118,6 +825518,14 @@
        ]
       },
       {
+       "id": "O-aviary-inc",
+       "label": "Aviary, Inc.",
+       "kind": "organization",
+       "names": [
+        "Aviary, Inc."
+       ]
+      },
+      {
        "id": "O-aviation-industry-corporation-of-china",
        "label": "Aviation Industry Corporation of China",
        "kind": "organization",
@@ -828413,6 +828821,30 @@
        "letters": 5
       },
       {
+       "id": "O-center-for-media-and-democracy",
+       "label": "Center for Media and Democracy",
+       "kind": "organization",
+       "names": [
+        "Center for Media and Democracy"
+       ]
+      },
+      {
+       "id": "O-center-for-national-security-studies",
+       "label": "Center for National Security Studies",
+       "kind": "organization",
+       "names": [
+        "Center for National Security Studies"
+       ]
+      },
+      {
+       "id": "O-center-for-rights",
+       "label": "Center for Rights",
+       "kind": "organization",
+       "names": [
+        "Center for Rights"
+       ]
+      },
+      {
        "id": "O-center-fresh-group",
        "label": "Center Fresh Group",
        "kind": "organization",
@@ -829214,6 +829646,17 @@
        "letters": 5
       },
       {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
+      },
+      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -829224,17 +829667,6 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
-      },
-      {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -831554,6 +831986,14 @@
        "letters": 2
       },
       {
+       "id": "O-democrats-com",
+       "label": "Democrats.com",
+       "kind": "organization",
+       "names": [
+        "Democrats.com"
+       ]
+      },
+      {
        "id": "O-denison-mines",
        "label": "Denison Mines",
        "kind": "organization",
@@ -831982,17 +832422,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "The Dow Chemical Company"
-       ],
-       "tag": "The Dow Chemical Company",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -832002,6 +832431,17 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "The Dow Chemical Company"
+       ],
+       "tag": "The Dow Chemical Company",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-dow-corning",
@@ -836385,6 +836825,14 @@
        "letters": 1
       },
       {
+       "id": "O-free-press-action-fund",
+       "label": "Free Press Action Fund",
+       "kind": "organization",
+       "names": [
+        "Free Press Action Fund"
+       ]
+      },
+      {
        "id": "O-freedom-group",
        "label": "Freedom Group",
        "kind": "organization",
@@ -836990,6 +837438,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -836998,17 +837457,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -843158,6 +843606,14 @@
        "letters": 1
       },
       {
+       "id": "O-mantech-international-corporation",
+       "label": "ManTech International Corporation",
+       "kind": "organization",
+       "names": [
+        "ManTech International Corporation"
+       ]
+      },
+      {
        "id": "O-maple-hill-creamery",
        "label": "Maple Hill Creamery",
        "kind": "organization",
@@ -846106,18 +846562,6 @@
        "letters": 13
       },
       {
-       "id": "O-new-york-times",
-       "label": "New York Times",
-       "kind": "organization",
-       "names": [
-        "Editor Nyt",
-        "New York Times"
-       ],
-       "tag": "New York Times",
-       "filed": true,
-       "letters": 66
-      },
-      {
        "id": "O-the-new-york-times",
        "label": "The New York Times",
        "kind": "organization",
@@ -846128,6 +846572,18 @@
        "tag": "The New York Times",
        "filed": true,
        "letters": 38
+      },
+      {
+       "id": "O-new-york-times",
+       "label": "New York Times",
+       "kind": "organization",
+       "names": [
+        "Editor Nyt",
+        "New York Times"
+       ],
+       "tag": "New York Times",
+       "filed": true,
+       "letters": 66
       },
       {
        "id": "O-the-new-yorker",
@@ -848867,6 +849323,14 @@
        "letters": 20
       },
       {
+       "id": "O-politihacks",
+       "label": "PolitiHacks",
+       "kind": "organization",
+       "names": [
+        "PolitiHacks"
+       ]
+      },
+      {
        "id": "O-polycarbon-industries",
        "label": "Polycarbon Industries",
        "kind": "organization",
@@ -849293,6 +849757,14 @@
        "kind": "organization",
        "names": [
         "Pritchard Law Firm"
+       ]
+      },
+      {
+       "id": "O-privacy-activism",
+       "label": "Privacy Activism",
+       "kind": "organization",
+       "names": [
+        "Privacy Activism"
        ]
       },
       {
@@ -854644,6 +855116,14 @@
        "letters": 1
       },
       {
+       "id": "O-tamimi-group",
+       "label": "Tamimi Group",
+       "kind": "organization",
+       "names": [
+        "Tamimi Group"
+       ]
+      },
+      {
        "id": "O-tampa-bay-rays",
        "label": "Tampa Bay Rays",
        "kind": "organization",
@@ -855727,6 +856207,14 @@
        "kind": "organization",
        "names": [
         "Tech-X Corporation"
+       ]
+      },
+      {
+       "id": "O-techdirt",
+       "label": "Techdirt",
+       "kind": "organization",
+       "names": [
+        "Techdirt"
        ]
       },
       {
@@ -858275,6 +858763,14 @@
        "letters": 8
       },
       {
+       "id": "O-us-foods",
+       "label": "US Foods",
+       "kind": "organization",
+       "names": [
+        "US Foods"
+       ]
+      },
+      {
        "id": "O-us-lec",
        "label": "US LEC",
        "kind": "organization",
@@ -858729,6 +859225,14 @@
        "tag": "Vertrue",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-vetjobs",
+       "label": "VetJobs",
+       "kind": "organization",
+       "names": [
+        "VetJobs"
+       ]
       },
       {
        "id": "O-viacom",
@@ -861936,6 +862440,14 @@
        "letters": 4
       },
       {
+       "id": "O-american-foreign-policy-council",
+       "label": "American Foreign Policy Council",
+       "kind": "organization",
+       "names": [
+        "American Foreign Policy Council"
+       ]
+      },
+      {
        "id": "O-american-forest-foundation",
        "label": "American Forest Foundation",
        "kind": "organization",
@@ -862001,6 +862513,14 @@
        "tag": "American Islamic Congress",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-american-israel-public-affairs-committee-7ba48364",
+       "label": "American Israel Public Affairs Committee",
+       "kind": "organization",
+       "names": [
+        "American Israel Public Affairs Committee"
+       ]
       },
       {
        "id": "O-american-kidney-fund",
@@ -864437,6 +864957,14 @@
        ]
       },
       {
+       "id": "O-center-for-a-new-american-security",
+       "label": "Center for a New American Security",
+       "kind": "organization",
+       "names": [
+        "Center for a New American Security"
+       ]
+      },
+      {
        "id": "O-center-for-a-new-economy",
        "label": "Center for a New Economy",
        "kind": "organization",
@@ -864630,6 +865158,14 @@
        "tag": "Center for Freedom and Prosperity",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-center-for-global-development",
+       "label": "Center for Global Development",
+       "kind": "organization",
+       "names": [
+        "Center for Global Development"
+       ]
       },
       {
        "id": "O-the-center-for-great-expectations",
@@ -869080,6 +869616,14 @@
        "letters": 1
       },
       {
+       "id": "O-foundation-for-defense-of-democracies",
+       "label": "Foundation for Defense of Democracies",
+       "kind": "organization",
+       "names": [
+        "Foundation for Defense of Democracies"
+       ]
+      },
+      {
        "id": "O-foundation-for-food-and-agriculture-research",
        "label": "Foundation for Food and Agriculture Research",
        "kind": "organization",
@@ -869257,6 +869801,17 @@
        ]
       },
       {
+       "id": "O-freedom-from-religion-foundation-2",
+       "label": "Freedom From Religion Foundation",
+       "kind": "organization",
+       "names": [
+        "Freedom From Religion Foundation"
+       ],
+       "tag": "Freedom From Religion Foundation",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-freedom-from-religion-foundation",
        "label": "Freedom from Religion Foundation",
        "kind": "organization",
@@ -869267,17 +869822,6 @@
        "tag": "Freedom from Religion Foundation",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-freedom-from-religion-foundation-2",
-       "label": "Freedom From Religion Foundation",
-       "kind": "organization",
-       "names": [
-        "Freedom From Religion Foundation"
-       ],
-       "tag": "Freedom From Religion Foundation",
-       "filed": true,
-       "letters": 4
       },
       {
        "id": "O-freedom-of-information-center-at-the-missouri-school-of-jour",
@@ -873799,6 +874343,14 @@
        ]
       },
       {
+       "id": "O-the-mission-continues",
+       "label": "The Mission Continues",
+       "kind": "organization",
+       "names": [
+        "The Mission Continues"
+       ]
+      },
+      {
        "id": "O-mission-economic-development-agency",
        "label": "Mission Economic Development Agency",
        "kind": "organization",
@@ -875861,17 +876413,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -875879,6 +876420,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -882600,6 +883152,14 @@
        "kind": "organization",
        "names": [
         "Washington County Community Action Council"
+       ]
+      },
+      {
+       "id": "O-washington-institute-for-near-east-policy",
+       "label": "Washington Institute for Near East Policy",
+       "kind": "organization",
+       "names": [
+        "Washington Institute for Near East Policy"
        ]
       },
       {
