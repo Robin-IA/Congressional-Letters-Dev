@@ -646298,6 +646298,119 @@
    ]
   },
   {
+   "term_id": "O-grand-canyon-wildlands-council",
+   "label": "Grand Canyon Wildlands Council",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-haul-no",
+   "label": "Haul No!",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-federal-bureau-of-prisons",
+   "label": "Federal Bureau of Prisons",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": []
+  },
+  {
+   "term_id": "O-american-fly-fishing-trade-association",
+   "label": "American Fly Fishing Trade Association",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-trust-for-public-land",
+   "label": "Trust for Public Land",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-the-pew-charitable-trusts",
+   "label": "The Pew Charitable Trusts",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-unfiled-recipients",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-patagonia",
    "label": "Patagonia",
    "kind": "organization",
@@ -646452,6 +646565,26 @@
     {
      "relation": "broader",
      "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-white-house",
+   "label": "White House",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-executive-office-of-the-president",
      "status": "preferred",
      "source": "local"
     }
@@ -660188,20 +660321,6 @@
        "letters": 10
       },
       {
-       "id": "M-H000981",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
-        "Chairmen Levin",
-        "Ike Skelton And Duncan Hunter",
-        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
-        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
-       ],
-       "to": 11,
-       "letters": 3
-      },
-      {
        "id": "M-H001048",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -660214,6 +660333,20 @@
        ],
        "to": 5,
        "letters": 27
+      },
+      {
+       "id": "M-H000981",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
+        "Chairmen Levin",
+        "Ike Skelton And Duncan Hunter",
+        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
+        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
+       ],
+       "to": 11,
+       "letters": 3
       },
       {
        "id": "M-H001100",
@@ -663744,16 +663877,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001168",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 1
-      },
-      {
        "id": "M-M001191",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 105
+      },
+      {
+       "id": "M-M001168",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 1
       },
       {
        "id": "M-M001178",
@@ -665783,6 +665916,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665811,19 +665957,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -680888,6 +681021,11 @@
          "letters": 1
         }
        ]
+      },
+      {
+       "id": "O-white-house",
+       "label": "White House",
+       "kind": "office"
       },
       {
        "id": "O-white-house-border-czar",
@@ -757327,19 +757465,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -764655,15 +764793,6 @@
        "letters": 1
       },
       {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
-      },
-      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764673,6 +764802,15 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -840612,17 +840750,6 @@
        ]
       },
       {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
-       "filed": true,
-       "letters": 4
-      },
-      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -840631,6 +840758,17 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
+       "filed": true,
+       "letters": 4
+      },
+      {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -879909,17 +880047,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -879927,6 +880054,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -894543,6 +894681,14 @@
        ]
       },
       {
+       "id": "O-american-fly-fishing-trade-association",
+       "label": "American Fly Fishing Trade Association",
+       "kind": "organization",
+       "names": [
+        "American Fly Fishing Trade Association"
+       ]
+      },
+      {
        "id": "O-american-forests-american-hiking-society-american-recreation",
        "label": "American Forests, American Hiking Society, American Recreation Coalition, Association of Partners for Public Lands, Big Bend Conservancy, Destination Marketing Association International, National Park Hospitality Association, National Tour Association, Partners for the National Trails System, Coalition to Protect Our National Parks, United States Tour Operators Association, Western National Parks Association, Western States Tourism Policy Council, and Wolf Trap Foundation for the Performing Arts",
        "kind": "organization",
@@ -895844,6 +895990,14 @@
        "letters": 8
       },
       {
+       "id": "O-grand-canyon-wildlands-council",
+       "label": "Grand Canyon Wildlands Council",
+       "kind": "organization",
+       "names": [
+        "Grand Canyon Wildlands Council"
+       ]
+      },
+      {
        "id": "O-guidewell",
        "label": "GuideWell",
        "kind": "organization",
@@ -895893,6 +896047,14 @@
        ],
        "status": "candidate",
        "letters": 3
+      },
+      {
+       "id": "O-haul-no",
+       "label": "Haul No!",
+       "kind": "organization",
+       "names": [
+        "Haul No!"
+       ]
       },
       {
        "id": "U-henry-a-waxman-and-thomas-davis",
@@ -896737,6 +896899,14 @@
        ]
       },
       {
+       "id": "O-the-pew-charitable-trusts",
+       "label": "The Pew Charitable Trusts",
+       "kind": "organization",
+       "names": [
+        "The Pew Charitable Trusts"
+       ]
+      },
+      {
        "id": "O-phi",
        "label": "PHI",
        "kind": "organization",
@@ -897181,6 +897351,14 @@
        "kind": "organization",
        "names": [
         "True Religion"
+       ]
+      },
+      {
+       "id": "O-trust-for-public-land",
+       "label": "Trust for Public Land",
+       "kind": "organization",
+       "names": [
+        "Trust for Public Land"
        ]
       },
       {

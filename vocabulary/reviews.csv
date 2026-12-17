@@ -31877,6 +31877,12 @@ Level One Technologies,1,merge,Level One Technologies,,organization,Companies,a 
 University of Maryland,1,merge,University of Maryland,,organization,Educational institutions,a sender's institutional affiliation named in the letter's address block (#23 oversight.house.gov batch 4),accepted
 Securities and Exchange Commission Office of Inspector General,1,merge,Securities and Exchange Commission Office of Inspector General,,office,Securities and Exchange Commission,"a recipient read from the letter's address block (#23 oversight.house.gov batch 4) -- note: vocabulary/terms.csv already carries this exact label from an earlier batch; this row is additive, not a duplicate decision",accepted
 Federal Housing Finance Agency Oversight Board,1,merge,Federal Housing Finance Agency Oversight Board,,organization,Federal Housing Finance Agency,"the statutory oversight body (FHFA Director, Treasury Secretary, HUD Secretary, SEC Chairman) addressed jointly in a letter's salutation (#23 oversight.house.gov batch 4)",accepted
+Grand Canyon Wildlands Council,1,merge,Grand Canyon Wildlands Council,,organization,,"organization named in a letter signature (naturalresources.house.gov batch 9, #23)",accepted
+Haul No!,1,merge,Haul No!,,organization,,"organization named in a letter signature (naturalresources.house.gov batch 9, #23)",accepted
+Federal Bureau of Prisons,1,merge,Federal Bureau of Prisons,,office,,"office/agency named as a letter recipient (naturalresources.house.gov batch 9, #23)",accepted
+American Fly Fishing Trade Association,1,merge,American Fly Fishing Trade Association,,organization,,"organization named in a letter signature (naturalresources.house.gov batch 9, #23)",accepted
+Trust for Public Land,1,merge,Trust for Public Land,,organization,,"organization named in a letter signature (naturalresources.house.gov batch 9, #23)",accepted
+The Pew Charitable Trusts,1,merge,The Pew Charitable Trusts,,organization,,"organization named in a letter signature (naturalresources.house.gov batch 9, #23)",accepted
 Patagonia,1,merge,Patagonia,,organization,Companies,"a name read from the letter's text (#546 govpdf pass, the Mac)",accepted
 "Elijah E. Cummings, Carolyn B. Maloney, Scott Rigell and Patrick Meehan",15,joint,C000984;M000087;R000589;M001181,,member,,"the four House sponsors of the Gun Trafficking Prevention Act of 2013, addressed jointly by a wave of organizational letters of support (#23 oversight.house.gov batch 5)",accepted
 Police Executive Research Forum,1,merge,Police Executive Research Forum,,organization,Associations and other organizations,a sender named in the letter's address block (#23 oversight.house.gov batch 5),accepted
@@ -31894,3 +31900,6 @@ Marine Fish Conservation Network,2,merge,Marine Fish Conservation Network,,organ
 Future of Fish,1,merge,Future of Fish,,organization,Associations and other organizations,sender of a letter opposing H.R. 200/H.R. 2023 (batch 10 naturalresources.house.gov),accepted
 Orca Conservancy,1,merge,Orca Conservancy,,organization,Associations and other organizations,sender of a letter opposing H.R. 200/H.R. 2023 (batch 10 naturalresources.house.gov),accepted
 Washington Wildlife Federation,1,merge,Washington Wildlife Federation,,organization,Associations and other organizations,sender of a letter opposing H.R. 200/H.R. 2023 (batch 10 naturalresources.house.gov),accepted
+National Park Service,1,merge,National Park Service,,organization,Department of the Interior,a recipient named in the letter's salutation (#23 oversight.house.gov batch 6),accepted
+White House,1,merge,White House,,office,Executive Office of the President,the sender of a letter responding to the Committee (#23 oversight.house.gov batch 6),accepted
+National Aeronautics and Space Administration,1,merge,National Aeronautics and Space Administration,,organization,Independent agencies and commissions,a recipient named in the letter's salutation (#23 oversight.house.gov batch 6),accepted
