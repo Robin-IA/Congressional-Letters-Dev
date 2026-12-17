@@ -643418,6 +643418,326 @@
    ]
   },
   {
+   "term_id": "O-embassy-of-costa-rica",
+   "label": "Embassy of Costa Rica",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-canada-department-of-national-defence",
+   "label": "Canada Department of National Defence",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-bureau-of-near-eastern-affairs",
+   "label": "Bureau of Near Eastern Affairs",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-state",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-bureau-of-east-asian-and-pacific-affairs",
+   "label": "Bureau of East Asian and Pacific Affairs",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-state",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-bureau-of-oceans-and-international-environmental-and-scienti",
+   "label": "Bureau of Oceans and International Environmental and Scientific Affairs",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "O-department-of-state",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-president-of-chad",
+   "label": "President of Chad",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ministry-of-foreign-affairs-of-spain",
+   "label": "Ministry of Foreign Affairs of Spain",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-central-american-bank-for-economic-integration",
+   "label": "Central American Bank for Economic Integration",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-international-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-president-of-costa-rica",
+   "label": "President of Costa Rica",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-lectricit-de-france",
+   "label": "Électricité de France",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-companies",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-move-forward-party",
+   "label": "Move Forward Party",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-political-parties",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-national-electoral-institute-of-mexico",
+   "label": "National Electoral Institute of Mexico",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-chief-adviser-of-bangladesh",
+   "label": "Chief Adviser of Bangladesh",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-amana",
+   "label": "Amana",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-associations-and-other-organizations",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-ministry-of-external-relations-of-cameroon",
+   "label": "Ministry of External Relations of Cameroon",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-governments",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-georgian-dream",
+   "label": "Georgian Dream",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-foreign-political-parties",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -657104,20 +657424,6 @@
        "letters": 10
       },
       {
-       "id": "M-H000981",
-       "label": "Duncan Hunter",
-       "kind": "member",
-       "names": [
-        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
-        "Chairmen Levin",
-        "Ike Skelton And Duncan Hunter",
-        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
-        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
-       ],
-       "to": 11,
-       "letters": 3
-      },
-      {
        "id": "M-H001048",
        "label": "Duncan Hunter",
        "kind": "member",
@@ -657130,6 +657436,20 @@
        ],
        "to": 5,
        "letters": 27
+      },
+      {
+       "id": "M-H000981",
+       "label": "Duncan Hunter",
+       "kind": "member",
+       "names": [
+        "Bill Shuster, Peter A. DeFazio, Mac Thornberry, Adam Smith, J. Randy Forbes, Joe Courtney, Duncan Hunter and John Garamendi",
+        "Chairmen Levin",
+        "Ike Skelton And Duncan Hunter",
+        "Ike Skelton And John Murtha And Duncan Hunter And C. W. Bill Young",
+        "John Warner And Duncan Hunter And Carl Levin And Ike Skelton"
+       ],
+       "to": 11,
+       "letters": 3
       },
       {
        "id": "M-H001100",
@@ -660034,16 +660354,6 @@
        "letters": 4
       },
       {
-       "id": "M-M001226",
-       "label": "Robert Menendez",
-       "kind": "member",
-       "names": [
-        "Menendez And Booker"
-       ],
-       "to": 1,
-       "letters": 23
-      },
-      {
        "id": "M-M000639",
        "label": "Robert Menendez",
        "kind": "member",
@@ -660072,6 +660382,16 @@
        ],
        "to": 21,
        "letters": 1054
+      },
+      {
+       "id": "M-M001226",
+       "label": "Robert Menendez",
+       "kind": "member",
+       "names": [
+        "Menendez And Booker"
+       ],
+       "to": 1,
+       "letters": 23
       },
       {
        "id": "M-M001188",
@@ -660654,16 +660974,16 @@
        "letters": 32
       },
       {
-       "id": "M-M001191",
-       "label": "Patrick Murphy",
-       "kind": "member",
-       "letters": 105
-      },
-      {
        "id": "M-M001168",
        "label": "Patrick Murphy",
        "kind": "member",
        "letters": 1
+      },
+      {
+       "id": "M-M001191",
+       "label": "Patrick Murphy",
+       "kind": "member",
+       "letters": 105
       },
       {
        "id": "M-M001178",
@@ -687220,6 +687540,14 @@
          "letters": 3
         },
         {
+         "id": "O-bureau-of-east-asian-and-pacific-affairs",
+         "label": "Bureau of East Asian and Pacific Affairs",
+         "kind": "organization",
+         "names": [
+          "Bureau of East Asian and Pacific Affairs"
+         ]
+        },
+        {
          "id": "O-bureau-of-energy-resources",
          "label": "Bureau of Energy Resources",
          "kind": "office"
@@ -687229,6 +687557,22 @@
          "label": "Bureau of International Narcotics and Law Enforcement Affairs",
          "kind": "office",
          "letters": 1
+        },
+        {
+         "id": "O-bureau-of-near-eastern-affairs",
+         "label": "Bureau of Near Eastern Affairs",
+         "kind": "organization",
+         "names": [
+          "Bureau of Near Eastern Affairs"
+         ]
+        },
+        {
+         "id": "O-bureau-of-oceans-and-international-environmental-and-scienti",
+         "label": "Bureau of Oceans and International Environmental and Scientific Affairs",
+         "kind": "organization",
+         "names": [
+          "Bureau of Oceans and International Environmental and Scientific Affairs"
+         ]
         },
         {
          "id": "O-bureau-of-political-military-affairs",
@@ -754119,19 +754463,19 @@
        ]
       },
       {
-       "id": "O-als-association",
-       "label": "ALS Association",
-       "kind": "organization",
-       "names": [
-        "ALS Association"
-       ]
-      },
-      {
        "id": "O-the-als-association",
        "label": "The ALS Association",
        "kind": "organization",
        "names": [
         "The ALS Association"
+       ]
+      },
+      {
+       "id": "O-als-association",
+       "label": "ALS Association",
+       "kind": "organization",
+       "names": [
+        "ALS Association"
        ]
       },
       {
@@ -754249,6 +754593,14 @@
        "tag": "Amalgamated Transit Union Local 689",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-amana",
+       "label": "Amana",
+       "kind": "organization",
+       "names": [
+        "Amana"
+       ]
       },
       {
        "id": "O-amazon-labor-union",
@@ -761827,15 +762179,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -761845,6 +762188,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -768934,19 +769286,19 @@
        ]
       },
       {
-       "id": "O-cranberry-institute",
-       "label": "Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-the-cranberry-institute",
        "label": "The Cranberry Institute",
        "kind": "organization",
        "names": [
         "The Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-cranberry-institute",
+       "label": "Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "Cranberry Institute"
        ]
       },
       {
@@ -833518,17 +833870,6 @@
        "letters": 1
       },
       {
-       "id": "O-ensign-group",
-       "label": "Ensign Group",
-       "kind": "organization",
-       "names": [
-        "Ensign Group"
-       ],
-       "tag": "Ensign Group",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-the-ensign-group",
        "label": "The Ensign Group",
        "kind": "organization",
@@ -833538,6 +833879,17 @@
        "tag": "The Ensign Group",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-ensign-group",
+       "label": "Ensign Group",
+       "kind": "organization",
+       "names": [
+        "Ensign Group"
+       ],
+       "tag": "Ensign Group",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-entergy",
@@ -836990,6 +837342,17 @@
        ]
       },
       {
+       "id": "O-genesis-healthcare-2",
+       "label": "Genesis Healthcare",
+       "kind": "organization",
+       "names": [
+        "Genesis Healthcare"
+       ],
+       "tag": "Genesis Healthcare",
+       "filed": true,
+       "letters": 4
+      },
+      {
        "id": "O-genesis-healthcare",
        "label": "Genesis HealthCare",
        "kind": "organization",
@@ -836998,17 +837361,6 @@
         "Genesis Healthcare"
        ],
        "tag": "Genesis HealthCare",
-       "filed": true,
-       "letters": 4
-      },
-      {
-       "id": "O-genesis-healthcare-2",
-       "label": "Genesis Healthcare",
-       "kind": "organization",
-       "names": [
-        "Genesis Healthcare"
-       ],
-       "tag": "Genesis Healthcare",
        "filed": true,
        "letters": 4
       },
@@ -860608,6 +860960,14 @@
        "tag": "Zynga",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-lectricit-de-france",
+       "label": "Électricité de France",
+       "kind": "organization",
+       "names": [
+        "Électricité de France"
+       ]
       }
      ]
     },
@@ -875861,17 +876221,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -875879,6 +876228,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -884283,6 +884643,14 @@
        "letters": 5
       },
       {
+       "id": "O-canada-department-of-national-defence",
+       "label": "Canada Department of National Defence",
+       "kind": "organization",
+       "names": [
+        "Canada Department of National Defence"
+       ]
+      },
+      {
        "id": "O-canada-united-states-inter-parliamentary-group",
        "label": "Canada-United States Inter-Parliamentary Group",
        "kind": "organization",
@@ -884370,6 +884738,14 @@
        "label": "Chancellor of Germany",
        "kind": "office",
        "letters": 6
+      },
+      {
+       "id": "O-chief-adviser-of-bangladesh",
+       "label": "Chief Adviser of Bangladesh",
+       "kind": "organization",
+       "names": [
+        "Chief Adviser of Bangladesh"
+       ]
       },
       {
        "id": "O-chief-minister-of-orissa",
@@ -884703,6 +885079,14 @@
        "label": "Embassy of Colombia",
        "kind": "office",
        "letters": 2
+      },
+      {
+       "id": "O-embassy-of-costa-rica",
+       "label": "Embassy of Costa Rica",
+       "kind": "organization",
+       "names": [
+        "Embassy of Costa Rica"
+       ]
       },
       {
        "id": "O-embassy-of-egypt",
@@ -886301,6 +886685,14 @@
        "letters": 2
       },
       {
+       "id": "O-ministry-of-external-relations-of-cameroon",
+       "label": "Ministry of External Relations of Cameroon",
+       "kind": "organization",
+       "names": [
+        "Ministry of External Relations of Cameroon"
+       ]
+      },
+      {
        "id": "O-ministry-of-foreign-affairs-of-bangladesh",
        "label": "Ministry of Foreign Affairs of Bangladesh",
        "kind": "organization",
@@ -886321,6 +886713,14 @@
        "tag": "Ministry of Foreign Affairs of Russia",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-ministry-of-foreign-affairs-of-spain",
+       "label": "Ministry of Foreign Affairs of Spain",
+       "kind": "organization",
+       "names": [
+        "Ministry of Foreign Affairs of Spain"
+       ]
       },
       {
        "id": "O-ministry-of-foreign-affairs-of-taiwan",
@@ -886419,6 +886819,14 @@
        "kind": "organization",
        "names": [
         "Monetary Authority of Singapore"
+       ]
+      },
+      {
+       "id": "O-national-electoral-institute-of-mexico",
+       "label": "National Electoral Institute of Mexico",
+       "kind": "organization",
+       "names": [
+        "National Electoral Institute of Mexico"
        ]
       },
       {
@@ -886676,6 +887084,14 @@
        "letters": 1
       },
       {
+       "id": "O-president-of-chad",
+       "label": "President of Chad",
+       "kind": "organization",
+       "names": [
+        "President of Chad"
+       ]
+      },
+      {
        "id": "O-president-of-chile",
        "label": "President of Chile",
        "kind": "office",
@@ -886692,6 +887108,14 @@
        "label": "President of Colombia",
        "kind": "office",
        "letters": 11
+      },
+      {
+       "id": "O-president-of-costa-rica",
+       "label": "President of Costa Rica",
+       "kind": "organization",
+       "names": [
+        "President of Costa Rica"
+       ]
       },
       {
        "id": "O-president-of-cyprus",
@@ -887771,6 +888195,22 @@
        "letters": 19
       },
       {
+       "id": "O-georgian-dream",
+       "label": "Georgian Dream",
+       "kind": "organization",
+       "names": [
+        "Georgian Dream"
+       ]
+      },
+      {
+       "id": "O-move-forward-party",
+       "label": "Move Forward Party",
+       "kind": "organization",
+       "names": [
+        "Move Forward Party"
+       ]
+      },
+      {
        "id": "O-mujahedin-e-khalq-mek",
        "label": "Mujahedin-e-Khalq (MEK)",
        "kind": "organization",
@@ -888106,6 +888546,14 @@
        "tag": "Caribbean Community",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-central-american-bank-for-economic-integration",
+       "label": "Central American Bank for Economic Integration",
+       "kind": "organization",
+       "names": [
+        "Central American Bank for Economic Integration"
+       ]
       },
       {
        "id": "O-cicig",
