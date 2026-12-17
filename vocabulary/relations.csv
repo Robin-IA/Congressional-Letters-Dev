@@ -32404,6 +32404,9 @@ O-djsp-enterprises,altLabel,Djsp Enterprises,preferred,reviewed
 O-phh-mortgage,altLabel,Phh Mortgage,preferred,reviewed
 O-pnc-financial-services-group,altLabel,Pnc Financial Services Group,preferred,reviewed
 O-suntrust-banks,altLabel,Suntrust Banks,preferred,reviewed
+O-coordinating-research-council,abbreviation,CRC,preferred,reviewed
+M-R000361,recipientName,"The Honorable John D. Rockefeller, IV and Joe Manchin III",preferred,reviewed
+M-M001183,recipientName,"The Honorable John D. Rockefeller, IV and Joe Manchin III",preferred,reviewed
 O-senate-committee-on-agriculture-nutrition-and-forestry,altLabel,"Senate Agriculture, Nutrition, and Forestry Committee",preferred,local
 O-house-committee-on-agriculture,altLabel,House Agriculture Committee,preferred,local
 O-house-committee-on-armed-services,altLabel,House Armed Services Committee,preferred,local
@@ -53324,6 +53327,8 @@ O-inmar-inc,broader,C-companies,preferred,local
 O-djsp-enterprises,broader,C-companies,preferred,local
 O-phh-mortgage,broader,C-financial-industry,preferred,local
 O-suntrust-banks,broader,C-financial-industry,preferred,local
+O-coordinating-research-council,broader,C-companies-and-organizations-associations-and-other-organizat,preferred,local
+O-los-angeles-city-attorney,broader,C-executive-branch-state-and-local-government-california,preferred,local
 O-senate-committee-on-agriculture-nutrition-and-forestry,broader,C-senate-committees,preferred,local
 O-house-committee-on-agriculture,broader,C-house-committees,preferred,local
 O-house-committee-on-appropriations,broader,C-house-committees,preferred,local

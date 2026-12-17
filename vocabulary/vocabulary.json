@@ -68141,6 +68141,12 @@
      "source": "reviewed"
     },
     {
+     "relation": "recipientName",
+     "value": "The Honorable John D. Rockefeller, IV and Joe Manchin III",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
      "relation": "broader",
      "value": "C-senators",
      "status": "preferred",
@@ -68573,6 +68579,12 @@
     {
      "relation": "recipientName",
      "value": "Markey Rockefeller Durbin and Blumenthal",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "recipientName",
+     "value": "The Honorable John D. Rockefeller, IV and Joe Manchin III",
      "status": "preferred",
      "source": "reviewed"
     },
@@ -646076,6 +646088,52 @@
    ]
   },
   {
+   "term_id": "O-coordinating-research-council",
+   "label": "Coordinating Research Council",
+   "kind": "organization",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "abbreviation",
+     "value": "CRC",
+     "status": "preferred",
+     "source": "reviewed"
+    },
+    {
+     "relation": "broader",
+     "value": "C-companies-and-organizations-associations-and-other-organizat",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
+   "term_id": "O-los-angeles-city-attorney",
+   "label": "Los Angeles City Attorney",
+   "kind": "office",
+   "facet": "body",
+   "status": "preferred",
+   "source": "reviewed",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": [
+    {
+     "relation": "broader",
+     "value": "C-executive-branch-state-and-local-government-california",
+     "status": "preferred",
+     "source": "local"
+    }
+   ]
+  },
+  {
    "term_id": "O-senate-select-committee-on-ethics",
    "label": "Senate Select Committee on Ethics",
    "kind": "organization",
@@ -652806,6 +652864,19 @@
   {
    "term_id": "C-companies-and-organizations-associations-and-other-organizat",
    "label": "Companies and organizations › Associations and other organizations",
+   "kind": "category",
+   "facet": "group",
+   "status": "preferred",
+   "source": "local",
+   "uri": "",
+   "letters": 0,
+   "note": "",
+   "wikidata_qid": "",
+   "relations": []
+  },
+  {
+   "term_id": "C-executive-branch-state-and-local-government-california",
+   "label": "Executive branch > State and local government > California",
    "kind": "category",
    "facet": "group",
    "status": "preferred",
@@ -665381,6 +665452,19 @@
        "letters": 69
       },
       {
+       "id": "M-R000572",
+       "label": "Mike Rogers",
+       "kind": "member",
+       "names": [
+        "Anna G. Eshoo And Mike Rogers",
+        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers and C. A. Dutch Ruppersberger",
+        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
+       ],
+       "to": 7,
+       "letters": 2
+      },
+      {
        "id": "M-R000575",
        "label": "Mike Rogers",
        "kind": "member",
@@ -665409,19 +665493,6 @@
        ],
        "to": 80,
        "letters": 52
-      },
-      {
-       "id": "M-R000572",
-       "label": "Mike Rogers",
-       "kind": "member",
-       "names": [
-        "Anna G. Eshoo And Mike Rogers",
-        "Harry Reid, Mitch McConnell, John A. Boehner, Nancy Pelosi, Patrick J. Leahy, Chuck Grassley, Bob Goodlatte, John Conyers, Jr., Dianne Feinstein, Saxby Chambliss, Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers and C. A. Dutch Ruppersberger",
-        "Mike Rogers, Mike Bost, James Comer, Roger F. Wicker, Rand Paul and Jerry Moran"
-       ],
-       "to": 7,
-       "letters": 2
       },
       {
        "id": "M-R000409",
@@ -672777,7 +672848,8 @@
         "Manchin",
         "Sen Manchin",
         "Senator Manchin",
-        "Senators Capito and Manchin"
+        "Senators Capito and Manchin",
+        "The Honorable John D. Rockefeller, IV and Joe Manchin III"
        ],
        "to": 31,
        "letters": 429
@@ -674083,7 +674155,8 @@
         "Senator Inouye and Senator Rockefeller",
         "Senator Roberts and Senator Rockefeller",
         "Senators Rockefeller",
-        "Sheldon Whitehouse And Dianne Feinstein And Charles Hagel And John D. Rockefeller, IV"
+        "Sheldon Whitehouse And Dianne Feinstein And Charles Hagel And John D. Rockefeller, IV",
+        "The Honorable John D. Rockefeller, IV and Joe Manchin III"
        ],
        "to": 20,
        "letters": 140
@@ -746796,17 +746869,6 @@
            "letters": 1
           },
           {
-           "id": "O-the-ohio-state-university",
-           "label": "The Ohio State University",
-           "kind": "organization",
-           "names": [
-            "The Ohio State University"
-           ],
-           "tag": "The Ohio State University",
-           "filed": true,
-           "letters": 1
-          },
-          {
            "id": "O-ohio-state-university",
            "label": "Ohio State University",
            "kind": "organization",
@@ -746816,6 +746878,17 @@
            "tag": "Ohio State University",
            "filed": true,
            "letters": 13
+          },
+          {
+           "id": "O-the-ohio-state-university",
+           "label": "The Ohio State University",
+           "kind": "organization",
+           "names": [
+            "The Ohio State University"
+           ],
+           "tag": "The Ohio State University",
+           "filed": true,
+           "letters": 1
           },
           {
            "id": "O-oklahoma-state-university",
@@ -756943,19 +757016,19 @@
        ]
       },
       {
-       "id": "O-aluminum-association",
-       "label": "Aluminum Association",
-       "kind": "organization",
-       "names": [
-        "Aluminum Association"
-       ]
-      },
-      {
        "id": "O-the-aluminum-association",
        "label": "The Aluminum Association",
        "kind": "organization",
        "names": [
         "The Aluminum Association"
+       ]
+      },
+      {
+       "id": "O-aluminum-association",
+       "label": "Aluminum Association",
+       "kind": "organization",
+       "names": [
+        "Aluminum Association"
        ]
       },
       {
@@ -764209,6 +764282,15 @@
        "letters": 1
       },
       {
+       "id": "O-bel-brands-usa",
+       "label": "Bel Brands USA",
+       "kind": "organization",
+       "names": [
+        "Bel Brands USA",
+        "bel Brands USA"
+       ]
+      },
+      {
        "id": "O-bel-brands-usa-2",
        "label": "bel Brands USA",
        "kind": "organization",
@@ -764218,15 +764300,6 @@
        "tag": "bel Brands USA",
        "filed": true,
        "letters": 1
-      },
-      {
-       "id": "O-bel-brands-usa",
-       "label": "Bel Brands USA",
-       "kind": "organization",
-       "names": [
-        "Bel Brands USA",
-        "bel Brands USA"
-       ]
       },
       {
        "id": "O-belair-produce-inc",
@@ -764605,15 +764678,6 @@
        ]
       },
       {
-       "id": "O-binational-softwood-lumber-council",
-       "label": "BiNational Softwood Lumber Council",
-       "kind": "organization",
-       "names": [
-        "BiNational Softwood Lumber Council",
-        "Binational Softwood Lumber Council"
-       ]
-      },
-      {
        "id": "O-binational-softwood-lumber-council-2",
        "label": "Binational Softwood Lumber Council",
        "kind": "organization",
@@ -764623,6 +764687,15 @@
        "tag": "Binational Softwood Lumber Council",
        "filed": true,
        "letters": 1
+      },
+      {
+       "id": "O-binational-softwood-lumber-council",
+       "label": "BiNational Softwood Lumber Council",
+       "kind": "organization",
+       "names": [
+        "BiNational Softwood Lumber Council",
+        "Binational Softwood Lumber Council"
+       ]
       },
       {
        "id": "O-bio-nebraska-life-sciences-association",
@@ -771744,19 +771817,19 @@
        ]
       },
       {
-       "id": "O-the-cranberry-institute",
-       "label": "The Cranberry Institute",
-       "kind": "organization",
-       "names": [
-        "The Cranberry Institute"
-       ]
-      },
-      {
        "id": "O-cranberry-institute",
        "label": "Cranberry Institute",
        "kind": "organization",
        "names": [
         "Cranberry Institute"
+       ]
+      },
+      {
+       "id": "O-the-cranberry-institute",
+       "label": "The Cranberry Institute",
+       "kind": "organization",
+       "names": [
+        "The Cranberry Institute"
        ]
       },
       {
@@ -799972,19 +800045,19 @@
        ]
       },
       {
-       "id": "O-the-ohio-manufacturers-association",
-       "label": "The Ohio Manufacturers' Association",
-       "kind": "organization",
-       "names": [
-        "The Ohio Manufacturers' Association"
-       ]
-      },
-      {
        "id": "O-ohio-manufacturers-association",
        "label": "Ohio Manufacturers' Association",
        "kind": "organization",
        "names": [
         "Ohio Manufacturers' Association"
+       ]
+      },
+      {
+       "id": "O-the-ohio-manufacturers-association",
+       "label": "The Ohio Manufacturers' Association",
+       "kind": "organization",
+       "names": [
+        "The Ohio Manufacturers' Association"
        ]
       },
       {
@@ -820264,17 +820337,6 @@
        "letters": 1
       },
       {
-       "id": "O-the-ohio-state-university",
-       "label": "The Ohio State University",
-       "kind": "organization",
-       "names": [
-        "The Ohio State University"
-       ],
-       "tag": "The Ohio State University",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-ohio-state-university",
        "label": "Ohio State University",
        "kind": "organization",
@@ -820284,6 +820346,17 @@
        "tag": "Ohio State University",
        "filed": true,
        "letters": 13
+      },
+      {
+       "id": "O-the-ohio-state-university",
+       "label": "The Ohio State University",
+       "kind": "organization",
+       "names": [
+        "The Ohio State University"
+       ],
+       "tag": "The Ohio State University",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-oklahoma-state-university",
@@ -832225,17 +832298,6 @@
        "letters": 5
       },
       {
-       "id": "O-citgo-2",
-       "label": "CITGO",
-       "kind": "organization",
-       "names": [
-        "CITGO"
-       ],
-       "tag": "CITGO",
-       "filed": true,
-       "letters": 2
-      },
-      {
        "id": "O-citgo",
        "label": "Citgo",
        "kind": "organization",
@@ -832246,6 +832308,17 @@
        "tag": "Citgo",
        "filed": true,
        "letters": 3
+      },
+      {
+       "id": "O-citgo-2",
+       "label": "CITGO",
+       "kind": "organization",
+       "names": [
+        "CITGO"
+       ],
+       "tag": "CITGO",
+       "filed": true,
+       "letters": 2
       },
       {
        "id": "O-citizen-energy",
@@ -835034,17 +835107,6 @@
        "letters": 2
       },
       {
-       "id": "O-the-dow-chemical-company",
-       "label": "The Dow Chemical Company",
-       "kind": "organization",
-       "names": [
-        "The Dow Chemical Company"
-       ],
-       "tag": "The Dow Chemical Company",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-dow-chemical-company",
        "label": "Dow Chemical Company",
        "kind": "organization",
@@ -835054,6 +835116,17 @@
        "tag": "Dow Chemical Company",
        "filed": true,
        "letters": 2
+      },
+      {
+       "id": "O-the-dow-chemical-company",
+       "label": "The Dow Chemical Company",
+       "kind": "organization",
+       "names": [
+        "The Dow Chemical Company"
+       ],
+       "tag": "The Dow Chemical Company",
+       "filed": true,
+       "letters": 1
       },
       {
        "id": "O-dow-corning",
@@ -849348,18 +849421,6 @@
        "letters": 13
       },
       {
-       "id": "O-the-new-york-times",
-       "label": "The New York Times",
-       "kind": "organization",
-       "names": [
-        "The Lancet and Nature Medicine and The New York Times and Time Magazine",
-        "The New York Times"
-       ],
-       "tag": "The New York Times",
-       "filed": true,
-       "letters": 38
-      },
-      {
        "id": "O-new-york-times",
        "label": "New York Times",
        "kind": "organization",
@@ -849370,6 +849431,18 @@
        "tag": "New York Times",
        "filed": true,
        "letters": 66
+      },
+      {
+       "id": "O-the-new-york-times",
+       "label": "The New York Times",
+       "kind": "organization",
+       "names": [
+        "The Lancet and Nature Medicine and The New York Times and Time Magazine",
+        "The New York Times"
+       ],
+       "tag": "The New York Times",
+       "filed": true,
+       "letters": 38
       },
       {
        "id": "O-the-new-yorker",
@@ -879383,17 +879456,6 @@
        "letters": 1
       },
       {
-       "id": "O-nemours-foundation",
-       "label": "Nemours Foundation",
-       "kind": "organization",
-       "names": [
-        "Nemours Foundation"
-       ],
-       "tag": "Nemours Foundation",
-       "filed": true,
-       "letters": 1
-      },
-      {
        "id": "O-the-nemours-foundation",
        "label": "The Nemours Foundation",
        "kind": "organization",
@@ -879401,6 +879463,17 @@
         "The Nemours Foundation"
        ],
        "tag": "The Nemours Foundation",
+       "filed": true,
+       "letters": 1
+      },
+      {
+       "id": "O-nemours-foundation",
+       "label": "Nemours Foundation",
+       "kind": "organization",
+       "names": [
+        "Nemours Foundation"
+       ],
+       "tag": "Nemours Foundation",
        "filed": true,
        "letters": 1
       },
@@ -882727,19 +882800,19 @@
        "letters": 2
       },
       {
-       "id": "O-the-rutherford-institute",
-       "label": "The Rutherford Institute",
-       "kind": "organization",
-       "names": [
-        "The Rutherford Institute"
-       ]
-      },
-      {
        "id": "O-rutherford-institute",
        "label": "Rutherford Institute",
        "kind": "organization",
        "names": [
         "Rutherford Institute"
+       ]
+      },
+      {
+       "id": "O-the-rutherford-institute",
+       "label": "The Rutherford Institute",
+       "kind": "organization",
+       "names": [
+        "The Rutherford Institute"
        ]
       },
       {
