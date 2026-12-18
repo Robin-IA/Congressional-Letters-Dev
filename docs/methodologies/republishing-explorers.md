@@ -22,6 +22,10 @@ build/publish_explorers.sh                     # pushes Robin-IA, then
 build/publish_iac.sh                           # mirrors to internetarchivecanada
 ```
 
+**Publishing from any machine but the Mac** (the PC, when Robin asks) needs
+data git does not carry and the Mac's loop stopped first: see
+[republishing-from-another-machine.md](republishing-from-another-machine.md).
+
 `auto_publish.sh` runs this whole chain on a schedule (`PUBLISH_SLOTS`, default
 13:00 and 23:00 EST, plus a conditional 06:00 slot only if new letters were filed
 since the last publish). **Only `~/ia/congressional-member-letters` — the one live
