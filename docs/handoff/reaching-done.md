@@ -5,6 +5,8 @@ or other Claude sessions. It says **what is left**, **where the list is**, and
 **which instructions cover each kind of work**. The rules themselves live in
 the documents it points to. Where this file and those disagree, they win.
 
+*Counts below are from 17 December, before the 49 reading PRs merged in #2866. For current counts and the PC's next steps, see [pc-reading-handover.md](pc-reading-handover.md).*
+
 ## What "done" means
 
 A letter is **done** when all of these hold (Robin, 17 November 2026;
