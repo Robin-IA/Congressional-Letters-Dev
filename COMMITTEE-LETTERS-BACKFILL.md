@@ -14,6 +14,8 @@ Background: [issue #23](https://github.com/Robin-IA/Congressional-Letters-Dev/is
 own runbook, separated out on 13 December 2026 so the two don't blur
 together -- see `PC-READING.md`'s "What changed on 13 December 2026" entry.
 
+**Unread counts per host and the reading brief every agent used (17 December 2026):** [docs/handoff/reaching-done.md](docs/handoff/reaching-done.md) and [docs/handoff/committee-reading-brief.md](docs/handoff/committee-reading-brief.md). The host-status table below is from 13 December and out of date.
+
 ## Why this is a backfill, not a process
 
 A committee's own site accumulates letters for as long as the committee has
