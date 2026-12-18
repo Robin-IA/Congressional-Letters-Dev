@@ -488,7 +488,7 @@ it either way.
 | --- | --- | --- | --- |
 | [`Robin-IA/Congressional-Letters-Dev`](https://github.com/Robin-IA/Congressional-Letters-Dev) | public | Code, tests, and the hand-made vocabulary files the explorers are built from | Branch and open PRs; never merge |
 | [`Robin-IA/letters-from-congress-OCR`](https://github.com/Robin-IA/letters-from-congress-OCR) | **private** | The text of every letter: PDF text layer, or OCR | Read only |
-| `Robin-IA/Explorer-*` and `internetarchivecanada/Explorer-*` | public | The built explorers | Never touch. The Mac builds and publishes them with its scripts |
+| `Robin-IA/Explorer-*` and `internetarchivecanada/Explorer-*` | public | The built explorers | Never touch. The Mac builds and publishes them with its scripts. The one exception: Robin asks this machine to publish because the Mac cannot. Then follow [`docs/methodologies/republishing-from-another-machine.md`](docs/methodologies/republishing-from-another-machine.md) exactly |
 
 The working branch of the dev repository is **`harvest-member-letters`**.
 Branch from its latest commit, and open every PR against it:
