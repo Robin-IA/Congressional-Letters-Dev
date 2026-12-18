@@ -1,6 +1,6 @@
 # Merging a wave of reading PRs
 
-Written 18 December 2026 for the 52 reading PRs opened on 17–18 December
+Written 18 December 2026 for the 49 reading PRs opened on 17–18 December
 (#2807–#2864). It is also the method for any later wave. Merging is Robin's
 call. This document says how to do it without losing or doubling a row once
 Robin has said to go ahead.
@@ -50,7 +50,7 @@ is inside b. Merging the tips brings in every PR beneath them.
 running keep opening PRs. Merge only what is open when you start, and list
 it. Anything opened later goes in the next round.
 
-## 2. The 18 December wave: 52 PRs, 16 tips
+## 2. The 18 December wave: 49 PRs, 16 tips
 
 Measured from the branches on 18 December 2026:
 
@@ -68,9 +68,17 @@ Measured from the branches on 18 December 2026:
 | naturalresources.house.gov (refetch B) | #2860 `refetch-nr-b-b3` | #2856, #2857 |
 | oversight.house.gov | #2859 `read-oversight-b11` | (independent) |
 
-That is 16 merges for 52 PRs. Re-measure before merging: the refetch and
-oversight agents were still running when this was written, so their tips
-may have moved on.
+That is 16 merges for 49 PRs. It was done this way on 18 December 2026 as
+#2866, and two kinds of check failure turned up:
+
+- **Released holds came back.** Keeping both sides put back 106 held rows
+  the naturalresources refetches had removed.
+- **Holds in two versions.** 29 letters had two hold rows, the old one and
+  the refetch's rewrite.
+
+Check 4 below catches both. The fix is to drop holds for letters now filed
+or discarded, and keep the refetch's version of any hold that appears
+twice.
 
 ## 3. Combine
 
@@ -136,7 +144,7 @@ gh pr create -R Robin-IA/Congressional-Letters-Dev --base harvest-member-letters
 
 The PR body lists every included PR by number, the counts (filed,
 discarded, held), and the check results. Robin merges it with a **merge
-commit**, not a squash or rebase: a squash would leave the 52 PRs looking
+commit**, not a squash or rebase: a squash would leave the included PRs looking
 unmerged, since their commits would never reach trunk. Afterwards, check
 that each included PR shows as merged. Close any that GitHub did not mark,
 with a comment saying which merge brought it in.
