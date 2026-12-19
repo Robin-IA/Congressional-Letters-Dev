@@ -18,7 +18,7 @@ to 9 are reference for the steps. If anything in them seems to disagree with
 the steps, follow the steps and tell Robin which line disagrees. If a letter
 fits none of the steps, do not invent a rule: hold it (step B7) and say why.
 
-**PC: the Mac handed the reading to you on 18 December 2026. Start at [docs/handoff/pc-reading-handover.md](docs/handoff/pc-reading-handover.md).** **Handing the reading on? Start at [docs/handoff/reaching-done.md](docs/handoff/reaching-done.md)** (17 December 2026): the work left, the list of every published letter not yet done, and which instructions cover each step.
+**Picking up from another account or session? Start at [docs/handoff/handoff-2026-12-19.md](docs/handoff/handoff-2026-12-19.md)** (19 December 2026). **PC: the Mac handed the reading to you on 18 December 2026. Start at [docs/handoff/pc-reading-handover.md](docs/handoff/pc-reading-handover.md).** **Handing the reading on? Start at [docs/handoff/reaching-done.md](docs/handoff/reaching-done.md)** (17 December 2026): the work left, the list of every published letter not yet done, and which instructions cover each step.
 
 ## Batch 69: 6,000 letters (Robin, 20 November 2026)
 

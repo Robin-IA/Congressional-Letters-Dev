@@ -324,6 +324,8 @@ working tree before is no longer being read.**
 
 ## Open
 
+**Start at [docs/handoff/handoff-2026-12-19.md](docs/handoff/handoff-2026-12-19.md)** (19 December 2026): where reading and harvesting stand, the open PRs, the saved part-read state, and how to do each kind of work.
+
 See `~/ia/congressional-member-letters-pickup.md` for the 15 December 2026
 session's handoff: what shipped (caucus/committee filter, #2340, #2337,
 #2405/#2413), the new vocabulary-filing workflow, and **#2418** — 720
