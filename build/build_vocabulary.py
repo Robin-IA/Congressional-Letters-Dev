@@ -238,6 +238,31 @@ def wikidata_lead(label: str, cache: dict) -> dict | None:
 
 # -------------------------------------------------------------------- the build
 
+def reclaim_diverted(terms: list[dict], relations: list[dict], diverted: dict) -> list[str]:
+    """Give a recipient's letters back to its own term (#2875).
+
+    While candidates are sorted, a recipient whose name key matches another
+    term's spelling is recorded there as a candidate altLabel ("The White
+    House" on "The President", 552 letters) and counted nowhere. If a review
+    has since made that recipient a term of its own, its letters belong to it:
+    add them, and drop the stray candidate spelling from the other term.
+    ``diverted`` is {label: (letters, term_id it was filed under)}. Returns
+    the labels reclaimed.
+    """
+    by_label = {t["label"]: t for t in terms if t["status"] == "preferred"}
+    done = []
+    for label, (n, other) in diverted.items():
+        own = by_label.get(label)
+        if not own or own["term_id"] == other:
+            continue
+        own["letters"] = int(own["letters"] or 0) + n
+        relations[:] = [r for r in relations
+                        if not (r["term_id"] == other and r["relation"] == "altLabel"
+                                and r["value"] == label and r["status"] == "candidate")]
+        done.append(label)
+    return done
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--no-wikidata", action="store_true")
@@ -416,12 +441,14 @@ def main() -> int:
                 continue
             org_keys.setdefault(name_key(v), r["term_id"])
     groups: dict[str, Counter] = defaultdict(Counter)
+    diverted: dict[str, tuple[int, str]] = {}   # #2875: see reclaim_diverted()
     for label, n in per_recipient.items():
         if label.lower() in known:
             continue
         key = name_key(label)
         if key in org_keys and n >= 1:
             rel(org_keys[key], "altLabel", label, "candidate", f"letters ({n})")
+            diverted[label] = (n, org_keys[key])
             continue
         groups[key][label] += n
     surnames = defaultdict(set)
@@ -492,6 +519,16 @@ def main() -> int:
     gone: set[str] = set()
     applied = Counter()
     letters_to = Counter()   # member term -> letters addressed to them, from reviews
+    # #2875: targets are matched regardless of case, so "ISSA, the ..." and
+    # "ISSA, The ..." become one term silently. Say so, so it is on purpose.
+    by_case = defaultdict(set)
+    for rv in reviews:
+        if rv["status"] in wanted and rv["decision"] == "merge" and rv["target"]:
+            by_case[rv["target"].lower()].add(rv["target"])
+    for spellings in by_case.values():
+        if len(spellings) > 1:
+            print(f"  review targets differing only in case, made one term: {sorted(spellings)}",
+                  file=sys.stderr)
     for rv in reviews:
         if rv["status"] not in wanted or rv["decision"] == "hold":
             continue
@@ -611,6 +648,9 @@ def main() -> int:
             rel(target["term_id"], "abbreviation", rv["abbreviation"], "preferred", "reviewed")
     if gone:
         print(f"  reviews applied: {dict(applied)}", file=sys.stderr)
+    reclaimed = reclaim_diverted(terms, relations, diverted)
+    if reclaimed:
+        print(f"  letters returned to their own terms (#2875): {reclaimed}", file=sys.stderr)
 
     # Committees ------------------------------------------------------------------
     # One term per committee, for the letters written on its stationery
