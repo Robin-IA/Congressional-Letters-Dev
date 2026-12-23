@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20121113", "to": "20130103", "collapse": "timestamp:8", "url": "massie.house.gov/"}, "rows": [["20121117184301", "200", "text/html"], ["20121211213741", "200", "text/html"], ["20121212083413", "301", "unk"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20090103", "to": "20090121", "collapse": "timestamp:8", "url": "salazar.senate.gov/"}, "rows": [["20090103053743", "200", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20121113", "to": "20130103", "collapse": "timestamp:8", "url": "delbene.house.gov/"}, "rows": [["20121119060803", "200", "text/html"], ["20121208020736", "200", "text/html"], ["20121211213111", "200", "text/html"], ["20121212045542", "301", "unk"]]}

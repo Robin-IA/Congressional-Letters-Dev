@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20210103", "to": "20210207", "collapse": "timestamp:8", "url": "wright.house.gov/"}, "rows": [["20210104015412", "200", "text/html"], ["20210107040202", "200", "text/html"], ["20210127215529", "200", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20121113", "to": "20130103", "collapse": "timestamp:8", "url": "curson.house.gov/"}, "rows": [["20121119041522", "200", "text/html"], ["20121125143930", "200", "text/html"], ["20121127114456", "200", "text/html"], ["20121211213411", "200", "text/html"], ["20121212050726", "301", "unk"]]}

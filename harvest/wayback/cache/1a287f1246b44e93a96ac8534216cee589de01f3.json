@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990106", "to": "19990715", "collapse": "timestamp:8", "url": "www.house.gov/georgebrown/"}, "rows": [["19990202161435", "302", "text/html"], ["19990420095257", "302", "text/html"], ["19990428041131", "302", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20250103", "to": "20250109", "collapse": "timestamp:8", "url": "www.vance.senate.gov/"}, "rows": [["20250103232641", "200", "text/html"], ["20250105110036", "200", "text/html"], ["20250106215939", "200", "text/html"], ["20250109161238", "301", "unk"]]}

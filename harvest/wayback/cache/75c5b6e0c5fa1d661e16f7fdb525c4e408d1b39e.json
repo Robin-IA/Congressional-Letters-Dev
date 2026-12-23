@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20000724", "to": "20010103", "collapse": "timestamp:8", "url": "miller.senate.gov/"}, "rows": [["20000815062430", "200", "text/html"], ["20001204193400", "200", "text/html"], ["20001225075827", "-", "unk"], ["20001226063959", "-", "unk"], ["20001227034915", "-", "unk"]]}

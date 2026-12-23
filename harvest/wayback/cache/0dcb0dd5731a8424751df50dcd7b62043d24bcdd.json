@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20021130", "to": "20030103", "collapse": "timestamp:8", "url": "cornyn.senate.gov/"}, "rows": []}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20021125", "to": "20030103", "collapse": "timestamp:8", "url": "talent.senate.gov/"}, "rows": [["20021219140450", "200", "text/html"]]}

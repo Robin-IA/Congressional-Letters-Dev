@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20170103", "to": "20170124", "collapse": "timestamp:8", "url": "becerra.house.gov/"}, "rows": [["20170105235750", "200", "text/html"], ["20170111232835", "-", "warc/revisit"], ["20170118234639", "303", "text/html"], ["20170119103913", "301", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20210103", "to": "20210115", "collapse": "timestamp:8", "url": "richmond.house.gov/"}, "rows": [["20210104015335", "302", "unk"], ["20210107035123", "302", "unk"], ["20210113051439", "200", "text/html"], ["20210115201956", "200", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990106", "to": "20010103", "collapse": "timestamp:8", "url": "dennyhastert.house.gov/"}, "rows": [["20001225075824", "-", "unk"], ["20001226064115", "-", "unk"], ["20001227064117", "-", "unk"]]}

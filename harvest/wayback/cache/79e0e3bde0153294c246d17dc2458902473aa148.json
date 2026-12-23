@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20141112", "to": "20150103", "collapse": "timestamp:8", "url": "adams.house.gov/"}, "rows": [["20141113150404", "200", "text/html"], ["20141205200603", "200", "text/html"], ["20141206044632", "302", "text/html"], ["20141216121811", "200", "text/html"]]}

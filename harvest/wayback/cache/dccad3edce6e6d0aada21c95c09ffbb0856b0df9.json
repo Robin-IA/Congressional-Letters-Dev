@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990106", "to": "20010103", "collapse": "timestamp:8", "url": "campbell.senate.gov/"}, "rows": [["20000620032559", "200", "text/html"], ["20000816090512", "200", "text/html"], ["20001012220532", "200", "text/html"], ["20001225195655", "-", "unk"], ["20001226063959", "-", "unk"], ["20001227034916", "-", "unk"]]}

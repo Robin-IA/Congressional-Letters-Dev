@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20101115", "to": "20110103", "collapse": "timestamp:8", "url": "www.coons.senate.gov/"}, "rows": [["20101120052256", "200", "text/html"], ["20101202012009", "200", "text/html"], ["20101205012902", "200", "text/html"], ["20101221131858", "200", "text/html"], ["20101231210349", "200", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20130103", "to": "20130122", "collapse": "timestamp:8", "url": "emerson.house.gov/"}, "rows": [["20130115054757", "200", "text/html"], ["20130117030230", "200", "text/html"], ["20130122093204", "200", "text/html"]]}

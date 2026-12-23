@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20221114", "to": "20230103", "collapse": "timestamp:8", "url": "yakym.house.gov/"}, "rows": [["20221115203856", "200", "text/html"], ["20221117145547", "200", "text/html"], ["20221208105244", "200", "text/html"], ["20221209073828", "200", "text/html"], ["20230103033054", "200", "text/html"]]}

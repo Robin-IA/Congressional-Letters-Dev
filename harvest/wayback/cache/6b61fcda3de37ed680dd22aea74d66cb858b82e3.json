@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20210103", "to": "20210120", "collapse": "timestamp:8", "url": "www.loeffler.senate.gov/"}, "rows": [["20210105153128", "200", "text/html"], ["20210106113526", "301", "unk"], ["20210111125012", "301", "unk"], ["20210116022215", "200", "text/html"]]}

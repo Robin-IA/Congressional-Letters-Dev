@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20121115", "to": "20130103", "collapse": "timestamp:8", "url": "payne.house.gov/"}, "rows": [["20121211213226", "200", "text/html"], ["20121212000651", "301", "text/html"]]}

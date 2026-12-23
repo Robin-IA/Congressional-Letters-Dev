@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20090106", "to": "20090224", "collapse": "timestamp:8", "url": "solis.house.gov/"}, "rows": [["20090116221329", "200", "text/html"], ["20090130004107", "200", "text/html"], ["20090210164648", "200", "text/html"]]}

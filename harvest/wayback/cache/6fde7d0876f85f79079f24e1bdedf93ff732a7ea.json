@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20030107", "to": "20050103", "collapse": "timestamp:8", "url": "akin.house.gov/"}, "rows": []}

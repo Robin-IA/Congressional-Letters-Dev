@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990106", "to": "20010103", "collapse": "timestamp:8", "url": "www.house.gov/jackson/"}, "rows": [["20000817223504", "404", "UNKNOWN"], ["20000918212333", "404", "UNKNOWN"], ["20001026063253", "404", "text/html"], ["20001119072400", "404", "text/html"]]}

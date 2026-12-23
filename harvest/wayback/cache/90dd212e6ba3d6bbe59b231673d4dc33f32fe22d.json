@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20130610", "to": "20131031", "collapse": "timestamp:8", "url": "www.chiesa.senate.gov/"}, "rows": [["20130622012735", "200", "text/html"], ["20130728095149", "200", "text/html"], ["20130801162513", "200", "text/html"], ["20130820013238", "301", "text/html"], ["20130927104222", "200", "text/html"]]}

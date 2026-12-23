@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20161114", "to": "20170103", "collapse": "timestamp:8", "url": "hanabusa.house.gov/"}, "rows": [["20161115004236", "302", "text/html"], ["20161118004955", "302", "text/html"], ["20161207225433", "302", "text/html"], ["20161220230847", "200", "text/html"], ["20161229220026", "200", "text/html"]]}

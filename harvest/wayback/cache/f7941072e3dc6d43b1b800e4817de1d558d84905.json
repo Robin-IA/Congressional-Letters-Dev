@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20181113", "to": "20190103", "collapse": "timestamp:8", "url": "morelle.house.gov/"}, "rows": [["20181114100437", "200", "text/html"], ["20181221213838", "200", "text/html"]]}

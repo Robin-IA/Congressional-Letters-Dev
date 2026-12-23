@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20230103", "to": "20230108", "collapse": "timestamp:8", "url": "www.sasse.senate.gov/public/"}, "rows": [["20230103024822", "200", "text/html"], ["20230107221159", "200", "text/html"], ["20230108101147", "200", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990103", "to": "19991024", "collapse": "timestamp:8", "url": "www.senate.gov/~chafee/"}, "rows": [["19990225104610", "302", "text/html"], ["19990421064145", "302", "text/html"]]}

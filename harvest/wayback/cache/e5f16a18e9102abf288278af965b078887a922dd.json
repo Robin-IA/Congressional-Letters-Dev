@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20150106", "to": "20150206", "collapse": "timestamp:8", "url": "nunnelee.house.gov/"}, "rows": [["20150107031112", "200", "text/html"], ["20150111071447", "-", "warc/revisit"], ["20150205042705", "200", "text/html"]]}

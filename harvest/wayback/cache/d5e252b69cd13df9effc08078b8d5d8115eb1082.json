@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "19990106", "to": "19990301", "collapse": "timestamp:8", "url": "www.house.gov/livingston/"}, "rows": [["19990221233508", "302", "text/html"], ["19990222002703", "200", "text/html"]]}

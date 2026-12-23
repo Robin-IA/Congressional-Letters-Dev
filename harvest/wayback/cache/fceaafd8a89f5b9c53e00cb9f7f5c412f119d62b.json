@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20141112", "to": "20150103", "collapse": "timestamp:8", "url": "norcross.house.gov/"}, "rows": [["20141116031134", "200", "text/html"], ["20141127193802", "200", "text/html"], ["20141129045941", "200", "text/html"], ["20141205195736", "302", "text/html"]]}

@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20121227", "to": "20130103", "collapse": "timestamp:8", "url": "www.schatz.senate.gov/"}, "rows": [["20121228002658", "200", "text/html"], ["20121230061109", "200", "text/html"], ["20130102101659", "200", "text/html"]]}

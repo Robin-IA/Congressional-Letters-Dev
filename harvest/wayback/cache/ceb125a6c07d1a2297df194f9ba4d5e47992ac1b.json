@@ -1,0 +1,1 @@
+{"query": {"fl": "timestamp,statuscode,mimetype", "from": "20021105", "to": "20030103", "collapse": "timestamp:8", "url": "barkley.senate.gov/"}, "rows": []}
