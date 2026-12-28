@@ -7,6 +7,9 @@ payload/thumbs/
 __pycache__/
 data/letter-text.jsonl
 data/letter-ocr.jsonl
+# Digest-keyed salutation cache, derived from letter-text.jsonl/letter-ocr.jsonl
+# above (see its own "stamp" field); resumable, not the deliverable.
+data/letter-salutations.json
 # Compiled from build/ocr.swift on each Mac.
 build/ocr
 
