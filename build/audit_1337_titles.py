@@ -23,7 +23,8 @@ import progress  # noqa: E402  (title_in_form, published, read_csv, recipient_te
 import letter_text  # noqa: E402
 
 VOCAB = ROOT / "vocabulary"
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 
 
 def member_names() -> dict[str, str]:

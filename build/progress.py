@@ -60,7 +60,8 @@ sys.path.insert(0, str(ROOT / "build"))
 from build_vocabulary import name_key  # noqa: E402
 import filed_orgs  # noqa: E402
 import letter_text  # noqa: E402
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 VOCAB = ROOT / "vocabulary"
 MIN_CHARS = 100
 CONGRESSES = range(105, 120)

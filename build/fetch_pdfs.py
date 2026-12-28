@@ -53,7 +53,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 PARSED = [ROOT / "data" / "letters-parsed.jsonl",
           ROOT / "data" / "letters-119-departed-parsed.jsonl"]
 PARSED_GLOB = "harvest/letters/letters-parsed-*.jsonl"

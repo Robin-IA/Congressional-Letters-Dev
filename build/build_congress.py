@@ -53,6 +53,7 @@ import committees  # noqa: E402
 import last_updated  # noqa: E402
 import letter_text  # noqa: E402
 import build_site  # noqa: E402
+import layout  # noqa: E402
 
 ROSTERS = ROOT / "data" / "rosters"
 PARSED = [ROOT / "data" / "letters-parsed.jsonl",
@@ -70,8 +71,11 @@ THUMBS = ROOT / "thumbs"
 # the 105th held only its hand-read letters (#1330, option B) until Robin chose
 # option A (#1334), giving it every letter of 1997-98 and the address holdings.
 HAND_ONLY: set[int] = set()
-# Beside the dev repository, not in it: each becomes a repository of its own.
-OUT_ROOT = ROOT.parent / "explorers"
+# Single definition (build/layout.py): where it goes, by --layout.
+# Reassigned in main() once args.layout is known; classic by default,
+# matching today's behaviour exactly when the flag is not given.
+LAYOUT = layout.for_scheme("classic")
+OUT_ROOT = LAYOUT.root
 # The page and script every explorer is stamped from: 119th/index.html and app.js
 # in this checkout. They were read from a local-only branch, iac-119th, which no PR
 # could reach; on 12 November they moved onto the main line so fixes go through review.
@@ -727,18 +731,21 @@ def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
     html = swap(html, 'title="All Congresses">119th Congress (2025-26)</a>',
                 f'title="All Congresses">{short}</a>', "crumb")
     html = html.replace('src="../app.js?v=', 'src="app.js?v=')
-    # "All Congresses" goes to Letters from Congress, Explorer-Letters (build_hub.py), which is
-    # published beside the explorers: robin-ia.github.io/<repo>/ for each.
+    # "All Congresses" goes back to the home page (build_hub.py). In the
+    # classic layout that is a sibling repository, ../Explorer-Letters/; in
+    # the platform layout the home page *is* the root, so it's just ../ --
+    # the template's own default, needing no swap (layout.py).
+    home = LAYOUT.home_link_from_congress()
     html = swap(html, 'class="home" href="../?view=topics"',
-                'class="home" href="../Explorer-Letters/?view=topics"', "home link")
+                f'class="home" href="{home}?view=topics"', "home link")
     html = swap(html, 'class="footer-home" href="../"',
-                'class="footer-home" href="../Explorer-Letters/"', "footer home link")
+                f'class="footer-home" href="{home}"', "footer home link")
     html = swap(html, 'class="resources" href="../resources.html"',
-                'class="resources" href="../Explorer-Letters/resources.html"', "resources link")
+                f'class="resources" href="{home}resources.html"', "resources link")
     html = swap(html, 'class="crumb" href="../"',
-                'class="crumb" href="../Explorer-Letters/"', "crumb link")
+                f'class="crumb" href="{home}"', "crumb link")
     html = swap(html, 'class="brand title" href="../"',
-                'class="brand title" href="../Explorer-Letters/"', "title link")
+                f'class="brand title" href="{home}"', "title link")
     # The 119th's name for itself. Each Congress's own label already says
     # which years it covers, so the per-Congress page drops "(2007-present)".
     html = swap(html, "<title>Letters from Congress (2007-present) ·",
@@ -770,7 +777,7 @@ def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
 
 
 def build(n: int, letters: list, flags: Counter, args) -> dict:
-    dest = OUT_ROOT / f"Explorer-Congressional-Letters-{n}"
+    dest = LAYOUT.congress_dir(n)
     work = OUT_ROOT / ".work"
     work.mkdir(parents=True, exist_ok=True)
     members = roster_members(n)
@@ -844,13 +851,21 @@ def build(n: int, letters: list, flags: Counter, args) -> dict:
 
 
 def main() -> None:
+    global LAYOUT, OUT_ROOT
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("congresses", help="N or N-M, e.g. 110 or 106-119")
     parser.add_argument("--dry-run", action="store_true", help="count only, write nothing")
     parser.add_argument("--copy-thumbs", action="store_true",
                         help="copy already-rendered thumbnails into each explorer")
+    parser.add_argument("--no-preflight", action="store_true",
+                        help="skip the input-completeness check (for --dry-run counting only)")
+    layout.add_argument(parser)
     args = parser.parse_args()
+    LAYOUT = layout.for_scheme(args.layout)
+    OUT_ROOT = LAYOUT.root
+    if not args.dry_run and not args.no_preflight:
+        LAYOUT.preflight(ROOT)
     a, _, b = args.congresses.partition("-")
     wanted = set(range(int(a), int(b or a) + 1))
     missing = [n for n in wanted if not (ROSTERS / f"congress{n}-roster.csv").exists()]
