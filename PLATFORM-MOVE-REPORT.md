@@ -205,8 +205,8 @@ acted on:
   line (stamped against `data/letter-text.jsonl`/`data/letter-ocr.jsonl`),
   the same kind of regenerable cache as its gitignored neighbours but not
   itself listed in `.gitignore`. **Resolved 28 December 2026** (PR #2892,
-  open, not yet merged): added to `.gitignore` alongside the other
-  letter-text/OCR derived caches.
+  merged): added to `.gitignore` alongside the other letter-text/OCR
+  derived caches.
 - **`harvest/letters/letters-parsed-546-blackburn.jsonl` and
   `-546-blackburn-govpdf.jsonl`** are tracked in git, unlike the other 19
   `letters-parsed-*.jsonl` shards on this Mac. **Resolved 28 December
