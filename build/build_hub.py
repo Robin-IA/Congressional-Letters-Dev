@@ -26,7 +26,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import shutil
 import sys
 import urllib.parse
@@ -34,10 +33,20 @@ from datetime import datetime
 from pathlib import Path
 
 import last_updated  # build/, beside this script
+import layout  # single definition: build/layout.py
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+EXPLORERS = layout.CLASSIC_ROOT
 NAME = "Explorer-Letters"   # the page is titled "Letters from Congress"
+
+NOT_FOUND = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Page not found - Letters from Congress</title></head>
+<body><h1>Page not found</h1>
+<p>That page does not exist. <a href="/">Letters from Congress</a> is at the
+site's root; each Congress is a folder under it.</p>
+</body></html>
+"""
 
 
 PER_CONGRESS = 4   # letters pictured on each Congress's card
@@ -79,29 +88,33 @@ def samples(explorer: Path, n: int) -> list[dict]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--explorers", type=Path, default=EXPLORERS)
+    layout.add_argument(ap)
+    ap.add_argument("--explorers", type=Path, default=None,
+                    help="default: this --layout's own output root")
     ap.add_argument("--out", type=Path, default=None)
     args = ap.parse_args()
-    out = args.out or args.explorers / NAME
+    lay = layout.for_scheme(args.layout)
+    args.explorers = args.explorers or lay.root
+    out = args.out or lay.home_dir()
 
     congresses = []
-    for d in sorted(args.explorers.glob("Explorer-Congressional-Letters-*")):
-        m = re.fullmatch(r"Explorer-Congressional-Letters-(\d+)", d.name)
+    for d in sorted(args.explorers.glob(lay.congress_glob())):
+        n = lay.n_of_dir(d.name)
         idx = d / "index.json"
-        if not m or not idx.exists():
+        if n is None or not idx.exists():
             continue
         k = json.loads(idx.read_text(encoding="utf-8")).get("congress") or {}
-        if k.get("number") != int(m.group(1)):
-            sys.exit(f"{idx} says Congress {k.get('number')}, not {m.group(1)}")
-        entry = {"number": int(m.group(1)),
-                 "label": f"{k.get('ordinal', m.group(1))} Congress",
-                 "path": f"../{d.name}/",
+        if k.get("number") != n:
+            sys.exit(f"{idx} says Congress {k.get('number')}, not {n}")
+        entry = {"number": n,
+                 "label": f"{k.get('ordinal', n)} Congress",
+                 "path": lay.congress_link_from_home(n),
                  "samples": samples(d, PER_CONGRESS)}
         # The Download data file, from export_csv.py. Linked only when it
         # exists; without it the card says "coming soon".
         csvs = sorted((d / "data").glob("letters-from-congress-*.csv"))
         if csvs:
-            entry["download"] = f"../{d.name}/data/{csvs[-1].name}"
+            entry["download"] = f"{entry['path']}data/{csvs[-1].name}"
         # Whether this explorer has a full-text index (build_search.py), so the
         # page merges only the indexes that exist rather than probing for them.
         entry["search"] = (d / "pagefind" / "pagefind-entry.json").exists()
@@ -158,6 +171,10 @@ def main() -> int:
         shutil.copytree(src / "img", out / "img", dirs_exist_ok=True)
     (out / "hub.json").write_text(json.dumps(
         {"built": stamp, "congresses": congresses}, indent=1), encoding="utf-8")
+    # The platform layout serves one site from a bucket: a missing path
+    # under it returns 403, not 404, and shows this file from the site
+    # root (hand-off 2, item 4). Harmless for the classic layout too.
+    (out / "404.html").write_text(NOT_FOUND, encoding="utf-8")
     print(f"{len(congresses)} Congresses "
           f"({congresses[0]['number']}th-{congresses[-1]['number']}th) -> {out}",
           file=sys.stderr)

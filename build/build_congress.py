@@ -731,18 +731,21 @@ def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
     html = swap(html, 'title="All Congresses">119th Congress (2025-26)</a>',
                 f'title="All Congresses">{short}</a>', "crumb")
     html = html.replace('src="../app.js?v=', 'src="app.js?v=')
-    # "All Congresses" goes to Letters from Congress, Explorer-Letters (build_hub.py), which is
-    # published beside the explorers: robin-ia.github.io/<repo>/ for each.
+    # "All Congresses" goes back to the home page (build_hub.py). In the
+    # classic layout that is a sibling repository, ../Explorer-Letters/; in
+    # the platform layout the home page *is* the root, so it's just ../ --
+    # the template's own default, needing no swap (layout.py).
+    home = LAYOUT.home_link_from_congress()
     html = swap(html, 'class="home" href="../?view=topics"',
-                'class="home" href="../Explorer-Letters/?view=topics"', "home link")
+                f'class="home" href="{home}?view=topics"', "home link")
     html = swap(html, 'class="footer-home" href="../"',
-                'class="footer-home" href="../Explorer-Letters/"', "footer home link")
+                f'class="footer-home" href="{home}"', "footer home link")
     html = swap(html, 'class="resources" href="../resources.html"',
-                'class="resources" href="../Explorer-Letters/resources.html"', "resources link")
+                f'class="resources" href="{home}resources.html"', "resources link")
     html = swap(html, 'class="crumb" href="../"',
-                'class="crumb" href="../Explorer-Letters/"', "crumb link")
+                f'class="crumb" href="{home}"', "crumb link")
     html = swap(html, 'class="brand title" href="../"',
-                'class="brand title" href="../Explorer-Letters/"', "title link")
+                f'class="brand title" href="{home}"', "title link")
     # The 119th's name for itself. Each Congress's own label already says
     # which years it covers, so the per-Congress page drops "(2007-present)".
     html = swap(html, "<title>Letters from Congress (2007-present) ·",
