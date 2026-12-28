@@ -200,17 +200,22 @@ No file under `data/`, `harvest/`, or `payload/` was moved, renamed, or
 cleaned. Two things turned up while working and are listed here, not
 acted on:
 
-- **`data/letter-salutations.json`** (44 bytes, `{"stamp": [...],
-  "recipients": {}}`) appeared, untracked, after running
-  `build_congress.py` — written by `build/letter_text.py`, a small cache
-  that is apparently not gitignored today (unlike its neighbours). Left
-  in place.
+- **`data/letter-salutations.json`** appeared, untracked, after running
+  `build_congress.py` — a digest-keyed cache of each letter's salutation
+  line (stamped against `data/letter-text.jsonl`/`data/letter-ocr.jsonl`),
+  the same kind of regenerable cache as its gitignored neighbours but not
+  itself listed in `.gitignore`. **Resolved 28 December 2026** (PR #2892,
+  open, not yet merged): added to `.gitignore` alongside the other
+  letter-text/OCR derived caches.
 - **`harvest/letters/letters-parsed-546-blackburn.jsonl` and
   `-546-blackburn-govpdf.jsonl`** are tracked in git, unlike the other 19
-  `letters-parsed-*.jsonl` shards on this Mac (untracked local caches per
-  `CLAUDE.md`). Might be intentional fixtures, might be forgotten commits
-  — flagged in the repo-split proposal's open questions, not resolved
-  here.
+  `letters-parsed-*.jsonl` shards on this Mac. **Resolved 28 December
+  2026** (PR #2891, merged): confirmed intentional — they're the output
+  of issue #546's find-by-content-digest pilot on blackburn.senate.gov
+  (875a3397e), found via direct Wayback CDX query rather than the normal
+  letter-URL harvest, so they aren't regenerable from
+  `data/letters-raw.jsonl` the way the other shards are. A CLAUDE.md note
+  now documents this so it isn't re-flagged.
 
 ## Open questions
 
@@ -221,8 +226,9 @@ section in full:
    `data/caucus-letters-raw.jsonl`, etc. — real crawl deliverables, not
    regenerable caches) go in a repo split? Not into the proposed small
    repo as-is; not deleted either.
-2. Are the two tracked `546-blackburn-*` parsed shards meant to stay
-   tracked?
+2. ~~Are the two tracked `546-blackburn-*` parsed shards meant to stay
+   tracked?~~ Resolved 28 December 2026 (PR #2891, merged) — yes,
+   intentionally, per issue #546.
 3. `thumbs/` is 915 MB and tracked; regenerating it needs re-fetching
    every capture from Wayback, not just CPU time. Worth costing properly
    before deciding whether a repo split carries it or regenerates it.

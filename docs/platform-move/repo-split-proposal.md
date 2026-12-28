@@ -43,8 +43,9 @@ than this report gives them:
   `harvest/*/cache/` (not tracked, CDX lookups), most of
   `harvest/letters/letters-parsed-*.jsonl` (19 of 21 shards on this Mac are
   untracked local caches; 2 -- the `546-blackburn-*` shards -- are
-  tracked, meaning they are *not* purely regenerable scratch and need a
-  decision, not an assumption, before being left behind).
+  tracked on purpose, per issue #546's find-by-content-digest pilot
+  (875a3397e), not regenerable scratch like their siblings -- resolved
+  28 December 2026, PR #2891).
 - **Raw harvest data, tracked, not regenerable without re-crawling**:
   `data/committee-letters-raw/`, `data/caucus-letters-raw.jsonl`,
   `data/committee-hosts.json`, `data/caucus-hosts.json`,
