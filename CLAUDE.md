@@ -162,6 +162,18 @@ wrong.** Two that were published and false:
 When a figure goes on the page, derive it from the data at build time rather
 than typing it.
 
+## Two tracked shard files that are not a stray cache
+
+`harvest/letters/letters-parsed-546-blackburn.jsonl` and
+`letters-parsed-546-blackburn-govpdf.jsonl` are committed on purpose, unlike
+their ~19 untracked sibling shards (875a3397e, 16 December 2026, issue #546).
+Blackburn's letters were found by querying Wayback CDX directly for
+GUID-named PDFs under `/services/files/<GUID>` -- there was no "letter"-
+bearing URL to harvest by the normal route -- so these two aren't
+regenerable from `data/letters-raw.jsonl` via `build/parse_urls.py` the way
+the other shards are. Don't gitignore or delete them as if they were a
+leftover cache.
+
 ## Traps that have cost real time
 
 **`build/build_vocabulary.py` in a fresh worktree silently skips every
