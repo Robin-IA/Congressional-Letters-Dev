@@ -53,6 +53,7 @@ import committees  # noqa: E402
 import last_updated  # noqa: E402
 import letter_text  # noqa: E402
 import build_site  # noqa: E402
+import layout  # noqa: E402
 
 ROSTERS = ROOT / "data" / "rosters"
 PARSED = [ROOT / "data" / "letters-parsed.jsonl",
@@ -70,8 +71,11 @@ THUMBS = ROOT / "thumbs"
 # the 105th held only its hand-read letters (#1330, option B) until Robin chose
 # option A (#1334), giving it every letter of 1997-98 and the address holdings.
 HAND_ONLY: set[int] = set()
-# Beside the dev repository, not in it: each becomes a repository of its own.
-OUT_ROOT = ROOT.parent / "explorers"
+# Single definition (build/layout.py): where it goes, by --layout.
+# Reassigned in main() once args.layout is known; classic by default,
+# matching today's behaviour exactly when the flag is not given.
+LAYOUT = layout.for_scheme("classic")
+OUT_ROOT = LAYOUT.root
 # The page and script every explorer is stamped from: 119th/index.html and app.js
 # in this checkout. They were read from a local-only branch, iac-119th, which no PR
 # could reach; on 12 November they moved onto the main line so fixes go through review.
@@ -770,7 +774,7 @@ def page_files(n: int, dest: Path, last_harvest: str | None = None) -> None:
 
 
 def build(n: int, letters: list, flags: Counter, args) -> dict:
-    dest = OUT_ROOT / f"Explorer-Congressional-Letters-{n}"
+    dest = LAYOUT.congress_dir(n)
     work = OUT_ROOT / ".work"
     work.mkdir(parents=True, exist_ok=True)
     members = roster_members(n)
@@ -844,13 +848,21 @@ def build(n: int, letters: list, flags: Counter, args) -> dict:
 
 
 def main() -> None:
+    global LAYOUT, OUT_ROOT
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("congresses", help="N or N-M, e.g. 110 or 106-119")
     parser.add_argument("--dry-run", action="store_true", help="count only, write nothing")
     parser.add_argument("--copy-thumbs", action="store_true",
                         help="copy already-rendered thumbnails into each explorer")
+    parser.add_argument("--no-preflight", action="store_true",
+                        help="skip the input-completeness check (for --dry-run counting only)")
+    layout.add_argument(parser)
     args = parser.parse_args()
+    LAYOUT = layout.for_scheme(args.layout)
+    OUT_ROOT = LAYOUT.root
+    if not args.dry_run and not args.no_preflight:
+        LAYOUT.preflight(ROOT)
     a, _, b = args.congresses.partition("-")
     wanted = set(range(int(a), int(b or a) + 1))
     missing = [n for n in wanted if not (ROSTERS / f"congress{n}-roster.csv").exists()]

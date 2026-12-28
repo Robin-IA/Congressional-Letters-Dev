@@ -32,7 +32,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 NAME = "Explorer-Letters"
 
 # My topic label -> Congress's own Policy Area name, picked for a clean,

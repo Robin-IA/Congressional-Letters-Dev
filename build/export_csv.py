@@ -50,7 +50,8 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 
 DATE_BASIS = {
     "letterhead": "stated in the letter itself",

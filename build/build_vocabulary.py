@@ -81,7 +81,8 @@ import filed_orgs  # noqa: E402
 import parse_urls  # noqa: E402
 import topics  # noqa: E402
 
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 OUT = ROOT / "vocabulary"
 WIKIDATA_CACHE = ROOT / "data" / "vocabulary-wikidata-cache.json"
 UA = {"User-Agent": "ia-congressional-member-letters/0.1 (vocabulary build)"}

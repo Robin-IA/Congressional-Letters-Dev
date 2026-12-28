@@ -32,7 +32,8 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 SEARCH = ROOT / "build" / "search"
 MIN_CHARS = 40  # shorter than this is a stray header or a failed read, not a letter
 

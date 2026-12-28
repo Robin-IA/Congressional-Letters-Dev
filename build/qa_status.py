@@ -37,7 +37,8 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXPLORERS = ROOT.parent / "explorers"
+import layout
+EXPLORERS = layout.CLASSIC_ROOT  # single definition: build/layout.py
 OCR_REPO = ROOT.parent / "letters-from-congress-OCR"
 COLUMNS = ["Congress", "Letter URL", "Letter name (original)", "Discarded", "Letter Name Fix",
            "Authors", "Subjects", "Dates", "Recipients", "OCR", "Filed?", "Issue"]
